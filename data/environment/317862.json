@@ -1,0 +1,29 @@
+{
+  "league": "Süper Lig",
+  "date": "2026-10-26",
+  "home": "GALATASARAY A.Ş.",
+  "away": "FENERBAHÇE A.Ş.",
+  "as_of": "2026-10-26T17:53:14.282853+03:00",
+  "stadium": "Ali Sami Yen Spor Kompleksi RAMS Park",
+  "weather": {
+    "valid_at": "2026-10-26T18:00:00+00:00",
+    "source_observed_at": "2026-10-26T17:53:14.282853+03:00",
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=41.102778&longitude=28.990556&hourly=temperature_2m%2Cprecipitation%2Cwind_speed_10m%2Crelative_humidity_2m&timezone=Europe%2FIstanbul&timeformat=unixtime&start_date=2026-10-26&end_date=2026-10-26",
+    "source_sha256": "eec3e30b304b039743d6570a11c74114e70db6b443c31f1203787430bc16d511",
+    "raw_path": "data\\environment\\raw\\317862_eec3e30b304b0397.json",
+    "latitude": 41.102778,
+    "longitude": 28.990556,
+    "coordinate_source_url": "https://www.thesportsdb.com/venue/29354-rams-park",
+    "temperature_c": 16.5,
+    "precipitation_mm": 0.0,
+    "wind_kmh": 11.8,
+    "relative_humidity_pct": 91
+  },
+  "pitch": {
+    "surface": "grass",
+    "condition": "unknown",
+    "source_url": "https://www.tff.org/default.aspx?kulupid=3604&pageid=395",
+    "source_observed_at": "2026-10-26T17:53:14.282853+03:00"
+  },
+  "licence": "Open-Meteo forecast: CC-BY 4.0, non-commercial free API"
+}
