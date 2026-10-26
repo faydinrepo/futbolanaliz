@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-10-25",
+  "licence": "CC0-1.0 (openfootball/football.json)",
+  "notes": [
+    "2026-27 snapshot pinned by Git blob SHA; source scores are incomplete and may be stale.",
+    "Do not use the score count as proof of current-season completeness.",
+    "No independent score cross-check has yet been performed for these six files."
+  ],
+  "sources": [
+    {
+      "source_id": "C01",
+      "competition": "Premier League",
+      "season": "2026-27",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json",
+      "blob_sha": "60e281f0fcc51cfca1a901353666a688cf62a8ba",
+      "rows": 380,
+      "scored": 50
+    },
+    {
+      "source_id": "C02",
+      "competition": "Championship",
+      "season": "2026-27",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.2.json",
+      "blob_sha": "c2b14f2a80b9cd9dc63af271ff1bf941a1324581",
+      "rows": 552,
+      "scored": 95
+    },
+    {
+      "source_id": "C03",
+      "competition": "La Liga",
+      "season": "2026-27",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2026-27/es.1.json",
+      "blob_sha": "daf0d8a5ff04578b06ca32927bfcb6609e50797c",
+      "rows": 380,
+      "scored": 69
+    },
+    {
+      "source_id": "C04",
+      "competition": "Bundesliga",
+      "season": "2026-27",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2026-27/de.1.json",
+      "blob_sha": "c8696353819299a131f8041513f8c50ee28522a2",
+      "rows": 306,
+      "scored": 36
+    },
+    {
+      "source_id": "C05",
+      "competition": "Serie A",
+      "season": "2026-27",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2026-27/it.1.json",
+      "blob_sha": "6b8e10596db7df51f98cd81bb4ea03304e784a1f",
+      "rows": 380,
+      "scored": 50
+    },
+    {
+      "source_id": "C06",
+      "competition": "Ligue 1",
+      "season": "2026-27",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2026-27/fr.1.json",
+      "blob_sha": "ac75f05d04f914b95d2e70d7e267fd43c32e5d4f",
+      "rows": 306,
+      "scored": 45
+    }
+  ]
+}

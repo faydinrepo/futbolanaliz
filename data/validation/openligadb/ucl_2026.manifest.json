@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-10-25T18:43:40.139682+00:00",
+  "source_url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+  "provider": "OpenLigaDB",
+  "league": "ucl",
+  "season": 2026,
+  "licence": "ODbL",
+  "sha256": "4e902824241cf01f0e30cbfbc423a16ee3dd6ac8947406fca23df400ba29f784",
+  "matches": 144,
+  "finished": 54
+}

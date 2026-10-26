@@ -1,0 +1,12 @@
+{
+  "season": "2026-27",
+  "purpose": "Explicit TFF club ID to OpenLigaDB UEFA name mapping for descriptive schedule context",
+  "licence": "ODbL UEFA fixture table remains separate from TFF research data",
+  "aliases": {
+    "3590": "Besiktas Istanbul",
+    "3592": "Fenerbahçe SK",
+    "3596": "Trabzonspor",
+    "3604": "Galatasaray Istanbul"
+  },
+  "scope_note": "Only listed clubs are joined; results are single-source and not independently verified"
+}

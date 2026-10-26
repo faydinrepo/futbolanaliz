@@ -1,0 +1,236 @@
+{
+  "created_utc": "2026-10-25",
+  "licence": "CC0-1.0 (openfootball/football.json)",
+  "notes": [
+    "Historical backfill for completed seasons 2021-22 to 2024-25; Turkish Super Lig only 2024-25 in this batch.",
+    "Dataset lineage: football.json is generated from the OpenFootball Football.TXT country repositories; those are not independent corroborating sources.",
+    "Source files pinned by Git blob SHA; any source changes require explicit manifest update."
+  ],
+  "sources": [
+    {
+      "source_id": "B01",
+      "competition": "Premier League",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2021-22/en.1.json",
+      "blob_sha": "5eadd9d91c71d45634f3969192ad908653681b23",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B02",
+      "competition": "Championship",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2021-22/en.2.json",
+      "blob_sha": "92144ccc5cac8dff0f769eea27503daf292ca93f",
+      "rows": 557,
+      "scored": 557
+    },
+    {
+      "source_id": "B03",
+      "competition": "La Liga",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2021-22/es.1.json",
+      "blob_sha": "0fc4da4c0d441eb9e1068b0dcd13495c54150882",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B04",
+      "competition": "Bundesliga",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2021-22/de.1.json",
+      "blob_sha": "716c7bddd678bcac2cfc0988108a4196b1edda8e",
+      "rows": 306,
+      "scored": 306
+    },
+    {
+      "source_id": "B05",
+      "competition": "Serie A",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2021-22/it.1.json",
+      "blob_sha": "c214cde31d8186600e41c190f4cd29526d64bc14",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B06",
+      "competition": "Ligue 1",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2021-22/fr.1.json",
+      "blob_sha": "eff96e594a2651be60e09555a5f70aacf2be4716",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B07",
+      "competition": "Premier League",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2022-23/en.1.json",
+      "blob_sha": "0b6230e60d8cd7402810a5f515f6762d8b385b74",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B08",
+      "competition": "Championship",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2022-23/en.2.json",
+      "blob_sha": "93450122b939ffba8488ef70d3879361b614c963",
+      "rows": 557,
+      "scored": 557
+    },
+    {
+      "source_id": "B09",
+      "competition": "La Liga",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2022-23/es.1.json",
+      "blob_sha": "f777848f48f8ec0528cc0ec67c6c05bba0bca961",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B10",
+      "competition": "Bundesliga",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2022-23/de.1.json",
+      "blob_sha": "7fc779362c4d775bc7cea2fa3b79ce1941bbc796",
+      "rows": 306,
+      "scored": 306
+    },
+    {
+      "source_id": "B11",
+      "competition": "Serie A",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2022-23/it.1.json",
+      "blob_sha": "b9bec73a92557da814c959b7c4f12bb501c20c7a",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B12",
+      "competition": "Ligue 1",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2022-23/fr.1.json",
+      "blob_sha": "5fae7b79a038f09f1ae982143cdd02dc111eb9f5",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B13",
+      "competition": "Premier League",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2023-24/en.1.json",
+      "blob_sha": "f62b11dfaf06cffd1236c2777caebb880a0cfea1",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B14",
+      "competition": "Championship",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2023-24/en.2.json",
+      "blob_sha": "d74be22b7be265e1f8f96ae9906753815863a1d9",
+      "rows": 557,
+      "scored": 557
+    },
+    {
+      "source_id": "B15",
+      "competition": "La Liga",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2023-24/es.1.json",
+      "blob_sha": "a9d391f61af872bb9f456951d2f71f10d9e10704",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B16",
+      "competition": "Bundesliga",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2023-24/de.1.json",
+      "blob_sha": "2c41078e751d914f24bfe7e55c5567cea70a4aee",
+      "rows": 306,
+      "scored": 306
+    },
+    {
+      "source_id": "B17",
+      "competition": "Serie A",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2023-24/it.1.json",
+      "blob_sha": "674079696d1298ce45abab6a1f8953d0675b995f",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B18",
+      "competition": "Ligue 1",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2023-24/fr.1.json",
+      "blob_sha": "a5c5c479bd14c4581931219a41687d9938e4dc1e",
+      "rows": 306,
+      "scored": 306
+    },
+    {
+      "source_id": "B19",
+      "competition": "Premier League",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2024-25/en.1.json",
+      "blob_sha": "504f2e732fbc3c9caeb98e4382b13b094453b840",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "B20",
+      "competition": "Championship",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2024-25/en.2.json",
+      "blob_sha": "5feb65c819f9292005dcb1bffbdb4ca0a1cabb39",
+      "rows": 557,
+      "scored": 557
+    },
+    {
+      "source_id": "B21",
+      "competition": "La Liga",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2024-25/es.1.json",
+      "blob_sha": "ba4e9bc10b172d6413a92aeba0c04eb70961cd05",
+      "rows": 380,
+      "scored": 370
+    },
+    {
+      "source_id": "B22",
+      "competition": "Bundesliga",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2024-25/de.1.json",
+      "blob_sha": "9921b1d8485429913ff6d161500beb519d8b0e51",
+      "rows": 306,
+      "scored": 306
+    },
+    {
+      "source_id": "B23",
+      "competition": "Serie A",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2024-25/it.1.json",
+      "blob_sha": "5c1cb89a7b676eee1db06d79b65773220b599e96",
+      "rows": 380,
+      "scored": 370
+    },
+    {
+      "source_id": "B24",
+      "competition": "Ligue 1",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2024-25/fr.1.json",
+      "blob_sha": "8bc6ec90c62fa423386ec60473cfa6236419a636",
+      "rows": 306,
+      "scored": 306
+    },
+    {
+      "source_id": "B25",
+      "competition": "Süper Lig",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2024-25/tr.1.json",
+      "blob_sha": "1405ef6ef95a2aa81e6a557e296a48ab9baf914f",
+      "rows": 342,
+      "scored": 338
+    }
+  ]
+}
