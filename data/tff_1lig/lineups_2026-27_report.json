@@ -1,0 +1,14 @@
+{
+  "season": "2026-27",
+  "competition": "tff_1lig",
+  "matches": 118,
+  "coverage": {
+    "complete": 111,
+    "missing_event_timeline": 4,
+    "missing_lineups": 3
+  },
+  "starter_rows": 2442,
+  "event_csv_sha256": "e2f2d9eeb80beca460c9355d0127389e5c1d9b8c03d9721d55ddbe7842b80cd2",
+  "lineup_csv_sha256": "1a9061084d870b0cb635167cebf013985c3edc10e1bf4d1d6b3a94e663fa339a",
+  "source": "TFF match details, attributed non-commercial research"
+}

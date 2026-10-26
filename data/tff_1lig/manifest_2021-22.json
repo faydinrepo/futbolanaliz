@@ -1,0 +1,316 @@
+{
+  "season": "2021-22",
+  "competition": "Türkiye 1. Lig",
+  "source": "TFF official",
+  "source_terms": "https://www.tff.org/Default.aspx?pageID=179",
+  "use": "attributed personal/non-commercial research; no raw HTML redistribution",
+  "rounds": 38,
+  "fixtures": 342,
+  "scored": 342,
+  "sources": [
+    {
+      "round": 1,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=1",
+      "sha256": "9857b1eca0588da64884b35dc7db5dacffbd5b8b9db672d4dad583f4112da87e",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 2,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=2",
+      "sha256": "707a2a671cb219b4aa71c8afb8c9e4401013ec51b7793c3517679d9f88a377cb",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 3,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=3",
+      "sha256": "b8fac05520f99fc05e401c1e95326b74f7ea19aa0e639cec88849fa506ef2c5a",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 4,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=4",
+      "sha256": "9e5d14aad0a1c6fc2b26c834a8c90306778ba893d9809da1ccc8a894e697c500",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 5,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=5",
+      "sha256": "8a13692057265753514066000a00625e098bf2cd82a18f146df809cd15c9b8b0",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 6,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=6",
+      "sha256": "88bd84982a0d35bd3633dd329e06f1f713507229846ee926b75c08b3ff8c6ed5",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 7,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=7",
+      "sha256": "25fcd5c85ef03b4b90619f70e1976062fff3d3d61e37de55e298a29dae5a5520",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 8,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=8",
+      "sha256": "d7b5565f2fa78bec89e6a85a30655cb89afe8f3b873fca2e70962818846c85df",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 9,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=9",
+      "sha256": "95a25d4e9c5db87da4056c37b7365e8582759c8afac112271da77548a0c01410",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 10,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=10",
+      "sha256": "9b69ab6b7f5a9e6abfa34e59c6888f2660993f9dc2783bf5adc64983af5c29d6",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 11,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=11",
+      "sha256": "710576b79a98a04e4613b9a25155c9da543c7a4abb468d5989db58dc0b2ae676",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 12,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=12",
+      "sha256": "e287cdab5ac2a9b24ab1251f422da77f4ec53f37a854460b038da80c0d747fb3",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 13,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=13",
+      "sha256": "0bfe5369fa55bb2c193bb6448f7338a8000b5569b719b6b398cce694130105c4",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 14,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=14",
+      "sha256": "34b8d57d0b989762b329b1e425399c011c627749d3abe03612ee09ffe4ec137c",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 15,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=15",
+      "sha256": "7a113d298e2837be9ee4c8e6adebdac650508387e280f5a05517487bf4ff9b48",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 16,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=16",
+      "sha256": "f1ba2e192ef682b0275aa2fc57d6ceacf8f769ff07eb80e45e9cb556ddc145f6",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 17,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=17",
+      "sha256": "8c5c9f6cb35fbd310ba3e8c93633bb98f4622c68241033dca2ee18c1d99f5ec1",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 18,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=18",
+      "sha256": "b92e4c2ada3629d194790dbbdc1b5577356913e29fb767957bf1cf89e48e805f",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 19,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=19",
+      "sha256": "661f703303e29b4148f1c0119ac62d48ffb5c26aa6ff226aa6ae7b1439fd695a",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 20,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=20",
+      "sha256": "51cd600eba7d281d8e93e4786eec48104bb44203807383202cc5fae416ba13ac",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 21,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=21",
+      "sha256": "4b232b52b258be3a8adf4010f5ca7cb027c44201da2340b8ea621f7dc123f618",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 22,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=22",
+      "sha256": "47ce3c98e0b09291669ed0bd65dc2d513dcd4da42af65d8ca80ee9064947f677",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 23,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=23",
+      "sha256": "0f3cd79e2b0265e308b16ea2383a7409b101c864ada393fb60de2192986a3cfa",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 24,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=24",
+      "sha256": "75b5946ad1bf8165b7d9215e7baa6af513013c615002804c7968623bddba21e2",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 25,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=25",
+      "sha256": "f83836158b8e8d87b29fda8a6402dac39e9807fa6013352accab1e49fd82aaa9",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 26,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=26",
+      "sha256": "ecbaa4a535abdac6feaa673d295d05e3a4ff66b41dee507b8be10279a05abfcc",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 27,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=27",
+      "sha256": "1cef03979d76c06a6dbae57ef27d458c5b07adf6842f5bc424577c451c39a285",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 28,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=28",
+      "sha256": "072d2d266c14e3766140d3eb82cd7bb3a8abf13022c16d8e2da98caba6b1d187",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 29,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=29",
+      "sha256": "8a68e204aea85043cca27058d960045806641282d9d85f843c00cfaad683c359",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 30,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=30",
+      "sha256": "aec7ea0e523710d7617b908e70aa104a9d969350edb38f7cbd8ea8bc09484aa2",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 31,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=31",
+      "sha256": "f62a319c772f876b1c8d2962527f01b98a022ea2753c6818ce18b0096c4fab92",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 32,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=32",
+      "sha256": "00e40943e56ebf643c96f4108e4a746bff0b535f392bf14584252e71f2d4f214",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 33,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=33",
+      "sha256": "d1ac16e504e88f7c142f2da8e531c7796152399bbdb5f1cffa58423334696817",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 34,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=34",
+      "sha256": "5042806e92638ed16ebbcf43a1f29d1c329ae468df13326b946cfea0eff2800a",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 35,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=35",
+      "sha256": "d1fb2fb67879475d8a27a96a798651705f55f48c21f34262ae2179e143f2d5ee",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 36,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=36",
+      "sha256": "88484983c13a7178f6e373fbccc7bff736501f06be63c7ccde31a2758a719517",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 37,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=37",
+      "sha256": "8574118c35c46fb328c4d1b0660ffc30a6fce2e2e52d4c910e22a73ae2c01e3d",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    },
+    {
+      "round": 38,
+      "url": "https://www.tff.org/Default.aspx?pageID=1580&hafta=38",
+      "sha256": "79b91f981b318c8e2d16e352fb635f267e66e7be6a812df503a8b6000f97c4dc",
+      "retrieved_utc": "cached",
+      "matches": 9,
+      "scored": 9
+    }
+  ]
+}

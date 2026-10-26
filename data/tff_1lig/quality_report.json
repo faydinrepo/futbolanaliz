@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-10-25",
+  "competition": "Türkiye 1. Lig",
+  "source": "TFF official weekly fixture pages",
+  "source_terms": "https://www.tff.org/Default.aspx?pageID=179",
+  "license_note": "Attribution required; personal non-commercial use only; raw HTML not redistributed",
+  "independent_score_checks": 0,
+  "quality_policy": "Hashes, parser reconstruction, IDs, rounds, pairings, dates and score shape checked; no-time and known 2022-23 withdrawal fixtures excluded from modelling",
+  "fixtures": 2130,
+  "scored": 1867,
+  "prediction_eligible": 1839,
+  "officially_postponed": 1,
+  "excluded": {
+    "no_kickoff_time_possible_award": 28,
+    "postponed": 1,
+    "unscored": 262
+  },
+  "coverage": [
+    {
+      "season": "2021-22",
+      "rounds": 38,
+      "fixtures": 342,
+      "scored": 342,
+      "prediction_eligible": 342,
+      "no_kickoff_time": 0,
+      "unique_clubs": 19
+    },
+    {
+      "season": "2022-23",
+      "rounds": 38,
+      "fixtures": 342,
+      "scored": 341,
+      "prediction_eligible": 313,
+      "no_kickoff_time": 28,
+      "unique_clubs": 19
+    },
+    {
+      "season": "2023-24",
+      "rounds": 34,
+      "fixtures": 306,
+      "scored": 306,
+      "prediction_eligible": 306,
+      "no_kickoff_time": 0,
+      "unique_clubs": 18
+    },
+    {
+      "season": "2024-25",
+      "rounds": 38,
+      "fixtures": 380,
+      "scored": 380,
+      "prediction_eligible": 380,
+      "no_kickoff_time": 0,
+      "unique_clubs": 20
+    },
+    {
+      "season": "2025-26",
+      "rounds": 38,
+      "fixtures": 380,
+      "scored": 380,
+      "prediction_eligible": 380,
+      "no_kickoff_time": 0,
+      "unique_clubs": 20
+    },
+    {
+      "season": "2026-27",
+      "rounds": 38,
+      "fixtures": 380,
+      "scored": 118,
+      "prediction_eligible": 118,
+      "no_kickoff_time": 230,
+      "unique_clubs": 20
+    }
+  ],
+  "verified_csv_sha256": "7c383de51ec41885d742a0a3c3d975908f4fae2e0bdb382dbb61c09f49f039f3"
+}

@@ -1,0 +1,799 @@
+{
+  "method": "season-specific fuzzy team alias, then unique home-away club IDs",
+  "independence_caveat": "OpenFootball upstream provenance may overlap TFF; this is cross-dataset agreement, not proven independent origin",
+  "seasons": [
+    {
+      "season": "2024-25",
+      "tff_fixtures": 342,
+      "openfootball_fixtures": 342,
+      "counts": {
+        "score_agrees": 338,
+        "openfootball_score_missing": 4
+      },
+      "score_conflicts": [],
+      "date_conflicts": [],
+      "aliases": [
+        {
+          "openfootball_name": "Adana Demirspor",
+          "tff_club_id": "3603",
+          "similarity": 1.0,
+          "margin": 0.481
+        },
+        {
+          "openfootball_name": "Alanyaspor",
+          "tff_club_id": "51",
+          "similarity": 1.0,
+          "margin": 0.304
+        },
+        {
+          "openfootball_name": "Antalyaspor",
+          "tff_club_id": "52",
+          "similarity": 1.0,
+          "margin": 0.379
+        },
+        {
+          "openfootball_name": "Beşiktaş",
+          "tff_club_id": "3590",
+          "similarity": 1.0,
+          "margin": 0.579
+        },
+        {
+          "openfootball_name": "Bodrum FK",
+          "tff_club_id": "4824",
+          "similarity": 0.762,
+          "margin": 0.476
+        },
+        {
+          "openfootball_name": "Eyüpspor",
+          "tff_club_id": "3610",
+          "similarity": 1.0,
+          "margin": 0.5
+        },
+        {
+          "openfootball_name": "Fenerbahçe",
+          "tff_club_id": "3592",
+          "similarity": 1.0,
+          "margin": 0.684
+        },
+        {
+          "openfootball_name": "Galatasaray",
+          "tff_club_id": "3604",
+          "similarity": 1.0,
+          "margin": 0.462
+        },
+        {
+          "openfootball_name": "Gaziantep FK",
+          "tff_club_id": "3672",
+          "similarity": 0.95,
+          "margin": 0.45
+        },
+        {
+          "openfootball_name": "Göztepe",
+          "tff_club_id": "3688",
+          "similarity": 1.0,
+          "margin": 0.667
+        },
+        {
+          "openfootball_name": "Hatayspor",
+          "tff_club_id": "121",
+          "similarity": 1.0,
+          "margin": 0.273
+        },
+        {
+          "openfootball_name": "Kasımpaşa SK",
+          "tff_club_id": "39",
+          "similarity": 1.0,
+          "margin": 0.429
+        },
+        {
+          "openfootball_name": "Kayserispor",
+          "tff_club_id": "72",
+          "similarity": 1.0,
+          "margin": 0.304
+        },
+        {
+          "openfootball_name": "Konyaspor",
+          "tff_club_id": "3600",
+          "similarity": 1.0,
+          "margin": 0.333
+        },
+        {
+          "openfootball_name": "Samsunspor",
+          "tff_club_id": "3597",
+          "similarity": 1.0,
+          "margin": 0.455
+        },
+        {
+          "openfootball_name": "Sivasspor",
+          "tff_club_id": "74",
+          "similarity": 1.0,
+          "margin": 0.333
+        },
+        {
+          "openfootball_name": "Trabzonspor",
+          "tff_club_id": "3596",
+          "similarity": 1.0,
+          "margin": 0.407
+        },
+        {
+          "openfootball_name": "Çaykur Rizespor",
+          "tff_club_id": "3631",
+          "similarity": 1.0,
+          "margin": 0.462
+        },
+        {
+          "openfootball_name": "İstanbul Başakşehir",
+          "tff_club_id": "3665",
+          "similarity": 0.95,
+          "margin": 0.498
+        }
+      ],
+      "tff_csv_sha256": "2c97991e2f0ca25ac7379131f44dca270c3d1ec2d6329cd465cc72502042c909",
+      "openfootball_csv_sha256": "8dcecbc25554589f2f7da70adcb5272ee6b10d42d042e973e1f9d4b82ac25f8e"
+    },
+    {
+      "season": "2025-26",
+      "tff_fixtures": 306,
+      "openfootball_fixtures": 306,
+      "counts": {
+        "score_agrees": 99,
+        "openfootball_score_missing": 207
+      },
+      "score_conflicts": [],
+      "date_conflicts": [
+        {
+          "match_id": "283695",
+          "openfootball_date": "2025-12-14",
+          "tff_date": "2025-12-15"
+        },
+        {
+          "match_id": "283698",
+          "openfootball_date": "2025-12-21",
+          "tff_date": "2025-12-20"
+        },
+        {
+          "match_id": "283699",
+          "openfootball_date": "2025-12-21",
+          "tff_date": "2025-12-20"
+        },
+        {
+          "match_id": "283700",
+          "openfootball_date": "2025-12-21",
+          "tff_date": "2025-12-20"
+        },
+        {
+          "match_id": "283702",
+          "openfootball_date": "2025-12-21",
+          "tff_date": "2025-12-22"
+        },
+        {
+          "match_id": "283705",
+          "openfootball_date": "2025-12-21",
+          "tff_date": "2025-12-22"
+        },
+        {
+          "match_id": "283706",
+          "openfootball_date": "2025-12-21",
+          "tff_date": "2025-12-19"
+        },
+        {
+          "match_id": "283707",
+          "openfootball_date": "2026-01-18",
+          "tff_date": "2026-01-19"
+        },
+        {
+          "match_id": "283711",
+          "openfootball_date": "2026-01-18",
+          "tff_date": "2026-01-17"
+        },
+        {
+          "match_id": "283712",
+          "openfootball_date": "2026-01-18",
+          "tff_date": "2026-01-17"
+        },
+        {
+          "match_id": "283714",
+          "openfootball_date": "2026-01-18",
+          "tff_date": "2026-01-19"
+        },
+        {
+          "match_id": "283715",
+          "openfootball_date": "2026-01-18",
+          "tff_date": "2026-01-19"
+        },
+        {
+          "match_id": "283716",
+          "openfootball_date": "2026-01-25",
+          "tff_date": "2026-01-23"
+        },
+        {
+          "match_id": "283718",
+          "openfootball_date": "2026-01-25",
+          "tff_date": "2026-01-26"
+        },
+        {
+          "match_id": "283720",
+          "openfootball_date": "2026-01-25",
+          "tff_date": "2026-01-24"
+        },
+        {
+          "match_id": "283722",
+          "openfootball_date": "2026-01-25",
+          "tff_date": "2026-01-24"
+        },
+        {
+          "match_id": "283724",
+          "openfootball_date": "2026-01-25",
+          "tff_date": "2026-01-24"
+        },
+        {
+          "match_id": "283725",
+          "openfootball_date": "2026-02-01",
+          "tff_date": "2026-01-31"
+        },
+        {
+          "match_id": "283726",
+          "openfootball_date": "2026-02-01",
+          "tff_date": "2026-01-31"
+        },
+        {
+          "match_id": "283727",
+          "openfootball_date": "2026-02-01",
+          "tff_date": "2026-01-30"
+        },
+        {
+          "match_id": "283728",
+          "openfootball_date": "2026-02-01",
+          "tff_date": "2026-01-30"
+        },
+        {
+          "match_id": "283729",
+          "openfootball_date": "2026-02-01",
+          "tff_date": "2026-01-31"
+        },
+        {
+          "match_id": "283731",
+          "openfootball_date": "2026-02-01",
+          "tff_date": "2026-02-02"
+        },
+        {
+          "match_id": "283732",
+          "openfootball_date": "2026-02-01",
+          "tff_date": "2026-01-31"
+        },
+        {
+          "match_id": "283734",
+          "openfootball_date": "2026-02-08",
+          "tff_date": "2026-02-09"
+        },
+        {
+          "match_id": "283735",
+          "openfootball_date": "2026-02-08",
+          "tff_date": "2026-02-07"
+        },
+        {
+          "match_id": "283736",
+          "openfootball_date": "2026-02-08",
+          "tff_date": "2026-02-07"
+        },
+        {
+          "match_id": "283741",
+          "openfootball_date": "2026-02-08",
+          "tff_date": "2026-02-09"
+        },
+        {
+          "match_id": "283742",
+          "openfootball_date": "2026-02-08",
+          "tff_date": "2026-02-09"
+        },
+        {
+          "match_id": "283743",
+          "openfootball_date": "2026-02-15",
+          "tff_date": "2026-02-13"
+        },
+        {
+          "match_id": "283744",
+          "openfootball_date": "2026-02-15",
+          "tff_date": "2026-02-14"
+        },
+        {
+          "match_id": "283746",
+          "openfootball_date": "2026-02-15",
+          "tff_date": "2026-02-13"
+        },
+        {
+          "match_id": "283747",
+          "openfootball_date": "2026-02-15",
+          "tff_date": "2026-02-16"
+        },
+        {
+          "match_id": "283749",
+          "openfootball_date": "2026-02-15",
+          "tff_date": "2026-02-14"
+        },
+        {
+          "match_id": "283750",
+          "openfootball_date": "2026-02-15",
+          "tff_date": "2026-02-14"
+        },
+        {
+          "match_id": "283752",
+          "openfootball_date": "2026-02-22",
+          "tff_date": "2026-02-23"
+        },
+        {
+          "match_id": "283756",
+          "openfootball_date": "2026-02-22",
+          "tff_date": "2026-02-21"
+        },
+        {
+          "match_id": "283758",
+          "openfootball_date": "2026-02-22",
+          "tff_date": "2026-02-21"
+        },
+        {
+          "match_id": "283759",
+          "openfootball_date": "2026-02-22",
+          "tff_date": "2026-02-21"
+        },
+        {
+          "match_id": "283760",
+          "openfootball_date": "2026-02-22",
+          "tff_date": "2026-02-20"
+        },
+        {
+          "match_id": "283761",
+          "openfootball_date": "2026-03-01",
+          "tff_date": "2026-02-28"
+        },
+        {
+          "match_id": "283762",
+          "openfootball_date": "2026-03-01",
+          "tff_date": "2026-02-27"
+        },
+        {
+          "match_id": "283763",
+          "openfootball_date": "2026-03-01",
+          "tff_date": "2026-02-28"
+        },
+        {
+          "match_id": "283764",
+          "openfootball_date": "2026-03-01",
+          "tff_date": "2026-02-28"
+        },
+        {
+          "match_id": "283765",
+          "openfootball_date": "2026-03-01",
+          "tff_date": "2026-02-27"
+        },
+        {
+          "match_id": "283768",
+          "openfootball_date": "2026-03-01",
+          "tff_date": "2026-02-28"
+        },
+        {
+          "match_id": "283772",
+          "openfootball_date": "2026-03-08",
+          "tff_date": "2026-03-09"
+        },
+        {
+          "match_id": "283775",
+          "openfootball_date": "2026-03-08",
+          "tff_date": "2026-03-07"
+        },
+        {
+          "match_id": "283776",
+          "openfootball_date": "2026-03-08",
+          "tff_date": "2026-03-07"
+        },
+        {
+          "match_id": "283777",
+          "openfootball_date": "2026-03-08",
+          "tff_date": "2026-03-09"
+        },
+        {
+          "match_id": "283778",
+          "openfootball_date": "2026-03-08",
+          "tff_date": "2026-03-09"
+        },
+        {
+          "match_id": "283780",
+          "openfootball_date": "2026-03-15",
+          "tff_date": "2026-03-14"
+        },
+        {
+          "match_id": "283782",
+          "openfootball_date": "2026-03-15",
+          "tff_date": "2026-03-14"
+        },
+        {
+          "match_id": "283783",
+          "openfootball_date": "2026-03-15",
+          "tff_date": "2026-03-14"
+        },
+        {
+          "match_id": "283784",
+          "openfootball_date": "2026-03-15",
+          "tff_date": "2026-03-13"
+        },
+        {
+          "match_id": "283785",
+          "openfootball_date": "2026-03-15",
+          "tff_date": "2026-03-13"
+        },
+        {
+          "match_id": "283786",
+          "openfootball_date": "2026-03-15",
+          "tff_date": "2026-03-14"
+        },
+        {
+          "match_id": "283788",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-03-19"
+        },
+        {
+          "match_id": "283789",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-03-18"
+        },
+        {
+          "match_id": "283790",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-03-18"
+        },
+        {
+          "match_id": "283791",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-04-09"
+        },
+        {
+          "match_id": "283792",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-03-19"
+        },
+        {
+          "match_id": "283793",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-03-17"
+        },
+        {
+          "match_id": "283794",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-04-08"
+        },
+        {
+          "match_id": "283795",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-03-19"
+        },
+        {
+          "match_id": "283796",
+          "openfootball_date": "2026-03-22",
+          "tff_date": "2026-03-18"
+        },
+        {
+          "match_id": "283800",
+          "openfootball_date": "2026-04-05",
+          "tff_date": "2026-04-04"
+        },
+        {
+          "match_id": "283801",
+          "openfootball_date": "2026-04-05",
+          "tff_date": "2026-04-06"
+        },
+        {
+          "match_id": "283802",
+          "openfootball_date": "2026-04-05",
+          "tff_date": "2026-04-04"
+        },
+        {
+          "match_id": "283803",
+          "openfootball_date": "2026-04-05",
+          "tff_date": "2026-04-04"
+        },
+        {
+          "match_id": "283805",
+          "openfootball_date": "2026-04-05",
+          "tff_date": "2026-04-04"
+        },
+        {
+          "match_id": "283807",
+          "openfootball_date": "2026-04-12",
+          "tff_date": "2026-04-10"
+        },
+        {
+          "match_id": "283808",
+          "openfootball_date": "2026-04-12",
+          "tff_date": "2026-04-11"
+        },
+        {
+          "match_id": "283809",
+          "openfootball_date": "2026-04-12",
+          "tff_date": "2026-04-13"
+        },
+        {
+          "match_id": "283811",
+          "openfootball_date": "2026-04-12",
+          "tff_date": "2026-04-13"
+        },
+        {
+          "match_id": "283812",
+          "openfootball_date": "2026-04-12",
+          "tff_date": "2026-04-11"
+        },
+        {
+          "match_id": "283813",
+          "openfootball_date": "2026-04-12",
+          "tff_date": "2026-04-11"
+        },
+        {
+          "match_id": "283815",
+          "openfootball_date": "2026-04-19",
+          "tff_date": "2026-04-18"
+        },
+        {
+          "match_id": "283816",
+          "openfootball_date": "2026-04-19",
+          "tff_date": "2026-04-17"
+        },
+        {
+          "match_id": "283820",
+          "openfootball_date": "2026-04-19",
+          "tff_date": "2026-04-18"
+        },
+        {
+          "match_id": "283821",
+          "openfootball_date": "2026-04-19",
+          "tff_date": "2026-04-18"
+        },
+        {
+          "match_id": "283822",
+          "openfootball_date": "2026-04-19",
+          "tff_date": "2026-04-17"
+        },
+        {
+          "match_id": "283823",
+          "openfootball_date": "2026-04-19",
+          "tff_date": "2026-04-20"
+        },
+        {
+          "match_id": "283824",
+          "openfootball_date": "2026-04-26",
+          "tff_date": "2026-04-24"
+        },
+        {
+          "match_id": "283825",
+          "openfootball_date": "2026-04-26",
+          "tff_date": "2026-04-25"
+        },
+        {
+          "match_id": "283826",
+          "openfootball_date": "2026-04-26",
+          "tff_date": "2026-04-27"
+        },
+        {
+          "match_id": "283827",
+          "openfootball_date": "2026-04-26",
+          "tff_date": "2026-04-27"
+        },
+        {
+          "match_id": "283828",
+          "openfootball_date": "2026-04-26",
+          "tff_date": "2026-04-27"
+        },
+        {
+          "match_id": "283829",
+          "openfootball_date": "2026-04-26",
+          "tff_date": "2026-04-25"
+        },
+        {
+          "match_id": "283831",
+          "openfootball_date": "2026-04-26",
+          "tff_date": "2026-04-25"
+        },
+        {
+          "match_id": "283834",
+          "openfootball_date": "2026-05-03",
+          "tff_date": "2026-05-01"
+        },
+        {
+          "match_id": "283835",
+          "openfootball_date": "2026-05-03",
+          "tff_date": "2026-05-01"
+        },
+        {
+          "match_id": "283837",
+          "openfootball_date": "2026-05-03",
+          "tff_date": "2026-05-02"
+        },
+        {
+          "match_id": "283838",
+          "openfootball_date": "2026-05-03",
+          "tff_date": "2026-05-02"
+        },
+        {
+          "match_id": "283839",
+          "openfootball_date": "2026-05-03",
+          "tff_date": "2026-05-02"
+        },
+        {
+          "match_id": "283842",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283843",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283844",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283845",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283846",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283847",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283848",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283849",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283850",
+          "openfootball_date": "2026-05-10",
+          "tff_date": "2026-05-09"
+        },
+        {
+          "match_id": "283853",
+          "openfootball_date": "2026-05-17",
+          "tff_date": "2026-05-15"
+        },
+        {
+          "match_id": "283854",
+          "openfootball_date": "2026-05-17",
+          "tff_date": "2026-05-16"
+        },
+        {
+          "match_id": "283855",
+          "openfootball_date": "2026-05-17",
+          "tff_date": "2026-05-16"
+        },
+        {
+          "match_id": "283856",
+          "openfootball_date": "2026-05-17",
+          "tff_date": "2026-05-16"
+        }
+      ],
+      "aliases": [
+        {
+          "openfootball_name": "Alanyaspor",
+          "tff_club_id": "51",
+          "similarity": 1.0,
+          "margin": 0.385
+        },
+        {
+          "openfootball_name": "Antalyaspor",
+          "tff_club_id": "52",
+          "similarity": 1.0,
+          "margin": 0.407
+        },
+        {
+          "openfootball_name": "Beşiktaş",
+          "tff_club_id": "3590",
+          "similarity": 1.0,
+          "margin": 0.579
+        },
+        {
+          "openfootball_name": "Eyüpspor",
+          "tff_club_id": "3610",
+          "similarity": 1.0,
+          "margin": 0.474
+        },
+        {
+          "openfootball_name": "Fatih Karagümrük",
+          "tff_club_id": "3611",
+          "similarity": 1.0,
+          "margin": 0.643
+        },
+        {
+          "openfootball_name": "Fenerbahçe",
+          "tff_club_id": "3592",
+          "similarity": 1.0,
+          "margin": 0.583
+        },
+        {
+          "openfootball_name": "Galatasaray",
+          "tff_club_id": "3604",
+          "similarity": 1.0,
+          "margin": 0.545
+        },
+        {
+          "openfootball_name": "Gaziantep FK",
+          "tff_club_id": "3672",
+          "similarity": 0.95,
+          "margin": 0.45
+        },
+        {
+          "openfootball_name": "Gençlerbirliği",
+          "tff_club_id": "3606",
+          "similarity": 1.0,
+          "margin": 0.615
+        },
+        {
+          "openfootball_name": "Göztepe",
+          "tff_club_id": "3688",
+          "similarity": 1.0,
+          "margin": 0.667
+        },
+        {
+          "openfootball_name": "Kasımpaşa SK",
+          "tff_club_id": "39",
+          "similarity": 1.0,
+          "margin": 0.429
+        },
+        {
+          "openfootball_name": "Kayserispor",
+          "tff_club_id": "72",
+          "similarity": 1.0,
+          "margin": 0.273
+        },
+        {
+          "openfootball_name": "Kocaelispor",
+          "tff_club_id": "132",
+          "similarity": 1.0,
+          "margin": 0.391
+        },
+        {
+          "openfootball_name": "Konyaspor",
+          "tff_club_id": "3600",
+          "similarity": 1.0,
+          "margin": 0.3
+        },
+        {
+          "openfootball_name": "Samsunspor",
+          "tff_club_id": "3597",
+          "similarity": 1.0,
+          "margin": 0.448
+        },
+        {
+          "openfootball_name": "Trabzonspor",
+          "tff_club_id": "3596",
+          "similarity": 1.0,
+          "margin": 0.407
+        },
+        {
+          "openfootball_name": "Çaykur Rizespor",
+          "tff_club_id": "3631",
+          "similarity": 1.0,
+          "margin": 0.44
+        },
+        {
+          "openfootball_name": "İstanbul Başakşehir",
+          "tff_club_id": "3665",
+          "similarity": 0.95,
+          "margin": 0.521
+        }
+      ],
+      "tff_csv_sha256": "a463f2dd566ad30679f0f27f9e496147e8ef45a9cecfe1e1861137f27c5178ab",
+      "openfootball_csv_sha256": "a9d1c03e4b9a2f5fe311a48c8566c9362fd0fb0cb3ce1567381d10b9f442398f"
+    }
+  ]
+}

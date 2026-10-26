@@ -1,0 +1,381 @@
+competition,season,round,date,time,home_id,away_id,home,away,ft_home,ft_away,score_basis,tff_match_id,source_url
+Süper Lig,2021-22,1,2021-08-13,20:30,3590,3631,BEŞİKTAŞ A.Ş.,ÇAYKUR RİZESPOR A.Ş.,3,0,tff_display_regular_league,222915,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-14,19:15,3611,3672,VAVACARS FATİH KARAGÜMRÜK,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,3,2,tff_display_regular_league,222914,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-14,21:45,3591,72,ALTAY,YUKATEL KAYSERİSPOR,3,0,tff_display_regular_league,222921,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-14,21:45,121,39,ATAKAŞ HATAYSPOR,KASIMPAŞA A.Ş.,1,1,tff_display_regular_league,222922,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-15,19:15,3665,51,MEDİPOL BAŞAKŞEHİR FK,AYTEMİZ ALANYASPOR,0,1,tff_display_regular_league,222920,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-15,21:45,52,3688,FRAPORT TAV ANTALYASPOR,GÖZTEPE A.Ş.,1,1,tff_display_regular_league,222917,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-15,21:45,3603,3592,ADANA DEMİRSPOR A.Ş.,FENERBAHÇE A.Ş.,0,1,tff_display_regular_league,222919,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-16,19:15,4879,3596,ÖZNUR KABLO YENİ MALATYASPOR,TRABZONSPOR A.Ş.,1,5,tff_display_regular_league,222916,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-16,19:15,74,3600,DEMİR GRUP SİVASSPOR,İTTİFAK HOLDİNG KONYASPOR,0,1,tff_display_regular_league,222918,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,1,2021-08-16,21:45,3629,3604,GZT GİRESUNSPOR,GALATASARAY A.Ş.,0,2,tff_display_regular_league,222913,https://www.tff.org/Default.aspx?pageID=1576&hafta=1
+Süper Lig,2021-22,2,2021-08-20,20:30,72,3603,YUKATEL KAYSERİSPOR,ADANA DEMİRSPOR A.Ş.,1,1,tff_display_regular_league,222928,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-21,19:15,39,3629,KASIMPAŞA A.Ş.,GZT GİRESUNSPOR,2,0,tff_display_regular_league,222924,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-21,19:15,3631,3611,ÇAYKUR RİZESPOR A.Ş.,VAVACARS FATİH KARAGÜMRÜK,0,0,tff_display_regular_league,222932,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-21,21:45,3672,3590,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,BEŞİKTAŞ A.Ş.,0,0,tff_display_regular_league,222923,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-21,21:45,51,3591,AYTEMİZ ALANYASPOR,ALTAY,1,4,tff_display_regular_league,222927,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-22,19:15,3600,3665,İTTİFAK HOLDİNG KONYASPOR,MEDİPOL BAŞAKŞEHİR FK,2,1,tff_display_regular_league,222929,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-22,21:45,3592,52,FENERBAHÇE A.Ş.,FRAPORT TAV ANTALYASPOR,2,0,tff_display_regular_league,222930,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-22,21:45,3688,4879,GÖZTEPE A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,0,1,tff_display_regular_league,222931,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-23,19:15,3596,74,TRABZONSPOR A.Ş.,DEMİR GRUP SİVASSPOR,2,1,tff_display_regular_league,222926,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,2,2021-08-23,21:45,3604,121,GALATASARAY A.Ş.,ATAKAŞ HATAYSPOR,2,1,tff_display_regular_league,222925,https://www.tff.org/Default.aspx?pageID=1576&hafta=2
+Süper Lig,2021-22,3,2021-08-27,20:30,52,3631,FRAPORT TAV ANTALYASPOR,ÇAYKUR RİZESPOR A.Ş.,3,2,tff_display_regular_league,222937,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-27,21:45,3603,3600,ADANA DEMİRSPOR A.Ş.,İTTİFAK HOLDİNG KONYASPOR,1,1,tff_display_regular_league,222939,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-28,19:15,4879,3672,ÖZNUR KABLO YENİ MALATYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,222936,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-28,19:15,3665,72,MEDİPOL BAŞAKŞEHİR FK,YUKATEL KAYSERİSPOR,0,1,tff_display_regular_league,222940,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-28,21:45,3590,3611,BEŞİKTAŞ A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,0,tff_display_regular_league,222935,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-28,21:45,121,51,ATAKAŞ HATAYSPOR,AYTEMİZ ALANYASPOR,5,0,tff_display_regular_league,222942,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-29,19:15,39,3604,KASIMPAŞA A.Ş.,GALATASARAY A.Ş.,2,2,tff_display_regular_league,222934,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-29,19:15,74,3688,DEMİR GRUP SİVASSPOR,GÖZTEPE A.Ş.,2,2,tff_display_regular_league,222938,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-29,21:45,3629,3596,GZT GİRESUNSPOR,TRABZONSPOR A.Ş.,0,1,tff_display_regular_league,222933,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,3,2021-08-29,21:45,3591,3592,ALTAY,FENERBAHÇE A.Ş.,0,2,tff_display_regular_league,222941,https://www.tff.org/Default.aspx?pageID=1576&hafta=3
+Süper Lig,2021-22,4,2021-09-11,17:00,3611,3603,VAVACARS FATİH KARAGÜMRÜK,ADANA DEMİRSPOR A.Ş.,4,0,tff_display_regular_league,222944,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-11,17:00,3600,3591,İTTİFAK HOLDİNG KONYASPOR,ALTAY,3,1,tff_display_regular_league,222949,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-11,20:00,3590,4879,BEŞİKTAŞ A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,3,0,tff_display_regular_league,222945,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-11,20:00,72,39,YUKATEL KAYSERİSPOR,KASIMPAŞA A.Ş.,2,0,tff_display_regular_league,222948,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-12,17:00,3592,74,FENERBAHÇE A.Ş.,DEMİR GRUP SİVASSPOR,1,1,tff_display_regular_league,222950,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-12,17:00,3631,121,ÇAYKUR RİZESPOR A.Ş.,ATAKAŞ HATAYSPOR,0,2,tff_display_regular_league,222952,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-12,20:00,3596,3604,TRABZONSPOR A.Ş.,GALATASARAY A.Ş.,2,2,tff_display_regular_league,222946,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-12,20:00,3688,3665,GÖZTEPE A.Ş.,MEDİPOL BAŞAKŞEHİR FK,2,1,tff_display_regular_league,222951,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-13,20:00,3672,52,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,FRAPORT TAV ANTALYASPOR,2,0,tff_display_regular_league,222943,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,4,2021-09-13,20:00,51,3629,AYTEMİZ ALANYASPOR,GZT GİRESUNSPOR,1,0,tff_display_regular_league,222947,https://www.tff.org/Default.aspx?pageID=1576&hafta=4
+Süper Lig,2021-22,5,2021-09-17,20:00,4879,3611,ÖZNUR KABLO YENİ MALATYASPOR,VAVACARS FATİH KARAGÜMRÜK,3,4,tff_display_regular_league,222956,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-17,20:00,3591,3688,ALTAY,GÖZTEPE A.Ş.,2,1,tff_display_regular_league,222961,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-18,13:30,74,3672,DEMİR GRUP SİVASSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,1,1,tff_display_regular_league,222958,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-18,16:00,39,3596,KASIMPAŞA A.Ş.,TRABZONSPOR A.Ş.,0,1,tff_display_regular_league,222954,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-18,19:00,52,3590,FRAPORT TAV ANTALYASPOR,BEŞİKTAŞ A.Ş.,2,3,tff_display_regular_league,222957,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-18,19:00,3603,3631,ADANA DEMİRSPOR A.Ş.,ÇAYKUR RİZESPOR A.Ş.,3,1,tff_display_regular_league,222959,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-19,13:30,3629,3600,GZT GİRESUNSPOR,İTTİFAK HOLDİNG KONYASPOR,0,0,tff_display_regular_league,222953,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-19,16:00,3604,51,GALATASARAY A.Ş.,AYTEMİZ ALANYASPOR,0,1,tff_display_regular_league,222955,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-19,19:00,3665,3592,MEDİPOL BAŞAKŞEHİR FK,FENERBAHÇE A.Ş.,2,0,tff_display_regular_league,222960,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,5,2021-09-19,19:00,121,72,ATAKAŞ HATAYSPOR,YUKATEL KAYSERİSPOR,2,1,tff_display_regular_league,222962,https://www.tff.org/Default.aspx?pageID=1576&hafta=5
+Süper Lig,2021-22,6,2021-09-21,17:00,3611,52,VAVACARS FATİH KARAGÜMRÜK,FRAPORT TAV ANTALYASPOR,0,0,tff_display_regular_league,222964,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-21,17:00,3631,3591,ÇAYKUR RİZESPOR A.Ş.,ALTAY,1,2,tff_display_regular_league,222972,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-21,20:00,3590,3603,BEŞİKTAŞ A.Ş.,ADANA DEMİRSPOR A.Ş.,3,3,tff_display_regular_league,222965,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-21,20:00,4879,74,ÖZNUR KABLO YENİ MALATYASPOR,DEMİR GRUP SİVASSPOR,0,1,tff_display_regular_league,222966,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-22,17:00,3672,3665,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,MEDİPOL BAŞAKŞEHİR FK,1,0,tff_display_regular_league,222963,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-22,20:00,72,3604,YUKATEL KAYSERİSPOR,GALATASARAY A.Ş.,3,0,tff_display_regular_league,222968,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-22,20:00,3688,121,GÖZTEPE A.Ş.,ATAKAŞ HATAYSPOR,0,2,tff_display_regular_league,222971,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-23,17:00,3600,3596,İTTİFAK HOLDİNG KONYASPOR,TRABZONSPOR A.Ş.,2,2,tff_display_regular_league,222969,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-23,20:00,51,39,AYTEMİZ ALANYASPOR,KASIMPAŞA A.Ş.,2,0,tff_display_regular_league,222967,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,6,2021-09-23,20:00,3592,3629,FENERBAHÇE A.Ş.,GZT GİRESUNSPOR,2,1,tff_display_regular_league,222970,https://www.tff.org/Default.aspx?pageID=1576&hafta=6
+Süper Lig,2021-22,7,2021-09-24,20:00,3591,3590,ALTAY,BEŞİKTAŞ A.Ş.,2,1,tff_display_regular_league,222981,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-25,13:30,74,3611,DEMİR GRUP SİVASSPOR,VAVACARS FATİH KARAGÜMRÜK,4,0,tff_display_regular_league,222978,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-25,16:00,52,4879,FRAPORT TAV ANTALYASPOR,ÖZNUR KABLO YENİ MALATYASPOR,1,0,tff_display_regular_league,222977,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-25,19:00,3603,3672,ADANA DEMİRSPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,4,0,tff_display_regular_league,222979,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-26,13:30,3629,72,GZT GİRESUNSPOR,YUKATEL KAYSERİSPOR,1,1,tff_display_regular_league,222973,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-26,16:00,3665,3631,MEDİPOL BAŞAKŞEHİR FK,ÇAYKUR RİZESPOR A.Ş.,3,0,tff_display_regular_league,222980,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-26,16:00,121,3592,ATAKAŞ HATAYSPOR,FENERBAHÇE A.Ş.,1,2,tff_display_regular_league,222982,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-26,19:00,3604,3688,GALATASARAY A.Ş.,GÖZTEPE A.Ş.,2,1,tff_display_regular_league,222975,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-27,20:00,39,3600,KASIMPAŞA A.Ş.,İTTİFAK HOLDİNG KONYASPOR,2,2,tff_display_regular_league,222974,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,7,2021-09-27,20:00,3596,51,TRABZONSPOR A.Ş.,AYTEMİZ ALANYASPOR,1,1,tff_display_regular_league,222976,https://www.tff.org/Default.aspx?pageID=1576&hafta=7
+Süper Lig,2021-22,8,2021-10-01,20:00,3611,3665,VAVACARS FATİH KARAGÜMRÜK,MEDİPOL BAŞAKŞEHİR FK,3,1,tff_display_regular_league,222984,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-01,20:00,52,3603,FRAPORT TAV ANTALYASPOR,ADANA DEMİRSPOR A.Ş.,1,2,tff_display_regular_league,222987,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-02,13:30,3600,51,İTTİFAK HOLDİNG KONYASPOR,AYTEMİZ ALANYASPOR,1,1,tff_display_regular_league,222989,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-02,16:00,72,3596,YUKATEL KAYSERİSPOR,TRABZONSPOR A.Ş.,1,2,tff_display_regular_league,222988,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-02,16:00,3688,3629,GÖZTEPE A.Ş.,GZT GİRESUNSPOR,0,1,tff_display_regular_league,222991,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-02,19:00,3590,74,BEŞİKTAŞ A.Ş.,DEMİR GRUP SİVASSPOR,2,1,tff_display_regular_league,222985,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-03,13:30,4879,121,ÖZNUR KABLO YENİ MALATYASPOR,ATAKAŞ HATAYSPOR,0,2,tff_display_regular_league,222986,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-03,16:00,3672,3591,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ALTAY,4,1,tff_display_regular_league,222983,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-03,16:00,3592,39,FENERBAHÇE A.Ş.,KASIMPAŞA A.Ş.,2,1,tff_display_regular_league,222990,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,8,2021-10-03,19:00,3631,3604,ÇAYKUR RİZESPOR A.Ş.,GALATASARAY A.Ş.,2,3,tff_display_regular_league,222992,https://www.tff.org/Default.aspx?pageID=1576&hafta=8
+Süper Lig,2021-22,9,2021-10-15,20:00,3665,3590,MEDİPOL BAŞAKŞEHİR FK,BEŞİKTAŞ A.Ş.,3,2,tff_display_regular_league,223000,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-16,13:30,3629,3631,GZT GİRESUNSPOR,ÇAYKUR RİZESPOR A.Ş.,2,0,tff_display_regular_league,222993,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-16,16:00,74,52,DEMİR GRUP SİVASSPOR,FRAPORT TAV ANTALYASPOR,2,2,tff_display_regular_league,222998,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-16,19:00,3603,4879,ADANA DEMİRSPOR A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,0,2,tff_display_regular_league,222999,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-17,13:30,39,3688,KASIMPAŞA A.Ş.,GÖZTEPE A.Ş.,1,2,tff_display_regular_league,222994,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-17,16:00,3604,3600,GALATASARAY A.Ş.,İTTİFAK HOLDİNG KONYASPOR,1,0,tff_display_regular_league,222995,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-17,16:00,3591,3611,ALTAY,VAVACARS FATİH KARAGÜMRÜK,0,1,tff_display_regular_league,223001,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-17,19:00,3596,3592,TRABZONSPOR A.Ş.,FENERBAHÇE A.Ş.,3,1,tff_display_regular_league,222996,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-18,20:00,51,72,AYTEMİZ ALANYASPOR,YUKATEL KAYSERİSPOR,6,3,tff_display_regular_league,222997,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,9,2021-10-18,20:00,121,3672,ATAKAŞ HATAYSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,1,tff_display_regular_league,223002,https://www.tff.org/Default.aspx?pageID=1576&hafta=9
+Süper Lig,2021-22,10,2021-10-22,20:00,4879,3591,ÖZNUR KABLO YENİ MALATYASPOR,ALTAY,2,1,tff_display_regular_league,223006,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-23,13:30,3631,39,ÇAYKUR RİZESPOR A.Ş.,KASIMPAŞA A.Ş.,2,1,tff_display_regular_league,223012,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-23,16:00,3672,3629,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,GZT GİRESUNSPOR,1,1,tff_display_regular_league,223003,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-23,16:00,3600,72,İTTİFAK HOLDİNG KONYASPOR,YUKATEL KAYSERİSPOR,2,0,tff_display_regular_league,223009,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-23,19:00,3688,3596,GÖZTEPE A.Ş.,TRABZONSPOR A.Ş.,0,1,tff_display_regular_league,223011,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-24,13:30,3611,121,VAVACARS FATİH KARAGÜMRÜK,ATAKAŞ HATAYSPOR,1,1,tff_display_regular_league,223004,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-24,16:00,52,3665,FRAPORT TAV ANTALYASPOR,MEDİPOL BAŞAKŞEHİR FK,1,2,tff_display_regular_league,223007,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-24,16:00,74,3603,DEMİR GRUP SİVASSPOR,ADANA DEMİRSPOR A.Ş.,1,1,tff_display_regular_league,223008,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-24,19:00,3592,51,FENERBAHÇE A.Ş.,AYTEMİZ ALANYASPOR,1,2,tff_display_regular_league,223010,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,10,2021-10-25,20:00,3590,3604,BEŞİKTAŞ A.Ş.,GALATASARAY A.Ş.,2,1,tff_display_regular_league,223005,https://www.tff.org/Default.aspx?pageID=1576&hafta=10
+Süper Lig,2021-22,11,2021-10-29,20:00,3596,3631,TRABZONSPOR A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,1,tff_display_regular_league,223016,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-10-30,13:30,39,4879,KASIMPAŞA A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,2,0,tff_display_regular_league,223014,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-10-30,16:00,3591,74,ALTAY,DEMİR GRUP SİVASSPOR,1,1,tff_display_regular_league,223021,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-10-30,16:00,121,3590,ATAKAŞ HATAYSPOR,BEŞİKTAŞ A.Ş.,1,0,tff_display_regular_league,223022,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-10-30,19:00,3600,3592,İTTİFAK HOLDİNG KONYASPOR,FENERBAHÇE A.Ş.,2,1,tff_display_regular_league,223019,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-10-31,13:30,72,3611,YUKATEL KAYSERİSPOR,VAVACARS FATİH KARAGÜMRÜK,2,1,tff_display_regular_league,223018,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-10-31,16:00,51,3688,AYTEMİZ ALANYASPOR,GÖZTEPE A.Ş.,2,2,tff_display_regular_league,223017,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-10-31,19:00,3604,3672,GALATASARAY A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,223015,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-11-01,20:00,3629,52,GZT GİRESUNSPOR,FRAPORT TAV ANTALYASPOR,1,2,tff_display_regular_league,223013,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,11,2021-11-01,20:00,3665,3603,MEDİPOL BAŞAKŞEHİR FK,ADANA DEMİRSPOR A.Ş.,2,1,tff_display_regular_league,223020,https://www.tff.org/Default.aspx?pageID=1576&hafta=11
+Süper Lig,2021-22,12,2021-11-05,20:00,3672,39,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,KASIMPAŞA A.Ş.,2,0,tff_display_regular_league,223023,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-05,20:00,3631,51,ÇAYKUR RİZESPOR A.Ş.,AYTEMİZ ALANYASPOR,2,0,tff_display_regular_league,223032,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-06,13:30,74,3629,DEMİR GRUP SİVASSPOR,GZT GİRESUNSPOR,0,0,tff_display_regular_league,223028,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-06,16:00,4879,3665,ÖZNUR KABLO YENİ MALATYASPOR,MEDİPOL BAŞAKŞEHİR FK,1,3,tff_display_regular_league,223026,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-06,16:00,52,3591,FRAPORT TAV ANTALYASPOR,ALTAY,1,0,tff_display_regular_league,223027,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-06,19:00,3590,3596,BEŞİKTAŞ A.Ş.,TRABZONSPOR A.Ş.,1,2,tff_display_regular_league,223025,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-07,13:30,3688,3600,GÖZTEPE A.Ş.,İTTİFAK HOLDİNG KONYASPOR,0,2,tff_display_regular_league,223031,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-07,16:00,3611,3604,VAVACARS FATİH KARAGÜMRÜK,GALATASARAY A.Ş.,1,1,tff_display_regular_league,223024,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-07,16:00,3603,121,ADANA DEMİRSPOR A.Ş.,ATAKAŞ HATAYSPOR,1,0,tff_display_regular_league,223029,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,12,2021-11-07,19:00,3592,72,FENERBAHÇE A.Ş.,YUKATEL KAYSERİSPOR,2,2,tff_display_regular_league,223030,https://www.tff.org/Default.aspx?pageID=1576&hafta=12
+Süper Lig,2021-22,13,2021-11-20,13:30,121,52,ATAKAŞ HATAYSPOR,FRAPORT TAV ANTALYASPOR,3,1,tff_display_regular_league,223042,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-20,16:00,3629,4879,GZT GİRESUNSPOR,ÖZNUR KABLO YENİ MALATYASPOR,1,0,tff_display_regular_league,223033,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-20,16:00,3665,74,MEDİPOL BAŞAKŞEHİR FK,DEMİR GRUP SİVASSPOR,2,1,tff_display_regular_league,223040,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-20,19:00,51,3590,AYTEMİZ ALANYASPOR,BEŞİKTAŞ A.Ş.,2,0,tff_display_regular_league,223037,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-21,13:30,39,3611,KASIMPAŞA A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,3,tff_display_regular_league,223034,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-21,16:00,3600,3631,İTTİFAK HOLDİNG KONYASPOR,ÇAYKUR RİZESPOR A.Ş.,3,0,tff_display_regular_league,223039,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-21,16:00,3591,3603,ALTAY,ADANA DEMİRSPOR A.Ş.,1,3,tff_display_regular_league,223041,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-21,19:00,3604,3592,GALATASARAY A.Ş.,FENERBAHÇE A.Ş.,1,2,tff_display_regular_league,223035,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-22,20:00,3596,3672,TRABZONSPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,3,0,tff_display_regular_league,223036,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,13,2021-11-22,20:00,72,3688,YUKATEL KAYSERİSPOR,GÖZTEPE A.Ş.,1,1,tff_display_regular_league,223038,https://www.tff.org/Default.aspx?pageID=1576&hafta=13
+Süper Lig,2021-22,14,2021-11-26,20:00,3603,39,ADANA DEMİRSPOR A.Ş.,KASIMPAŞA A.Ş.,0,0,tff_display_regular_league,223049,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-26,20:00,3665,3591,MEDİPOL BAŞAKŞEHİR FK,ALTAY,0,0,tff_display_regular_league,223050,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-27,13:30,52,51,FRAPORT TAV ANTALYASPOR,AYTEMİZ ALANYASPOR,3,0,tff_display_regular_league,223047,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-27,16:00,3631,72,ÇAYKUR RİZESPOR A.Ş.,YUKATEL KAYSERİSPOR,1,0,tff_display_regular_league,223052,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-27,19:00,3590,3629,BEŞİKTAŞ A.Ş.,GZT GİRESUNSPOR,0,4,tff_display_regular_league,223045,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-28,13:30,3672,3600,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,İTTİFAK HOLDİNG KONYASPOR,3,2,tff_display_regular_league,223043,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-28,16:00,3611,3596,VAVACARS FATİH KARAGÜMRÜK,TRABZONSPOR A.Ş.,0,2,tff_display_regular_league,223044,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-28,16:00,74,121,DEMİR GRUP SİVASSPOR,ATAKAŞ HATAYSPOR,4,0,tff_display_regular_league,223048,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-28,19:00,4879,3604,ÖZNUR KABLO YENİ MALATYASPOR,GALATASARAY A.Ş.,0,0,tff_display_regular_league,223046,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,14,2021-11-29,20:00,3688,3592,GÖZTEPE A.Ş.,FENERBAHÇE A.Ş.,1,1,tff_display_regular_league,223051,https://www.tff.org/Default.aspx?pageID=1576&hafta=14
+Süper Lig,2021-22,15,2021-12-03,20:00,39,3590,KASIMPAŞA A.Ş.,BEŞİKTAŞ A.Ş.,1,1,tff_display_regular_league,223054,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-04,13:30,51,74,AYTEMİZ ALANYASPOR,DEMİR GRUP SİVASSPOR,0,1,tff_display_regular_league,223057,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-04,16:00,3596,3603,TRABZONSPOR A.Ş.,ADANA DEMİRSPOR A.Ş.,2,0,tff_display_regular_league,223056,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-04,19:00,3604,3591,GALATASARAY A.Ş.,ALTAY,2,2,tff_display_regular_league,223055,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-05,13:30,72,52,YUKATEL KAYSERİSPOR,FRAPORT TAV ANTALYASPOR,2,0,tff_display_regular_league,223058,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-05,16:00,3629,3611,GZT GİRESUNSPOR,VAVACARS FATİH KARAGÜMRÜK,3,1,tff_display_regular_league,223053,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-05,16:00,121,3665,ATAKAŞ HATAYSPOR,MEDİPOL BAŞAKŞEHİR FK,0,3,tff_display_regular_league,223062,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-05,19:00,3592,3631,FENERBAHÇE A.Ş.,ÇAYKUR RİZESPOR A.Ş.,4,0,tff_display_regular_league,223060,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-06,20:00,3600,4879,İTTİFAK HOLDİNG KONYASPOR,ÖZNUR KABLO YENİ MALATYASPOR,0,0,tff_display_regular_league,223059,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,15,2021-12-06,20:00,3688,3672,GÖZTEPE A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,1,tff_display_regular_league,223061,https://www.tff.org/Default.aspx?pageID=1576&hafta=15
+Süper Lig,2021-22,16,2021-12-10,20:00,3591,121,ALTAY,ATAKAŞ HATAYSPOR,1,2,tff_display_regular_league,223071,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-11,13:30,3611,3600,VAVACARS FATİH KARAGÜMRÜK,İTTİFAK HOLDİNG KONYASPOR,1,4,tff_display_regular_league,223064,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-11,16:00,3665,39,MEDİPOL BAŞAKŞEHİR FK,KASIMPAŞA A.Ş.,2,1,tff_display_regular_league,223070,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-11,16:00,3631,3688,ÇAYKUR RİZESPOR A.Ş.,GÖZTEPE A.Ş.,3,1,tff_display_regular_league,223072,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-11,19:00,52,3596,FRAPORT TAV ANTALYASPOR,TRABZONSPOR A.Ş.,2,1,tff_display_regular_league,223067,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-12,13:30,3603,3629,ADANA DEMİRSPOR A.Ş.,GZT GİRESUNSPOR,1,0,tff_display_regular_league,223069,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-12,16:00,4879,51,ÖZNUR KABLO YENİ MALATYASPOR,AYTEMİZ ALANYASPOR,2,6,tff_display_regular_league,223066,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-12,19:00,3590,72,BEŞİKTAŞ A.Ş.,YUKATEL KAYSERİSPOR,4,2,tff_display_regular_league,223065,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-13,18:00,74,3604,DEMİR GRUP SİVASSPOR,GALATASARAY A.Ş.,1,0,tff_display_regular_league,223068,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,16,2021-12-13,20:30,3672,3592,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,FENERBAHÇE A.Ş.,3,2,tff_display_regular_league,223063,https://www.tff.org/Default.aspx?pageID=1576&hafta=16
+Süper Lig,2021-22,17,2021-12-17,20:00,3629,3591,GZT GİRESUNSPOR,ALTAY,3,1,tff_display_regular_league,223073,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-18,13:30,39,74,KASIMPAŞA A.Ş.,DEMİR GRUP SİVASSPOR,1,3,tff_display_regular_league,223074,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-18,16:00,3596,121,TRABZONSPOR A.Ş.,ATAKAŞ HATAYSPOR,2,0,tff_display_regular_league,223076,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-18,16:00,3600,52,İTTİFAK HOLDİNG KONYASPOR,FRAPORT TAV ANTALYASPOR,1,0,tff_display_regular_league,223079,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-18,19:00,3604,3665,GALATASARAY A.Ş.,MEDİPOL BAŞAKŞEHİR FK,1,1,tff_display_regular_league,223075,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-18,19:00,51,3603,AYTEMİZ ALANYASPOR,ADANA DEMİRSPOR A.Ş.,1,3,tff_display_regular_league,223077,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-19,13:30,3631,4879,ÇAYKUR RİZESPOR A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,1,0,tff_display_regular_league,223082,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-19,16:00,72,3672,YUKATEL KAYSERİSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,0,tff_display_regular_league,223078,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-19,16:00,3688,3611,GÖZTEPE A.Ş.,VAVACARS FATİH KARAGÜMRÜK,0,1,tff_display_regular_league,223081,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,17,2021-12-19,19:00,3592,3590,FENERBAHÇE A.Ş.,BEŞİKTAŞ A.Ş.,2,2,tff_display_regular_league,223080,https://www.tff.org/Default.aspx?pageID=1576&hafta=17
+Süper Lig,2021-22,18,2021-12-21,17:00,52,39,FRAPORT TAV ANTALYASPOR,KASIMPAŞA A.Ş.,1,1,tff_display_regular_league,223087,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-21,17:00,3665,3629,MEDİPOL BAŞAKŞEHİR FK,GZT GİRESUNSPOR,3,1,tff_display_regular_league,223090,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-21,20:00,3603,3604,ADANA DEMİRSPOR A.Ş.,GALATASARAY A.Ş.,2,0,tff_display_regular_league,223089,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-21,20:00,3591,3596,ALTAY,TRABZONSPOR A.Ş.,1,2,tff_display_regular_league,223091,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-22,17:00,74,3631,DEMİR GRUP SİVASSPOR,ÇAYKUR RİZESPOR A.Ş.,1,1,tff_display_regular_league,223088,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-22,17:00,121,3600,ATAKAŞ HATAYSPOR,İTTİFAK HOLDİNG KONYASPOR,1,3,tff_display_regular_league,223092,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-22,20:00,3672,51,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,AYTEMİZ ALANYASPOR,2,1,tff_display_regular_league,223083,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-22,20:00,3611,3592,VAVACARS FATİH KARAGÜMRÜK,FENERBAHÇE A.Ş.,1,1,tff_display_regular_league,223084,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-23,17:00,4879,72,ÖZNUR KABLO YENİ MALATYASPOR,YUKATEL KAYSERİSPOR,2,2,tff_display_regular_league,223086,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,18,2021-12-23,20:00,3590,3688,BEŞİKTAŞ A.Ş.,GÖZTEPE A.Ş.,2,1,tff_display_regular_league,223085,https://www.tff.org/Default.aspx?pageID=1576&hafta=18
+Süper Lig,2021-22,19,2021-12-25,13:30,39,3591,KASIMPAŞA A.Ş.,ALTAY,2,0,tff_display_regular_league,223094,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-25,16:00,3629,121,GZT GİRESUNSPOR,ATAKAŞ HATAYSPOR,0,1,tff_display_regular_league,223093,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-25,16:00,3604,52,GALATASARAY A.Ş.,FRAPORT TAV ANTALYASPOR,2,0,tff_display_regular_league,223095,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-25,19:00,3596,3665,TRABZONSPOR A.Ş.,MEDİPOL BAŞAKŞEHİR FK,0,0,tff_display_regular_league,223096,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-26,13:30,3631,3672,ÇAYKUR RİZESPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,1,tff_display_regular_league,223102,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-26,16:00,51,3611,AYTEMİZ ALANYASPOR,VAVACARS FATİH KARAGÜMRÜK,1,1,tff_display_regular_league,223097,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-26,16:00,3688,3603,GÖZTEPE A.Ş.,ADANA DEMİRSPOR A.Ş.,1,1,tff_display_regular_league,223101,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-26,19:00,3592,4879,FENERBAHÇE A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,2,0,tff_display_regular_league,223100,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-27,20:00,72,74,YUKATEL KAYSERİSPOR,DEMİR GRUP SİVASSPOR,3,0,tff_display_regular_league,223098,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,19,2021-12-27,20:00,3600,3590,İTTİFAK HOLDİNG KONYASPOR,BEŞİKTAŞ A.Ş.,1,0,tff_display_regular_league,223099,https://www.tff.org/Default.aspx?pageID=1576&hafta=19
+Süper Lig,2021-22,20,2022-01-07,20:00,3596,4879,TRABZONSPOR A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,1,0,tff_display_regular_league,223106,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-08,13:30,3672,3611,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,VAVACARS FATİH KARAGÜMRÜK,3,1,tff_display_regular_league,223104,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-08,16:00,51,3665,AYTEMİZ ALANYASPOR,MEDİPOL BAŞAKŞEHİR FK,1,1,tff_display_regular_league,223110,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-08,16:00,39,121,KASIMPAŞA A.Ş.,ATAKAŞ HATAYSPOR,3,1,tff_display_regular_league,223112,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-08,19:00,3604,3629,GALATASARAY A.Ş.,GZT GİRESUNSPOR,0,1,tff_display_regular_league,223103,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-09,13:30,3600,74,İTTİFAK HOLDİNG KONYASPOR,DEMİR GRUP SİVASSPOR,0,1,tff_display_regular_league,223108,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-09,16:00,3688,52,GÖZTEPE A.Ş.,FRAPORT TAV ANTALYASPOR,4,0,tff_display_regular_league,223107,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-09,16:00,72,3591,YUKATEL KAYSERİSPOR,ALTAY,1,0,tff_display_regular_league,223111,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-09,19:00,3631,3590,ÇAYKUR RİZESPOR A.Ş.,BEŞİKTAŞ A.Ş.,2,2,tff_display_regular_league,223105,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,20,2022-01-10,20:00,3592,3603,FENERBAHÇE A.Ş.,ADANA DEMİRSPOR A.Ş.,1,2,tff_display_regular_league,223109,https://www.tff.org/Default.aspx?pageID=1576&hafta=20
+Süper Lig,2021-22,21,2022-01-14,20:00,3590,3672,BEŞİKTAŞ A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,1,0,tff_display_regular_league,223113,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-14,20:00,4879,3688,ÖZNUR KABLO YENİ MALATYASPOR,GÖZTEPE A.Ş.,1,2,tff_display_regular_league,223121,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-15,13:30,3603,72,ADANA DEMİRSPOR A.Ş.,YUKATEL KAYSERİSPOR,1,1,tff_display_regular_league,223118,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-15,16:00,74,3596,DEMİR GRUP SİVASSPOR,TRABZONSPOR A.Ş.,1,1,tff_display_regular_league,223116,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-15,16:00,3611,3631,VAVACARS FATİH KARAGÜMRÜK,ÇAYKUR RİZESPOR A.Ş.,2,0,tff_display_regular_league,223122,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-15,19:00,52,3592,FRAPORT TAV ANTALYASPOR,FENERBAHÇE A.Ş.,1,1,tff_display_regular_league,223120,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-16,13:30,3591,51,ALTAY,AYTEMİZ ALANYASPOR,0,2,tff_display_regular_league,223117,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-16,16:00,3629,39,GZT GİRESUNSPOR,KASIMPAŞA A.Ş.,0,2,tff_display_regular_league,223114,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-01-16,19:00,121,3604,ATAKAŞ HATAYSPOR,GALATASARAY A.Ş.,4,2,tff_display_regular_league,223115,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,21,2022-02-22,20:00,3665,3600,MEDİPOL BAŞAKŞEHİR FK,İTTİFAK HOLDİNG KONYASPOR,2,1,tff_display_regular_league,231357,https://www.tff.org/Default.aspx?pageID=1576&hafta=21
+Süper Lig,2021-22,22,2022-01-18,20:00,3611,3590,VAVACARS FATİH KARAGÜMRÜK,BEŞİKTAŞ A.Ş.,0,1,tff_display_regular_league,223125,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-18,20:00,3600,3603,İTTİFAK HOLDİNG KONYASPOR,ADANA DEMİRSPOR A.Ş.,1,0,tff_display_regular_league,223129,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-19,17:00,3688,74,GÖZTEPE A.Ş.,DEMİR GRUP SİVASSPOR,2,1,tff_display_regular_league,223128,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-19,18:00,72,3665,YUKATEL KAYSERİSPOR,MEDİPOL BAŞAKŞEHİR FK,1,0,tff_display_regular_league,223130,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-19,20:00,3596,3629,TRABZONSPOR A.Ş.,GZT GİRESUNSPOR,1,1,tff_display_regular_league,223123,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-19,20:00,3592,3591,FENERBAHÇE A.Ş.,ALTAY,2,1,tff_display_regular_league,223131,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-20,17:00,51,121,AYTEMİZ ALANYASPOR,ATAKAŞ HATAYSPOR,6,0,tff_display_regular_league,223132,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-20,17:00,3631,52,ÇAYKUR RİZESPOR A.Ş.,FRAPORT TAV ANTALYASPOR,2,1,tff_display_regular_league,231356,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-01-20,20:00,3604,39,GALATASARAY A.Ş.,KASIMPAŞA A.Ş.,1,3,tff_display_regular_league,223124,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,22,2022-02-23,20:00,3672,4879,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,0,0,tff_display_regular_league,231365,https://www.tff.org/Default.aspx?pageID=1576&hafta=22
+Süper Lig,2021-22,23,2022-01-22,13:30,4879,3590,ÖZNUR KABLO YENİ MALATYASPOR,BEŞİKTAŞ A.Ş.,1,1,tff_display_regular_league,223135,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-22,16:00,3603,3611,ADANA DEMİRSPOR A.Ş.,VAVACARS FATİH KARAGÜMRÜK,5,0,tff_display_regular_league,223134,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-22,16:00,74,3592,DEMİR GRUP SİVASSPOR,FENERBAHÇE A.Ş.,1,1,tff_display_regular_league,223140,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-22,19:00,3665,3688,MEDİPOL BAŞAKŞEHİR FK,GÖZTEPE A.Ş.,1,2,tff_display_regular_league,223141,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-23,13:30,39,72,KASIMPAŞA A.Ş.,YUKATEL KAYSERİSPOR,3,1,tff_display_regular_league,223138,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-23,13:30,121,3631,ATAKAŞ HATAYSPOR,ÇAYKUR RİZESPOR A.Ş.,0,0,tff_display_regular_league,223142,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-23,16:00,52,3672,FRAPORT TAV ANTALYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,0,tff_display_regular_league,223133,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-23,16:00,3629,51,GZT GİRESUNSPOR,AYTEMİZ ALANYASPOR,1,3,tff_display_regular_league,223137,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-23,16:00,3591,3600,ALTAY,İTTİFAK HOLDİNG KONYASPOR,0,1,tff_display_regular_league,223139,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,23,2022-01-23,19:00,3604,3596,GALATASARAY A.Ş.,TRABZONSPOR A.Ş.,1,2,tff_display_regular_league,223136,https://www.tff.org/Default.aspx?pageID=1576&hafta=23
+Süper Lig,2021-22,24,2022-02-04,20:00,3600,3629,İTTİFAK HOLDİNG KONYASPOR,GZT GİRESUNSPOR,1,0,tff_display_regular_league,223143,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-04,20:00,72,121,YUKATEL KAYSERİSPOR,ATAKAŞ HATAYSPOR,4,3,tff_display_regular_league,223152,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-05,13:30,3672,74,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,DEMİR GRUP SİVASSPOR,5,1,tff_display_regular_league,223148,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-05,16:00,3596,39,TRABZONSPOR A.Ş.,KASIMPAŞA A.Ş.,1,0,tff_display_regular_league,223144,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-05,16:00,3611,4879,VAVACARS FATİH KARAGÜMRÜK,ÖZNUR KABLO YENİ MALATYASPOR,1,0,tff_display_regular_league,223146,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-05,19:00,3592,3665,FENERBAHÇE A.Ş.,MEDİPOL BAŞAKŞEHİR FK,0,1,tff_display_regular_league,223150,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-06,16:00,51,3604,AYTEMİZ ALANYASPOR,GALATASARAY A.Ş.,1,1,tff_display_regular_league,223145,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-06,16:00,3631,3603,ÇAYKUR RİZESPOR A.Ş.,ADANA DEMİRSPOR A.Ş.,1,3,tff_display_regular_league,223149,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-06,19:00,3590,52,BEŞİKTAŞ A.Ş.,FRAPORT TAV ANTALYASPOR,0,0,tff_display_regular_league,223147,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,24,2022-02-06,19:00,3688,3591,GÖZTEPE A.Ş.,ALTAY,0,2,tff_display_regular_league,223151,https://www.tff.org/Default.aspx?pageID=1576&hafta=24
+Süper Lig,2021-22,25,2022-02-11,20:00,3591,3631,ALTAY,ÇAYKUR RİZESPOR A.Ş.,0,0,tff_display_regular_league,223162,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-12,16:00,3665,3672,MEDİPOL BAŞAKŞEHİR FK,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,223153,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-12,16:00,3629,3592,GZT GİRESUNSPOR,FENERBAHÇE A.Ş.,1,2,tff_display_regular_league,223160,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-12,19:00,3604,72,GALATASARAY A.Ş.,YUKATEL KAYSERİSPOR,1,1,tff_display_regular_league,223158,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-13,13:30,74,4879,DEMİR GRUP SİVASSPOR,ÖZNUR KABLO YENİ MALATYASPOR,2,1,tff_display_regular_league,223156,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-13,16:00,52,3611,FRAPORT TAV ANTALYASPOR,VAVACARS FATİH KARAGÜMRÜK,3,0,tff_display_regular_league,223154,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-13,19:00,39,51,KASIMPAŞA A.Ş.,AYTEMİZ ALANYASPOR,2,2,tff_display_regular_league,223157,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-13,19:00,3596,3600,TRABZONSPOR A.Ş.,İTTİFAK HOLDİNG KONYASPOR,2,1,tff_display_regular_league,223159,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-14,20:00,3603,3590,ADANA DEMİRSPOR A.Ş.,BEŞİKTAŞ A.Ş.,1,1,tff_display_regular_league,223155,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,25,2022-02-14,20:00,121,3688,ATAKAŞ HATAYSPOR,GÖZTEPE A.Ş.,2,1,tff_display_regular_league,223161,https://www.tff.org/Default.aspx?pageID=1576&hafta=25
+Süper Lig,2021-22,26,2022-02-18,20:00,3600,39,İTTİFAK HOLDİNG KONYASPOR,KASIMPAŞA A.Ş.,4,4,tff_display_regular_league,223164,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-18,20:00,3631,3665,ÇAYKUR RİZESPOR A.Ş.,MEDİPOL BAŞAKŞEHİR FK,0,2,tff_display_regular_league,223170,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-19,13:30,4879,52,ÖZNUR KABLO YENİ MALATYASPOR,FRAPORT TAV ANTALYASPOR,1,2,tff_display_regular_league,223167,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-19,16:00,72,3629,YUKATEL KAYSERİSPOR,GZT GİRESUNSPOR,2,1,tff_display_regular_league,223163,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-19,19:00,3590,3591,BEŞİKTAŞ A.Ş.,ALTAY,1,0,tff_display_regular_league,223171,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-20,13:30,3672,3603,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ADANA DEMİRSPOR A.Ş.,0,3,tff_display_regular_league,223169,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-20,16:00,51,3596,AYTEMİZ ALANYASPOR,TRABZONSPOR A.Ş.,0,4,tff_display_regular_league,223166,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-20,16:00,3611,74,VAVACARS FATİH KARAGÜMRÜK,DEMİR GRUP SİVASSPOR,1,0,tff_display_regular_league,223168,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-20,19:00,3592,121,FENERBAHÇE A.Ş.,ATAKAŞ HATAYSPOR,2,0,tff_display_regular_league,223172,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,26,2022-02-21,20:00,3688,3604,GÖZTEPE A.Ş.,GALATASARAY A.Ş.,2,3,tff_display_regular_league,223165,https://www.tff.org/Default.aspx?pageID=1576&hafta=26
+Süper Lig,2021-22,27,2022-02-25,20:00,3603,52,ADANA DEMİRSPOR A.Ş.,FRAPORT TAV ANTALYASPOR,0,0,tff_display_regular_league,223177,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-25,20:00,3596,72,TRABZONSPOR A.Ş.,YUKATEL KAYSERİSPOR,3,2,tff_display_regular_league,223178,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-26,16:00,3665,3611,MEDİPOL BAŞAKŞEHİR FK,VAVACARS FATİH KARAGÜMRÜK,1,2,tff_display_regular_league,223174,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-26,19:00,74,3590,DEMİR GRUP SİVASSPOR,BEŞİKTAŞ A.Ş.,2,3,tff_display_regular_league,223175,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-27,13:30,3591,3672,ALTAY,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,3,2,tff_display_regular_league,223173,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-27,13:30,3629,3688,GZT GİRESUNSPOR,GÖZTEPE A.Ş.,3,1,tff_display_regular_league,223181,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-27,16:00,121,4879,ATAKAŞ HATAYSPOR,ÖZNUR KABLO YENİ MALATYASPOR,5,2,tff_display_regular_league,223176,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-27,16:00,51,3600,AYTEMİZ ALANYASPOR,İTTİFAK HOLDİNG KONYASPOR,5,1,tff_display_regular_league,223179,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-27,19:00,3604,3631,GALATASARAY A.Ş.,ÇAYKUR RİZESPOR A.Ş.,4,2,tff_display_regular_league,223182,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,27,2022-02-28,20:00,39,3592,KASIMPAŞA A.Ş.,FENERBAHÇE A.Ş.,1,2,tff_display_regular_league,223180,https://www.tff.org/Default.aspx?pageID=1576&hafta=27
+Süper Lig,2021-22,28,2022-03-04,20:00,4879,3603,ÖZNUR KABLO YENİ MALATYASPOR,ADANA DEMİRSPOR A.Ş.,1,0,tff_display_regular_league,223189,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-05,16:00,3631,3629,ÇAYKUR RİZESPOR A.Ş.,GZT GİRESUNSPOR,1,2,tff_display_regular_league,223183,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-05,16:00,3688,39,GÖZTEPE A.Ş.,KASIMPAŞA A.Ş.,2,3,tff_display_regular_league,223184,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-05,19:00,3600,3604,İTTİFAK HOLDİNG KONYASPOR,GALATASARAY A.Ş.,2,0,tff_display_regular_league,223185,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-06,16:00,3611,3591,VAVACARS FATİH KARAGÜMRÜK,ALTAY,0,0,tff_display_regular_league,223191,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-06,19:00,3592,3596,FENERBAHÇE A.Ş.,TRABZONSPOR A.Ş.,1,1,tff_display_regular_league,223186,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-06,19:00,52,74,FRAPORT TAV ANTALYASPOR,DEMİR GRUP SİVASSPOR,1,0,tff_display_regular_league,223188,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-07,20:00,72,51,YUKATEL KAYSERİSPOR,AYTEMİZ ALANYASPOR,1,2,tff_display_regular_league,223187,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-07,20:00,3590,3665,BEŞİKTAŞ A.Ş.,MEDİPOL BAŞAKŞEHİR FK,2,2,tff_display_regular_league,223190,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,28,2022-03-07,20:00,3672,121,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ATAKAŞ HATAYSPOR,2,2,tff_display_regular_league,223192,https://www.tff.org/Default.aspx?pageID=1576&hafta=28
+Süper Lig,2021-22,29,2022-03-12,13:30,121,3611,ATAKAŞ HATAYSPOR,VAVACARS FATİH KARAGÜMRÜK,3,0,tff_display_regular_league,223194,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-12,16:00,3591,4879,ALTAY,ÖZNUR KABLO YENİ MALATYASPOR,1,0,tff_display_regular_league,223196,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-12,16:00,39,3631,KASIMPAŞA A.Ş.,ÇAYKUR RİZESPOR A.Ş.,3,1,tff_display_regular_league,223202,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-12,19:00,3596,3688,TRABZONSPOR A.Ş.,GÖZTEPE A.Ş.,4,2,tff_display_regular_league,223201,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-13,13:30,72,3600,YUKATEL KAYSERİSPOR,İTTİFAK HOLDİNG KONYASPOR,2,3,tff_display_regular_league,223199,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-13,16:00,3603,74,ADANA DEMİRSPOR A.Ş.,DEMİR GRUP SİVASSPOR,2,3,tff_display_regular_league,223198,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-13,19:00,51,3592,AYTEMİZ ALANYASPOR,FENERBAHÇE A.Ş.,2,5,tff_display_regular_league,223200,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-14,16:00,3665,52,MEDİPOL BAŞAKŞEHİR FK,FRAPORT TAV ANTALYASPOR,0,1,tff_display_regular_league,232741,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-14,20:00,3629,3672,GZT GİRESUNSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,1,tff_display_regular_league,223193,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,29,2022-03-14,20:00,3604,3590,GALATASARAY A.Ş.,BEŞİKTAŞ A.Ş.,2,1,tff_display_regular_league,223195,https://www.tff.org/Default.aspx?pageID=1576&hafta=29
+Süper Lig,2021-22,30,2022-03-18,20:00,3611,72,VAVACARS FATİH KARAGÜMRÜK,YUKATEL KAYSERİSPOR,3,0,tff_display_regular_league,223208,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-18,20:20,3631,3596,ÇAYKUR RİZESPOR A.Ş.,TRABZONSPOR A.Ş.,3,2,tff_display_regular_league,223206,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-19,13:30,4879,39,ÖZNUR KABLO YENİ MALATYASPOR,KASIMPAŞA A.Ş.,0,2,tff_display_regular_league,223204,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-19,16:00,3688,51,GÖZTEPE A.Ş.,AYTEMİZ ALANYASPOR,0,2,tff_display_regular_league,223207,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-19,16:00,3603,3665,ADANA DEMİRSPOR A.Ş.,MEDİPOL BAŞAKŞEHİR FK,2,1,tff_display_regular_league,223210,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-19,19:00,3590,121,BEŞİKTAŞ A.Ş.,ATAKAŞ HATAYSPOR,1,1,tff_display_regular_league,223212,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-20,13:30,52,3629,FRAPORT TAV ANTALYASPOR,GZT GİRESUNSPOR,4,1,tff_display_regular_league,223203,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-20,13:30,74,3591,DEMİR GRUP SİVASSPOR,ALTAY,2,1,tff_display_regular_league,223211,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-20,16:00,3672,3604,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,GALATASARAY A.Ş.,3,1,tff_display_regular_league,223205,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,30,2022-03-20,19:00,3592,3600,FENERBAHÇE A.Ş.,İTTİFAK HOLDİNG KONYASPOR,2,1,tff_display_regular_league,223209,https://www.tff.org/Default.aspx?pageID=1576&hafta=30
+Süper Lig,2021-22,31,2022-04-02,13:30,3629,74,GZT GİRESUNSPOR,DEMİR GRUP SİVASSPOR,2,2,tff_display_regular_league,223218,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-02,16:00,3591,52,ALTAY,FRAPORT TAV ANTALYASPOR,1,2,tff_display_regular_league,223217,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-02,16:00,72,3592,YUKATEL KAYSERİSPOR,FENERBAHÇE A.Ş.,0,4,tff_display_regular_league,223220,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-02,20:30,3604,3611,GALATASARAY A.Ş.,VAVACARS FATİH KARAGÜMRÜK,2,0,tff_display_regular_league,223214,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-03,13:30,39,3672,KASIMPAŞA A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,1,tff_display_regular_league,223213,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-03,16:00,3600,3688,İTTİFAK HOLDİNG KONYASPOR,GÖZTEPE A.Ş.,3,0,tff_display_regular_league,223221,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-03,16:00,51,3631,AYTEMİZ ALANYASPOR,ÇAYKUR RİZESPOR A.Ş.,2,1,tff_display_regular_league,223222,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-03,20:30,3596,3590,TRABZONSPOR A.Ş.,BEŞİKTAŞ A.Ş.,1,1,tff_display_regular_league,223215,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-04,20:30,3665,4879,MEDİPOL BAŞAKŞEHİR FK,ÖZNUR KABLO YENİ MALATYASPOR,1,0,tff_display_regular_league,223216,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,31,2022-04-04,20:30,121,3603,ATAKAŞ HATAYSPOR,ADANA DEMİRSPOR A.Ş.,0,0,tff_display_regular_league,223219,https://www.tff.org/Default.aspx?pageID=1576&hafta=31
+Süper Lig,2021-22,32,2022-04-09,13:30,3611,39,VAVACARS FATİH KARAGÜMRÜK,KASIMPAŞA A.Ş.,3,2,tff_display_regular_league,223224,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-09,16:00,3688,72,GÖZTEPE A.Ş.,YUKATEL KAYSERİSPOR,1,2,tff_display_regular_league,223228,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-09,16:00,3631,3600,ÇAYKUR RİZESPOR A.Ş.,İTTİFAK HOLDİNG KONYASPOR,2,1,tff_display_regular_league,223229,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-09,20:30,3672,3596,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,TRABZONSPOR A.Ş.,0,0,tff_display_regular_league,223226,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-09,20:30,3590,51,BEŞİKTAŞ A.Ş.,AYTEMİZ ALANYASPOR,4,1,tff_display_regular_league,223227,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-10,13:30,4879,3629,ÖZNUR KABLO YENİ MALATYASPOR,GZT GİRESUNSPOR,0,1,tff_display_regular_league,223223,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-10,16:00,74,3665,DEMİR GRUP SİVASSPOR,MEDİPOL BAŞAKŞEHİR FK,0,2,tff_display_regular_league,223230,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-10,16:00,3603,3591,ADANA DEMİRSPOR A.Ş.,ALTAY,3,1,tff_display_regular_league,223231,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-10,20:30,3592,3604,FENERBAHÇE A.Ş.,GALATASARAY A.Ş.,2,0,tff_display_regular_league,223225,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,32,2022-04-11,20:30,52,121,FRAPORT TAV ANTALYASPOR,ATAKAŞ HATAYSPOR,4,1,tff_display_regular_league,223232,https://www.tff.org/Default.aspx?pageID=1576&hafta=32
+Süper Lig,2021-22,33,2022-04-15,20:30,3596,3611,TRABZONSPOR A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,1,tff_display_regular_league,223234,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-15,20:30,72,3631,YUKATEL KAYSERİSPOR,ÇAYKUR RİZESPOR A.Ş.,1,1,tff_display_regular_league,223242,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-16,13:30,121,74,ATAKAŞ HATAYSPOR,DEMİR GRUP SİVASSPOR,1,1,tff_display_regular_league,223238,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-16,16:00,51,52,AYTEMİZ ALANYASPOR,FRAPORT TAV ANTALYASPOR,1,3,tff_display_regular_league,223237,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-16,16:00,3591,3665,ALTAY,MEDİPOL BAŞAKŞEHİR FK,1,1,tff_display_regular_league,223240,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-16,20:30,3592,3688,FENERBAHÇE A.Ş.,GÖZTEPE A.Ş.,2,0,tff_display_regular_league,223241,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-17,13:30,3600,3672,İTTİFAK HOLDİNG KONYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,4,1,tff_display_regular_league,223233,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-17,16:00,39,3603,KASIMPAŞA A.Ş.,ADANA DEMİRSPOR A.Ş.,4,0,tff_display_regular_league,223239,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-17,20:30,3629,3590,GZT GİRESUNSPOR,BEŞİKTAŞ A.Ş.,0,0,tff_display_regular_league,223235,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,33,2022-04-18,20:30,3604,4879,GALATASARAY A.Ş.,ÖZNUR KABLO YENİ MALATYASPOR,2,0,tff_display_regular_league,223236,https://www.tff.org/Default.aspx?pageID=1576&hafta=33
+Süper Lig,2021-22,34,2022-04-22,20:30,3631,3592,ÇAYKUR RİZESPOR A.Ş.,FENERBAHÇE A.Ş.,0,6,tff_display_regular_league,223250,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-23,16:00,3611,3629,VAVACARS FATİH KARAGÜMRÜK,GZT GİRESUNSPOR,2,1,tff_display_regular_league,223243,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-23,16:00,3672,3688,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,GÖZTEPE A.Ş.,1,1,tff_display_regular_league,223251,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-23,20:30,3603,3596,ADANA DEMİRSPOR A.Ş.,TRABZONSPOR A.Ş.,1,3,tff_display_regular_league,223246,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-24,16:00,4879,3600,ÖZNUR KABLO YENİ MALATYASPOR,İTTİFAK HOLDİNG KONYASPOR,2,3,tff_display_regular_league,223249,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-24,16:00,3665,121,MEDİPOL BAŞAKŞEHİR FK,ATAKAŞ HATAYSPOR,3,0,tff_display_regular_league,223252,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-24,20:30,3591,3604,ALTAY,GALATASARAY A.Ş.,0,1,tff_display_regular_league,223245,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-24,20:30,52,72,FRAPORT TAV ANTALYASPOR,YUKATEL KAYSERİSPOR,1,1,tff_display_regular_league,223248,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-25,20:30,3590,39,BEŞİKTAŞ A.Ş.,KASIMPAŞA A.Ş.,0,3,tff_display_regular_league,223244,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,34,2022-04-25,20:30,74,51,DEMİR GRUP SİVASSPOR,AYTEMİZ ALANYASPOR,1,0,tff_display_regular_league,223247,https://www.tff.org/Default.aspx?pageID=1576&hafta=34
+Süper Lig,2021-22,35,2022-04-29,20:30,3592,3672,FENERBAHÇE A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,3,2,tff_display_regular_league,223253,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-04-29,20:30,3629,3603,GZT GİRESUNSPOR,ADANA DEMİRSPOR A.Ş.,2,0,tff_display_regular_league,223259,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-04-30,16:00,3600,3611,İTTİFAK HOLDİNG KONYASPOR,VAVACARS FATİH KARAGÜMRÜK,1,2,tff_display_regular_league,223254,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-04-30,16:00,39,3665,KASIMPAŞA A.Ş.,MEDİPOL BAŞAKŞEHİR FK,2,3,tff_display_regular_league,223260,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-04-30,20:30,3596,52,TRABZONSPOR A.Ş.,FRAPORT TAV ANTALYASPOR,2,2,tff_display_regular_league,223257,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-04-30,20:30,121,3591,ATAKAŞ HATAYSPOR,ALTAY,0,1,tff_display_regular_league,223261,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-05-01,16:00,72,3590,YUKATEL KAYSERİSPOR,BEŞİKTAŞ A.Ş.,2,3,tff_display_regular_league,223255,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-05-01,16:00,51,4879,AYTEMİZ ALANYASPOR,ÖZNUR KABLO YENİ MALATYASPOR,2,1,tff_display_regular_league,223256,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-05-01,20:30,3604,74,GALATASARAY A.Ş.,DEMİR GRUP SİVASSPOR,2,3,tff_display_regular_league,223258,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,35,2022-05-01,20:30,3688,3631,GÖZTEPE A.Ş.,ÇAYKUR RİZESPOR A.Ş.,1,7,tff_display_regular_league,223262,https://www.tff.org/Default.aspx?pageID=1576&hafta=35
+Süper Lig,2021-22,36,2022-05-06,20:00,121,3596,ATAKAŞ HATAYSPOR,TRABZONSPOR A.Ş.,1,1,tff_display_regular_league,223266,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-06,20:00,3672,72,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,YUKATEL KAYSERİSPOR,1,1,tff_display_regular_league,223268,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-07,16:00,74,39,DEMİR GRUP SİVASSPOR,KASIMPAŞA A.Ş.,1,3,tff_display_regular_league,223264,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-07,16:00,3611,3688,VAVACARS FATİH KARAGÜMRÜK,GÖZTEPE A.Ş.,3,1,tff_display_regular_league,223271,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-07,19:00,3665,3604,MEDİPOL BAŞAKŞEHİR FK,GALATASARAY A.Ş.,0,0,tff_display_regular_league,223265,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-07,19:00,3603,51,ADANA DEMİRSPOR A.Ş.,AYTEMİZ ALANYASPOR,1,2,tff_display_regular_league,223267,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-08,16:00,3591,3629,ALTAY,GZT GİRESUNSPOR,1,1,tff_display_regular_league,223263,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-08,16:00,4879,3631,ÖZNUR KABLO YENİ MALATYASPOR,ÇAYKUR RİZESPOR A.Ş.,1,3,tff_display_regular_league,223272,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-08,19:00,3590,3592,BEŞİKTAŞ A.Ş.,FENERBAHÇE A.Ş.,1,1,tff_display_regular_league,223270,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,36,2022-05-09,20:00,52,3600,FRAPORT TAV ANTALYASPOR,İTTİFAK HOLDİNG KONYASPOR,3,2,tff_display_regular_league,223269,https://www.tff.org/Default.aspx?pageID=1576&hafta=36
+Süper Lig,2021-22,37,2022-05-14,19:00,72,4879,YUKATEL KAYSERİSPOR,ÖZNUR KABLO YENİ MALATYASPOR,3,0,tff_display_regular_league,223276,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-15,16:00,3688,3590,GÖZTEPE A.Ş.,BEŞİKTAŞ A.Ş.,0,2,tff_display_regular_league,223275,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-15,16:00,3596,3591,TRABZONSPOR A.Ş.,ALTAY,2,1,tff_display_regular_league,223281,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-15,19:00,51,3672,AYTEMİZ ALANYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,3,0,tff_display_regular_league,223273,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-15,19:00,3592,3611,FENERBAHÇE A.Ş.,VAVACARS FATİH KARAGÜMRÜK,0,0,tff_display_regular_league,223274,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-15,19:00,39,52,KASIMPAŞA A.Ş.,FRAPORT TAV ANTALYASPOR,2,4,tff_display_regular_league,223277,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-15,19:00,3629,3665,GZT GİRESUNSPOR,MEDİPOL BAŞAKŞEHİR FK,1,1,tff_display_regular_league,223280,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-15,19:00,3600,121,İTTİFAK HOLDİNG KONYASPOR,ATAKAŞ HATAYSPOR,3,1,tff_display_regular_league,223282,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-16,20:00,3631,74,ÇAYKUR RİZESPOR A.Ş.,DEMİR GRUP SİVASSPOR,1,2,tff_display_regular_league,223278,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,37,2022-05-16,20:00,3604,3603,GALATASARAY A.Ş.,ADANA DEMİRSPOR A.Ş.,3,2,tff_display_regular_league,223279,https://www.tff.org/Default.aspx?pageID=1576&hafta=37
+Süper Lig,2021-22,38,2022-05-20,20:00,52,3604,FRAPORT TAV ANTALYASPOR,GALATASARAY A.Ş.,1,1,tff_display_regular_league,223285,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-20,20:00,3672,3631,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,0,tff_display_regular_league,223292,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-21,16:00,3591,39,ALTAY,KASIMPAŞA A.Ş.,2,4,tff_display_regular_league,223284,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-21,16:00,74,72,DEMİR GRUP SİVASSPOR,YUKATEL KAYSERİSPOR,2,1,tff_display_regular_league,223288,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-21,19:00,3590,3600,BEŞİKTAŞ A.Ş.,İTTİFAK HOLDİNG KONYASPOR,1,1,tff_display_regular_league,223289,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-21,19:00,4879,3592,ÖZNUR KABLO YENİ MALATYASPOR,FENERBAHÇE A.Ş.,0,5,tff_display_regular_league,223290,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-22,16:00,3665,3596,MEDİPOL BAŞAKŞEHİR FK,TRABZONSPOR A.Ş.,3,1,tff_display_regular_league,223286,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-22,16:00,3611,51,VAVACARS FATİH KARAGÜMRÜK,AYTEMİZ ALANYASPOR,0,1,tff_display_regular_league,223287,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-22,19:00,121,3629,ATAKAŞ HATAYSPOR,GZT GİRESUNSPOR,4,1,tff_display_regular_league,223283,https://www.tff.org/Default.aspx?pageID=1576&hafta=38
+Süper Lig,2021-22,38,2022-05-22,19:00,3603,3688,ADANA DEMİRSPOR A.Ş.,GÖZTEPE A.Ş.,7,0,tff_display_regular_league,223291,https://www.tff.org/Default.aspx?pageID=1576&hafta=38

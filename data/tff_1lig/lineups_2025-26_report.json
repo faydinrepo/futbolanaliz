@@ -1,0 +1,13 @@
+{
+  "season": "2025-26",
+  "competition": "tff_1lig",
+  "matches": 380,
+  "coverage": {
+    "complete": 379,
+    "missing_event_timeline": 1
+  },
+  "starter_rows": 8338,
+  "event_csv_sha256": "d75ff321f57ff4bbf804afd3e76db33708d97b1090b06a241871e4c1bb9ee3b0",
+  "lineup_csv_sha256": "3748f8e942ee9c3642293bddfcfc894fa56c7c10a043812b3488c633af786427",
+  "source": "TFF match details, attributed non-commercial research"
+}

@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-10-26T09:56:17.539908+00:00",
+  "source": "TFF match detail, attributed non-commercial research",
+  "fixture_data_sha256": "46f35e4abc8959d0cb79e8152712d5386070363eac8e6cea1c6e1851c96cd956",
+  "fixtures": 78,
+  "status": {
+    "complete": 76,
+    "missing_event_timeline": 2
+  },
+  "match_csv_sha256": "dc5561a884ecf6808fdaa89cbe31d719b0ed84727d533eba902afc964c20eb26",
+  "player_csv_sha256": "1e85995b87210ad62296c99107e312678c63bfdab066235ee0d2031ebc929d03"
+}
