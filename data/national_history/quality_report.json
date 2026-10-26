@@ -1,0 +1,33 @@
+{
+  "files": 4,
+  "rows": 243,
+  "scored": 243,
+  "independent_score_checks": 0,
+  "world_cup_2026_gap": "OpenFootball file has fixtures but zero scores as of 2026-10-26",
+  "coverage": [
+    {
+      "competition": "UEFA Nations League",
+      "season": "2022",
+      "rows": 160,
+      "scored": 160
+    },
+    {
+      "competition": "UEFA Nations League",
+      "season": "2023",
+      "rows": 4,
+      "scored": 4
+    },
+    {
+      "competition": "Copa América",
+      "season": "2021",
+      "rows": 28,
+      "scored": 28
+    },
+    {
+      "competition": "UEFA EURO",
+      "season": "2021",
+      "rows": 51,
+      "scored": 51
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "licence": "CC0-1.0, openfootball/internationals",
+  "licence_url": "https://github.com/openfootball/internationals/blob/master/LICENSE.md",
+  "scope": "missing 2021-23 tournament files; 2022 World Cup and 2024 tournaments are in pilot",
+  "excluded_source": {
+    "competition": "FIFA World Cup",
+    "season": "2026",
+    "source_url": "https://github.com/openfootball/internationals/blob/master/fifa_world_cup/2026_fifa_world_cup.txt",
+    "blob_sha": "38f172542db41a7be46b54d8cccdd25781dcadb7",
+    "reason": "Fixture-only stale file, zero results; not imported as played matches"
+  },
+  "sources": [
+    {
+      "source_id": "N01",
+      "competition": "UEFA Nations League",
+      "season": "2022",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/uefa_nations_league/2022_uefa_nations_league.txt",
+      "blob_sha": "528e13882f11d25ab797a19085be17788fae31f5",
+      "rows": 160,
+      "scored": 160
+    },
+    {
+      "source_id": "N02",
+      "competition": "UEFA Nations League",
+      "season": "2023",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/uefa_nations_league/2023_uefa_nations_league.txt",
+      "blob_sha": "ef20de3152e267a293fb10804c42d566414d7c5d",
+      "rows": 4,
+      "scored": 4
+    },
+    {
+      "source_id": "N03",
+      "competition": "Copa América",
+      "season": "2021",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/copa_america/2021_copa_america.txt",
+      "blob_sha": "4bab41b79e28b4f18ce5fb0ce2ceea88b4770704",
+      "rows": 28,
+      "scored": 28
+    },
+    {
+      "source_id": "N04",
+      "competition": "UEFA EURO",
+      "season": "2021",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/uefa_euro/2021_uefa_euro.txt",
+      "blob_sha": "61ada27553f502fd7013b4a9687bf54892ae130d",
+      "rows": 51,
+      "scored": 51
+    }
+  ]
+}

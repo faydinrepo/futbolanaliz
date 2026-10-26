@@ -1,0 +1,55 @@
+{
+  "source_licence": "ODbL",
+  "primary_matches": 104,
+  "secondary_group_matches": 72,
+  "matches_csv_sha256": "afbdb9394800276022e541fa740f7b47e631a91ebe562a34b8f5d99403592710",
+  "ninety_minute_scores": 81,
+  "display_only_scores": 23,
+  "score_basis_counts": {
+    "after_90_minutes_cross_dataset": 70,
+    "after_90_minutes_fifa_verified": 2,
+    "display_only_unverified_90": 23,
+    "after_90_minutes_single_source": 9
+  },
+  "cross_dataset_caveat": "Both community datasets are on OpenLigaDB and may share upstream data; agreement is not independent corroboration",
+  "conflicts": [
+    {
+      "primary_match_id": 80160,
+      "teams": [
+        "Norwegen",
+        "Frankreich"
+      ],
+      "primary": [
+        1,
+        4
+      ],
+      "secondary": [
+        0,
+        0
+      ],
+      "resolution": "fifa_confirms_primary",
+      "fifa_source_url": "https://www.fifa.com/fr/tournaments/mens/worldcup/canadamexicousa2026/articles/calendrier-resultats-france-coupe-du-monde-2026"
+    },
+    {
+      "primary_match_id": 80164,
+      "teams": [
+        "Neuseeland",
+        "Belgien"
+      ],
+      "primary": [
+        1,
+        5
+      ],
+      "secondary": [
+        0,
+        0
+      ],
+      "resolution": "fifa_confirms_primary",
+      "fifa_source_url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/new-zealand-belgium-match-report-highlights"
+    }
+  ],
+  "source_manifests": [
+    "data/validation/openligadb/wm26_2026.manifest.json",
+    "data/validation/openligadb/wm2026_2026.manifest.json"
+  ]
+}
