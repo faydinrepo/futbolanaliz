@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+data/tff_1lig/raw/
+data/tff_superlig/raw/
