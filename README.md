@@ -2,20 +2,38 @@
 
 Bu depo ücretsiz kaynaklardan oluşturulmuş bir **araştırma sürümüdür**. Kapsam ve somut eksikler [ayrıntılı raporda](FUTBOL_VERI_VE_TAHMIN_ROADMAP.md) yer alır.
 
-## Durum (26 Ekim 2026)
+**28 Ekim ileri veri katmanı:** [Millî oyuncu yükü ve olay modelleri raporu](reports/2026-10-28-event-workload.md) eklendi. TFF’den 63 Türkiye A millî maçında 90 oyuncuya ait 1.488 dakika/kadro kaydı çıkarılıp TFF oyuncu kimlikleriyle kulüp raporlarına bağlandı. Wyscout CC BY 4.0 arşivinden beş büyük ligin 2017/18 sezonunda 1.826 maç ve 43.040 şut işlendi; bir olay/skor uyuşmazlığı ayrılarak 1.825 maç doğrulandı. Mesafe/açı xG, şut ve korner modelleri kuruldu. 545 maçlık ileri testte xG birleşimi tam skor kaybını 2,9149’dan 2,9013’e düşürdü; şut ve kornerde negatif binom Poisson’dan daha iyi çıktı. `python scripts/predict_event_research.py --match-id 2499990` geçmiş bir maç için xG temelli skor, şut ve korner dağılımını üretir. Millî yük Türkiye A ile, tam olay verisi 2017/18 ile sınırlı olduğu için güncel skor katsayılarına otomatik uygulanmaz. **27 test geçti.**
 
-- 15 müsabaka kategorisinde 15.820 fikstür var. CC0 ana tabloda 13.629, kaynakları ayrı kaydedilen zenginleştirilmiş tabloda 13.717 skorlu maç var. Ayrıca 2026/27 UEFA kulüp turnuvaları için ayrı 396 fikstür tutuluyor.
+**28 Ekim güncellemesi:** 27 Ekim’deki üç Serie A sonucu [API kaydıyla](data/validation/thesportsdb/rolling_results.json) eklendi. Zenginleştirilmiş tablo **13.825 skorlu maç / 12.188 model uygun kayıt** içeriyor; altı ligde 27 Ekim ve öncesinde boş skor yok. Gol ve takvim modelleri yeni kaynak hash’iyle yeniden kuruldu. Türkiye Kupası mevcut sezonu **87 fikstür / 61 gösterilen sonuca** ulaştı. Aynı gün tahmini için [UTC başlama saati doğrulaması](scripts/fixture_kickoffs.py) eklendi; 28 Ekim Milan–Bologna kapsamlı raporu normal modda çalıştı.
+
+**27 Ekim notu:** 25 Ekim veya öncesindeki 103 skorsuz lig fikstürünün tamamı kapandı: Championship 49, Serie A 30, Premier League 20, La Liga 4. [TheSportsDB API koşullarına](https://www.thesportsdb.com/docs_terms_of_use.php) uygun resmî uç noktadan 102 skor alındı; Athletic–Getafe skoru [La Liga'nın resmî maç sayfasından](https://www.laliga.com/es-IN/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-getafe-cf-10) tamamlandı. 26 Ekim'de oynanan Sevilla–Osasuna ve PSG–Lyon maçları da [resmî sonuçlarla](data/validation/thesportsdb/official_results_2026-10-26.json) eklendi; 26 Ekim ve öncesinde altı ligde boş skor kalmadı. Ligue 1'in önceki 26 skoru da [izinli API anlık görüntüsünde](data/validation/thesportsdb/ligue1_2026-10-26.json) tek tek doğrulandı; eski Sky kaynak atfı modelden çıkarıldı. [Zenginleştirme raporu](data/validation/openligadb/enrichment_report.json) kaynak hash'lerini saklar. [TFF Türkiye Kupası](data/tff_cup/matches_2026-27.csv) mevcut sezonun açıklayıcı iş yüküne bağlandı; [StatsBomb olay pilotu](data/validation/statsbomb/bundesliga_2023-24_event_pilot.csv) xG, şut ve korner için kısmi kapsamı ölçüyor. Sayısal yorgunluk ve xG katsayıları kapalıdır.
+
+**27 Ekim TFF güncellemesi:** [1. Lig 12. hafta](https://www.tff.org/Default.aspx?pageID=142&hafta=12) ve [Süper Lig 9. hafta](https://www.tff.org/Default.aspx?pageID=198&hafta=9) resmî sayfaları yeniden çekilip önceki HTML hash ile arşivlendi. 26 Ekim'deki dört sonuç eklendi: 1. Lig toplamı **1.868**, Süper Lig toplamı **1.831** skorlu maç. İki kalite raporu yeniden ayrıştırma ve kaynak SHA-256 denetiminden geçti; gol ve kapsamlı raporun kaynak sürümüne bağlı deneyleri yeniden üretildi. 27 Ekim ve öncesinde ertelenmiş Ümraniyespor–Boluspor maçı dışında skorsuz geçmiş TFF fikstürü yok; 30 Ekim için normal kapsamlı tahmin komutu iki ligde de çalıştı. Oyuncu, takvim ve karşılaşma etkileri ileri test kapısını geçmediğinden sayısal gol düzeltmesi kapalı kaldı.
+
+TFF'nin 2021/22–2025/26 [kupa arşivinden](data/tff_cup/) 730 fikstür ve 729 gösterilen sonuç eklendi. [Çoklu müsabaka takvim deneyinde](data/model/tff_superlig_multi_comp_schedule.json) 2025/26 Süper Lig test kaybı 1,0010'dan 1,0086'ya kötüleşti; [1. Lig'de](data/model/tff_1lig_multi_comp_schedule.json) 0,9453 olarak değişmedi. [İki değişkenli negatif binom deneyinde](data/model/bivariate_negative_binomial_experiment.json) doğrulama Poisson sınırını seçti. Bu bulgular ve eksik millî takım oyuncu dakikaları nedeniyle sayısal yorgunluk/xG düzeltmesi açılmadı.
+
+Kayıtlı football-data.org anahtarı sağlandığında `FOOTBALL_DATA_API_KEY` ortam değişkeniyle `python scripts/fetch_football_data_org.py` iki ligin kaynak anlık görüntülerini alır. Anahtar depoya yazılmaz. Takım, tarih, maç durumu ve skor eşlemesi tamamlanmadan bu sonuçlar modele eklenmez.
+
+Anahtarsız TheSportsDB güncellemesi `python scripts/fetch_thesportsdb_scores.py` ile alınır. Ücretsiz API sınırına uyulur; işlem kesilirse aynı komut kayıtlı yerden devam eder. İlk veri oluşturma sırası: skorları çek, `python scripts/enrich_openligadb.py` ile tabloyu kur, ardından gol ve takvim modellerini yeniden üret. API görüntüsü takım, tarih, lig, sezon, `FT` durumu ve skor alanları doğrulanmadan tabloya alınmaz; görsel içerik kullanılmaz.
+
+Sonraki maç günleri için `python scripts/refresh_current_results.py` yalnız dün veya daha eski skorsuz fikstürleri kontrol eder; kesinleşen skorları ekleyip gol ve takvim modellerini yeniden kurar. Geçici/ertelenmiş sonuçlar skorsuz kalır ve sonraki çalıştırmada tekrar sorgulanır. Komutun günlük çalıştırılması gerekir; otomatik zamanlama bu depoda kurulmamıştır.
+
+Aynı gün Avrupa ligi tahmini öncesinde `python scripts/fixture_kickoffs.py --date 2026-10-28 --league "Serie A"` başlama saatlerini API’den doğrular. Tam takım/tarih/lig/sezon eşleşmesi, `NS` durumu, uyumlu UTC zaman damgası ve en fazla 24 saatlik kaynak aranır. Maç başladıysa tahmin kapısı kapanır; OpenFootball saatinin saat dilimi varsayılmaz.
+
+## Durum (28 Ekim 2026)
+
+- 15 müsabaka kategorisinde 15.820 fikstür var. CC0 ana tabloda 13.629, kaynakları ayrı kaydedilen zenginleştirilmiş tabloda 13.825 skorlu maç var. Ayrıca 2026/27 UEFA kulüp turnuvaları için ayrı 396 fikstür tutuluyor.
 - Ana havuzdan ayrı olarak TFF'den 2021/22–2025/26 beş tam sezon ve 2026/27 fikstürüyle **2.130 Türkiye 1. Lig**, **2.056 Süper Lig** maçı alındı. Açık arşivde ayrıca 13 dosyadan **1.939 UEFA kulüp**, 4 dosyadan **243 milli takım** skoru var. 2026 Dünya Kupası için ayrı ODbL tablosunda 104 maçın gösterilen sonucu tutuluyor; 81 maçta 90 dakika skoru belirlenebildi.
 - OpenFootball kökenli ana 47 dosya, UEFA/milli takım ek 17 dosya, StatsBomb kökenli 4 dosya, TFF haftalık sayfaları ve OpenLigaDB anlık görüntüleri içerik hash'iyle sabitlenmiş durumda.
-- Üç veri kaynağı kullanıldı: StatsBomb ile 181, OpenLigaDB ile Bundesliga/La Liga/Premier League'de 153 skor uyuştu. Üç ligde 62 eksik skor tamamlandı. Premier League'deki iki kaynak çelişkisi resmî lig sayfalarıyla çözüldü; çözümsüz çelişki yok. Diğer skorların bağımsız doğrulaması yok.
-- İlk 5 lig ve Championship için 12.080 normal sezon skoru ilk modele uygun. Championship playoffları dışarıda.
+- İlk bağımsız kaynak karşılaştırmaları: StatsBomb ile 181, OpenLigaDB ile Bundesliga/La Liga/Premier League'de 153 skor uyuştu. Üç ligde 62 eksik skor tamamlandı. Premier League'deki iki kaynak çelişkisi resmî lig sayfalarıyla çözüldü; çözümsüz çelişki yok. Diğer skorların bağımsız doğrulaması yok.
+- İlk 5 lig ve Championship için 12.188 normal sezon skoru ilk modele uygun. Championship playoffları dışarıda.
 - 2025/26 ileri yürüyen testinde 2.303 tahmin için 1-X-2 log loss 1,0123; basit lig oranı referansı 1,0750.
 - İlk 5 lig ve Championship'e ek olarak Türkiye 1. Lig ve Süper Lig için ayrı test edilmiş skor modelleri var. UCL grup/lig aşaması için geçmiş sezon testi yapılmış araştırma modeli var; güncel UEFA skorları bağımsız doğrulanmadığı için canlı tahmine açılmadı. TFF maç detaylarında gol ve kart olayları bulunuyor; korner, şut, xG ve piyasa oranı verisi modelde yok.
-- 2026/27 altı lig fikstürü eklendi. OpenLigaDB ile Bundesliga'da 27, La Liga'da 25 ve Premier League'de 10 eksik sonuç dolduruldu. Ligue 1'in 26 tamamlanmış skoru iki skor sayfasında karşılaştırılarak eklendi; Toulouse–Troyes ve PSG–Lyon tarihleri resmî lig duyurularıyla düzeltildi. 25 Ekim veya öncesine tarihli **103** lig fikstürünün skoru hâlâ yok: Championship 49, Serie A 30, Premier League 20, La Liga 4. UEFA 2026/27 ayrı tablosunda 126 bağımsız doğrulanmamış, tek kaynaklı sonuç var; bir UEL maçındaki çelişkili çift skor karantinaya alındı. Tahmin komutu lig bazında tazelik ve boşluk denetimi yapar.
-- [Türkiye 1. Lig tablosu](data/tff_1lig/matches_verified.csv) 2.130 fikstür ve 1.867 skor içeriyor; 28 saat bilgisi olmayan 2022/23 sonucu ve 262 gelecek maç eğitim dışında. 14 Ekim'deki skorsuz Ümraniyespor–Boluspor maçının [resmî olarak ertelendiği](https://www.tff.org/Default.aspx?pageID=29&macId=318185) doğrulandı. 2025/26 ileri yürüyen 380 maçlık 1. Lig testinde 1-X-2 log loss **0,9453**, basit lig oranı **1,0700**.
-- [Süper Lig tablosu](data/tff_superlig/matches_verified.csv) 2.056 fikstür ve 1.828 skor içeriyor. 29 saat bilgisi olmayan 2022/23 kaydı eğitim dışında. OpenFootball ile iki sezonda **437 skor uyuştu, sıfır skor çelişkisi** görüldü; 211 OpenFootball skoru boştu. 2025/26 ileri yürüyen 306 maçlık testte log loss **1,0010**, basit lig oranı **1,0877**. OpenFootball'un TFF'den bağımsız kökeni kanıtlanmadığından bu karşılaştırma bağımsız doğrulama sayılmaz.
+- 2026/27 altı lig fikstürü eklendi. OpenLigaDB ile Bundesliga'da 27, La Liga'da 25 ve Premier League'de 10 eksik sonuç dolduruldu. Ligue 1'in 26 tamamlanmış skoru TheSportsDB API'sinde doğrulandı; Toulouse–Troyes ve PSG–Lyon tarihleri resmî lig duyurularıyla düzeltildi. 25 Ekim veya öncesindeki kalan **103** skor 27 Ekim'de TheSportsDB ve resmî La Liga sayfasıyla tamamlandı; kaynak ve maç kimliği her satırda kayıtlıdır. UEFA 2026/27 ayrı tablosunda 126 bağımsız doğrulanmamış, tek kaynaklı sonuç var; bir UEL maçındaki çelişkili çift skor karantinaya alındı. Tahmin komutu lig bazında tazelik ve boşluk denetimi yapar.
+- [Türkiye 1. Lig tablosu](data/tff_1lig/matches_verified.csv) 2.130 fikstür ve 1.868 skor içeriyor; 28 saat bilgisi olmayan 2022/23 sonucu eğitim dışında. 14 Ekim'deki skorsuz Ümraniyespor–Boluspor maçının [resmî olarak ertelendiği](https://www.tff.org/Default.aspx?pageID=29&macId=318185) doğrulandı. 2025/26 ileri yürüyen 380 maçlık 1. Lig testinde 1-X-2 log loss **0,9453**, basit lig oranı **1,0700**.
+- [Süper Lig tablosu](data/tff_superlig/matches_verified.csv) 2.056 fikstür ve 1.831 skor içeriyor. 29 saat bilgisi olmayan 2022/23 kaydı eğitim dışında. OpenFootball ile iki sezonda **437 skor uyuştu, sıfır skor çelişkisi** görüldü; 211 OpenFootball skoru boştu. 2025/26 ileri yürüyen 306 maçlık testte log loss **1,0010**, basit lig oranı **1,0877**. OpenFootball'un TFF'den bağımsız kökeni kanıtlanmadığından bu karşılaştırma bağımsız doğrulama sayılmaz.
 - [2026 Dünya Kupası kalite raporunda](data/world_cup_2026/quality_report.json) iki OpenLigaDB kaynağı arasındaki iki skor çelişkisi ve [FIFA](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/new-zealand-belgium-match-report-highlights) ile çözümü kayıtlıdır. 23 eleme maçının 90 dakika skoru açıkça belirlenemediği için sadece gösterilen sonuçları tutulur.
-- 26 Ekim anlık görüntüsünde skoru boş bir 1. Lig ve üç Süper Lig maçı 30 Ekim fikstürleri önünde bulunuyor. Bu nedenle o gelecekteki maçların normal tahmini, resmî sonuçlar veri havuzuna işleninceye kadar durur.
+- 26 Ekim’deki dört TFF sonucu 27 Ekim’de eklendi; 30 Ekim için iki ligde normal kapsamlı tahmin doğrulandı. Resmî olarak ertelenen Ümraniyespor–Boluspor maçı geçmiş skor boşluğu olarak sayılmaz.
 
 ## Yeniden üretim
 
@@ -27,9 +45,13 @@ python scripts/build_pilot.py --manifest data/backfill/manifest.json --raw-dir d
 python scripts/build_pilot.py --manifest data/current/manifest.json --raw-dir data/current/raw --output data/current/matches.csv
 python scripts/validate_sources.py
 python scripts/build_warehouse.py
+python scripts/fetch_thesportsdb_scores.py
+python scripts/verify_ligue1_thesportsdb.py
 python scripts/enrich_openligadb.py
+python scripts/fetch_tff_cup.py --season all
 python scripts/build_uefa_current.py
 python scripts/train_goal_model.py
+python scripts/test_bivariate_negative_binomial.py
 python scripts/fetch_tff_1lig.py --season all
 python scripts/audit_tff_1lig.py
 python scripts/train_tff_1lig.py
@@ -47,6 +69,8 @@ python scripts/train_match_context.py --competition superlig
 python scripts/train_match_context.py --competition 1lig
 python scripts/train_schedule_context.py --league "Süper Lig"
 python scripts/train_schedule_context.py --league "Türkiye 1. Lig"
+python scripts/train_multi_comp_schedule_context.py --league "Süper Lig"
+python scripts/train_multi_comp_schedule_context.py --league "Türkiye 1. Lig"
 python scripts/build_tff_lineups.py --competition superlig --season 2025-26
 python scripts/build_tff_lineups.py --competition superlig --season 2026-27
 python scripts/build_tff_lineups.py --competition 1lig --season 2025-26
@@ -61,7 +85,7 @@ python scripts/build_national_history.py
 python scripts/build_world_cup_2026.py
 ```
 
-İndirme komutları hariç denetim ve eğitim yerel ham kaynaklardan çevrimdışı çalışır. 26 Ekim Ligue 1 skor/tarih düzeltmesi `data/validation/ligue1_updates_2026-10-26.json` dosyasında kaynak URL'leriyle tutulur ve `enrich_openligadb.py` çalışınca yeniden uygulanır. Skor sayfalarının yeniden dağıtım koşulları doğrulanmadığından bu kayıt yerel araştırma amaçlıdır. TFF fikstür ve maç detayı araçları yaklaşık saniyede bir istekle indirir ve önbellekten devam eder. Değişen bir haftayı `--season 2026-27 --refresh-round 10` ile yenilerken eski HTML'i hash adıyla arşivler. Maç detayı araçları ham HTML'i `.gitignore` altındaki önbellekte, türetilmiş gol/kart etiketlerini kaynak hash'iyle ayrı TFF tablolarında tutar. UEFA ve milli takım geçmişi eksik ham dosyaları `--fetch-missing` ile çeker; GitHub kota rezervi varsayılan 10 istektir. Kaynak hash'i değişirse işlem hata verir. Çıktılar `data/` altında lisanslarına göre ayrı tutulur.
+İndirme komutları hariç denetim ve eğitim yerel ham kaynaklardan çevrimdışı çalışır. 26 Ekim Ligue 1 skor/tarih düzeltmesi `data/validation/ligue1_updates_2026-10-26.json` dosyasında kaynak URL'leriyle tutulur ve `enrich_openligadb.py` çalışınca yeniden uygulanır. Bu 26 skor, resmî TheSportsDB API anlık görüntüsüyle eşleştirilmiştir; API koşulları ve kaynak hash değerleri zenginleştirme raporundadır. TFF fikstür ve maç detayı araçları yaklaşık saniyede bir istekle indirir ve önbellekten devam eder. Değişen bir haftayı `--season 2026-27 --refresh-round 10` ile yenilerken eski HTML'i hash adıyla arşivler. Maç detayı araçları ham HTML'i `.gitignore` altındaki önbellekte, türetilmiş gol/kart etiketlerini kaynak hash'iyle ayrı TFF tablolarında tutar. UEFA ve milli takım geçmişi eksik ham dosyaları `--fetch-missing` ile çeker; GitHub kota rezervi varsayılan 10 istektir. Kaynak hash'i değişirse işlem hata verir. Çıktılar `data/` altında lisanslarına göre ayrı tutulur.
 
 Eksik, manifestoda zaten sabitlenmiş bir OpenFootball dosyasını indirmek için `build_pilot.py` komutuna `--fetch-missing` eklenir. GitHub cevap başlıklarında kalan istek sayısı varsayılan 5'e düşünce kod yeni sorguyu durdurur, sıfırlanma zamanına kadar `time.sleep()` ile bekler ve kaldığı dosyadan devam eder. Eşik `--reserve-requests 10` gibi değiştirilebilir. Bu, Codex sohbetinin token kotasını veya otomatik görev devamını yönetmez; yalnızca GitHub API isteklerini yönetir.
 
