@@ -1,0 +1,33 @@
+{
+  "licence": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Pappalardo, Luca; Massucco, Emanuele (2019): Soccer match event dataset. figshare. https://doi.org/10.6084/m9.figshare.c.4415000",
+  "mirror": "https://github.com/koenvo/wyscout-soccer-match-event-dataset",
+  "retrieved_utc": "2026-10-28T07:34:33.433752+00:00",
+  "files": [
+    {
+      "file": "events.zip",
+      "url": "https://raw.githubusercontent.com/koenvo/wyscout-soccer-match-event-dataset/main/raw_data/events.zip",
+      "sha256": "877e015b716ffdeea18f04418e3f24fed307ed03c37ff305cabe1f47c4822a45",
+      "bytes": 77323413
+    },
+    {
+      "file": "matches.zip",
+      "url": "https://raw.githubusercontent.com/koenvo/wyscout-soccer-match-event-dataset/main/raw_data/matches.zip",
+      "sha256": "c8f92bb7533e5c127e043cee764c991b5c25b4f5e70a65be931baae0b1765ce9",
+      "bytes": 645097
+    },
+    {
+      "file": "teams.json",
+      "url": "https://raw.githubusercontent.com/koenvo/wyscout-soccer-match-event-dataset/main/raw_data/teams.json",
+      "sha256": "9f7a4a3b3d92c0be33f40613ad6e6eb4316c3b9771ec74c61a22c9b8ece23a4d",
+      "bytes": 27404
+    },
+    {
+      "file": "players.json",
+      "url": "https://raw.githubusercontent.com/koenvo/wyscout-soccer-match-event-dataset/main/raw_data/players.json",
+      "sha256": "877a111cb1005b73df5645e9338bd74fb4b496bace2fbc545a72abb3b73efa2e",
+      "bytes": 1737347
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+competition,season,date,match_id,home,away,home_goals,away_goals,home_shots,away_shots,home_xg,away_xg,home_corners,away_corners,source_url
+Bundesliga,2023-24,2023-08-19,3895052,Bayer Leverkusen,RB Leipzig,3,2,11,14,1.5234,1.7221,4,5,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895052.json
+Bundesliga,2023-24,2023-08-26,3895060,Borussia Mönchengladbach,Bayer Leverkusen,0,3,12,24,0.7993,2.7199,5,8,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895060.json
+Bundesliga,2023-24,2023-09-02,3895067,Bayer Leverkusen,Darmstadt 98,5,1,25,5,3.3046,0.5792,4,2,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895067.json
+Bundesliga,2023-24,2023-09-15,3895074,Bayern Munich,Bayer Leverkusen,2,2,16,13,2.2095,2.2181,7,4,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895074.json
+Bundesliga,2023-24,2023-09-24,3895086,Bayer Leverkusen,FC Heidenheim,4,1,21,2,3.7084,0.3268,7,2,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895086.json
+Bundesliga,2023-24,2023-09-30,3895095,FSV Mainz 05,Bayer Leverkusen,0,3,10,6,0.4353,0.7937,3,1,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895095.json
+Bundesliga,2023-24,2023-10-08,3895107,Bayer Leverkusen,FC Köln,3,0,23,7,2.9422,1.1905,11,4,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895107.json
+Bundesliga,2023-24,2023-10-21,3895113,Wolfsburg,Bayer Leverkusen,1,2,18,13,1.1983,1.9627,4,3,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895113.json
+Bundesliga,2023-24,2023-10-29,3895121,Bayer Leverkusen,Freiburg,2,1,18,10,1.4253,0.7683,11,4,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895121.json
+Bundesliga,2023-24,2023-11-04,3895134,Hoffenheim,Bayer Leverkusen,2,3,12,10,1.4835,1.2745,4,3,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895134.json
+Bundesliga,2023-24,2023-11-12,3895139,Bayer Leverkusen,Union Berlin,4,0,18,2,1.8832,0.0389,10,1,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895139.json
+Bundesliga,2023-24,2023-11-25,3895153,Werder Bremen,Bayer Leverkusen,0,3,2,14,0.1859,1.0911,1,6,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895153.json
+Bundesliga,2023-24,2023-12-03,3895158,Bayer Leverkusen,Borussia Dortmund,1,1,24,6,2.1447,0.8077,16,1,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895158.json
+Bundesliga,2023-24,2023-12-10,3895167,VfB Stuttgart,Bayer Leverkusen,1,1,22,19,2.4035,1.5324,8,8,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895167.json
+Bundesliga,2023-24,2023-12-17,3895180,Bayer Leverkusen,Eintracht Frankfurt,3,0,14,4,2.7532,0.1849,5,5,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895180.json
+Bundesliga,2023-24,2023-12-20,3895182,Bayer Leverkusen,Bochum,4,0,16,6,3.4008,0.2877,4,3,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895182.json
+Bundesliga,2023-24,2024-01-13,3895194,Augsburg,Bayer Leverkusen,0,1,4,25,0.3159,1.5755,0,12,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895194.json
+Bundesliga,2023-24,2024-01-20,3895202,RB Leipzig,Bayer Leverkusen,2,3,10,18,1.0868,1.8806,1,9,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895202.json
+Bundesliga,2023-24,2024-01-27,3895210,Bayer Leverkusen,Borussia Mönchengladbach,0,0,28,4,2.5613,0.1837,8,2,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895210.json
+Bundesliga,2023-24,2024-02-03,3895220,Darmstadt 98,Bayer Leverkusen,0,2,8,20,0.7709,1.9519,4,3,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895220.json
+Bundesliga,2023-24,2024-02-10,3895232,Bayer Leverkusen,Bayern Munich,3,0,14,9,1.0338,0.6181,4,6,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895232.json
+Bundesliga,2023-24,2024-02-17,3895244,FC Heidenheim,Bayer Leverkusen,1,2,6,18,0.4573,1.8191,4,5,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895244.json
+Bundesliga,2023-24,2024-02-23,3895250,Bayer Leverkusen,FSV Mainz 05,2,1,17,13,1.1127,1.1412,11,2,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895250.json
+Bundesliga,2023-24,2024-03-03,3895258,FC Köln,Bayer Leverkusen,0,2,6,17,0.6864,1.2934,1,9,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895258.json
+Bundesliga,2023-24,2024-03-10,3895266,Bayer Leverkusen,Wolfsburg,2,0,19,3,1.7859,0.2268,9,2,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895266.json
+Bundesliga,2023-24,2024-03-17,3895275,Freiburg,Bayer Leverkusen,2,3,11,19,0.9306,2.5962,2,8,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895275.json
+Bundesliga,2023-24,2024-03-30,3895286,Bayer Leverkusen,Hoffenheim,2,1,34,6,2.7700,0.6492,9,2,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895286.json
+Bundesliga,2023-24,2024-04-06,3895292,Union Berlin,Bayer Leverkusen,0,1,9,20,0.5451,2.5635,7,10,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895292.json
+Bundesliga,2023-24,2024-04-14,3895302,Bayer Leverkusen,Werder Bremen,5,0,20,7,3.0042,0.6837,7,0,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895302.json
+Bundesliga,2023-24,2024-04-21,3895309,Borussia Dortmund,Bayer Leverkusen,1,1,8,13,0.5548,1.3641,2,6,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895309.json
+Bundesliga,2023-24,2024-04-27,3895320,Bayer Leverkusen,VfB Stuttgart,2,2,14,11,1.6525,1.7994,5,2,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895320.json
+Bundesliga,2023-24,2024-05-05,3895333,Eintracht Frankfurt,Bayer Leverkusen,1,5,17,9,1.4415,2.5858,10,5,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895333.json
+Bundesliga,2023-24,2024-05-12,3895340,Bochum,Bayer Leverkusen,0,5,3,29,0.3141,4.3017,2,6,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895340.json
+Bundesliga,2023-24,2024-05-18,3895348,Bayer Leverkusen,Augsburg,2,1,20,10,2.1649,0.7803,5,4,https://raw.githubusercontent.com/hudl/open-data/master/data/events/3895348.json

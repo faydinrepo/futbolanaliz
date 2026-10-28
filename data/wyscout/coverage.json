@@ -1,0 +1,74 @@
+{
+  "source": "Pappalardo, Luca; Massucco, Emanuele (2019): Soccer match event dataset. figshare. https://doi.org/10.6084/m9.figshare.c.4415000",
+  "licence": "CC-BY-4.0",
+  "source_manifest_sha256": "c80f48e8a288cebba7438223aae10ae88b297ca59dcd78afa9ae97ae35e6e37c",
+  "metrics_sha256": "c6cb330ce7d19a7fb60cc836d2fa2989ebd7ddaadcb0ddd52f27df2d3d2ffef5",
+  "shots_sha256": "7c7c6631d7b9c37b897cfcd80a6caea6ccd5603cfbfed2497077bf42cd9bb82a",
+  "matches": 1826,
+  "shots": 43040,
+  "coverage": [
+    {
+      "competition": "Premier League",
+      "season": "2017-18",
+      "fixtures": 380,
+      "expected_fixtures": 380,
+      "status": {
+        "complete": 379,
+        "goal_timeline_mismatch": 1
+      },
+      "events": 643150,
+      "shots": 8881,
+      "corners": 3910
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2017-18",
+      "fixtures": 380,
+      "expected_fixtures": 380,
+      "status": {
+        "complete": 380
+      },
+      "events": 632807,
+      "shots": 8977,
+      "corners": 3738
+    },
+    {
+      "competition": "Bundesliga",
+      "season": "2017-18",
+      "fixtures": 306,
+      "expected_fixtures": 306,
+      "status": {
+        "complete": 306
+      },
+      "events": 519407,
+      "shots": 7290,
+      "corners": 2891
+    },
+    {
+      "competition": "Serie A",
+      "season": "2017-18",
+      "fixtures": 380,
+      "expected_fixtures": 380,
+      "status": {
+        "complete": 380
+      },
+      "events": 647372,
+      "shots": 9347,
+      "corners": 3916
+    },
+    {
+      "competition": "La Liga",
+      "season": "2017-18",
+      "fixtures": 380,
+      "expected_fixtures": 380,
+      "status": {
+        "complete": 380
+      },
+      "events": 628659,
+      "shots": 8545,
+      "corners": 3726
+    }
+  ],
+  "xg": "No provider xG; separate logistic model derives shot probabilities",
+  "current_season_coverage": false
+}

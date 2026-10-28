@@ -25,6 +25,8 @@ from match_environment import load_environment
 from team_news import availability_scenario, load_team_news
 from player_context import load_experiment, player_lineup_scenario
 from market_odds import compare_odds, load_odds, market_probabilities
+from fixture_kickoffs import verified_kickoff
+from event_data_context import event_model_context
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -338,19 +340,28 @@ def format_forecast_text(output: dict) -> str:
                 for side, team in (("home", output["home"]), ("away", output["away"])):
                     record = expanded.get(side, {})
                     if record.get("status") in ("partial", "uncertain"):
+                        parts = ["Lig"]
+                        if record.get("uefa_alias_status") == "mapped":
+                            parts.append("UEFA")
+                        if expanded.get("cup_status") == "partial_current_season":
+                            parts.append("Türkiye Kupası")
                         days = record["days_since_last_completed"]
-                        lines.append(f"Lig + UEFA kaydı — {team}: son tamamlanan maç "
+                        lines.append(f"{' + '.join(parts)} kaydı — {team}: son tamamlanan maç "
                                      f"{record['last_completed_match']}; aradan "
                                      f"{days if days is not None else 'belirsiz'} gün; "
                                      f"son 14 günde en az {record['completed_matches_14d_min']} maç.")
                         if record["unresolved_continental_fixtures_14d"]:
                             lines.append(f"{team}: skoru doğrulanmamış eski UEFA fikstürü var; "
                                          "dinlenme süresi kesin değil.")
-                lines.append("UEFA kaydı tek kaynaklıdır; yerel kupa ve millî maçlar eksik. "
+                        if record.get("unresolved_cup_fixtures_14d"):
+                            lines.append(f"{team}: skoru doğrulanmamış eski kupa fikstürü var; "
+                                         "dinlenme süresi kesin değil.")
+                lines.append("UEFA kaydı tek kaynaklıdır; kupa kapsamı mevcut sezonla sınırlıdır. "
                              "Sayısal yorgunluk düzeltmesi uygulanmıyor.")
             else:
                 lines.append("Kupa, Avrupa ve millî maçlar bu yük hesabında yok; "
                              "sayısal yorgunluk düzeltmesi uygulanmıyor.")
+        lines.extend(national_workload_lines(output))
         test = context.get("tested_adjustment")
         if test and not test["active_in_score_forecast"]:
             lines.append("Önceki karşılaşma ve saha formu ek ağırlığı tarihsel testte iyileşmedi; "
@@ -408,7 +419,12 @@ def format_forecast_text(output: dict) -> str:
         lines.append("Hava stadyum ölçümü değildir; test edilmiş hava/zemin gol düzeltmesi yok.")
     else:
         lines.append("Hava ve saha koşulu: kaynaklı maç önü gözlem dosyası yok.")
-    lines.append("Korner, şut ve xG: kaynak ve test edilmiş model yok.")
+    events = output.get("event_data", {})
+    if events.get("status") == "historical_research_only":
+        lines.append(f"xG, şut ve korner: {events['season']} için {events['verified_event_matches']} "
+                     "doğrulanmış olay maçı ve tarihsel modeller var; güncel sezon verisi yok.")
+    else:
+        lines.append("Korner, şut ve xG: bu lig için tam olay kaynağı ve test edilmiş model yok.")
     lines.append(f"Veri: son skor {output['latest_result']}; önceki skorsuz fikstür "
                  f"{output['earlier_fixtures_without_scores']}.")
     test = output.get("comprehensive", {}).get("historical_test")
@@ -424,6 +440,29 @@ def format_forecast_text(output: dict) -> str:
     if "research demonstration only" in output["warning"]:
         lines.append("Uyarı: eksik veya eski veri nedeniyle yalnız araştırma gösterimi.")
     return "\n".join(lines)
+
+
+def national_workload_lines(output: dict) -> list[str]:
+    record = output.get("match_context", {}).get("national_player_workload", {})
+    if record.get("status") != "partial_observed_player_workload":
+        return []
+    lines = []
+    for side in ("home", "away"):
+        team = record.get(side, {})
+        if "lineup_date" not in team:
+            continue
+        lines.append(f"Millî maç yükü — {output[side]}: {team['lineup_date']} tarihli kayıtlı ilk 11'de "
+                     f"Türkiye A Millî Takımı için gözlenen süre son 14 günde {team['observed_minutes_14d']}, "
+                     f"son 28 günde {team['observed_minutes_28d']} oyuncu-dakika. "
+                     f"{team['players_without_national_coverage']} oyuncunun millî yükü kapsam dışında.")
+        for player in team["observed_players"]:
+            if player["national_minutes_28d"]:
+                lines.append(f"  {player['player']}: son 14/28 gün "
+                             f"{player['national_minutes_14d']}/{player['national_minutes_28d']} dakika; "
+                             f"son millî maç {player['last_national_appearance']}.")
+    lines.append("Millî yük yalnız Türkiye A maçlarında, 90 dakika üzerinden duraklama süreleri hariç ölçüldü; "
+                 "gelecek ilk 11 ve diğer ülkelerdeki oyuncu yükü doğrulanmadı.")
+    return lines
 
 
 def format_forecast_markdown(output: dict) -> str:
@@ -490,12 +529,24 @@ def format_forecast_markdown(output: dict) -> str:
             for side, team in (("home", output["home"]), ("away", output["away"])):
                 record = expanded.get(side, {})
                 if record.get("status") in ("partial", "uncertain"):
+                    parts = ["lig"]
+                    if record.get("uefa_alias_status") == "mapped":
+                        parts.append("UEFA")
+                    if expanded.get("cup_status") == "partial_current_season":
+                        parts.append("Türkiye Kupası")
                     rest = record["days_since_last_completed"]
-                    lines.append(f"- {team}: lig ve UEFA kayıtlarında son tamamlanan maç "
+                    lines.append(f"- {team}: {' + '.join(parts)} kayıtlarında son tamamlanan maç "
                                  f"{record['last_completed_match']}; "
                                  f"{rest if rest is not None else 'belirsiz'} gün önce. "
                                  f"Son 14 günde en az {record['completed_matches_14d_min']} maç.")
-            lines.append("- UEFA fikstürü tek kaynaklıdır; yerel kupa ve millî maç kapsamı eksiktir.")
+            lines.append("- UEFA fikstürü tek kaynaklıdır; kupa kapsamı mevcut sezonla sınırlıdır. "
+                         "Sayısal yorgunluk düzeltmesi kapalıdır.")
+        lines.extend("- " + line.strip() for line in national_workload_lines(output))
+    events = output.get("event_data", {})
+    if events.get("status") == "historical_research_only":
+        lines.append(f"- xG, şut ve korner için {events['season']} tarihli "
+                     f"{events['verified_event_matches']} doğrulanmış olay maçı ve araştırma modeli var. "
+                     "Güncel sezon olay verisi olmadığı için bu maça olay tahmini eklenmedi.")
     news = output.get("team_news", {})
     if news.get("status") == "provided":
         for team in (output["home"], output["away"]):
@@ -617,8 +668,17 @@ def main() -> None:
     if fixture and fixture[0]["ft_home"]:
         parser.error("Fixture already has a recorded result")
     kickoff_passed = False
+    scheduled = None
+    kickoff_evidence = None
     if fixture and not is_tff and args.date <= datetime.now(ZoneInfo("Europe/Istanbul")).date():
-        if (args.league == "Ligue 1" and fixture[0]["fixture_date_origin"] == "Ligue 1 official"
+        try:
+            kickoff_evidence = verified_kickoff(fixture[0])
+        except ValueError as error:
+            parser.error(str(error))
+        if kickoff_evidence:
+            scheduled = datetime.fromisoformat(kickoff_evidence["kickoff_utc"])
+            kickoff_passed = scheduled <= datetime.now(ZoneInfo("UTC"))
+        elif (args.league == "Ligue 1" and fixture[0]["fixture_date_origin"] == "Ligue 1 official"
                 and fixture[0]["time"]):
             scheduled = datetime.fromisoformat(f"{fixture[0]['date']}T{fixture[0]['time']}").replace(
                 tzinfo=ZoneInfo("Europe/Paris"))
@@ -628,7 +688,6 @@ def main() -> None:
             kickoff_passed = True
         if kickoff_passed and not args.allow_stale:
             parser.error("Fixture kickoff has passed or its timezone is unverified")
-    scheduled = None
     if is_tff and fixture:
         kickoff = fixture[0].get("time", "")
         if not kickoff and not args.allow_stale:
@@ -699,6 +758,8 @@ def main() -> None:
                           if age > 14 or missing_prior or not fixture or kickoff_passed or unknown
                           or (is_tff and fixture and not fixture[0].get("time"))
                           else "Research baseline; team news, injuries and corners are absent")}
+    if kickoff_evidence:
+        output["kickoff_verification"] = kickoff_evidence
     if is_tff:
         output["source_terms"] = "TFF attributed non-commercial research"
         output["historical_test"] = {"matches": artifact["test_matches"],
@@ -714,6 +775,10 @@ def main() -> None:
             parser.error("Historical test report and model versions differ; rebuild the model first")
         metrics = report["test"]["leagues"][args.league]
         output["mode"] = "comprehensive"
+        try:
+            output["event_data"] = event_model_context(args.league)
+        except ValueError as error:
+            parser.error(str(error))
         output["comprehensive"] = comprehensive_details(
             scores, {"test_season": report["test_season"], **metrics})
         output["comprehensive"]["provenance"] = {

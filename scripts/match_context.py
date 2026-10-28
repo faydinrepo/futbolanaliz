@@ -10,6 +10,7 @@ from pathlib import Path
 
 from train_schedule_context import LEAGUE_SLUG, schedule_features
 from uefa_schedule import enrich_tff_schedule
+from national_workload import national_player_context
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,6 +82,19 @@ def match_context(source: Path, league: str, home: str, away: str,
         if is_tff:
             output["all_competition_schedule"] = enrich_tff_schedule(
                 home, away, match_date, team_dates)
+            output["national_player_workload"] = national_player_context(
+                LEAGUE_SLUG[league], home, away, match_date)
+            multi_path = ROOT / "data/model" / f"{LEAGUE_SLUG[league]}_multi_comp_schedule.json"
+            if multi_path.exists():
+                multi = json.loads(multi_path.read_text(encoding="utf-8"))
+                if multi["source_data_sha256"] != source_sha256:
+                    raise ValueError("Multi-competition schedule test and score source versions differ")
+                output["multi_comp_schedule_test"] = {
+                    "active_in_score_forecast": multi["active_in_score_forecast"],
+                    "test_matches": multi["test_schedule"]["matches"],
+                    "baseline_log_loss": round(multi["test_baseline"]["one_x_two_log_loss"], 4),
+                    "schedule_log_loss": round(multi["test_schedule"]["one_x_two_log_loss"], 4),
+                    "limitations": multi["limitations"]}
     if is_tff:
         slug = "tff_superlig" if league == "Süper Lig" else "tff_1lig"
         path = ROOT / "data/model" / f"{slug}_context.json"

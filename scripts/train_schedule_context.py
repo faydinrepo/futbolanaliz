@@ -65,7 +65,8 @@ def load_league(league: str) -> tuple[list[dict], dict, str]:
     return matches, artifact, digest
 
 
-def chronological_rows(matches: list[dict], prior: float, half_life: float) -> list[dict]:
+def chronological_rows(matches: list[dict], prior: float, half_life: float,
+                       external_dates: dict[str, list[date]] | None = None) -> list[dict]:
     model = RunningLeague(prior, half_life)
     history: dict[str, list[date]] = defaultdict(list)
     by_day: dict[date, list[dict]] = defaultdict(list)
@@ -75,7 +76,12 @@ def chronological_rows(matches: list[dict], prior: float, half_life: float) -> l
     for day in sorted(by_day):
         for row in by_day[day]:
             _, _, base_home, base_away = model.predict(row)
-            features = schedule_features(history, row["home"], row["away"], day)
+            if external_dates is None:
+                features = schedule_features(history, row["home"], row["away"], day)
+            else:
+                combined = {team: sorted(history.get(team, []) + external_dates.get(team, []))
+                            for team in (row["home"], row["away"])}
+                features = schedule_features(combined, row["home"], row["away"], day)
             if row["season"] in ("2024-25", "2025-26"):
                 predictions.append({"season": row["season"], "date": str(day),
                                     "base_home": base_home, "base_away": base_away,

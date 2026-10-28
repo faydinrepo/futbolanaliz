@@ -1,0 +1,44 @@
+{
+  "provider": "Hudl/StatsBomb Open Data",
+  "terms_url": "https://github.com/hudl/open-data/blob/master/README.md",
+  "retrieved_utc": "2026-10-27T13:25:30.583291+00:00",
+  "catalog_url": "https://raw.githubusercontent.com/hudl/open-data/master/data/competitions.json",
+  "catalog_sha256": "e6cd42f5d8956d6aa30fb917ce8d4c3b3df1879a93f02f8feba820930a6971fa",
+  "scope": "Male top-five European leagues plus Championship, 2021/22–2025/26",
+  "listed_seasons": [
+    {
+      "competition": "Bundesliga",
+      "season": "2023-24",
+      "statsbomb_competition_id": 9,
+      "statsbomb_season_id": 281,
+      "source_url": "https://raw.githubusercontent.com/hudl/open-data/master/data/matches/9/281.json",
+      "source_sha256": "13dff90f126d9f73da410ae3292b2773744657d3ba968a2b7a9c02135033581c",
+      "warehouse_fixtures": 306,
+      "coverage_fraction": 0.1111111111111111,
+      "listed_matches": 34
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2022-23",
+      "statsbomb_competition_id": 7,
+      "statsbomb_season_id": 235,
+      "source_url": "https://raw.githubusercontent.com/hudl/open-data/master/data/matches/7/235.json",
+      "source_sha256": "8cab2c24952ef2668d57bb7de6c2ba93227a38fba3a3dcd9d425e5749f515f8a",
+      "warehouse_fixtures": 380,
+      "coverage_fraction": 0.08421052631578947,
+      "listed_matches": 32
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2021-22",
+      "statsbomb_competition_id": 7,
+      "statsbomb_season_id": 108,
+      "source_url": "https://raw.githubusercontent.com/hudl/open-data/master/data/matches/7/108.json",
+      "source_sha256": "a3b2c322f18a621305720bbf79d68f581441de8657ca53b33901fcf867bf0c0f",
+      "warehouse_fixtures": 380,
+      "coverage_fraction": 0.06842105263157895,
+      "listed_matches": 26
+    }
+  ],
+  "full_seasons_available": 0
+}
