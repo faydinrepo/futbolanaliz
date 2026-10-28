@@ -6,18 +6,19 @@ import csv
 import hashlib
 import json
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from fetch_tff_1lig import FIELDS, OUT, SEASONS, parse_week
 
 
-TODAY = date(2026, 10, 25)
 OUTPUT_FIELDS = FIELDS + ["quality_flag", "prediction_eligible"]
 
 
 def audit(output_dir: Path = OUT, seasons: dict = SEASONS,
-          competition: str = "Türkiye 1. Lig", as_of: date = TODAY) -> dict:
+          competition: str = "Türkiye 1. Lig", as_of: date | None = None) -> dict:
+    as_of = as_of or datetime.now(ZoneInfo("Europe/Istanbul")).date()
     all_rows = []
     coverage = []
     excluded = Counter()

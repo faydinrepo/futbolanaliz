@@ -7,9 +7,12 @@ import json
 from datetime import date
 from pathlib import Path
 
+from fetch_thesportsdb_scores import LEAGUES, alias, norm
+
 
 ROOT = Path(__file__).resolve().parents[1]
 UPDATE_PATH = ROOT / "data/validation/ligue1_updates_2026-10-26.json"
+API_PATH = ROOT / "data/validation/thesportsdb/ligue1_2026-10-26.json"
 
 
 def apply_updates(rows: list[dict]) -> dict:
@@ -19,6 +22,11 @@ def apply_updates(rows: list[dict]) -> dict:
         raise ValueError("Unexpected Ligue 1 overlay identity")
     if len(update["results"]) != 26 or len(update["fixture_updates"]) != 2:
         raise ValueError("Incomplete Ligue 1 update manifest")
+    api_raw = API_PATH.read_bytes()
+    api_results = json.loads(api_raw)["results"]
+    api_index = {(item["home"], item["away"], item["date"]): item for item in api_results}
+    if len(api_results) != 26 or len(api_index) != 26:
+        raise ValueError("Incomplete or duplicate Ligue 1 API verification")
     league_rows = [row for row in rows if row["competition"] == "Ligue 1"
                    and row["season"] == "2026-27"]
     index = {(row["competition"], row["season"], row["home"], row["away"]): row
@@ -46,16 +54,27 @@ def apply_updates(rows: list[dict]) -> dict:
         date.fromisoformat(match_date)
         if not (home_goals.isdecimal() and away_goals.isdecimal()):
             raise ValueError("Score must be non-negative integers")
+        api = api_index.get((home, away, match_date))
+        if (api is None or api["status"] != "accepted" or
+                str(api["idLeague"]) != LEAGUES["Ligue 1"][0] or
+                api["strLeague"] != LEAGUES["Ligue 1"][1] or
+                api["strSeason"] != "2026-2027" or api["dateEvent"] != match_date or
+                norm(api["strHomeTeam"]) != norm(alias(home)) or
+                norm(api["strAwayTeam"]) != norm(alias(away)) or
+                api["strStatus"] != "FT" or
+                (str(api["intHomeScore"]), str(api["intAwayScore"])) != (home_goals, away_goals)):
+            raise ValueError(f"Ligue 1 API verification failed: {home} - {away}")
         row = selected(home, away)
         if row["date"] != match_date or row["ft_home"] or row["ft_away"]:
             raise ValueError(f"Unexpected score state: {home} - {away}")
-        row["ft_home"], row["ft_away"] = home_goals, away_goals
-        row["score_origin"] = "FootballWebPages+SkySports"
-        row["score_licence"] = "source_terms_unreviewed"
-        row["verification"] = "two_score_pages_agree"
+        row["ft_home"], row["ft_away"] = str(api["intHomeScore"]), str(api["intAwayScore"])
+        row["score_origin"] = "TheSportsDB"
+        row["score_licence"] = "TheSportsDB_API_terms"
+        row["verification"] = "single_api_source"
         row["prediction_eligible"] = "1"
     return {"manifest_sha256": hashlib.sha256(raw).hexdigest(),
-            "retrieved_utc": update["retrieved_utc"],
+            "api_snapshot_sha256": hashlib.sha256(api_raw).hexdigest(),
+            "retrieved_utc": max(item["retrieved_utc"] for item in api_results),
             "score_sources": update["score_sources"],
             "fixture_source": update["fixture_source"],
             "toulouse_fixture_source": update["toulouse_fixture_source"],

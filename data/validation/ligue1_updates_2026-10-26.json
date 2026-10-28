@@ -3,12 +3,11 @@
   "competition": "Ligue 1",
   "season": "2026-27",
   "score_sources": [
-    "https://www.footballwebpages.co.uk/french-ligue-1/fixtures-results",
-    "https://www.skysports.com/ligue-1-scores-fixtures/2026-10-01"
+    "https://www.thesportsdb.com/api/v1/json/123/searchevents.php"
   ],
   "fixture_source": "https://ligue1.com/en/articles/l1_article_5994-psg-ol-decale-au-lundi-26-octobre-l1-2627",
   "toulouse_fixture_source": "https://ligue1.com/fr/articles/l1_article_5985-",
-  "note": "Completed full-time scores cross-checked on both score pages; scores are factual observations. Source site redistribution terms are not asserted here.",
+  "note": "All 26 final scores matched the pinned TheSportsDB API snapshot on 27 October. The API record, event IDs, URLs and response hashes are kept in validation/thesportsdb/ligue1_2026-10-26.json.",
   "results": [
     ["Racing Club de Lens", "Olympique Lyonnais", "2026-10-09", "2", "1"],
     ["Lille OSC", "Le Havre AC", "2026-10-10", "1", "0"],

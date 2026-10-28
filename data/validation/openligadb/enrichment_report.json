@@ -1,15 +1,35 @@
 {
   "ligue1_overlay": {
-    "manifest_sha256": "a6cd032f3d737a37cfa0b3baeda245ca13f800af0c0a484c79519abae0a7e3e3",
-    "retrieved_utc": "2026-10-26T15:14:52Z",
+    "manifest_sha256": "debdad395c128ce2fc8f7c186b40d18a71b60bccd2fe2f2b1247650b61474b56",
+    "api_snapshot_sha256": "1c165495dba4b45bc8fb5fffad01f685b798011330ef7dc5bd3ae36e45baf72c",
+    "retrieved_utc": "2026-10-27T18:35:59.925243+00:00",
     "score_sources": [
-      "https://www.footballwebpages.co.uk/french-ligue-1/fixtures-results",
-      "https://www.skysports.com/ligue-1-scores-fixtures/2026-10-01"
+      "https://www.thesportsdb.com/api/v1/json/123/searchevents.php"
     ],
     "fixture_source": "https://ligue1.com/en/articles/l1_article_5994-psg-ol-decale-au-lundi-26-octobre-l1-2627",
     "toulouse_fixture_source": "https://ligue1.com/fr/articles/l1_article_5985-",
     "scores_added": 26,
     "fixture_dates_corrected": 2
+  },
+  "thesportsdb_overlay": {
+    "snapshot_sha256": "7d5a41eb3d26a6ce442c294fd2044e590293ddf62d1a0248cd78784826b5c378",
+    "terms_url": "https://www.thesportsdb.com/docs_terms_of_use.php",
+    "results_requested": 103,
+    "status_counts": {
+      "accepted": 102,
+      "no_event": 1
+    },
+    "official_laliga_sha256": "60a3679c3cc13ecb309c18486257271dcfb317e1e3eb514b7c59b51be1f9f53d",
+    "official_laliga_scores_added": 1,
+    "official_laliga_api_crosschecks": 2,
+    "official_26_oct_sha256": "6ed82f741b4ae6c4d1231793f69145136213689ad4cad527a3486fbe9376d63a",
+    "official_26_oct_scores_added": 2,
+    "scores_added": 105
+  },
+  "rolling_overlay": {
+    "scores_added": 3,
+    "snapshot_sha256": "9978f14ac22af4cb5dc91a28105bf2edb62ff8994453cb3f33c99fd479416d0e",
+    "unresolved": 0
   },
   "sources": {
     "Bundesliga": {
@@ -29,7 +49,7 @@
     }
   },
   "warehouse_sha256": "aa46f63e54e674cd64a10dd4b6451eb97a8a8e483153eb4fe42f7bf0e6a9d959",
-  "curated_sha256": "0b1f3c4665348d5d5defc7df3dae04dd0f5aa26e802d0cc2890642ac7cae9a9a",
+  "curated_sha256": "99817b98bc8a00b3ff4015e72ae152e1b699fb0c75e18ad05a4029943bb711c7",
   "crosscheck_sha256": "8f70b9550a3b5a6dfb3253add48fb2cfe8655e5f1a59f43e3f93a3af493c36ca",
   "by_competition": {
     "Bundesliga": {
@@ -64,10 +84,10 @@
     }
   },
   "curated_fixtures": 15820,
-  "curated_scored": 13717,
-  "curated_prediction_eligible": 12080,
+  "curated_scored": 13825,
+  "curated_prediction_eligible": 12188,
   "curated_cross_source_agreement": 334,
-  "current_dated_on_or_before_as_of_without_scores": 105,
+  "current_dated_on_or_before_as_of_without_scores": 0,
   "score_conflicts": 2,
   "unresolved_score_conflicts": 0,
   "note": "ODbL-enriched local research table; attribution/share-alike obligations apply to redistribution. OpenLigaDB community scores may share upstream sources with OpenFootball; cross-source agreement does not establish independent origin."

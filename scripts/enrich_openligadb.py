@@ -16,6 +16,7 @@ from datetime import date
 from pathlib import Path
 
 from ligue1_updates import apply_updates
+from thesportsdb_updates import apply_updates as apply_thesportsdb_updates, apply_rolling_updates
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -199,6 +200,8 @@ def main() -> None:
             row["date"] = check["openligadb_date"]
             row["fixture_date_origin"] = "OpenLigaDB"
     ligue1_overlay = apply_updates(rows)
+    thesportsdb_overlay = apply_thesportsdb_updates(rows)
+    rolling_overlay = apply_rolling_updates(rows)
     with CURATED.open("w", encoding="utf-8", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
@@ -224,6 +227,8 @@ def main() -> None:
                                 "source_sha256": manifests[competition]["sha256"]}
     as_of = max(manifest["retrieved_utc"][:10] for manifest in manifests.values())
     report = {"ligue1_overlay": ligue1_overlay,
+              "thesportsdb_overlay": thesportsdb_overlay,
+              "rolling_overlay": rolling_overlay,
               "sources": {competition: {"source_url": manifest["source_url"],
                                         "retrieved_utc": manifest["retrieved_utc"],
                                         "licence": "ODbL"}

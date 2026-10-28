@@ -6,7 +6,7 @@
   "use": "attributed personal/non-commercial research; no raw HTML redistribution",
   "rounds": 38,
   "fixtures": 380,
-  "scored": 118,
+  "scored": 119,
   "sources": [
     {
       "round": 1,
@@ -84,7 +84,7 @@
       "round": 10,
       "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=10",
       "sha256": "b7a4882d087381830a80168a73a1b253a40e3468489cfbfd52917130c329b83d",
-      "retrieved_utc": "2026-10-26T05:02:07.540095+00:00",
+      "retrieved_utc": "2026-10-26T05:02:07.704166+00:00",
       "matches": 10,
       "scored": 9
     },
@@ -99,10 +99,10 @@
     {
       "round": 12,
       "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=12",
-      "sha256": "b2f2ceb591c6717cc69cc0027a8f48e28bfc09440bd0ba85a799d55275cc332f",
-      "retrieved_utc": "2026-10-25T19:40:00.883063+00:00",
+      "sha256": "1ba85e24bc01de07981afdd83d66d235483fb5700a1ca60acee037c416cf3ac7",
+      "retrieved_utc": "2026-10-27T18:40:00.223690+00:00",
       "matches": 10,
-      "scored": 9
+      "scored": 10
     },
     {
       "round": 13,

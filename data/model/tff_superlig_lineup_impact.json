@@ -1,10 +1,10 @@
 {
   "model": "tff_starting_lineup_goal_contribution_v1",
   "league": "Süper Lig",
-  "score_data_sha256": "46f35e4abc8959d0cb79e8152712d5386070363eac8e6cea1c6e1851c96cd956",
+  "score_data_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
   "lineup_hashes": {
     "2025-26": "66a46d3e79daded39bea35ab3db9d470623632f0761d2422bcb4625bfa307412",
-    "2026-27": "a7a665b1ac8aa61acc2e270b108dd990c7c078d65450cfb67ef08ec0bd56a279"
+    "2026-27": "36bb614b44c02ca22014b30337928f0a36a211ec6c53708426490c4d26eb1ac7"
   },
   "selected_on_2025_26_validation": {
     "weight": 0.0,
@@ -12,14 +12,14 @@
     "matches": 104
   },
   "test_2026_27_baseline": {
-    "matches": 76,
-    "one_x_two_log_loss": 0.9865949095334683,
-    "exact_score_log_loss": 3.066958766899924
+    "matches": 79,
+    "one_x_two_log_loss": 0.9757899891044243,
+    "exact_score_log_loss": 3.077930508678263
   },
   "test_2026_27_lineup": {
-    "matches": 76,
-    "one_x_two_log_loss": 0.9865949095334683,
-    "exact_score_log_loss": 3.066958766899924
+    "matches": 79,
+    "one_x_two_log_loss": 0.9757899891044243,
+    "exact_score_log_loss": 3.077930508678263
   },
   "active_in_score_forecast": false,
   "method": "Prior goals per official starter compared with the team's earlier lineup strength",

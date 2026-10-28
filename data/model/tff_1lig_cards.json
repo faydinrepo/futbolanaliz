@@ -14,7 +14,7 @@
     "baseline_over_4_5_brier": 0.2420040522848932
   },
   "historical_event_sha256": "d75ff321f57ff4bbf804afd3e76db33708d97b1090b06a241871e4c1bb9ee3b0",
-  "current_event_sha256": "e2f2d9eeb80beca460c9355d0127389e5c1d9b8c03d9721d55ddbe7842b80cd2",
+  "current_event_sha256": "e393626bc7222e447a419ec91ac0cb45b0e642f434493e76a91fa14b5d3511b8",
   "current_player_event_sha256": "304c51a5b634fcadc4dab23217d9c39dcb8465bd74abfeb296e3dff7654c9812",
   "historical_coverage": {
     "complete": 379,
@@ -22,7 +22,7 @@
   },
   "current_coverage": {
     "complete": 111,
-    "missing_event_timeline": 4,
+    "missing_event_timeline": 5,
     "missing_lineups": 3
   },
   "state": {

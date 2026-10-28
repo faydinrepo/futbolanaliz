@@ -2,3 +2,11 @@ __pycache__/
 *.py[cod]
 data/tff_1lig/raw/
 data/tff_superlig/raw/
+data/tff_cup/raw_*.html
+data/tff_cup/archive/
+data/validation/statsbomb/events/
+data/validation/football_data_org/*_2026.json
+data/validation/football_data_org/archive/
+
+data/national_workload/raw/
+data/wyscout/raw/

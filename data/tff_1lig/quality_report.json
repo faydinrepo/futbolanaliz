@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-10-25",
+  "as_of": "2026-10-27",
   "competition": "Türkiye 1. Lig",
   "source": "TFF official weekly fixture pages",
   "source_terms": "https://www.tff.org/Default.aspx?pageID=179",
   "license_note": "Attribution required; personal non-commercial use only; raw HTML not redistributed",
   "independent_score_checks": 0,
-  "quality_policy": "Hashes, parser reconstruction, IDs, rounds, pairings, dates and score shape checked; no-time and known 2022-23 withdrawal fixtures excluded from modelling",
+  "quality_policy": "Hashes, parser reconstruction, IDs, rounds, pairings, dates and score shape checked; verified postponed, no-time and known 2022-23 withdrawal fixtures excluded from modelling",
   "fixtures": 2130,
-  "scored": 1867,
-  "prediction_eligible": 1839,
+  "scored": 1868,
+  "prediction_eligible": 1840,
   "officially_postponed": 1,
   "excluded": {
     "no_kickoff_time_possible_award": 28,
     "postponed": 1,
-    "unscored": 262
+    "unscored": 261
   },
   "coverage": [
     {
@@ -65,11 +65,11 @@
       "season": "2026-27",
       "rounds": 38,
       "fixtures": 380,
-      "scored": 118,
-      "prediction_eligible": 118,
+      "scored": 119,
+      "prediction_eligible": 119,
       "no_kickoff_time": 230,
       "unique_clubs": 20
     }
   ],
-  "verified_csv_sha256": "7c383de51ec41885d742a0a3c3d975908f4fae2e0bdb382dbb61c09f49f039f3"
+  "verified_csv_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92"
 }
