@@ -2,8 +2,8 @@
 
 The command refuses stale data by default. The score model covers goals and
 results; TFF leagues also have a separate research yellow-card model and
-source-backed player rankings. Corners and individual player probabilities
-remain unavailable.
+source-backed player rankings. Corners are an unvalidated heuristic context;
+individual player probabilities remain unavailable.
 """
 
 from __future__ import annotations
@@ -27,6 +27,8 @@ from player_context import load_experiment, player_lineup_scenario
 from market_odds import compare_odds, load_odds, market_probabilities
 from fixture_kickoffs import verified_kickoff
 from event_data_context import event_model_context
+from update_guard import generation_token, verify_generation
+from corner_stats import calculate_corner_expectation
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -259,6 +261,9 @@ def format_forecast_text(output: dict) -> str:
               f"3,5 üst {pct(output['total_goals']['over_3_5'])}"),
              (f"KG: Var {pct(output['both_teams_score'])} | "
               f"Yok {pct(1 - output['both_teams_score'])}")]
+    if output.get("pending_prior_fixtures"):
+        lines.append(f"Üretim anında arada oynanmayı bekleyen {output['pending_prior_fixtures']} "
+                     "lig maçı var; sonuçlar geldikten sonra tahmin yenilenmelidir.")
     comparison = output.get("market_comparison")
     if comparison:
         lines.append(f"iddaa oran görüntüsü: {comparison['captured_at']} | {comparison['source_url']}")
@@ -306,6 +311,10 @@ def format_forecast_text(output: dict) -> str:
                      f"güncel sezonda eksik olay detayı {cards['current_season_detail_gaps']}.")
     else:
         lines.append(f"Sarı kart: tahmin üretilemedi ({cards.get('reason', 'veri yok')}).")
+    corners = output.get("corners", {})
+    if corners.get("status") == "statistical_context":
+        lines.append(corners["summary_text"])
+        lines.append(corners["scope_note"])
     context = output.get("match_context")
     if context:
         home_form = context["home_last_8_home"]
@@ -356,7 +365,7 @@ def format_forecast_text(output: dict) -> str:
                         if record.get("unresolved_cup_fixtures_14d"):
                             lines.append(f"{team}: skoru doğrulanmamış eski kupa fikstürü var; "
                                          "dinlenme süresi kesin değil.")
-                lines.append("UEFA kaydı tek kaynaklıdır; kupa kapsamı mevcut sezonla sınırlıdır. "
+                lines.append("UEFA sonuçlarının tümü bağımsız doğrulanmış değildir; kupa kapsamı mevcut sezonla sınırlıdır. "
                              "Sayısal yorgunluk düzeltmesi uygulanmıyor.")
             else:
                 lines.append("Kupa, Avrupa ve millî maçlar bu yük hesabında yok; "
@@ -424,7 +433,7 @@ def format_forecast_text(output: dict) -> str:
         lines.append(f"xG, şut ve korner: {events['season']} için {events['verified_event_matches']} "
                      "doğrulanmış olay maçı ve tarihsel modeller var; güncel sezon verisi yok.")
     else:
-        lines.append("Korner, şut ve xG: bu lig için tam olay kaynağı ve test edilmiş model yok.")
+        lines.append("Şut ve xG: bu lig için tam olay kaynağı ve test edilmiş model yok.")
     lines.append(f"Veri: son skor {output['latest_result']}; önceki skorsuz fikstür "
                  f"{output['earlier_fixtures_without_scores']}.")
     test = output.get("comprehensive", {}).get("historical_test")
@@ -439,6 +448,9 @@ def format_forecast_text(output: dict) -> str:
                      f"{test['baseline_log_loss']:.3f}.")
     if "research demonstration only" in output["warning"]:
         lines.append("Uyarı: eksik veya eski veri nedeniyle yalnız araştırma gösterimi.")
+    credit = output.get("match_context", {}).get("all_competition_schedule", {}).get("attribution_html")
+    if credit:
+        lines.append(credit)
     return "\n".join(lines)
 
 
@@ -481,6 +493,9 @@ def format_forecast_markdown(output: dict) -> str:
              f"| KG Var | {pct(output['both_teams_score'])} |",
              f"| En olası tekil skorlar | {scores} |", "",
              "## Maç bağlamı", ""]
+    if output.get("pending_prior_fixtures"):
+        lines.append(f"- Üretim anında arada oynanmayı bekleyen {output['pending_prior_fixtures']} "
+                     "lig maçı var; sonuçlar geldikten sonra tahmin yenilenmelidir.")
     comparison = output.get("market_comparison")
     if comparison:
         market_lines = ["## iddaa oran karşılaştırması", "",
@@ -539,9 +554,16 @@ def format_forecast_markdown(output: dict) -> str:
                                  f"{record['last_completed_match']}; "
                                  f"{rest if rest is not None else 'belirsiz'} gün önce. "
                                  f"Son 14 günde en az {record['completed_matches_14d_min']} maç.")
-            lines.append("- UEFA fikstürü tek kaynaklıdır; kupa kapsamı mevcut sezonla sınırlıdır. "
+            lines.append("- UEFA sonuçlarının tümü bağımsız doğrulanmış değildir; kupa kapsamı mevcut sezonla sınırlıdır. "
                          "Sayısal yorgunluk düzeltmesi kapalıdır.")
         lines.extend("- " + line.strip() for line in national_workload_lines(output))
+    corners = output.get("corners", {})
+    if corners.get("status") == "statistical_context":
+        exp = corners["expected_corners"]
+        lines.append(f"- **Korner (İstatistiki Beklenti):** Toplam ~{exp['rounded_estimate']} korner "
+                     f"(Ev {exp['home']:.1f} + Dep {exp['away']:.1f} = {exp['total']:.1f}). "
+                     f"9,5 Üst olasılığı %{corners['total_corners']['over_9_5']*100:.1f}.")
+        lines.append(f"  *{corners['scope_note']}*")
     events = output.get("event_data", {})
     if events.get("status") == "historical_research_only":
         lines.append(f"- xG, şut ve korner için {events['season']} tarihli "
@@ -612,7 +634,32 @@ def format_forecast_markdown(output: dict) -> str:
     if player_model.get("status") == "not_validated":
         lines.append("Kaynaklı ilk 11 alındı, ancak oyuncu modeli doğrulanmadığı için "
                      "ana olasılıklar değiştirilmedi.")
+    credit = output.get("match_context", {}).get("all_competition_schedule", {}).get("attribution_html")
+    if credit:
+        lines.extend(["", credit])
     return "\n".join(lines) + "\n"
+
+
+def prior_fixture_gaps(fixtures: list[dict], forecast_date: date,
+                       today: date) -> tuple[int, int, int]:
+    """Separate overdue score gaps from games still pending at forecast creation.
+
+    A forecast made today cannot contain the results of intervening future
+    fixtures. Date-only checks treat today's fixtures as pending, just as the
+    same-day forecast path does; target kickoff verification remains separate.
+    """
+    missing = pending = postponed = 0
+    for row in fixtures:
+        if row["date"] >= str(forecast_date):
+            continue
+        if row.get("quality_flag") == "postponed":
+            postponed += 1
+        elif not row["ft_home"]:
+            if row["date"] < str(today):
+                missing += 1
+            else:
+                pending += 1
+    return missing, pending, postponed
 
 
 def main() -> None:
@@ -633,7 +680,13 @@ def main() -> None:
                         help="Timestamped weather forecast and pitch metadata JSON")
     parser.add_argument("--odds-file", type=Path,
                         help="Fresh fixture-bound iddaa.com decimal odds snapshot JSON")
+    parser.add_argument("--include-distribution", action="store_true",
+                        help="Include exact score probabilities and provenance for archiving")
     args = parser.parse_args()
+    try:
+        data_generation = generation_token(ROOT)
+    except ValueError as error:
+        parser.error(str(error))
     full = (args.mode == "comprehensive" or args.format in ("text", "markdown")
             or args.team_news is not None or args.environment_file is not None
             or args.odds_file is not None)
@@ -641,13 +694,15 @@ def main() -> None:
     if is_tff:
         tff_slug = "tff_1lig" if args.league == "Türkiye 1. Lig" else "tff_superlig"
         model_path = ROOT / "data/model" / f"{tff_slug}_model.json"
-        artifact = json.loads(model_path.read_text(encoding="utf-8"))
+        model_bytes = model_path.read_bytes()
+        artifact = json.loads(model_bytes)
         source = ROOT / "data" / tff_slug / "matches_verified.csv"
         state = artifact["state"]
         metrics_path = ROOT / "data/model" / f"{tff_slug}_metrics.json"
     else:
         model_path = ROOT / "data/model/goal_model.json"
-        artifact = json.loads(model_path.read_text(encoding="utf-8"))
+        model_bytes = model_path.read_bytes()
+        artifact = json.loads(model_bytes)
         source = ROOT / "data/matches_curated.csv"
         if args.league not in artifact["leagues"]:
             parser.error("This league has no tested model in the current artifact")
@@ -705,11 +760,9 @@ def main() -> None:
         parser.error(f"Forecast date must follow the model's latest result date ({latest}); "
                      "same-day kickoff order is not verified")
     age = (args.date - latest).days
-    missing_prior = sum(row["date"] < str(args.date) and not row["ft_home"]
-                        and row.get("quality_flag") != "postponed"
-                        for row in league_fixtures)
-    postponed_prior = sum(row["date"] < str(args.date) and row.get("quality_flag") == "postponed"
-                          for row in league_fixtures)
+    generated_at = datetime.now(ZoneInfo("Europe/Istanbul"))
+    missing_prior, pending_prior, postponed_prior = prior_fixture_gaps(
+        league_fixtures, args.date, generated_at.date())
     if missing_prior and not args.allow_stale:
         parser.error(f"{missing_prior} earlier 2026/27 fixtures have no scores in the source; update data first. "
                      "Use --allow-stale only for a research demonstration")
@@ -737,6 +790,8 @@ def main() -> None:
                                      if fixture else "unverified",
               "staleness_days": age, "unknown_teams": unknown,
               "earlier_fixtures_without_scores": missing_prior,
+              "forecast_generated_at": generated_at.isoformat(),
+              "pending_prior_fixtures": pending_prior,
               "earlier_officially_postponed_fixtures": postponed_prior,
               "expected_goals": {"home": round(expected_home, 3), "away": round(expected_away, 3)},
               "probabilities": {"home_win": round(probabilities[0], 4),
@@ -881,6 +936,28 @@ def main() -> None:
             output["market_comparison"] = compare_odds(scores, odds)
         except (ValueError, KeyError, OSError) as error:
             parser.error(f"Invalid odds file: {error}")
+    output["corners"] = calculate_corner_expectation(
+        args.league, args.home, args.away,
+        output["expected_goals"]["home"], output["expected_goals"]["away"])
+    if args.include_distribution:
+        output["score_distribution"] = scores
+        output["fixture"] = fixture[0] if len(fixture) == 1 else None
+        output["scheduled_kickoff"] = scheduled.isoformat() if scheduled else None
+        code = {name: (ROOT / "scripts" / name).read_text(encoding="utf-8")
+                for name in ("train_goal_model.py", "predict_goal.py")}
+        output["model_provenance"] = {
+            "model_sha256": hashlib.sha256(model_bytes).hexdigest(),
+            "model_path": model_path.relative_to(ROOT).as_posix(),
+            "model_snapshot": artifact,
+            "source": {"path": source.relative_to(ROOT).as_posix(), "sha256": artifact["data_sha256"]},
+            "model_source_code": code,
+            "model_code_sha256": {name: hashlib.sha256((ROOT / "scripts" / name).read_bytes()).hexdigest()
+                                  for name in code},
+        }
+    try:
+        verify_generation(ROOT, data_generation)
+    except ValueError as error:
+        parser.error(str(error))
     sys.stdout.reconfigure(encoding="utf-8")
     if args.format == "text":
         print(format_forecast_text(output))

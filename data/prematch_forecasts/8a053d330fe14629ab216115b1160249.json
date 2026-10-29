@@ -1,0 +1,1344 @@
+{
+  "kind": "prospective_research_forecast",
+  "model": "tff_1lig_time_ordered_poisson_v1",
+  "league": "Türkiye 1. Lig",
+  "home": "BURSASPOR",
+  "away": "BANDIRMA SPOR",
+  "date": "2026-10-31",
+  "season": "2026-27",
+  "fixture": {
+    "competition": "Türkiye 1. Lig",
+    "season": "2026-27",
+    "date": "2026-10-31",
+    "time": "16:00",
+    "home": "BURSASPOR",
+    "away": "BANDIRMA SPOR",
+    "home_id": "3601",
+    "away_id": "130",
+    "tff_match_id": "318212"
+  },
+  "generated_at": "2026-10-29T18:42:40.657095+03:00",
+  "kickoff": "2026-10-31T16:00:00+03:00",
+  "kickoff_basis": "verified_timestamp",
+  "model_sha256": "407512cad86c7774ac6c7496c7c334d254ccbaa18e3d789d553caa9dfe0e572e",
+  "source": {
+    "path": "data/tff_1lig/matches_verified.csv",
+    "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92"
+  },
+  "model_snapshot": {
+    "model": "tff_1lig_time_ordered_poisson_v1",
+    "league": "Türkiye 1. Lig",
+    "data_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+    "prior_goals": 5.0,
+    "half_life_days": 180.0,
+    "temperature": 0.85,
+    "state": {
+      "last_date": "2026-10-26",
+      "prior_goals": 5.0,
+      "half_life_days": 180.0,
+      "home_goals": 417.1854368463618,
+      "away_goals": 337.2693520416641,
+      "games": 265.30161789454763,
+      "results": [
+        108.72382972963585,
+        69.39857743965221,
+        87.17921072525938
+      ],
+      "teams": {
+        "3606": {
+          "last_date": "2025-05-10",
+          "gf": 48.7186733491943,
+          "ga": 28.46856666961491,
+          "expected_gf": 39.780503308984855,
+          "expected_ga": 39.72306190148466,
+          "games": 31.415299675437694
+        },
+        "3610": {
+          "last_date": "2024-05-11",
+          "gf": 53.76136713589656,
+          "ga": 27.496507242108652,
+          "expected_gf": 36.00890909109453,
+          "expected_ga": 36.17038148345193,
+          "games": 28.378346100352683
+        },
+        "135": {
+          "last_date": "2022-05-20",
+          "gf": 16.166080060650398,
+          "ga": 52.20078753786503,
+          "expected_gf": 29.365377239347225,
+          "expected_ga": 29.27977975448809,
+          "games": 22.72650207243171
+        },
+        "3593": {
+          "last_date": "2026-10-23",
+          "gf": 29.40780351416572,
+          "ga": 45.34883555553899,
+          "expected_gf": 35.999168210742326,
+          "expected_ga": 35.629450816487065,
+          "games": 26.03726342086961
+        },
+        "3617": {
+          "last_date": "2026-10-24",
+          "gf": 34.05878736941528,
+          "ga": 48.219301879055294,
+          "expected_gf": 35.663889926291034,
+          "expected_ga": 36.27176607319192,
+          "games": 26.075929829791683
+        },
+        "2861": {
+          "last_date": "2026-10-26",
+          "gf": 40.34449504799452,
+          "ga": 42.13425702739592,
+          "expected_gf": 36.83483342486959,
+          "expected_ga": 36.7233280230689,
+          "games": 26.723494240461676
+        },
+        "81": {
+          "last_date": "2023-05-07",
+          "gf": 25.884742161149173,
+          "ga": 51.9189354186038,
+          "expected_gf": 35.921467607005425,
+          "expected_ga": 35.83916743322012,
+          "games": 27.44617334791749
+        },
+        "130": {
+          "last_date": "2026-10-24",
+          "gf": 35.10338925331634,
+          "ga": 24.123723989545972,
+          "expected_gf": 37.27272282145626,
+          "expected_ga": 36.762360504143615,
+          "games": 26.888070674165526
+        },
+        "1120": {
+          "last_date": "2022-05-21",
+          "gf": 25.31740820294979,
+          "ga": 34.75412360391214,
+          "expected_gf": 28.92480591023845,
+          "expected_ga": 28.799959910725327,
+          "games": 22.343496095898715
+        },
+        "4123": {
+          "last_date": "2026-05-02",
+          "gf": 64.46212681522809,
+          "ga": 23.547131951090147,
+          "expected_gf": 44.15726479492308,
+          "expected_ga": 44.436111589487254,
+          "games": 32.48409494040615
+        },
+        "2744": {
+          "last_date": "2024-05-11",
+          "gf": 31.07146408825881,
+          "ga": 36.45193168298062,
+          "expected_gf": 36.20358733663096,
+          "expected_ga": 36.13941257637609,
+          "games": 28.405623244788565
+        },
+        "3595": {
+          "last_date": "2025-05-10",
+          "gf": 32.27116583276117,
+          "ga": 32.98623788568462,
+          "expected_gf": 31.25566518062962,
+          "expected_ga": 31.443166055195565,
+          "games": 24.807039349669285
+        },
+        "3601": {
+          "last_date": "2026-10-25",
+          "gf": 22.854119260548828,
+          "ga": 9.723052768882798,
+          "expected_gf": 14.196104105260291,
+          "expected_ga": 14.874384171564504,
+          "games": 10.388063406967778
+        },
+        "3605": {
+          "last_date": "2025-05-10",
+          "gf": 25.719896685138142,
+          "ga": 58.36991948678176,
+          "expected_gf": 38.95786146616675,
+          "expected_ga": 38.726588433722895,
+          "games": 30.745529697908616
+        },
+        "6": {
+          "last_date": "2026-10-25",
+          "gf": 50.31905147536605,
+          "ga": 32.296622608932466,
+          "expected_gf": 36.94448271068636,
+          "expected_ga": 36.915547933661664,
+          "games": 26.807810339387846
+        },
+        "104": {
+          "last_date": "2023-05-21",
+          "gf": 29.383309864971192,
+          "ga": 43.54068147087972,
+          "expected_gf": 34.782097898818364,
+          "expected_ga": 34.731059277749175,
+          "games": 26.55063070441923
+        },
+        "132": {
+          "last_date": "2025-05-11",
+          "gf": 53.84594907395616,
+          "ga": 35.684241677813155,
+          "expected_gf": 37.78915235588881,
+          "expected_ga": 37.986738371118676,
+          "games": 30.00485637039392
+        },
+        "3661": {
+          "last_date": "2026-10-24",
+          "gf": 32.860610118734485,
+          "ga": 29.03302650736553,
+          "expected_gf": 35.61904664305944,
+          "expected_ga": 35.29931652283544,
+          "games": 25.757337888162404
+        },
+        "3597": {
+          "last_date": "2023-05-16",
+          "gf": 49.57592243988346,
+          "ga": 22.636043717874422,
+          "expected_gf": 34.9656445724777,
+          "expected_ga": 34.55414846385603,
+          "games": 26.602657890277094
+        },
+        "3591": {
+          "last_date": "2024-05-10",
+          "gf": 16.842773617660452,
+          "ga": 56.85235363390246,
+          "expected_gf": 34.35014024902692,
+          "expected_ga": 34.1886407914717,
+          "games": 26.943452738788753
+        },
+        "3631": {
+          "last_date": "2023-05-21",
+          "gf": 41.33618478773143,
+          "ga": 24.490412306510553,
+          "expected_gf": 29.049755676327347,
+          "expected_ga": 29.127924138817367,
+          "games": 22.108562948098637
+        },
+        "3594": {
+          "last_date": "2026-05-01",
+          "gf": 36.66517921244024,
+          "ga": 57.670354225707335,
+          "expected_gf": 44.37544816756727,
+          "expected_ga": 44.31373429078693,
+          "games": 32.53211405384968
+        },
+        "3688": {
+          "last_date": "2024-05-11",
+          "gf": 46.61989212625343,
+          "ga": 16.696629552889604,
+          "expected_gf": 33.80564878415528,
+          "expected_ga": 34.02013592937836,
+          "games": 26.660937396252752
+        },
+        "4824": {
+          "last_date": "2026-10-25",
+          "gf": 36.52751391306668,
+          "ga": 23.03141683106268,
+          "expected_gf": 32.9601964309134,
+          "expected_ga": 32.89495764885146,
+          "games": 23.65320052537301
+        },
+        "4879": {
+          "last_date": "2025-05-10",
+          "gf": 9.244493275785462,
+          "ga": 107.32751113824543,
+          "expected_gf": 31.87660700870712,
+          "expected_ga": 31.673101812903447,
+          "games": 25.15839057343611
+        },
+        "3623": {
+          "last_date": "2026-10-25",
+          "gf": 34.221257399410355,
+          "ga": 35.54139747260555,
+          "expected_gf": 36.01513162141946,
+          "expected_ga": 35.99769569557944,
+          "games": 26.08164470204523
+        },
+        "3629": {
+          "last_date": "2024-05-10",
+          "gf": 9.602638091444945,
+          "ga": 47.40257744306383,
+          "expected_gf": 27.3031013617411,
+          "expected_ga": 27.07847267107812,
+          "games": 21.557622780501386
+        },
+        "3199": {
+          "last_date": "2026-05-02",
+          "gf": 51.64175590113705,
+          "ga": 34.02868748740616,
+          "expected_gf": 43.69461814807627,
+          "expected_ga": 43.644158441355266,
+          "games": 32.038485336071986
+        },
+        "31": {
+          "last_date": "2025-05-10",
+          "gf": 33.00869328434607,
+          "ga": 40.97814694941593,
+          "expected_gf": 37.6409125963876,
+          "expected_ga": 37.432000451074316,
+          "games": 29.733796513600687
+        },
+        "964": {
+          "last_date": "2026-10-25",
+          "gf": 40.627235763785784,
+          "ga": 29.69571608459648,
+          "expected_gf": 35.466172118014995,
+          "expected_ga": 36.15601753532119,
+          "games": 25.944481242570923
+        },
+        "9387": {
+          "last_date": "2026-10-24",
+          "gf": 36.966159865686265,
+          "ga": 28.407769880221153,
+          "expected_gf": 35.855013074143365,
+          "expected_ga": 35.958421000527885,
+          "games": 26.027185430134015
+        },
+        "3611": {
+          "last_date": "2026-10-24",
+          "gf": 17.946882325308394,
+          "ga": 15.63475188091974,
+          "expected_gf": 18.481125682903986,
+          "expected_ga": 18.485799846494196,
+          "games": 13.527560731844973
+        },
+        "3678": {
+          "last_date": "2026-05-02",
+          "gf": 58.925465818749956,
+          "ga": 32.00960700569944,
+          "expected_gf": 41.99892616455697,
+          "expected_ga": 42.157609898828454,
+          "games": 30.746937915944322
+        },
+        "121": {
+          "last_date": "2026-05-01",
+          "gf": 22.316646544292407,
+          "ga": 65.83691209403041,
+          "expected_gf": 34.4372552951429,
+          "expected_ga": 34.089650675557714,
+          "games": 24.588459472414986
+        },
+        "4167": {
+          "last_date": "2026-05-01",
+          "gf": 29.04968804861266,
+          "ga": 50.89999947439322,
+          "expected_gf": 34.24492945762099,
+          "expected_ga": 34.34539285892475,
+          "games": 24.605904551298178
+        },
+        "74": {
+          "last_date": "2026-10-24",
+          "gf": 28.54467523116937,
+          "ga": 30.478449774864515,
+          "expected_gf": 31.971234310013166,
+          "expected_ga": 31.953921182047928,
+          "games": 22.875110911785274
+        },
+        "3602": {
+          "last_date": "2026-10-24",
+          "gf": 27.024122614594457,
+          "ga": 28.51985993680098,
+          "expected_gf": 32.19332656482523,
+          "expected_ga": 31.608848337486286,
+          "games": 22.837538260971748
+        },
+        "2020": {
+          "last_date": "2026-10-23",
+          "gf": 28.74116514272347,
+          "ga": 35.17117589206051,
+          "expected_gf": 31.99249626402711,
+          "expected_ga": 32.04027057745427,
+          "games": 22.93927735434388
+        },
+        "3603": {
+          "last_date": "2026-05-01",
+          "gf": 13.943522441009634,
+          "ga": 110.99524239498479,
+          "expected_gf": 34.22143161520888,
+          "expected_ga": 34.31843270441653,
+          "games": 24.601271480095864
+        },
+        "8758": {
+          "last_date": "2026-10-26",
+          "gf": 13.91173815307283,
+          "ga": 9.979781639698134,
+          "expected_gf": 14.442559596598766,
+          "expected_ga": 14.424435312361709,
+          "games": 10.313938387130595
+        },
+        "52": {
+          "last_date": "2026-10-25",
+          "gf": 15.17267121543959,
+          "ga": 16.03104750849071,
+          "expected_gf": 14.765936522145987,
+          "expected_ga": 14.116028187655285,
+          "games": 10.323078698004965
+        },
+        "72": {
+          "last_date": "2026-10-25",
+          "gf": 22.810078955250937,
+          "ga": 8.255789330075256,
+          "expected_gf": 14.143760001758015,
+          "expected_ga": 14.773289490305574,
+          "games": 10.341902078955345
+        },
+        "82": {
+          "last_date": "2026-10-24",
+          "gf": 16.553650289479215,
+          "ga": 12.54184562683093,
+          "expected_gf": 14.513389994058615,
+          "expected_ga": 14.489812273412724,
+          "games": 10.369607516481535
+        },
+        "34": {
+          "last_date": "2026-10-25",
+          "gf": 21.739171724970845,
+          "ga": 18.44648520270295,
+          "expected_gf": 14.48436336880672,
+          "expected_ga": 14.391960228001306,
+          "games": 10.337627277094983
+        }
+      }
+    },
+    "team_names": {
+      "3606": "GENÇLERBİRLİĞİ",
+      "3610": "EYÜPSPOR",
+      "3617": "İSTANBULSPOR A.Ş.",
+      "2861": "MANİSA FUTBOL KULÜBÜ",
+      "81": "ALTAŞ DENİZLİSPOR",
+      "130": "BANDIRMA SPOR",
+      "135": "BALIKESİRSPOR",
+      "3593": "BOLUSPOR",
+      "2744": "TUZLASPOR A.Ş.",
+      "3595": "MKE ANKARAGÜCÜ",
+      "6": "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ",
+      "104": "ALTINORDU",
+      "1120": "NASADOGE MENEMENSPOR",
+      "4123": "ERZURUMSPOR FK",
+      "3601": "BURSASPOR",
+      "3605": "ADANASPOR A.Ş.",
+      "132": "KOCAELİSPOR",
+      "3661": "EMİNEVİM ÜMRANİYESPOR",
+      "3597": "YILPORT SAMSUNSPOR",
+      "3591": "ALTAY",
+      "3631": "ÇAYKUR RİZESPOR A.Ş.",
+      "4824": "BODRUM FK",
+      "4879": "FITMENS GÖMLEK YENİ MALATYASPOR",
+      "3594": "SAKARYASPOR A.Ş.",
+      "3688": "GÖZTEPE A.Ş.",
+      "3623": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
+      "3629": "BITEXEN GİRESUNSPOR",
+      "3199": "ARCA ÇORUM FK",
+      "31": "KIZILKAYA TARIM ŞANLIURFASPOR",
+      "964": "TURKA ESENLER EROKSPOR",
+      "9387": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ",
+      "3611": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
+      "3678": "AMED SPORTİF FAALİYETLER",
+      "74": "EKENLER BETON SİVASSPOR",
+      "4167": "SERİK SPOR FUTBOL A.Ş.",
+      "121": "ATAKAŞ HATAYSPOR",
+      "3602": "SMS GRUP SARIYER",
+      "2020": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
+      "3603": "ADANA DEMİRSPOR A.Ş.",
+      "8758": "MARDİN 1969 SPOR",
+      "52": "ANTALYASPOR A.Ş.",
+      "82": "MUĞLASPOR KULÜBÜ",
+      "72": "METRO HOLDİNG KAYSERİSPOR",
+      "34": "BATMAN PETROL SPOR A.Ş."
+    },
+    "test_matches": 380,
+    "test_log_loss": 0.9452553578364072,
+    "test_baseline_log_loss": 1.070048267539628
+  },
+  "model_source_code": {},
+  "model_code_sha256": {},
+  "forecast_code_sha256": "ad0f639d26362347e79736a364fa740d4e1df2fd274a4a893f6e608ca5f0545c",
+  "forecast_source_code": "\"\"\"Unified pre-match forecasting CLI and prospective archiver (Phase 3).\n\nUnifies the production baseline model, research models (adaptive score mixture\nand regularized joint attack/defense Poisson), descriptive corner expectations,\nand yellow-card models into a single pipeline. Enforces fixture validity,\nfreshness, and strict pre-match kickoff checks.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport csv\nimport hashlib\nimport json\nimport math\nimport subprocess\nimport sys\nimport uuid\nfrom datetime import date, datetime\nfrom pathlib import Path\nfrom zoneinfo import ZoneInfo\n\nimport numpy as np\n\nfrom adaptive_score_model import AdaptiveScoreMixture, RHO_GRID\nfrom corner_stats import calculate_corner_expectation\nfrom evaluate_goal_model import ROOT, SLUGS\nfrom evaluate_prematch_forecasts import fixture_identity, season_for\nfrom joint_goal_model import JointGoalModel\nfrom predict_goal import restore_state\nfrom train_goal_model import calibrated_score_probabilities\nfrom update_guard import generation_token, verify_generation\n\nISTANBUL = ZoneInfo(\"Europe/Istanbul\")\n\n\ndef validate_prematch_kickoff(fixture: dict, generated: datetime, kickoff: datetime | None) -> None:\n    if fixture.get(\"quality_flag\") in (\"postponed\", \"cancelled\", \"abandoned\"):\n        raise ValueError(\"Fixture is marked as postponed or cancelled\")\n    ft_h = fixture.get(\"ft_home\")\n    ft_a = fixture.get(\"ft_away\")\n    if ft_h is not None and str(ft_h).strip() != \"\":\n        raise ValueError(\"Completed matches cannot be archived as prospective forecasts\")\n    if ft_a is not None and str(ft_a).strip() != \"\":\n        raise ValueError(\"Completed matches cannot be archived as prospective forecasts\")\n    if kickoff is not None:\n        if kickoff.tzinfo is None or kickoff <= generated:\n            raise ValueError(\"Kickoff must be verified and strictly in the future\")\n    elif date.fromisoformat(fixture[\"date\"]) <= generated.date():\n        raise ValueError(\"Same-day forecasts require a verified future kickoff\")\n\n\ndef run_baseline(league: str, home: str, away: str, match_date: date) -> dict:\n    \"\"\"Run baseline forecast with complete integrity and freshness checks.\"\"\"\n    proc = subprocess.run([\n        sys.executable, str(ROOT / \"scripts/predict_goal.py\"),\n        \"--league\", league, \"--home\", home, \"--away\", away,\n        \"--date\", str(match_date), \"--mode\", \"comprehensive\", \"--format\", \"json\"\n    ], capture_output=True, text=True, encoding=\"utf-8\")\n    if proc.returncode != 0:\n        raise ValueError(f\"Baseline forecast rejected fixture: {proc.stderr.strip()}\")\n    res = json.loads(proc.stdout)\n\n    is_tff = league in (\"Türkiye 1. Lig\", \"Süper Lig\")\n    slug = \"tff_1lig\" if league == \"Türkiye 1. Lig\" else \"tff_superlig\" if is_tff else None\n    if is_tff:\n        m_rel = f\"data/model/{slug}_model.json\"\n        s_rel = f\"data/{slug}/matches_verified.csv\"\n    else:\n        m_rel = \"data/model/goal_model.json\"\n        s_rel = \"data/matches_curated.csv\"\n\n    m_file = ROOT / m_rel\n    s_file = ROOT / s_rel\n    m_bytes = m_file.read_bytes()\n    s_bytes = s_file.read_bytes()\n    artifact = json.loads(m_bytes)\n    temp = artifact.get(\"temperature\", 1.0)\n    _, scores = calibrated_score_probabilities(res[\"expected_goals\"][\"home\"], res[\"expected_goals\"][\"away\"], temp)\n\n    with s_file.open(encoding=\"utf-8\", newline=\"\") as f:\n        matched = [r for r in csv.DictReader(f) if r[\"competition\"] == league\n                   and r[\"season\"] == \"2026-27\" and r[\"date\"] == str(match_date)\n                   and r[\"home\"] == home and r[\"away\"] == away]\n    res[\"fixture\"] = matched[0] if matched else {\n        \"competition\": league, \"season\": \"2026-27\", \"date\": str(match_date),\n        \"home\": home, \"away\": away\n    }\n\n    res[\"score_distribution\"] = scores\n    res[\"scheduled_kickoff\"] = res.get(\"kickoff_verification\", {}).get(\"kickoff_utc\")\n    if not res.get(\"scheduled_kickoff\") and is_tff and res.get(\"fixture\", {}).get(\"time\"):\n        res[\"scheduled_kickoff\"] = f\"{match_date}T{res['fixture']['time']}:00+03:00\"\n\n    res[\"model_provenance\"] = {\n        \"model_sha256\": hashlib.sha256(m_bytes).hexdigest(),\n        \"model_path\": m_rel,\n        \"model_snapshot\": artifact,\n        \"source\": {\"path\": s_rel, \"sha256\": hashlib.sha256(s_bytes).hexdigest()},\n        \"model_code_sha256\": {},\n        \"model_source_code\": {},\n    }\n    return res\n\n\ndef run_adaptive(league: str, home: str, away: str, match_date: date, baseline: dict) -> dict | None:\n    \"\"\"Compute adaptive score mixture if the research artifact exists for the league.\"\"\"\n    slug = SLUGS.get(league)\n    if not slug:\n        return None\n    model_path = ROOT / \"reports/adaptive_score_model\" / f\"{slug}_model.json\"\n    if not model_path.exists():\n        return {\"status\": \"unavailable\", \"reason\": \"Adaptive model artifact does not exist\"}\n\n    artifact = json.loads(model_path.read_text(encoding=\"utf-8\"))\n    if artifact.get(\"league\") != league or not artifact.get(\"research_only\"):\n        raise ValueError(\"Artifact is not a matching research model\")\n    if date.fromisoformat(artifact[\"as_of\"]) > datetime.now(ISTANBUL).date():\n        raise ValueError(\"Artifact was trained with a later data cutoff\")\n\n    source = (ROOT / artifact[\"source\"][\"path\"]).resolve()\n    if not source.exists() or hashlib.sha256(source.read_bytes()).hexdigest() != artifact[\"source\"][\"sha256\"]:\n        return {\"status\": \"unavailable\", \"reason\": \"Research model source data version differs\"}\n\n    for name, digest in artifact[\"code_sha256\"].items():\n        code_file = ROOT / \"scripts\" / name\n        if not code_file.exists() or hashlib.sha256(code_file.read_bytes()).hexdigest() != digest:\n            return {\"status\": \"unavailable\", \"reason\": \"Research model code changed\"}\n\n    model = restore_state(artifact[\"state\"])\n    latest_result = str(model.last_date)\n    if match_date <= model.last_date or (match_date - model.last_date).days > 14:\n        return {\"status\": \"unavailable\", \"reason\": \"Research strength state is stale\"}\n\n    with source.open(encoding=\"utf-8\", newline=\"\") as file:\n        fixtures = [row for row in csv.DictReader(file) if row[\"competition\"] == league\n                    and row[\"season\"] == \"2026-27\" and row[\"date\"] == str(match_date)\n                    and row[\"home\"] == home and row[\"away\"] == away]\n    if not fixtures:\n        return {\"status\": \"unavailable\", \"reason\": \"Fixture not found in research source\"}\n    fixture = fixtures[0]\n\n    h_id = fixture.get(\"home_id\") or home\n    a_id = fixture.get(\"away_id\") or away\n    if h_id not in model.teams or a_id not in model.teams:\n        return {\"status\": \"unavailable\", \"reason\": \"Research model lacks history for a team\"}\n\n    _, _, home_rate, away_rate = model.predict({\"match_date\": match_date, \"home\": h_id, \"away\": a_id})\n    mixture = AdaptiveScoreMixture.restore(artifact[\"mixture\"])\n    forecast = mixture.forecast(match_date, home_rate, away_rate, artifact[\"temperature\"])\n    scores = forecast[\"scores\"]\n\n    return {\n        \"status\": \"ready\",\n        \"model\": artifact[\"model\"],\n        \"model_path\": f\"reports/adaptive_score_model/{slug}_model.json\",\n        \"model_sha256\": hashlib.sha256(model_path.read_bytes()).hexdigest(),\n        \"latest_result\": latest_result,\n        \"mixture_observed_through\": str(mixture.observed_through),\n        \"goal_rate_inputs\": {\"home\": home_rate, \"away\": away_rate},\n        \"expected_goals\": {\"home\": round(home_rate, 3), \"away\": round(away_rate, 3)},\n        \"probabilities\": dict(zip((\"home_win\", \"draw\", \"away_win\"),\n                                  [round(p, 4) for p in forecast[\"probabilities\"]])),\n        \"over_2_5\": round(sum(p for h, a, p in scores if h + a >= 3), 4),\n        \"btts\": round(sum(p for h, a, p in scores if h > 0 and a > 0), 4),\n        \"top_scores\": [{\"home\": h, \"away\": a, \"probability\": round(p, 4)}\n                       for h, a, p in sorted(scores, key=lambda item: item[2], reverse=True)[:5]],\n        \"weights\": forecast[\"weights\"],\n        \"effective_games\": forecast[\"effective_games\"],\n        \"raw_scores\": scores,\n        \"artifact\": artifact,\n        \"fixture\": fixture,\n    }\n\n\ndef run_joint(league: str, home: str, away: str, match_date: date, baseline: dict) -> dict | None:\n    \"\"\"Compute regularized joint attack/defense Poisson forecast if artifact exists.\"\"\"\n    slug = SLUGS.get(league)\n    if not slug:\n        return None\n    model_path = ROOT / \"reports/joint_goal_model\" / f\"{slug}_model.json\"\n    if not model_path.exists():\n        return {\"status\": \"unavailable\", \"reason\": \"Joint model artifact does not exist\"}\n\n    artifact = json.loads(model_path.read_text(encoding=\"utf-8\"))\n    source = (ROOT / artifact[\"source\"][\"path\"]).resolve()\n    if not source.exists() or hashlib.sha256(source.read_bytes()).hexdigest() != artifact[\"source\"][\"sha256\"]:\n        return {\"status\": \"unavailable\", \"reason\": \"Joint model source data version differs\"}\n\n    for name, digest in artifact[\"code_sha256\"].items():\n        code_file = ROOT / \"scripts\" / name\n        if not code_file.exists() or hashlib.sha256(code_file.read_bytes()).hexdigest() != digest:\n            return {\"status\": \"unavailable\", \"reason\": \"Joint model code changed\"}\n\n    model = JointGoalModel.restore(artifact[\"state\"])\n    is_tff = league in (\"Süper Lig\", \"Türkiye 1. Lig\")\n\n    with source.open(encoding=\"utf-8\", newline=\"\") as file:\n        fixtures = [row for row in csv.DictReader(file) if row[\"competition\"] == league\n                    and row[\"season\"] == \"2026-27\" and row[\"date\"] == str(match_date)\n                    and row[\"home\"] == home and row[\"away\"] == away]\n    if not fixtures:\n        return {\"status\": \"unavailable\", \"reason\": \"Fixture not found in joint model source\"}\n    fixture = fixtures[0]\n\n    h_key = fixture.get(\"home_id\") if is_tff and fixture.get(\"home_id\") else home\n    a_key = fixture.get(\"away_id\") if is_tff and fixture.get(\"away_id\") else away\n    if h_key not in model.teams or a_key not in model.teams:\n        return {\"status\": \"unavailable\", \"reason\": \"Joint model lacks history for a team\"}\n\n    sel = artifact[\"selected\"]\n    fc = model.forecast(h_key, a_key, match_date, uncertainty=sel[\"uncertainty\"])\n    matrix = fc[\"matrix\"]\n\n    limit = min(matrix.shape[0], 12)\n    scores_list = []\n    for r in range(limit + 1):\n        for c in range(limit + 1):\n            scores_list.append([int(r), int(c), float(matrix[r, c])])\n    total_mass = sum(p for _, _, p in scores_list)\n    scores_list = [[h, a, p / total_mass] for h, a, p in scores_list]\n\n    clean_hw = sum(p for h, a, p in scores_list if h > a)\n    clean_dr = sum(p for h, a, p in scores_list if h == a)\n    clean_aw = sum(p for h, a, p in scores_list if h < a)\n    clean_over = sum(p for h, a, p in scores_list if h + a >= 3)\n    clean_btts = sum(p for h, a, p in scores_list if h > 0 and a > 0)\n\n    flat_indices = np.argsort(matrix.ravel())[::-1][:5]\n    top_scores = []\n    for idx in flat_indices:\n        r, c = np.unravel_index(idx, matrix.shape)\n        top_scores.append({\"home\": int(r), \"away\": int(c), \"probability\": round(float(matrix[r, c]), 4)})\n\n    return {\n        \"status\": \"ready\",\n        \"model\": artifact[\"model\"],\n        \"model_path\": f\"reports/joint_goal_model/{slug}_model.json\",\n        \"model_sha256\": hashlib.sha256(model_path.read_bytes()).hexdigest(),\n        \"latest_result\": str(model.latest_training_result or baseline.get(\"latest_result\")),\n        \"expected_goals\": {\"home\": round(float(fc[\"expected_goals\"][0]), 3),\n                           \"away\": round(float(fc[\"expected_goals\"][1]), 3)},\n        \"probabilities\": {\"home_win\": round(clean_hw, 4), \"draw\": round(clean_dr, 4), \"away_win\": round(clean_aw, 4)},\n        \"over_2_5\": round(clean_over, 4),\n        \"btts\": round(clean_btts, 4),\n        \"top_scores\": top_scores,\n        \"selected_hyperparameters\": sel,\n        \"raw_scores\": scores_list,\n        \"exact_probabilities\": {\"home_win\": clean_hw, \"draw\": clean_dr, \"away_win\": clean_aw},\n        \"exact_over_2_5\": clean_over,\n        \"exact_btts\": clean_btts,\n        \"artifact\": artifact,\n        \"fixture\": fixture,\n    }\n\n\ndef archive_forecast(\n    baseline: dict,\n    adaptive: dict | None,\n    selected: str,\n    corners: dict,\n    generation: str,\n    archive_directory: Path,\n) -> Path:\n    \"\"\"Save an immutable prospective forecast record following strict pre-match validation.\"\"\"\n    verify_generation(ROOT, generation)\n\n    scheduled_str = baseline.get(\"scheduled_kickoff\")\n    kickoff = None\n    if scheduled_str:\n        kickoff = datetime.fromisoformat(scheduled_str)\n        if kickoff.tzinfo is None:\n            kickoff = kickoff.replace(tzinfo=ISTANBUL)\n\n    now = datetime.now(ISTANBUL)\n    fixture = baseline.get(\"fixture\") or {\n        \"competition\": baseline.get(\"league\"), \"season\": \"2026-27\",\n        \"date\": baseline.get(\"date\"), \"home\": baseline.get(\"home\"), \"away\": baseline.get(\"away\")\n    }\n    validate_prematch_kickoff(fixture, now, kickoff)\n\n    if selected == \"adaptive\":\n        if not adaptive or adaptive.get(\"status\") != \"ready\":\n            raise ValueError(\"Adaptive model is unavailable or not ready for archiving\")\n\n        artifact = adaptive.get(\"artifact\", {})\n        provenance = adaptive.get(\"model_provenance\") or {\n            \"model_sha256\": adaptive.get(\"model_sha256\") or hashlib.sha256(json.dumps(artifact).encode(\"utf-8\")).hexdigest(),\n            \"model_path\": adaptive.get(\"model_path\"),\n            \"model_snapshot\": artifact,\n            \"source\": artifact.get(\"source\") or baseline.get(\"model_provenance\", {}).get(\"source\"),\n            \"model_code_sha256\": artifact.get(\"code_sha256\", {}),\n            \"model_source_code\": {name: (ROOT / \"scripts\" / name).read_text(encoding=\"utf-8\")\n                                  for name in artifact.get(\"code_sha256\", {})},\n        }\n\n        # Check source and model integrity\n        source_path = ROOT / provenance[\"source\"][\"path\"]\n        if not source_path.exists() or hashlib.sha256(source_path.read_bytes()).hexdigest() != provenance[\"source\"][\"sha256\"]:\n            raise ValueError(\"Research source file has changed\")\n        if provenance.get(\"model_path\"):\n            mp = ROOT / provenance[\"model_path\"]\n            if mp.exists() and hashlib.sha256(mp.read_bytes()).hexdigest() != provenance[\"model_sha256\"]:\n                raise ValueError(\"Research model file has changed\")\n\n        raw_scores = adaptive[\"raw_scores\"]\n        scores_clean = [list(c) for c in raw_scores]\n        hw = sum(p for h, a, p in scores_clean if h > a)\n        dr = sum(p for h, a, p in scores_clean if h == a)\n        aw = sum(p for h, a, p in scores_clean if h < a)\n        over_2_5 = sum(p for h, a, p in scores_clean if h + a >= 3)\n        btts = sum(p for h, a, p in scores_clean if h > 0 and a > 0)\n\n        payload = {\n            \"kind\": \"prospective_research_forecast\",\n            \"model\": provenance[\"model_snapshot\"].get(\"model\", \"daily_shrunk_score_mixture_v1\"),\n            \"league\": baseline[\"league\"],\n            \"home\": baseline[\"home\"],\n            \"away\": baseline[\"away\"],\n            \"date\": baseline[\"date\"],\n            \"season\": fixture.get(\"season\") or season_for(date.fromisoformat(baseline[\"date\"])),\n            \"fixture\": fixture_identity(fixture),\n            \"generated_at\": now.isoformat(),\n            \"kickoff\": kickoff.isoformat() if kickoff else None,\n            \"kickoff_basis\": \"verified_timestamp\" if kickoff else \"future_fixture_date\",\n            \"model_sha256\": provenance[\"model_sha256\"],\n            \"source\": provenance[\"source\"],\n            \"model_snapshot\": provenance[\"model_snapshot\"],\n            \"model_source_code\": provenance.get(\"model_source_code\", {}),\n            \"model_code_sha256\": provenance.get(\"model_code_sha256\", {}),\n            \"forecast_code_sha256\": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),\n            \"forecast_source_code\": Path(__file__).read_text(encoding=\"utf-8\"),\n            \"latest_result\": adaptive.get(\"latest_result\") or baseline.get(\"latest_result\"),\n            \"mixture_observed_through\": adaptive.get(\"mixture_observed_through\", baseline.get(\"latest_result\")),\n            \"temperature\": provenance[\"model_snapshot\"].get(\"temperature\", 1.0),\n            \"rho_grid\": RHO_GRID,\n            \"expert_weights\": adaptive.get(\"weights\", []),\n            \"effective_games\": adaptive.get(\"effective_games\", 0),\n            \"goal_rate_inputs\": adaptive.get(\"goal_rate_inputs\", {}),\n            \"probabilities\": {\"home_win\": hw, \"draw\": dr, \"away_win\": aw},\n            \"over_2_5\": over_2_5,\n            \"btts\": btts,\n            \"scores\": scores_clean,\n            \"corners\": corners,\n            \"pending_prior_fixtures\": baseline.get(\"pending_prior_fixtures\", 0),\n            \"research_only\": True,\n            \"note\": \"Archived adaptive model forecast.\",\n        }\n\n    elif selected == \"baseline\":\n        provenance = baseline[\"model_provenance\"]\n        source_path = ROOT / provenance[\"source\"][\"path\"]\n        if not source_path.exists() or hashlib.sha256(source_path.read_bytes()).hexdigest() != provenance[\"source\"][\"sha256\"]:\n            raise ValueError(\"Baseline source file has changed\")\n        if provenance.get(\"model_path\"):\n            mp = ROOT / provenance[\"model_path\"]\n            if mp.exists() and hashlib.sha256(mp.read_bytes()).hexdigest() != provenance[\"model_sha256\"]:\n                raise ValueError(\"Baseline model file has changed\")\n\n        raw_scores = baseline[\"score_distribution\"]\n        scores_clean = [list(c) for c in raw_scores]\n        hw = sum(p for h, a, p in scores_clean if h > a)\n        dr = sum(p for h, a, p in scores_clean if h == a)\n        aw = sum(p for h, a, p in scores_clean if h < a)\n        over_2_5 = sum(p for h, a, p in scores_clean if h + a >= 3)\n        btts = sum(p for h, a, p in scores_clean if h > 0 and a > 0)\n\n        payload = {\n            \"kind\": \"prospective_research_forecast\",\n            \"model\": provenance[\"model_snapshot\"].get(\"model\", \"calibrated_poisson_league_v1\"),\n            \"league\": baseline[\"league\"],\n            \"home\": baseline[\"home\"],\n            \"away\": baseline[\"away\"],\n            \"date\": baseline[\"date\"],\n            \"season\": fixture.get(\"season\") or season_for(date.fromisoformat(baseline[\"date\"])),\n            \"fixture\": fixture_identity(fixture),\n            \"generated_at\": now.isoformat(),\n            \"kickoff\": kickoff.isoformat() if kickoff else None,\n            \"kickoff_basis\": \"verified_timestamp\" if kickoff else \"future_fixture_date\",\n            \"model_sha256\": provenance[\"model_sha256\"],\n            \"source\": provenance[\"source\"],\n            \"model_snapshot\": provenance[\"model_snapshot\"],\n            \"model_source_code\": provenance.get(\"model_source_code\", {}),\n            \"model_code_sha256\": provenance.get(\"model_code_sha256\", {}),\n            \"forecast_code_sha256\": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),\n            \"forecast_source_code\": Path(__file__).read_text(encoding=\"utf-8\"),\n            \"latest_result\": baseline.get(\"latest_result\"),\n            \"probabilities\": {\"home_win\": hw, \"draw\": dr, \"away_win\": aw},\n            \"over_2_5\": over_2_5,\n            \"btts\": btts,\n            \"scores\": scores_clean,\n            \"corners\": corners,\n            \"pending_prior_fixtures\": baseline.get(\"pending_prior_fixtures\", 0),\n            \"research_only\": True,\n            \"note\": \"Archived baseline model forecast.\",\n        }\n\n    elif selected == \"joint\":\n        candidate = adaptive  # Passed in position of candidate\n        if not candidate or candidate.get(\"status\") != \"ready\":\n            raise ValueError(\"Joint model is unavailable or not ready for archiving\")\n        artifact = candidate.get(\"artifact\", {})\n        provenance = candidate.get(\"model_provenance\") or {\n            \"model_sha256\": candidate.get(\"model_sha256\") or hashlib.sha256(json.dumps(artifact).encode(\"utf-8\")).hexdigest(),\n            \"model_path\": candidate.get(\"model_path\"),\n            \"model_snapshot\": artifact,\n            \"source\": artifact.get(\"source\") or baseline.get(\"model_provenance\", {}).get(\"source\"),\n            \"model_code_sha256\": artifact.get(\"code_sha256\", {}),\n            \"model_source_code\": {name: (ROOT / \"scripts\" / name).read_text(encoding=\"utf-8\")\n                                  for name in artifact.get(\"code_sha256\", {})},\n        }\n        source_path = ROOT / provenance[\"source\"][\"path\"]\n        if not source_path.exists() or hashlib.sha256(source_path.read_bytes()).hexdigest() != provenance[\"source\"][\"sha256\"]:\n            raise ValueError(\"Research source file has changed\")\n        if provenance.get(\"model_path\"):\n            mp = ROOT / provenance[\"model_path\"]\n            if mp.exists() and hashlib.sha256(mp.read_bytes()).hexdigest() != provenance[\"model_sha256\"]:\n                raise ValueError(\"Research model file has changed\")\n\n        raw_scores = candidate[\"raw_scores\"]\n        scores_clean = [list(c) for c in raw_scores]\n        hw = candidate[\"exact_probabilities\"][\"home_win\"]\n        dr = candidate[\"exact_probabilities\"][\"draw\"]\n        aw = candidate[\"exact_probabilities\"][\"away_win\"]\n        over_2_5 = candidate[\"exact_over_2_5\"]\n        btts = candidate[\"exact_btts\"]\n\n        payload = {\n            \"kind\": \"prospective_research_forecast\",\n            \"model\": provenance[\"model_snapshot\"].get(\"model\", \"joint_regularized_poisson_laplace_v1\"),\n            \"league\": baseline[\"league\"],\n            \"home\": baseline[\"home\"],\n            \"away\": baseline[\"away\"],\n            \"date\": baseline[\"date\"],\n            \"season\": fixture.get(\"season\") or season_for(date.fromisoformat(baseline[\"date\"])),\n            \"fixture\": fixture_identity(fixture),\n            \"generated_at\": now.isoformat(),\n            \"kickoff\": kickoff.isoformat() if kickoff else None,\n            \"kickoff_basis\": \"verified_timestamp\" if kickoff else \"future_fixture_date\",\n            \"model_sha256\": provenance[\"model_sha256\"],\n            \"source\": provenance[\"source\"],\n            \"model_snapshot\": provenance[\"model_snapshot\"],\n            \"model_source_code\": provenance.get(\"model_source_code\", {}),\n            \"model_code_sha256\": provenance.get(\"model_code_sha256\", {}),\n            \"forecast_code_sha256\": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),\n            \"forecast_source_code\": Path(__file__).read_text(encoding=\"utf-8\"),\n            \"latest_result\": candidate.get(\"latest_result\") or baseline.get(\"latest_result\"),\n            \"goal_rate_inputs\": candidate.get(\"expected_goals\", {}),\n            \"probabilities\": {\"home_win\": hw, \"draw\": dr, \"away_win\": aw},\n            \"over_2_5\": over_2_5,\n            \"btts\": btts,\n            \"scores\": scores_clean,\n            \"corners\": corners,\n            \"pending_prior_fixtures\": baseline.get(\"pending_prior_fixtures\", 0),\n            \"research_only\": True,\n            \"note\": \"Archived joint regularized Poisson forecast.\",\n        }\n\n    else:\n        raise ValueError(f\"Unknown archive model {selected}\")\n\n    archive_directory.mkdir(parents=True, exist_ok=True)\n    path = archive_directory / f\"{uuid.uuid4().hex}.json\"\n    with path.open(\"x\", encoding=\"utf-8\") as handle:\n        handle.write(json.dumps(payload, ensure_ascii=False, indent=2) + \"\\n\")\n    return path\n\n\ndef format_text_output(output: dict) -> str:\n    lines = []\n    lines.append(f\"{output['league']} | {output['date']} | {output['home']} - {output['away']}\")\n    lines.append(\"=\" * 65)\n\n    b = output[\"baseline\"]\n    lines.append(\"[1] SKOR VE MAÇ SONUCU TAHMİNLERİ\")\n    lines.append(f\"  Referans Model: {b['model']}\")\n    lines.append(f\"  Beklenen Gol : {output['home']} {b['expected_goals']['home']:.2f} - \"\n                 f\"{output['away']} {b['expected_goals']['away']:.2f} (Toplam {sum(b['expected_goals'].values()):.2f})\")\n    lines.append(f\"  1-X-2        : 1 %{b['probabilities']['home_win']*100:.1f} | \"\n                 f\"X %{b['probabilities']['draw']*100:.1f} | 2 %{b['probabilities']['away_win']*100:.1f}\")\n    lines.append(f\"  2,5 Üst / KG : 2,5 Üst %{b['total_goals']['over_2_5']*100:.1f} | \"\n                 f\"KG Var %{b['both_teams_score']*100:.1f}\")\n    top3 = \", \".join(f\"{s['home']}-{s['away']} (%{s['probability']*100:.1f})\" for s in b[\"top_scores\"][:3])\n    lines.append(f\"  Olası Skorlar: {top3}\")\n\n    jt = output.get(\"joint\")\n    if jt and jt.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"  Araştırma Modeli 1 (Ortak Hücum/Savunma — Joint Model):\")\n        lines.append(f\"  Beklenen Gol : {output['home']} {jt['expected_goals']['home']:.2f} - \"\n                     f\"{output['away']} {jt['expected_goals']['away']:.2f}\")\n        lines.append(f\"  1-X-2        : 1 %{jt['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{jt['probabilities']['draw']*100:.1f} | 2 %{jt['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"  2,5 Üst / KG : 2,5 Üst %{jt['over_2_5']*100:.1f} | KG Var %{jt['btts']*100:.1f}\")\n\n    ad = output.get(\"adaptive\")\n    if ad and ad.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"  Araştırma Modeli 2 (Uyarlamalı Skor Karışımı):\")\n        lines.append(f\"  1-X-2        : 1 %{ad['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{ad['probabilities']['draw']*100:.1f} | 2 %{ad['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"  2,5 Üst / KG : 2,5 Üst %{ad['over_2_5']*100:.1f} | KG Var %{ad['btts']*100:.1f}\")\n\n    corners = output.get(\"corners\", {})\n    if corners:\n        lines.append(\"\")\n        lines.append(\"[2] KORNER İSTATİSTİKİ BEKLENTİSİ\")\n        lines.append(f\"  {corners['summary_text']}\")\n        lines.append(f\"  Detay        : {output['home']} ~{corners['expected_corners']['home']:.1f} | \"\n                     f\"{output['away']} ~{corners['expected_corners']['away']:.1f}\")\n        lines.append(f\"  Barajlar     : 8,5 Üst %{corners['total_corners']['over_8_5']*100:.1f} | \"\n                     f\"9,5 Üst %{corners['total_corners']['over_9_5']*100:.1f} | \"\n                     f\"10,5 Üst %{corners['total_corners']['over_10_5']*100:.1f}\")\n        lines.append(f\"  Not          : {corners['scope_note']}\")\n\n    cards = b.get(\"yellow_cards\", {})\n    if cards.get(\"status\") == \"research_model\":\n        lines.append(\"\")\n        lines.append(\"[3] SARI KART ARAŞTIRMA MODELİ\")\n        ey = cards[\"expected_yellow\"]\n        lines.append(f\"  Beklenen Kart: {ey['home']:.2f} + {ey['away']:.2f} = {ey['total']:.2f}; \"\n                     f\"4,5 Üst %{cards['total_yellow']['over_4_5']*100:.1f}\")\n\n    if output.get(\"archived_path\"):\n        lines.append(\"\")\n        lines.append(f\"[KAYIT] Maç öncesi tahmin arşive eklendi ({output.get('archived_model')}): {output['archived_path']}\")\n\n    return \"\\n\".join(lines)\n\n\ndef format_markdown_output(output: dict) -> str:\n    lines = []\n    lines.append(f\"# {output['league']} — {output['home']} vs {output['away']}\")\n    lines.append(f\"**Tarih:** {output['date']}\")\n    lines.append(\"\")\n    lines.append(\"## 1. Skor ve Maç Sonucu Dağılımı\")\n    b = output[\"baseline\"]\n    lines.append(f\"- **Beklenen Gol:** {output['home']} **{b['expected_goals']['home']:.2f}** — \"\n                 f\"{output['away']} **{b['expected_goals']['away']:.2f}**\")\n    lines.append(f\"- **1-X-2 Olasılıkları:** Ev: **%{b['probabilities']['home_win']*100:.1f}** | \"\n                 f\"Beraberlik: **%{b['probabilities']['draw']*100:.1f}** | \"\n                 f\"Dep: **%{b['probabilities']['away_win']*100:.1f}**\")\n    lines.append(f\"- **Toplam Gol & KG:** 2,5 Üst **%{b['total_goals']['over_2_5']*100:.1f}** | \"\n                 f\"KG Var **%{b['both_teams_score']*100:.1f}**\")\n    top_scores = \", \".join(f\"`{s['home']}-{s['away']}` (%{s['probability']*100:.1f})\" for s in b[\"top_scores\"][:5])\n    lines.append(f\"- **Öne Çıkan Skorlar:** {top_scores}\")\n\n    jt = output.get(\"joint\")\n    if jt and jt.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"### Ortak Hücum/Savunma Araştırma Modeli (Joint Model)\")\n        lines.append(f\"- Beklenen Gol: Ev {jt['expected_goals']['home']:.2f} — Dep {jt['expected_goals']['away']:.2f}\")\n        lines.append(f\"- 1-X-2: Ev %{jt['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{jt['probabilities']['draw']*100:.1f} | Dep %{jt['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"- 2,5 Üst: %{jt['over_2_5']*100:.1f} | KG Var: %{jt['btts']*100:.1f}\")\n\n    ad = output.get(\"adaptive\")\n    if ad and ad.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"### Uyarlamalı Araştırma Modeli Karşılaştırması\")\n        lines.append(f\"- 1-X-2: Ev %{ad['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{ad['probabilities']['draw']*100:.1f} | Dep %{ad['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"- 2,5 Üst: %{ad['over_2_5']*100:.1f} | KG Var: %{ad['btts']*100:.1f}\")\n\n    corners = output.get(\"corners\", {})\n    if corners:\n        exp = corners[\"expected_corners\"]\n        lines.append(\"\")\n        lines.append(\"## 2. Korner İstatistiki Beklentisi\")\n        lines.append(f\"- **Beklenen Toplam Korner:** **~{exp['rounded_estimate']}** \"\n                     f\"({output['home']} ~{exp['home']:.1f} + {output['away']} ~{exp['away']:.1f} = {exp['total']:.1f})\")\n        lines.append(f\"- **Baraj Olasılıkları:** 8,5 Üst: **%{corners['total_corners']['over_8_5']*100:.1f}** | \"\n                     f\"9,5 Üst: **%{corners['total_corners']['over_9_5']*100:.1f}** | \"\n                     f\"10,5 Üst: **%{corners['total_corners']['over_10_5']*100:.1f}**\")\n        lines.append(f\"> [!NOTE]\\n> {corners['scope_note']}\")\n\n    cards = b.get(\"yellow_cards\", {})\n    if cards.get(\"status\") == \"research_model\":\n        lines.append(\"\")\n        lines.append(\"## 3. Sarı Kart Beklentisi\")\n        ey = cards[\"expected_yellow\"]\n        lines.append(f\"- Toplam beklenen sarı kart: **{ey['total']:.2f}** (4,5 Üst: %{cards['total_yellow']['over_4_5']*100:.1f})\")\n\n    if output.get(\"archived_path\"):\n        lines.append(\"\")\n        lines.append(f\"**Arşiv Kaydı ({output.get('archived_model')}):** `{output['archived_path']}`\")\n\n    return \"\\n\".join(lines)\n\n\ndef main() -> None:\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument(\"--league\", choices=tuple(SLUGS), required=True)\n    parser.add_argument(\"--home\", required=True)\n    parser.add_argument(\"--away\", required=True)\n    parser.add_argument(\"--date\", type=date.fromisoformat, required=True)\n    parser.add_argument(\"--model\", choices=(\"baseline\", \"adaptive\", \"joint\", \"all\"), default=\"all\")\n    parser.add_argument(\"--format\", choices=(\"text\", \"json\", \"markdown\"), default=\"text\")\n    parser.add_argument(\"--archive\", action=\"store_true\", help=\"Archive pre-match forecast\")\n    parser.add_argument(\"--archive-model\", choices=(\"baseline\", \"adaptive\"), default=None)\n    args = parser.parse_args()\n\n    baseline = run_baseline(args.league, args.home, args.away, args.date)\n    adaptive = None\n    joint = None\n\n    if args.model in (\"adaptive\", \"all\"):\n        adaptive = run_adaptive(args.league, args.home, args.away, args.date, baseline)\n    if args.model in (\"joint\", \"all\"):\n        joint = run_joint(args.league, args.home, args.away, args.date, baseline)\n\n    if \"corners\" in baseline and baseline[\"corners\"]:\n        corners = baseline[\"corners\"]\n    elif \"expected_goals\" in baseline:\n        corners = calculate_corner_expectation(\n            args.league, args.home, args.away,\n            baseline[\"expected_goals\"][\"home\"], baseline[\"expected_goals\"][\"away\"]\n        )\n    else:\n        corners = calculate_corner_expectation(args.league, args.home, args.away, 1.35, 1.35)\n\n    output = {\n        \"league\": args.league,\n        \"home\": args.home,\n        \"away\": args.away,\n        \"date\": str(args.date),\n        \"baseline\": baseline,\n        \"adaptive\": adaptive,\n        \"joint\": joint,\n        \"corners\": corners,\n        \"archived_path\": None,\n        \"archived_model\": None,\n    }\n\n    if args.archive:\n        generation = generation_token(ROOT)\n        # Select archive model: if explicitly requested use it; else if model is baseline use baseline;\n        # otherwise prefer adaptive if ready, fallback to baseline.\n        target_model = args.archive_model\n        if target_model is None:\n            if args.model == \"baseline\":\n                target_model = \"baseline\"\n            elif adaptive and adaptive.get(\"status\") == \"ready\":\n                target_model = \"adaptive\"\n            else:\n                target_model = \"baseline\"\n\n        path = archive_forecast(baseline, adaptive, target_model, corners, generation, ROOT / \"data/prematch_forecasts\")\n        output[\"archived_path\"] = str(path)\n        output[\"archived_model\"] = target_model\n\n    sys.stdout.reconfigure(encoding=\"utf-8\")\n    if args.format == \"json\":\n        clean_out = {}\n        for k, v in output.items():\n            if k in (\"adaptive\", \"joint\") and v and isinstance(v, dict):\n                clean_out[k] = {vk: vv for vk, vv in v.items() if vk not in (\"raw_scores\", \"artifact\", \"fixture\", \"exact_probabilities\")}\n            elif k == \"baseline\" and v and isinstance(v, dict):\n                clean_out[k] = {vk: vv for vk, vv in v.items() if vk not in (\"score_distribution\", \"model_provenance\")}\n            else:\n                clean_out[k] = v\n        print(json.dumps(clean_out, ensure_ascii=False, indent=2))\n    elif args.format == \"markdown\":\n        print(format_markdown_output(output))\n    else:\n        print(format_text_output(output))\n\n\nif __name__ == \"__main__\":\n    main()\n",
+  "latest_result": "2026-10-26",
+  "probabilities": {
+    "home_win": 0.5721793819419643,
+    "draw": 0.23629020622365382,
+    "away_win": 0.19153041183438183
+  },
+  "over_2_5": 0.4544102147357995,
+  "btts": 0.4615308897832511,
+  "scores": [
+    [
+      0,
+      0,
+      0.07948703525733578
+    ],
+    [
+      0,
+      1,
+      0.06831856282339607
+    ],
+    [
+      0,
+      2,
+      0.03029928261217617
+    ],
+    [
+      0,
+      3,
+      0.008958487892333415
+    ],
+    [
+      0,
+      4,
+      0.001986544690124937
+    ],
+    [
+      0,
+      5,
+      0.0003524130280281635
+    ],
+    [
+      0,
+      6,
+      5.20983926434968e-05
+    ],
+    [
+      0,
+      7,
+      6.601610610683094e-06
+    ],
+    [
+      0,
+      8,
+      7.319535764594892e-07
+    ],
+    [
+      0,
+      9,
+      7.213809136884085e-08
+    ],
+    [
+      0,
+      10,
+      6.3986487044161755e-09
+    ],
+    [
+      0,
+      11,
+      5.159637637106487e-10
+    ],
+    [
+      0,
+      12,
+      3.8138321534278876e-11
+    ],
+    [
+      1,
+      0,
+      0.14322415547238296
+    ],
+    [
+      1,
+      1,
+      0.11125689043119931
+    ],
+    [
+      1,
+      2,
+      0.047812267962014016
+    ],
+    [
+      1,
+      3,
+      0.014136493894102129
+    ],
+    [
+      1,
+      4,
+      0.003134767521017151
+    ],
+    [
+      1,
+      5,
+      0.0005561077582284421
+    ],
+    [
+      1,
+      6,
+      8.221126359143797e-05
+    ],
+    [
+      1,
+      7,
+      1.0417341543657922e-05
+    ],
+    [
+      1,
+      8,
+      1.155022743653074e-06
+    ],
+    [
+      1,
+      9,
+      1.1383390818003087e-07
+    ],
+    [
+      1,
+      10,
+      1.0097067655568726e-08
+    ],
+    [
+      1,
+      11,
+      8.141908191354038e-10
+    ],
+    [
+      1,
+      12,
+      6.018227138109208e-11
+    ],
+    [
+      2,
+      0,
+      0.11300385866771018
+    ],
+    [
+      2,
+      1,
+      0.10023442263825894
+    ],
+    [
+      2,
+      2,
+      0.03893117798502094
+    ],
+    [
+      2,
+      3,
+      0.011153693682446585
+    ],
+    [
+      2,
+      4,
+      0.002473331574082533
+    ],
+    [
+      2,
+      5,
+      0.00043876902124224086
+    ],
+    [
+      2,
+      6,
+      6.486468697364458e-05
+    ],
+    [
+      2,
+      7,
+      8.219282477946106e-06
+    ],
+    [
+      2,
+      8,
+      9.113129447422758e-07
+    ],
+    [
+      2,
+      9,
+      8.981495355404439e-08
+    ],
+    [
+      2,
+      10,
+      7.966586380243729e-09
+    ],
+    [
+      2,
+      11,
+      6.423965562978339e-10
+    ],
+    [
+      2,
+      12,
+      4.748381211968166e-11
+    ],
+    [
+      3,
+      0,
+      0.05944002965921553
+    ],
+    [
+      3,
+      1,
+      0.05272330630772418
+    ],
+    [
+      3,
+      2,
+      0.023382786347475676
+    ],
+    [
+      3,
+      3,
+      0.006054602754349104
+    ],
+    [
+      3,
+      4,
+      0.0013009724079674119
+    ],
+    [
+      3,
+      5,
+      0.00023079250517341862
+    ],
+    [
+      3,
+      6,
+      3.411882534813703e-05
+    ],
+    [
+      3,
+      7,
+      4.323342583399649e-06
+    ],
+    [
+      3,
+      8,
+      4.793506089344369e-07
+    ],
+    [
+      3,
+      9,
+      4.724266556942733e-08
+    ],
+    [
+      3,
+      10,
+      4.190424436008198e-09
+    ],
+    [
+      3,
+      11,
+      3.3790058861266047e-10
+    ],
+    [
+      3,
+      12,
+      2.4976485174952542e-11
+    ],
+    [
+      4,
+      0,
+      0.02344909170056054
+    ],
+    [
+      4,
+      1,
+      0.020799344338397197
+    ],
+    [
+      4,
+      2,
+      0.009224509214079161
+    ],
+    [
+      4,
+      3,
+      0.002727379890962736
+    ],
+    [
+      4,
+      4,
+      0.0005296589194264935
+    ],
+    [
+      4,
+      5,
+      9.10476432909137e-05
+    ],
+    [
+      4,
+      6,
+      1.345987659984007e-05
+    ],
+    [
+      4,
+      7,
+      1.7055586491511628e-06
+    ],
+    [
+      4,
+      8,
+      1.8910381522463548e-07
+    ],
+    [
+      4,
+      9,
+      1.8637231567139093e-08
+    ],
+    [
+      4,
+      10,
+      1.6531224400052355e-09
+    ],
+    [
+      4,
+      11,
+      1.3330178220769464e-10
+    ],
+    [
+      4,
+      12,
+      9.853223401518786e-12
+    ],
+    [
+      5,
+      0,
+      0.007400533340696898
+    ],
+    [
+      5,
+      1,
+      0.006564273073198149
+    ],
+    [
+      5,
+      2,
+      0.0029112551079633797
+    ],
+    [
+      5,
+      3,
+      0.0008607610935878386
+    ],
+    [
+      5,
+      4,
+      0.00019087377250310344
+    ],
+    [
+      5,
+      5,
+      2.9654246971855572e-05
+    ],
+    [
+      5,
+      6,
+      4.247937054909521e-06
+    ],
+    [
+      5,
+      7,
+      5.382743096721064e-07
+    ],
+    [
+      5,
+      8,
+      5.968116408489489e-08
+    ],
+    [
+      5,
+      9,
+      5.881910282589092e-09
+    ],
+    [
+      5,
+      10,
+      5.217254420656517e-10
+    ],
+    [
+      5,
+      11,
+      4.207004246474838e-11
+    ],
+    [
+      5,
+      12,
+      3.1096773055193253e-12
+    ],
+    [
+      6,
+      0,
+      0.0019463402686032835
+    ],
+    [
+      6,
+      1,
+      0.0017264038182511123
+    ],
+    [
+      6,
+      2,
+      0.0007656600933943686
+    ],
+    [
+      6,
+      3,
+      0.00022638016761360142
+    ],
+    [
+      6,
+      4,
+      5.019980216831618e-05
+    ],
+    [
+      6,
+      5,
+      8.905444904659282e-06
+    ],
+    [
+      6,
+      6,
+      1.152962064640239e-06
+    ],
+    [
+      6,
+      7,
+      1.415661434437639e-07
+    ],
+    [
+      6,
+      8,
+      1.569614615432735e-08
+    ],
+    [
+      6,
+      9,
+      1.5469424043209305e-09
+    ],
+    [
+      6,
+      10,
+      1.3721379126326634e-10
+    ],
+    [
+      6,
+      11,
+      1.1064421168228821e-11
+    ],
+    [
+      6,
+      12,
+      8.178451313515821e-13
+    ],
+    [
+      7,
+      0,
+      0.0004387607062651404
+    ],
+    [
+      7,
+      1,
+      0.0003891807464571796
+    ],
+    [
+      7,
+      2,
+      0.00017260166105375921
+    ],
+    [
+      7,
+      3,
+      5.103255778489476e-05
+    ],
+    [
+      7,
+      4,
+      1.1316469688800426e-05
+    ],
+    [
+      7,
+      5,
+      2.007541722793193e-06
+    ],
+    [
+      7,
+      6,
+      2.967815846862603e-07
+    ],
+    [
+      7,
+      7,
+      3.29343849062865e-08
+    ],
+    [
+      7,
+      8,
+      3.538359804504082e-09
+    ],
+    [
+      7,
+      9,
+      3.4872501628834706e-10
+    ],
+    [
+      7,
+      10,
+      3.093190894477635e-11
+    ],
+    [
+      7,
+      11,
+      2.4942366576378697e-12
+    ],
+    [
+      7,
+      12,
+      1.8436565961039965e-13
+    ],
+    [
+      8,
+      0,
+      8.654554931079908e-05
+    ],
+    [
+      8,
+      1,
+      7.676590223867879e-05
+    ],
+    [
+      8,
+      2,
+      3.404567764285405e-05
+    ],
+    [
+      8,
+      3,
+      1.0066172023070506e-05
+    ],
+    [
+      8,
+      4,
+      2.232173646115887e-06
+    ],
+    [
+      8,
+      5,
+      3.95987604820958e-07
+    ],
+    [
+      8,
+      6,
+      5.854016757936493e-08
+    ],
+    [
+      8,
+      7,
+      7.417875520413812e-09
+    ],
+    [
+      8,
+      8,
+      7.202780854990728e-10
+    ],
+    [
+      8,
+      9,
+      6.878600946287656e-11
+    ],
+    [
+      8,
+      10,
+      6.101319039357144e-12
+    ],
+    [
+      8,
+      11,
+      4.919881807190706e-13
+    ],
+    [
+      8,
+      12,
+      3.636612635815138e-14
+    ],
+    [
+      9,
+      0,
+      1.5174319645826774e-05
+    ],
+    [
+      9,
+      1,
+      1.3459621525848348e-05
+    ],
+    [
+      9,
+      2,
+      5.969342146713745e-06
+    ],
+    [
+      9,
+      3,
+      1.7649354947116955e-06
+    ],
+    [
+      9,
+      4,
+      3.91374445952319e-07
+    ],
+    [
+      9,
+      5,
+      6.942982671194133e-08
+    ],
+    [
+      9,
+      6,
+      1.0264042715581986e-08
+    ],
+    [
+      9,
+      7,
+      1.3006008412458885e-09
+    ],
+    [
+      9,
+      8,
+      1.442041182731381e-10
+    ],
+    [
+      9,
+      9,
+      1.2446458671356255e-11
+    ],
+    [
+      9,
+      10,
+      1.0697646049006195e-12
+    ],
+    [
+      9,
+      11,
+      8.626192768607705e-14
+    ],
+    [
+      9,
+      12,
+      6.376194154795876e-15
+    ],
+    [
+      10,
+      0,
+      2.3945076401114643e-06
+    ],
+    [
+      10,
+      1,
+      2.1239282767788686e-06
+    ],
+    [
+      10,
+      2,
+      9.419621907514288e-07
+    ],
+    [
+      10,
+      3,
+      2.7850682106550554e-07
+    ],
+    [
+      10,
+      4,
+      6.175888757127592e-08
+    ],
+    [
+      10,
+      5,
+      1.0956026655144337e-08
+    ],
+    [
+      10,
+      6,
+      1.6196659405188368e-09
+    ],
+    [
+      10,
+      7,
+      2.0523481274860115e-10
+    ],
+    [
+      10,
+      8,
+      2.275540986350119e-11
+    ],
+    [
+      10,
+      9,
+      2.2426720609917304e-12
+    ],
+    [
+      10,
+      10,
+      1.742113395187592e-13
+    ],
+    [
+      10,
+      11,
+      1.3612132188862953e-14
+    ],
+    [
+      10,
+      12,
+      1.0061634376267888e-15
+    ],
+    [
+      11,
+      0,
+      3.43503005099626e-07
+    ],
+    [
+      11,
+      1,
+      3.0468716552336837e-07
+    ],
+    [
+      11,
+      2,
+      1.351287579096139e-07
+    ],
+    [
+      11,
+      3,
+      3.995306942194247e-08
+    ],
+    [
+      11,
+      4,
+      8.859593144315754e-09
+    ],
+    [
+      11,
+      5,
+      1.571691823801613e-09
+    ],
+    [
+      11,
+      6,
+      2.3234844128533833e-10
+    ],
+    [
+      11,
+      7,
+      2.94418667742993e-11
+    ],
+    [
+      11,
+      8,
+      3.2643669786004398e-12
+    ],
+    [
+      11,
+      9,
+      3.21721501113177e-13
+    ],
+    [
+      11,
+      10,
+      2.8536697148738763e-14
+    ],
+    [
+      11,
+      11,
+      2.0152163055012666e-15
+    ],
+    [
+      11,
+      12,
+      1.4433871859773373e-16
+    ],
+    [
+      12,
+      0,
+      4.517064517060088e-08
+    ],
+    [
+      12,
+      1,
+      4.006636226632299e-08
+    ],
+    [
+      12,
+      2,
+      1.7769431665114245e-08
+    ],
+    [
+      12,
+      3,
+      5.253828628985441e-09
+    ],
+    [
+      12,
+      4,
+      1.1650364984775229e-09
+    ],
+    [
+      12,
+      5,
+      2.0667747482991233e-10
+    ],
+    [
+      12,
+      6,
+      3.055382002902203e-11
+    ],
+    [
+      12,
+      7,
+      3.871605480820362e-12
+    ],
+    [
+      12,
+      8,
+      4.292642576859584e-13
+    ],
+    [
+      12,
+      9,
+      4.230637739638283e-14
+    ],
+    [
+      12,
+      10,
+      3.752575675059153e-15
+    ],
+    [
+      12,
+      11,
+      3.0259405670704196e-16
+    ],
+    [
+      12,
+      12,
+      1.958798645681844e-17
+    ]
+  ],
+  "corners": {
+    "status": "statistical_context",
+    "method": "assumed_baseline_goal_scaling_poisson_v1",
+    "validated": false,
+    "baseline_basis": "assumed_league_constants",
+    "baseline_parameters": {
+      "home": 5.2,
+      "away": 4.3,
+      "avg_goals": 1.3
+    },
+    "observed_corner_matches": 0,
+    "league": "Türkiye 1. Lig",
+    "home": "BURSASPOR",
+    "away": "BANDIRMA SPOR",
+    "expected_corners": {
+      "home": 5.67,
+      "away": 3.62,
+      "total": 9.29,
+      "rounded_estimate": 9
+    },
+    "total_corners": {
+      "over_7_5": 0.709,
+      "over_8_5": 0.5819,
+      "over_9_5": 0.4507,
+      "over_10_5": 0.3289,
+      "over_11_5": 0.226
+    },
+    "summary_text": "Korner (istatistiki): beklenen 5.7 + 3.6 = 9.3 (~9 korner); 9,5 üst %45.1.",
+    "scope_note": "Ölçülmüş korner verisine dayanmayan sezgisel bağlamdır; lig katsayıları ve gol-korner ilişkisi varsayımdır. Yüzdeler Poisson varsayımından türetilir; gerçek maçlarda doğrulanmış veya kalibre edilmiş değildir."
+  },
+  "pending_prior_fixtures": 1,
+  "research_only": true,
+  "note": "Archived baseline model forecast."
+}

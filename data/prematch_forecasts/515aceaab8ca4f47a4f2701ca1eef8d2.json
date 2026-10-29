@@ -1,0 +1,8 @@
+{
+  "kind": "forecast_invalidation",
+  "recorded_at": "2026-10-28T16:58:53.105875+03:00",
+  "forecast_path": "7df04091c1c94cf4ad8178b015726b40.json",
+  "forecast_sha256": "9181bcdbc95285a69d8dfd44891f823cb5bc7a6eebe94c8f79bc46b6c6266c8d",
+  "reason": "Metadata latest_result was advanced to the forecast date by model.predict; original forecast is excluded from prospective scoring.",
+  "correct_latest_result": "2026-10-26"
+}

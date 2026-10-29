@@ -1,0 +1,8 @@
+{
+  "kind": "forecast_invalidation",
+  "recorded_at": "2026-10-28T17:02:08.086998+03:00",
+  "forecast_path": "1bac476b48344577ab178f4b545a2f0c.json",
+  "forecast_sha256": "e3c1eaa53b0f6604f6b8f2c2148c69603a53e0d122c554ffad978376ed7358aa",
+  "reason": "Superseded before kickoff by an identical forecast carrying complete model/code snapshots.",
+  "replacement_forecast": "5332180b41014a1ba0d9205f7537f595.json"
+}
