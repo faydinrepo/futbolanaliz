@@ -8,12 +8,34 @@ from datetime import date
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from predict_goal import (apply_validated_player_forecast, comprehensive_details,
-                          scorer_candidates)
+                          prior_fixture_gaps, scorer_candidates)
 from player_context import player_lineup_scenario
 from train_goal_model import calibrated_score_probabilities
 
 
 class ComprehensivePredictionTest(unittest.TestCase):
+    def test_future_intervening_fixtures_are_pending_not_missing_results(self):
+        fixtures = [
+            {"date": "2026-10-26", "ft_home": "2"},
+            {"date": "2026-10-28", "ft_home": ""},
+            {"date": "2026-10-30", "ft_home": ""},
+            {"date": "2026-10-31", "ft_home": ""},
+            {"date": "2026-11-02", "ft_home": ""},
+        ]
+        self.assertEqual(prior_fixture_gaps(
+            fixtures, date(2026, 10, 31), date(2026, 10, 28)), (0, 2, 0))
+        self.assertEqual(prior_fixture_gaps(
+            fixtures, date(2026, 10, 31), date(2026, 10, 31)), (2, 0, 0))
+
+    def test_overdue_gaps_still_block_and_postponements_stay_separate(self):
+        fixtures = [
+            {"date": "2026-10-25", "ft_home": ""},
+            {"date": "2026-10-26", "ft_home": "", "quality_flag": "postponed"},
+            {"date": "2026-10-30", "ft_home": ""},
+        ]
+        self.assertEqual(prior_fixture_gaps(
+            fixtures, date(2026, 10, 31), date(2026, 10, 28)), (1, 1, 1))
+
     def test_player_adjustment_requires_validated_experiment_and_complete_ids(self):
         entries = ([{"team": "Home", "player": f"H{number}",
                      "player_id": str(number), "status": "confirmed_starter",

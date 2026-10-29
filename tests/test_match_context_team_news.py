@@ -6,6 +6,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -18,6 +19,7 @@ from team_news import availability_scenario, load_team_news
 from train_match_context import ResidualHistory, features, update_histories
 from train_schedule_context import schedule_features
 from uefa_schedule import enrich_tff_schedule
+import uefa_schedule
 
 
 class MatchContextTest(unittest.TestCase):
@@ -31,9 +33,27 @@ class MatchContextTest(unittest.TestCase):
 
     def test_explicit_uefa_aliases_add_completed_matches(self):
         day = date(2026, 10, 26)
-        result = enrich_tff_schedule("3604", "3592", day,
-                                     {"3604": [date(2026, 10, 17)],
-                                      "3592": [date(2026, 10, 17)]})
+        # Historical assertions must not depend on today's downloaded snapshot.
+        with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as temporary:
+            root = Path(temporary)
+            (root / "data/validation").mkdir(parents=True)
+            (root / "data/validation/uefa_tff_aliases_2026-27.json").write_text(
+                json.dumps({"aliases": {"3604": "Club A", "3592": "Club B"}}))
+            rows = [{"home": team, "away": "Other", "date_utc": played,
+                     "time_utc": "19:00", "status": "finished", "score_basis": "after_90_minutes",
+                     "competition": "UEFA Champions League", "source_url": "https://example.org/api"}
+                    for team, played in (("Club A", "2026-10-21"), ("Club B", "2026-10-20"))]
+            source = root / "data/uefa_current.csv"
+            with source.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+                writer.writeheader(); writer.writerows(rows)
+            (root / "data/uefa_current_report.json").write_text(json.dumps({
+                "as_of_utc_date": "2026-10-25", "output_sha256": hashlib.sha256(source.read_bytes()).hexdigest()}))
+            with patch.object(uefa_schedule, "ROOT", root), patch.object(
+                    uefa_schedule, "international_window_context", return_value={}):
+                result = enrich_tff_schedule("3604", "3592", day,
+                                             {"3604": [date(2026, 10, 17)],
+                                              "3592": [date(2026, 10, 17)]})
         self.assertEqual(result["home"]["days_since_last_completed"], 5)
         self.assertEqual(result["away"]["days_since_last_completed"], 6)
 
