@@ -1,0 +1,6 @@
+{
+  "url": "https://sportscore.com/api/widget/team/?sport=football&slug=trabzonspor&limit=10&src=football-research",
+  "sha256": "7166955cc1f1c522d552e27b1eb32e6729625428f8fb0898d9e4ccaf179c9385",
+  "retrieved_utc": "2026-10-29T14:22:31.222944+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/"
+}

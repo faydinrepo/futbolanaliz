@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=lincoln-red-imps-vs-fc-twente&src=football-research",
+  "sha256": "297626e07c74d32750f0bc02c3433164fff6626a87b69ef9bc77fe381de3d950",
+  "retrieved_utc": "2026-10-29T14:24:29.225718+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "19:00",
+    "home": "Lincoln Red Imps",
+    "away": "FC Twente Enschede",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88313",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}

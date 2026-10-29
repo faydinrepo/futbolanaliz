@@ -1,0 +1,44 @@
+{
+  "source": "StatsBomb Open Data",
+  "terms_url": "https://github.com/hudl/open-data/blob/master/README.md",
+  "attribution": "StatsBomb; published research also requires the StatsBomb logo",
+  "source_lists_sha256": {
+    "SB01.json": "b9d7516dc9919a825f04c204ca85487958c8a2431e84140a48e944934661efc7",
+    "SB02.json": "058380b9fe90a51f4a15beb35db08cb6e7f925c840d4d7b5ceb7103da878c857",
+    "SB03.json": "70aa07d8a73e899d501c3edcd39b4bea0d4ae1d48bce7b59c4619869a13adc1b",
+    "SB04.json": "13dff90f126d9f73da410ae3292b2773744657d3ba968a2b7a9c02135033581c"
+  },
+  "requested": 181,
+  "eligible": 181,
+  "missing_event_ids": [],
+  "rejected": [],
+  "coverage": [
+    {
+      "competition": "1. Bundesliga",
+      "season": "2023-24",
+      "matches": 34
+    },
+    {
+      "competition": "Copa America",
+      "season": "2024",
+      "matches": 32
+    },
+    {
+      "competition": "FIFA World Cup",
+      "season": "2022",
+      "matches": 64
+    },
+    {
+      "competition": "UEFA Euro",
+      "season": "2024",
+      "matches": 51
+    }
+  ],
+  "csv_sha256": "68500b138174f4b90fc697da045d642ae1d6465d174678819b8e1b0d0607bd49",
+  "active_in_current_score_model": false,
+  "limitations": [
+    "2022/2024 tournament history and selected 2023/24 Bundesliga; not current league coverage",
+    "Corner target is annotated corner passes; no equivalence to a bookmaker settlement rule assumed",
+    "Regulation goals are event-derived; shootouts and extra time are excluded"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "source": "TheSportsDB free v1 API",
+  "terms_url": "https://www.thesportsdb.com/docs_terms_of_use.php",
+  "documentation": "https://api.thesportsdb.com/documentation",
+  "event_sources_sha256": {
+    "data\\validation\\thesportsdb\\rolling_results.json": "3003ca11c9224f592e0e0a3a14ffae69493b6ec0b02c7ec6d9441e2c25e0ade3",
+    "data\\validation\\thesportsdb\\scores_2026-10-25.json": "7d5a41eb3d26a6ce442c294fd2044e590293ddf62d1a0248cd78784826b5c378",
+    "data\\validation\\thesportsdb\\ligue1_2026-10-26.json": "1c165495dba4b45bc8fb5fffad01f685b798011330ef7dc5bd3ae36e45baf72c"
+  },
+  "output_sha256": "c1583116fbedd2ae81211fdf6858ab72413994a8853f8138bedea704104b900a",
+  "events": 13,
+  "statistic_rows": 65,
+  "coverage": [
+    {
+      "idEvent": "2482227",
+      "competition": "Serie A",
+      "date": "2026-10-28",
+      "statistics": [
+        "Blocked Shots",
+        "Free Kicks",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": false,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2482226",
+      "competition": "Serie A",
+      "date": "2026-10-28",
+      "statistics": [
+        "Blocked Shots",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox",
+        "expected_goals"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": true,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2482225",
+      "competition": "Serie A",
+      "date": "2026-10-28",
+      "statistics": [
+        "Blocked Shots",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox",
+        "expected_goals"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": true,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2482220",
+      "competition": "Serie A",
+      "date": "2026-10-28",
+      "statistics": [
+        "Blocked Shots",
+        "Free Kicks",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": false,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2482219",
+      "competition": "Serie A",
+      "date": "2026-10-28",
+      "statistics": [
+        "Blocked Shots",
+        "Free Kicks",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": false,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2506266",
+      "competition": "La Liga",
+      "date": "2026-10-25",
+      "statistics": [
+        "Blocked Shots",
+        "Free Kicks",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": false,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2506264",
+      "competition": "La Liga",
+      "date": "2026-10-25",
+      "statistics": [
+        "Blocked Shots",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox",
+        "expected_goals"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": true,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2494078",
+      "competition": "Premier League",
+      "date": "2026-10-25",
+      "statistics": [
+        "Blocked Shots",
+        "Free Kicks",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": false,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2494076",
+      "competition": "Premier League",
+      "date": "2026-10-25",
+      "statistics": [
+        "Blocked Shots",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox",
+        "expected_goals"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": true,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2489531",
+      "competition": "Ligue 1",
+      "date": "2026-10-25",
+      "statistics": [
+        "Blocked Shots",
+        "Free Kicks",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": false,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2489529",
+      "competition": "Ligue 1",
+      "date": "2026-10-25",
+      "statistics": [
+        "Blocked Shots",
+        "Free Kicks",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": false,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2501392",
+      "competition": "Championship",
+      "date": "2026-10-24",
+      "statistics": [
+        "Blocked Shots",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox",
+        "expected_goals"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": true,
+      "corners_available": false
+    },
+    {
+      "idEvent": "2501391",
+      "competition": "Championship",
+      "date": "2026-10-24",
+      "statistics": [
+        "Blocked Shots",
+        "Passes accurate",
+        "Shots insidebox",
+        "Shots outsidebox",
+        "expected_goals"
+      ],
+      "field_count": 5,
+      "possibly_truncated": true,
+      "xg_available": true,
+      "corners_available": false
+    }
+  ],
+  "active_in_score_model": false,
+  "xg_method": "Provider expected_goals field; calculation method and upstream origin unknown; not assumed comparable to StatsBomb/Wyscout",
+  "limitation": "Free event statistics endpoint documents a five-field limit. Missing values are unknown; partial fields do not constitute a full match feed."
+}

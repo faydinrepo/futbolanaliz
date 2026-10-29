@@ -1,0 +1,5 @@
+{
+  "url": "https://sportscore.com/api/v1/search/?q=Gent&sport=football&limit=5",
+  "sha256": "dfc223dd54ec6043d8ed228184a26999e151478b518bfde78442a2ef822f540c",
+  "retrieved_utc": "2026-10-29T14:27:12.863732+00:00"
+}

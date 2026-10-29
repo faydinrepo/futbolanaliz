@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=borac-banja-luka-vs-kups&src=football-research",
+  "sha256": "c7749a6f27e932b79b8a66930bd9eb6e2723897f3bfebfc8ae06c2e510bd80c8",
+  "retrieved_utc": "2026-10-29T14:24:27.039981+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "19:00",
+    "home": "Borac Banja Luka",
+    "away": "KuPS Kuopio",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88312",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}

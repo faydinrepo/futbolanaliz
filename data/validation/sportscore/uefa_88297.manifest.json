@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=fc-kairat-almaty-vs-panathinaikos&src=football-research",
+  "sha256": "580dc8c572c5dbeac40a26c68a85b1f61712702dd7f3d166581663d8a53418e5",
+  "retrieved_utc": "2026-10-29T14:27:44.967415+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "14:30",
+    "home": "FK Kairat",
+    "away": "Panathinaikos FC",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88297",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}

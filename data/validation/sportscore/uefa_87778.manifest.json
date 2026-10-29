@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=az-alkmaar-vs-hapoel-beer-sheva&src=football-research",
+  "sha256": "dbce6b39ec04229f930de8a6597262ffcf9f70336406fb036847439558135110",
+  "retrieved_utc": "2026-10-29T14:24:05.613332+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Europa League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-15",
+    "time_utc": "16:45",
+    "home": "AZ Alkmaar",
+    "away": "Hapoel Beer Scheva",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "score_conflict",
+    "source_match_id": "87778",
+    "source_url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+    "licence": "ODbL"
+  }
+}

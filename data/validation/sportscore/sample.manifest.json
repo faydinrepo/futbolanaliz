@@ -1,0 +1,6 @@
+{
+  "url": "https://sportscore.com/api/widget/matches/?sport=football&limit=1&src=football-research",
+  "sha256": "05f40186ab76ab4c7726d3a4db8660a2fa9f84b1f1d87450de06fe3f8297ac50",
+  "retrieved_utc": "2026-10-29T14:21:31.910112+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/"
+}

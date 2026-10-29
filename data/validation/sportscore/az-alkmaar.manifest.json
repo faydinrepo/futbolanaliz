@@ -1,0 +1,6 @@
+{
+  "url": "https://sportscore.com/api/widget/team/?sport=football&slug=az-alkmaar&limit=10&src=football-research",
+  "sha256": "130304fa8bfef59c3d63d3cc9bb0637143629e51f5aff389a423b2253a373c4c",
+  "retrieved_utc": "2026-10-29T14:22:32.522500+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/"
+}

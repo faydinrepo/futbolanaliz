@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=sporting-braga-vs-kaa-gent&src=football-research",
+  "sha256": "ace651fa672ad5723fa14cf5fe9c4574b7c61769ede0209c5fec513378ec135d",
+  "retrieved_utc": "2026-10-29T14:27:53.146742+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "19:00",
+    "home": "Sporting Braga",
+    "away": "KAA Gent",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88314",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}

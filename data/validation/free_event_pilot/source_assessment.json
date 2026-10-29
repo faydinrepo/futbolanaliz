@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-10-29",
+  "uefa_direct": {
+    "url": "https://www.uefa.com/termsconditions/",
+    "section": "6.2",
+    "decision": "excluded from database/model input",
+    "reason": "Terms prohibit systematic collection, automated extraction and model/software training."
+  },
+  "uefa_crosscheck_attempts": {
+    "AZ_2026_10_15": "TheSportsDB exact query returned no_event; conflict not resolved by this API",
+    "Trabzonspor_2026_10_22": "TheSportsDB exact query returned no_event; score not added"
+  },
+  "openligadb_refresh": {
+    "source_report": "data/uefa_current_report.json",
+    "finished": 126,
+    "unresolved_conflicts": 1,
+    "overdue_unscored": 18
+  },
+  "next_step": "Try documented alternate team names for licensed API matching; retain strict event identity checks; expand observed current event statistics without imputing unreturned fields.",
+  "sportscore_overlay": {
+    "report": "data/uefa_curated_report.json",
+    "new_scores": 17,
+    "conflicts_resolved_by_cross_source_agreement": 1,
+    "upstream_independence": "unknown"
+  },
+  "statsbomb_event_corpus": {
+    "matches": 181,
+    "new_events_matches": 147,
+    "current_league_corner_coverage": false
+  }
+}

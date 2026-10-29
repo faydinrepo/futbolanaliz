@@ -123,6 +123,8 @@ def main() -> None:
     parser.add_argument("--competition", choices=("superlig", "1lig"), default="superlig")
     parser.add_argument("--season", choices=("2025-26", "2026-27"), required=True)
     parser.add_argument("--max-matches", type=int, help="Smoke test on the first N scored fixtures")
+    parser.add_argument("--refresh-incomplete", action="store_true",
+                        help="Refetch incomplete cached details, archiving prior HTML by SHA-256")
     args = parser.parse_args()
     slug = "tff_superlig" if args.competition == "superlig" else "tff_1lig"
     source = ROOT / "data" / slug / "matches_verified.csv"
@@ -141,12 +143,26 @@ def main() -> None:
         match_id = fixture["tff_match_id"]
         path = cache / f"{match_id}.html"
         url = URL.format(match_id)
-        if not path.exists():
+        previous = path.read_bytes() if path.exists() else None
+        refresh = False
+        if previous is not None and args.refresh_incomplete:
+            prior_summary, _ = parse_detail(previous)
+            refresh = validate_timeline(prior_summary, int(fixture["ft_home"]),
+                                        int(fixture["ft_away"]))["status"] != "complete"
+        if previous is None or refresh:
             pause = 1.0 - (time.monotonic() - last_fetch)
             if pause > 0:
                 time.sleep(pause)
             raw = fetch(url)
             last_fetch = time.monotonic()
+            parse_detail(raw)  # Reject undecodable pages before replacing the cache.
+            if previous is not None and previous != raw:
+                history = cache / "history"
+                history.mkdir(exist_ok=True)
+                archived = history / f"{match_id}-{hashlib.sha256(previous).hexdigest()}.html"
+                if archived.exists() and archived.read_bytes() != previous:
+                    raise ValueError("TFF detail archive hash collision")
+                archived.write_bytes(previous)
             path.write_bytes(raw)
         else:
             raw = path.read_bytes()
@@ -166,10 +182,11 @@ def main() -> None:
             print(f"{slug} {args.season}: {index}/{len(fixtures)} details", flush=True)
     stem = f"events_{args.season}"
     for name, data in ((f"{stem}.csv", rows), (f"{stem}_players.csv", player_rows)):
-        if not data:
+        if not data and name == f"{stem}.csv":
             continue
+        fields = list(data[0]) if data else ["tff_match_id", "date", "side", "type", "player_id", "player"]
         with (source.parent / name).open("w", encoding="utf-8", newline="") as file:
-            writer = csv.DictWriter(file, fieldnames=list(data[0]), lineterminator="\n")
+            writer = csv.DictWriter(file, fieldnames=fields, lineterminator="\n")
             writer.writeheader()
             writer.writerows(data)
     report = {"created_utc": datetime.now(timezone.utc).isoformat(),

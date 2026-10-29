@@ -38,7 +38,17 @@ def enrich_tff_schedule(home_id: str, away_id: str, match_date: date,
     aliases = json.loads((ROOT / "data/validation/uefa_tff_aliases_2026-27.json").read_text(
         encoding="utf-8"))["aliases"]
     source = ROOT / "data/uefa_current.csv"
-    report = json.loads((ROOT / "data/uefa_current_report.json").read_text(encoding="utf-8"))
+    report_path = ROOT / "data/uefa_current_report.json"
+    curated = ROOT / "data/uefa_curated.csv"
+    curated_report = ROOT / "data/uefa_curated_report.json"
+    if curated.exists() or curated_report.exists():
+        if not curated.exists() or not curated_report.exists():
+            raise ValueError("UEFA overlay is incomplete")
+        overlay = json.loads(curated_report.read_text(encoding="utf-8"))
+        if hashlib.sha256(source.read_bytes()).hexdigest() != overlay["base_sha256"]:
+            raise ValueError("UEFA base changed; rebuild the source overlay")
+        source, report_path = curated, curated_report
+    report = json.loads(report_path.read_text(encoding="utf-8"))
     if hashlib.sha256(source.read_bytes()).hexdigest() != report["output_sha256"]:
         raise ValueError("UEFA fixture table differs from its pinned report")
     snapshot_date = date.fromisoformat(report["as_of_utc_date"])
@@ -63,8 +73,9 @@ def enrich_tff_schedule(home_id: str, away_id: str, match_date: date,
             cup_status = "partial_current_season"
     result = {"status": ("partial_current_season" if rows or cup_rows else "unavailable"),
               "source_as_of": str(snapshot_date), "uefa_status": uefa_status,
-              "source_sha256": report["output_sha256"], "licence": "ODbL",
-              "source_note": "UEFA dates/results are single-source and not independently verified",
+              "source_sha256": report["output_sha256"], "licence": report.get("licence", "ODbL"),
+              "source_note": "Limited cross-source additions; unqueried scores remain single-source; independent upstream origin unproven",
+              "attribution_html": report.get("attribution_html"),
               "cup_status": cup_status,
               "cup_source_sha256": (cup_manifest["csv_sha256"] if cup_status != "unavailable" else None),
               "international_player_workload": (

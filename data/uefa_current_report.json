@@ -1,21 +1,21 @@
 {
-  "as_of_utc_date": "2026-10-25",
+  "as_of_utc_date": "2026-10-29",
   "licence": "ODbL",
   "source_files": {
     "UEFA Champions League": {
       "source_url": "https://api.openligadb.de/getmatchdata/ucl/2026",
       "sha256": "4e902824241cf01f0e30cbfbc423a16ee3dd6ac8947406fca23df400ba29f784",
-      "retrieved_utc": "2026-10-25T18:43:40.139682+00:00"
+      "retrieved_utc": "2026-10-29T09:50:00.099383+00:00"
     },
     "UEFA Europa League": {
       "source_url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
-      "sha256": "05fb2686decc451bf7d6440aba7948b3ac5156f1de11dfddf6efda08c28cdf99",
-      "retrieved_utc": "2026-10-25T18:43:44.207139+00:00"
+      "sha256": "2c88669ac779d017c8fe5615a08921111304ab3de3d2f38f771c8f7cf6db1bb0",
+      "retrieved_utc": "2026-10-29T09:50:00.894953+00:00"
     },
     "UEFA Conference League": {
       "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
       "sha256": "ce0bff2a2e639425866f24b8a0694b57723cfbc3d7bf73a4e6745d1fbe705706",
-      "retrieved_utc": "2026-10-25T18:43:48.174337+00:00"
+      "retrieved_utc": "2026-10-29T09:50:01.630517+00:00"
     }
   },
   "output_sha256": "03e23e30a6ee037f5eda508c540a51006d582114fbf663ea5ebd96bc81de1e47",

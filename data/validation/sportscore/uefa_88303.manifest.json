@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=getafe-vs-lugano&src=football-research",
+  "sha256": "5cfd34e49a6c5fc720dfe627260811e7ad4f46abbb86af3dfef7d4235c10581e",
+  "retrieved_utc": "2026-10-29T14:27:49.049915+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "16:45",
+    "home": "FC Getafe",
+    "away": "FC Lugano",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88303",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}

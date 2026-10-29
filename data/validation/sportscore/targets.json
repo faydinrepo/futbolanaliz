@@ -1,0 +1,238 @@
+{
+  "targets": {
+    "87778": {
+      "names": [
+        "AZ Alkmaar",
+        "Hapoel Beer Sheva"
+      ],
+      "base_identity": {
+        "competition": "UEFA Europa League",
+        "date_utc": "2026-10-15",
+        "home": "AZ Alkmaar",
+        "away": "Hapoel Beer Scheva"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=az-alkmaar-vs-hapoel-beer-sheva&src=football-research"
+    },
+    "88297": {
+      "names": [
+        "FC Kairat Almaty",
+        "Panathinaikos"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FK Kairat",
+        "away": "Panathinaikos FC"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=fc-kairat-almaty-vs-panathinaikos&src=football-research"
+    },
+    "88298": {
+      "names": [
+        "FC Iberia 1999 Tbilisi",
+        "Mjallby AIF"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FC Iberia 1999 Tiflis",
+        "away": "Mjällby AIF"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=fc-iberia-1999-tbilisi-vs-mjallby-aif&src=football-research"
+    },
+    "88299": {
+      "names": [
+        "Nordsjaelland",
+        "CSKA Sofia"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FC Nordsjaelland",
+        "away": "ZSKA Sofia"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=nordsjaelland-vs-cska-sofia&src=football-research"
+    },
+    "88300": {
+      "names": [
+        "Crvena Zvezda",
+        "FC Copenhagen"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Roter Stern Belgrad",
+        "away": "FC Kopenhagen"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=crvena-zvezda-vs-fc-copenhagen&src=football-research"
+    },
+    "88301": {
+      "names": [
+        "FK Jablonec",
+        "Brighton Hove Albion"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FK Jablonec",
+        "away": "Brighton & Hove Albion F.C."
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=fk-jablonec-vs-brighton-hove-albion&src=football-research"
+    },
+    "88302": {
+      "names": [
+        "Kauno Zalgiris",
+        "Brann"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FK Kauno Žalgiris",
+        "away": "Brann"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=kauno-zalgiris-vs-brann&src=football-research"
+    },
+    "88303": {
+      "names": [
+        "Getafe",
+        "Lugano"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FC Getafe",
+        "away": "FC Lugano"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=getafe-vs-lugano&src=football-research"
+    },
+    "88304": {
+      "names": [
+        "Inter Club d'Escaldes",
+        "CS Universitatea Craiova"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Inter Club d'Escaldes",
+        "away": "Universitatea Craiova"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=inter-club-descaldes-vs-cs-universitatea-craiova&src=football-research"
+    },
+    "88305": {
+      "names": [
+        "Pafos FC",
+        "Riga FC"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Paphos FC",
+        "away": "Riga FC"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=pafos-vs-riga-fc&src=football-research"
+    },
+    "88306": {
+      "names": [
+        "Trabzonspor",
+        "Heart of Midlothian F.C."
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Trabzonspor",
+        "away": "Heart of Midlothian FC"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=trabzonspor-vs-heart-of-midlothian&src=football-research"
+    },
+    "88307": {
+      "names": [
+        "AFC Ajax",
+        "Atalanta"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Ajax Amsterdam",
+        "away": "Atalanta Bergamo"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=afc-ajax-vs-atalanta&src=football-research"
+    },
+    "88308": {
+      "names": [
+        "Aarhus AGF",
+        "Egnatia"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "AGF Aarhus",
+        "away": "KF Egnatia"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=aarhus-vs-egnatia&src=football-research"
+    },
+    "88310": {
+      "names": [
+        "Midtjylland",
+        "Sint-Truidense"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FC Midtjylland",
+        "away": "VV Sint-Truiden"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=midtjylland-vs-sint-truidense&src=football-research"
+    },
+    "88311": {
+      "names": [
+        "Thun",
+        "Hajduk Split"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "FC Thun",
+        "away": "Hajduk Split"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=thun-vs-hajduk-split&src=football-research"
+    },
+    "88312": {
+      "names": [
+        "Borac Banja Luka",
+        "KuPs"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Borac Banja Luka",
+        "away": "KuPS Kuopio"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=borac-banja-luka-vs-kups&src=football-research"
+    },
+    "88313": {
+      "names": [
+        "Lincoln Red Imps FC",
+        "FC Twente Enschede"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Lincoln Red Imps",
+        "away": "FC Twente Enschede"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=lincoln-red-imps-vs-fc-twente&src=football-research"
+    },
+    "88314": {
+      "names": [
+        "Sporting Braga",
+        "KAA Gent"
+      ],
+      "base_identity": {
+        "competition": "UEFA Conference League",
+        "date_utc": "2026-10-22",
+        "home": "Sporting Braga",
+        "away": "KAA Gent"
+      },
+      "url": "https://sportscore.com/api/widget/match/?sport=football&slug=sporting-braga-vs-kaa-gent&src=football-research"
+    }
+  }
+}

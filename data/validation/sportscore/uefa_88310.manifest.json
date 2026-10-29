@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=midtjylland-vs-sint-truidense&src=football-research",
+  "sha256": "8b9e2885480c4e6068e67ef07e80cf6846ba847f0e0d0ee8ff4319dfbe3cd97f",
+  "retrieved_utc": "2026-10-29T14:24:24.402274+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "19:00",
+    "home": "FC Midtjylland",
+    "away": "VV Sint-Truiden",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88310",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}

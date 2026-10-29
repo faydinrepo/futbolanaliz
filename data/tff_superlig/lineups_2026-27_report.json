@@ -3,11 +3,10 @@
   "competition": "tff_superlig",
   "matches": 81,
   "coverage": {
-    "complete": 79,
-    "missing_event_timeline": 2
+    "complete": 81
   },
-  "starter_rows": 1738,
-  "event_csv_sha256": "4558292e1bee502aad73d16f3ad8bea8c10a007a1954cc585a93ae412a466218",
-  "lineup_csv_sha256": "36bb614b44c02ca22014b30337928f0a36a211ec6c53708426490c4d26eb1ac7",
+  "starter_rows": 1782,
+  "event_csv_sha256": "18ca67dd3ee20aa2360dfd407d343d2e76d791c8e3c37fa68bac5aea29ab8bf6",
+  "lineup_csv_sha256": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1",
   "source": "TFF match details, attributed non-commercial research"
 }

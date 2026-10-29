@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=aarhus-vs-egnatia&src=football-research",
+  "sha256": "43e9dc1757706aa1ee670e5c4ee06ed436e1629ea4db46ec39199de5df323966",
+  "retrieved_utc": "2026-10-29T14:24:23.124274+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "19:00",
+    "home": "AGF Aarhus",
+    "away": "KF Egnatia",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88308",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}

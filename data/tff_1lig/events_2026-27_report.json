@@ -1,13 +1,11 @@
 {
-  "created_utc": "2026-10-28T07:52:15.414461+00:00",
+  "created_utc": "2026-10-29T09:06:48.532459+00:00",
   "source": "TFF match detail, attributed non-commercial research",
   "fixture_data_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
   "fixtures": 119,
   "status": {
-    "complete": 111,
-    "missing_event_timeline": 5,
-    "missing_lineups": 3
+    "complete": 119
   },
-  "match_csv_sha256": "e393626bc7222e447a419ec91ac0cb45b0e642f434493e76a91fa14b5d3511b8",
-  "player_csv_sha256": "304c51a5b634fcadc4dab23217d9c39dcb8465bd74abfeb296e3dff7654c9812"
+  "match_csv_sha256": "09410a7fdd84b1f9050eb8713f05a36dbadd1a0bbf32da292bd7c697c0397047",
+  "player_csv_sha256": "b73b00e01637a378a47818e5409cd83ef6751d69a550d14fe9a8edcd692bc4ba"
 }

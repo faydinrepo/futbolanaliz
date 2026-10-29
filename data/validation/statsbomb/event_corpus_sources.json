@@ -1,0 +1,739 @@
+{
+  "files": {
+    "3857254": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857254.json",
+      "sha256": "05b8584eea49fb178102bc067ccb5dad82c1c1988ec971a875a9229e27badb5a",
+      "retrieved_utc": "2026-10-29T14:33:46.753891+00:00"
+    },
+    "3857255": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857255.json",
+      "sha256": "dec08979312350b0c3910b5ed15c7e4f7c10f438b733be0231d47a487b74e7a0",
+      "retrieved_utc": "2026-10-29T14:33:48.732817+00:00"
+    },
+    "3857256": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857256.json",
+      "sha256": "e1c5c6d486cac99e336669951946b5d31983b28285089470943f42d16ced7337",
+      "retrieved_utc": "2026-10-29T14:33:50.667504+00:00"
+    },
+    "3857257": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857257.json",
+      "sha256": "a9cc7eef2a5f15d49f2fe5bc2b0040732862c500b1363b3c0f6694cf41498cbf",
+      "retrieved_utc": "2026-10-29T14:33:52.598005+00:00"
+    },
+    "3857258": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857258.json",
+      "sha256": "0b47aafb78f7a131cf536753291ec3be96a54509407ec7e400c143730ae4db74",
+      "retrieved_utc": "2026-10-29T14:33:54.565315+00:00"
+    },
+    "3857259": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857259.json",
+      "sha256": "54006e5292f8a12a121d39c68a796d8fbe94c0f93304558a40bb80d81972f264",
+      "retrieved_utc": "2026-10-29T14:33:59.158435+00:00"
+    },
+    "3857260": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857260.json",
+      "sha256": "7d619884b464cb63bb5ae13085cc3e6f2390cb2c6ef42107e2f85abb751579e7",
+      "retrieved_utc": "2026-10-29T14:34:02.212729+00:00"
+    },
+    "3857261": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857261.json",
+      "sha256": "ec4f9d3ebb2fe5dd32664a60fec79c4e5b4536748315f35fca050fd7f8bb23c2",
+      "retrieved_utc": "2026-10-29T14:34:04.078749+00:00"
+    },
+    "3857262": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857262.json",
+      "sha256": "f67026e3be8362a24da7df778ca96cdfc631bef071b07b4edb6cef1cb1eafacf",
+      "retrieved_utc": "2026-10-29T14:34:06.027806+00:00"
+    },
+    "3857263": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857263.json",
+      "sha256": "16617ba95154db870ba833156348acfafa037730391ec0f8fe3f2635eba135ad",
+      "retrieved_utc": "2026-10-29T14:34:07.981811+00:00"
+    },
+    "3857264": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857264.json",
+      "sha256": "b5e2357a818badd8b294b854b2b327ea7a07cdf7a627973f20a81ebf98e494ce",
+      "retrieved_utc": "2026-10-29T14:34:09.957551+00:00"
+    },
+    "3857265": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857265.json",
+      "sha256": "ed76f94790148cc865622a26fd3d29df3d5253bd04bf053c0207dc0d15e6c0a6",
+      "retrieved_utc": "2026-10-29T14:34:11.820724+00:00"
+    },
+    "3857266": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857266.json",
+      "sha256": "f375137a64c13b2c22e456fae9394bc810ca2bb98a439d94da18fea1365a98a8",
+      "retrieved_utc": "2026-10-29T14:34:14.359377+00:00"
+    },
+    "3857267": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857267.json",
+      "sha256": "7c05c6fa755649d4d882f98817944d6f90613ca424af061d0cfbc080585ac95d",
+      "retrieved_utc": "2026-10-29T14:34:16.179526+00:00"
+    },
+    "3857268": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857268.json",
+      "sha256": "1e9c9f2cf8b229388e826a32bb04224ab9aadb91e5aa4614ecf66cc07c6caa48",
+      "retrieved_utc": "2026-10-29T14:34:18.034899+00:00"
+    },
+    "3857269": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857269.json",
+      "sha256": "20c7d2dd0ca6ff6dbfb5ccebfd8dfb4483783de6afded86060aa0043943e258e",
+      "retrieved_utc": "2026-10-29T14:34:19.931253+00:00"
+    },
+    "3857270": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857270.json",
+      "sha256": "29d7a2c5f589c6fe7ffbc97ca0738d0959e900d1f0f3f488d3ff7f91f94c30fb",
+      "retrieved_utc": "2026-10-29T14:34:21.927888+00:00"
+    },
+    "3857271": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857271.json",
+      "sha256": "3195e45476b96c3257e15043ac4fe17bbb640c548a4edb74d2c3b3eb8b3519e3",
+      "retrieved_utc": "2026-10-29T14:34:23.833881+00:00"
+    },
+    "3857272": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857272.json",
+      "sha256": "9d560f65771f71885fb97643240f0c858d7ddd66410d7fbc6e2783533eb6919b",
+      "retrieved_utc": "2026-10-29T14:34:25.991951+00:00"
+    },
+    "3857273": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857273.json",
+      "sha256": "7bee8a23bbf5bf6db47d7668289e80cf8eb4f49cab46b449073f5839b15f450b",
+      "retrieved_utc": "2026-10-29T14:34:27.893036+00:00"
+    },
+    "3857274": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857274.json",
+      "sha256": "40f8b9d5fe6e8e2cb9ea823a99485d142a67eba46b228d237774a687ab3a9d66",
+      "retrieved_utc": "2026-10-29T14:34:29.781429+00:00"
+    },
+    "3857275": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857275.json",
+      "sha256": "8531cc2ce4bfab163e2660f8e5dea4f88d97794423ef3d894f789602b1fab610",
+      "retrieved_utc": "2026-10-29T14:34:31.754593+00:00"
+    },
+    "3857276": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857276.json",
+      "sha256": "8320cf567b912bac1ff9f5a49deb1263ba5aa2610cf6f3dcf6db60f065bf1e99",
+      "retrieved_utc": "2026-10-29T14:34:33.692831+00:00"
+    },
+    "3857277": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857277.json",
+      "sha256": "0bb3e4c8ad11587af05ca6734d50e6f7ea883db9ff73d79540c434bc50715a0f",
+      "retrieved_utc": "2026-10-29T14:34:35.766172+00:00"
+    },
+    "3857278": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857278.json",
+      "sha256": "63962cc1cc2b6b0c7e9e12e3e9e9ee855ce7036b8f0aa123e3bdd297a99ec095",
+      "retrieved_utc": "2026-10-29T14:34:37.704335+00:00"
+    },
+    "3857279": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857279.json",
+      "sha256": "6e35ec73c164565b99684ab534efed808f23f6cb2c75842c8f2b413501ec96fb",
+      "retrieved_utc": "2026-10-29T14:34:39.729064+00:00"
+    },
+    "3857280": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857280.json",
+      "sha256": "78ea79b4145e6d694180fe8eef748531ea96b0d75d18c1f9ccebd0228c7bf017",
+      "retrieved_utc": "2026-10-29T14:34:41.677552+00:00"
+    },
+    "3857281": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857281.json",
+      "sha256": "f99ed7e0cb4f7a9c28b05ecae768bd10812f52987060f0edb324fb77ac610375",
+      "retrieved_utc": "2026-10-29T14:34:43.638473+00:00"
+    },
+    "3857282": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857282.json",
+      "sha256": "2a6d3d04b6257bfc35a2e0c5a35f05a8997a089191ce27d0c2a5f02108f3b9db",
+      "retrieved_utc": "2026-10-29T14:34:45.623172+00:00"
+    },
+    "3857283": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857283.json",
+      "sha256": "9dd25252fdcfa200588ad3b8d66b618fa6a01633d34b0327776a006ffd6ba5a3",
+      "retrieved_utc": "2026-10-29T14:34:47.683605+00:00"
+    },
+    "3857284": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857284.json",
+      "sha256": "669bc6550cbe4dfb70305b04b2b8eacb0de676e576c69e4be209826bb425f0c6",
+      "retrieved_utc": "2026-10-29T14:34:49.674014+00:00"
+    },
+    "3857285": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857285.json",
+      "sha256": "b97e53a23b76d1fd7b4895cf68820539e24300e7e0032e4cfe429fca7a95b0fa",
+      "retrieved_utc": "2026-10-29T14:34:51.720777+00:00"
+    },
+    "3857286": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857286.json",
+      "sha256": "27c12e2f24a7679d7bf60690c0832e61e04e56bdf1d62323c33b93829c673ea9",
+      "retrieved_utc": "2026-10-29T14:34:53.649781+00:00"
+    },
+    "3857287": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857287.json",
+      "sha256": "5cf5213afda5d31a431fb1dc26d8f5403aea0d7f9dec82a04fe4787ef0152f2c",
+      "retrieved_utc": "2026-10-29T14:34:55.598808+00:00"
+    },
+    "3857288": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857288.json",
+      "sha256": "850f40e36dfadd46ae4660e15558308b5855406821c32d477648272e3fd6be11",
+      "retrieved_utc": "2026-10-29T14:34:57.507685+00:00"
+    },
+    "3857289": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857289.json",
+      "sha256": "8c0d993f9e80602812ec0e73959a4a88a617d14414a2decd3ecfbfebdfab2e08",
+      "retrieved_utc": "2026-10-29T14:34:59.540237+00:00"
+    },
+    "3857290": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857290.json",
+      "sha256": "eb446ea4a6227a31b589a2c9e4b3c557a15a763723326611e1c03ec90640e97c",
+      "retrieved_utc": "2026-10-29T14:35:01.453975+00:00"
+    },
+    "3857291": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857291.json",
+      "sha256": "85918fc69760bc1b208f5cfb49ef4f44337673558b5d1e00909844e91810a570",
+      "retrieved_utc": "2026-10-29T14:35:03.443412+00:00"
+    },
+    "3857292": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857292.json",
+      "sha256": "1836a8dbdd33472eb3f1e57a898abfd9a944870e45dce8a83984445281ac2fb0",
+      "retrieved_utc": "2026-10-29T14:35:13.763617+00:00"
+    },
+    "3857293": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857293.json",
+      "sha256": "a995a7ced8343eb536cbfd8cd16a42f8613312672b3485baed1d573fc2c341f7",
+      "retrieved_utc": "2026-10-29T14:35:15.692654+00:00"
+    },
+    "3857294": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857294.json",
+      "sha256": "a5f13d9cb976c9e695ccd4ef449ff63ae1c5a1f7da2ecfb00603f23d6dc65a56",
+      "retrieved_utc": "2026-10-29T14:35:17.680955+00:00"
+    },
+    "3857295": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857295.json",
+      "sha256": "a59119793b57b85db364f1c9148f2c8ba1243555c7a25972e947b4d0aa36bb37",
+      "retrieved_utc": "2026-10-29T14:35:20.613802+00:00"
+    },
+    "3857296": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857296.json",
+      "sha256": "e86579ac60aa4fec884716d3cc438610cc1a61c8453cd339c9223098be665a7c",
+      "retrieved_utc": "2026-10-29T14:35:22.647633+00:00"
+    },
+    "3857297": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857297.json",
+      "sha256": "ba51d6820d4b5e19e3dc858d4e111b9214696c5d5ccd78eae6eb97306d26a49d",
+      "retrieved_utc": "2026-10-29T14:35:24.635820+00:00"
+    },
+    "3857298": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857298.json",
+      "sha256": "1d83208ea85fbadbacf2a8886a62a14bb5202bd57b494606b0ccdbe10709ab51",
+      "retrieved_utc": "2026-10-29T14:35:26.639963+00:00"
+    },
+    "3857299": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857299.json",
+      "sha256": "b5e3534f6838cba64bcc46dfbef5bc14b768f35ad5aea2038e2990fe19c989c0",
+      "retrieved_utc": "2026-10-29T14:35:28.606000+00:00"
+    },
+    "3857300": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857300.json",
+      "sha256": "76fa92d3cc2d235a47eed0a7a722332a7c3ec5d3386a8785102eeec69db80ee8",
+      "retrieved_utc": "2026-10-29T14:35:30.621607+00:00"
+    },
+    "3857301": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3857301.json",
+      "sha256": "6a211a48871d386e146b6cd416d47d1e94244c5798feedce121e6d169286f0a3",
+      "retrieved_utc": "2026-10-29T14:35:32.616661+00:00"
+    },
+    "3869117": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869117.json",
+      "sha256": "1b0e02160e25013b840c716b304ba1bc7b9254cb044e2ca216d582f0ede3eaf0",
+      "retrieved_utc": "2026-10-29T14:35:34.658074+00:00"
+    },
+    "3869118": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869118.json",
+      "sha256": "b9a98ce90b475f5308bca34d6dde87f332091e61fe78d45badbf3fed53dffc9f",
+      "retrieved_utc": "2026-10-29T14:35:36.617976+00:00"
+    },
+    "3869151": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869151.json",
+      "sha256": "0157c399b6ff7ec46b265024b5a98ee878d73a8a1a0d5966de3a3d1cfb56a414",
+      "retrieved_utc": "2026-10-29T14:35:38.686127+00:00"
+    },
+    "3869152": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869152.json",
+      "sha256": "750ec4a0672adb8c85e89c7bc9e150b911d21a4d2172652273094c8aa7d4c095",
+      "retrieved_utc": "2026-10-29T14:35:40.821373+00:00"
+    },
+    "3869219": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869219.json",
+      "sha256": "717f0a1e9923bc43528546c29267c5195e071fdc3f6d63563c0d58e58fb3ec40",
+      "retrieved_utc": "2026-10-29T14:35:42.879316+00:00"
+    },
+    "3869220": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869220.json",
+      "sha256": "ca1d27f3a1b2454bf9d0b0b5e44aedecf01f39dde8ee1f3b6198acad3f24f966",
+      "retrieved_utc": "2026-10-29T14:35:45.217577+00:00"
+    },
+    "3869253": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869253.json",
+      "sha256": "c6081e65da563f21c7f902bcf2f70d4fe26f4ac7d34a867388c1d5e6f21091d5",
+      "retrieved_utc": "2026-10-29T14:35:47.434938+00:00"
+    },
+    "3869254": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869254.json",
+      "sha256": "8317fefc7c2c0e4e072064b844077849856860ef81ef29c97916fd1c19ba7d44",
+      "retrieved_utc": "2026-10-29T14:35:49.666209+00:00"
+    },
+    "3869321": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869321.json",
+      "sha256": "dd0472e758207eea4dc1726c778f506e91c1f630b3020b101cf111267c2621ed",
+      "retrieved_utc": "2026-10-29T14:35:51.720379+00:00"
+    },
+    "3869354": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869354.json",
+      "sha256": "50c32503dc49d25430e9cbf254160bce7e1c7ee0975be826dbf4da413f4c280e",
+      "retrieved_utc": "2026-10-29T14:35:53.943429+00:00"
+    },
+    "3869420": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869420.json",
+      "sha256": "0936838f0a1a27df11352a4b96c6265b3ef89b164ff96817e46ae6619f0ab164",
+      "retrieved_utc": "2026-10-29T14:35:56.181303+00:00"
+    },
+    "3869486": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869486.json",
+      "sha256": "455127b456021593874476ee8b5dad01b0166b8da814c095300b6ed608a08993",
+      "retrieved_utc": "2026-10-29T14:35:58.293113+00:00"
+    },
+    "3869519": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869519.json",
+      "sha256": "4ee7a0a1484045f49d42e74b7ca1881446ca7245087c6b6d47e536d47d58da6d",
+      "retrieved_utc": "2026-10-29T14:36:00.445108+00:00"
+    },
+    "3869552": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869552.json",
+      "sha256": "a8d0c4c65503004d6e12403815b21f65c101b394b7b42bd6c84fc26357d3868e",
+      "retrieved_utc": "2026-10-29T14:36:02.530342+00:00"
+    },
+    "3869684": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869684.json",
+      "sha256": "2206de792571a821d762a34c63d189db62f7a9bdacab80ef497545f4191fdd28",
+      "retrieved_utc": "2026-10-29T14:36:04.504173+00:00"
+    },
+    "3869685": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3869685.json",
+      "sha256": "a0b0036d50c10a4c8879d1ee9f24a7502ec2cfb264a61951c8d500dfc897ec35",
+      "retrieved_utc": "2026-10-29T14:36:06.620040+00:00"
+    },
+    "3930158": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930158.json",
+      "sha256": "4c7412bf2e4a25d7bdf9c0e5f78fbb55c8fc30a918c68a48eb7c7a434d3e91a9",
+      "retrieved_utc": "2026-10-29T14:36:12.353687+00:00"
+    },
+    "3930159": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930159.json",
+      "sha256": "694c7c4422592ee3a38a1f6375004d23355d40f8918c705a9df967e063dcce40",
+      "retrieved_utc": "2026-10-29T14:36:14.315296+00:00"
+    },
+    "3930160": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930160.json",
+      "sha256": "e04ef2100f09adeab65d8a63c389fbf9487323223f9027b12abbeb4b577b8790",
+      "retrieved_utc": "2026-10-29T14:36:16.189706+00:00"
+    },
+    "3930161": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930161.json",
+      "sha256": "4c87b1547af72dabb5eb812f16749b24f196d4735606efd06a20c494372f32e5",
+      "retrieved_utc": "2026-10-29T14:36:18.160055+00:00"
+    },
+    "3930162": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930162.json",
+      "sha256": "e97379bf5fc05d24d07c7ac98defc2856203d0fd8c52b64c05dec19f0e768e37",
+      "retrieved_utc": "2026-10-29T14:36:20.102871+00:00"
+    },
+    "3930163": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930163.json",
+      "sha256": "1e73b8517f4a51d08eced1c77995c188b9eddcec0cb599c8f5067fd007b29b13",
+      "retrieved_utc": "2026-10-29T14:36:28.785342+00:00"
+    },
+    "3930164": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930164.json",
+      "sha256": "573e66df5216af87f1d90fcea9981717a2fb7a1d8c634cd358c8df5347298c60",
+      "retrieved_utc": "2026-10-29T14:36:39.886532+00:00"
+    },
+    "3930165": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930165.json",
+      "sha256": "3450034b725d7e8145a283ba2a8de31499a9c2b44d8b0164302805c2f3f22698",
+      "retrieved_utc": "2026-10-29T14:36:41.864733+00:00"
+    },
+    "3930166": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930166.json",
+      "sha256": "aae2a1e51c98abb3f35f7898ddadc5641132907bd0a758b45ca0f5776e33c3a2",
+      "retrieved_utc": "2026-10-29T14:36:43.844730+00:00"
+    },
+    "3930167": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930167.json",
+      "sha256": "4dbd82ba45e05f8b3ec16965f221fcbf6b788256ee49419c15bab3fbbf8048f8",
+      "retrieved_utc": "2026-10-29T14:36:45.743857+00:00"
+    },
+    "3930168": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930168.json",
+      "sha256": "c125d9215805fbf285226b89e5de5b87376111a7a969eaf4de3d01be69bf6272",
+      "retrieved_utc": "2026-10-29T14:36:48.348173+00:00"
+    },
+    "3930169": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930169.json",
+      "sha256": "07b490aeec4ea23dd77c05351f0d846e2ad8210d1cf40458b63d9a3c0aef137c",
+      "retrieved_utc": "2026-10-29T14:36:51.072639+00:00"
+    },
+    "3930170": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930170.json",
+      "sha256": "3d0641d64fd8c76ef7797902405ef68178488c754518ad52d42597d09a05699c",
+      "retrieved_utc": "2026-10-29T14:36:52.975480+00:00"
+    },
+    "3930171": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930171.json",
+      "sha256": "d4f834a5c560f9af3095351aaaf5f308dde96fae230a00da788b468e18606d7f",
+      "retrieved_utc": "2026-10-29T14:36:54.945730+00:00"
+    },
+    "3930172": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930172.json",
+      "sha256": "abf0a997a0723ad593eee176d4dff387a1e72ce95093942dd47125a4d783b9c3",
+      "retrieved_utc": "2026-10-29T14:36:56.929709+00:00"
+    },
+    "3930173": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930173.json",
+      "sha256": "acf4f80fdf726920ccfed08359e8b6853da676abb9f5e9b8cc3b26c387d69f1a",
+      "retrieved_utc": "2026-10-29T14:36:58.835177+00:00"
+    },
+    "3930174": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930174.json",
+      "sha256": "eb07ab0fe87cd5ecf06863ecf4d1ff878d5b23dbdf808fb7742c14b7e5cc6a80",
+      "retrieved_utc": "2026-10-29T14:37:00.755946+00:00"
+    },
+    "3930175": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930175.json",
+      "sha256": "47ca0ed1482c400b7cbb4abd8dbe00791f68f50a765f4019ee47080bcfda79f4",
+      "retrieved_utc": "2026-10-29T14:37:03.116837+00:00"
+    },
+    "3930176": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930176.json",
+      "sha256": "7f4043b0afe1a97ce5c47a674c56edf8cc9d02773a9b0cf38419b6c1cd423cdd",
+      "retrieved_utc": "2026-10-29T14:37:05.696505+00:00"
+    },
+    "3930177": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930177.json",
+      "sha256": "3f996dc352237a3260abdc128099c554d49bdbf64e27250647b072ceaa370bb2",
+      "retrieved_utc": "2026-10-29T14:37:07.560341+00:00"
+    },
+    "3930178": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930178.json",
+      "sha256": "c30cf383f2c3f85ce28dff572cdc8d8d1a51217755a70a05090ef36e90ba801a",
+      "retrieved_utc": "2026-10-29T14:37:09.517012+00:00"
+    },
+    "3930179": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930179.json",
+      "sha256": "a65d0878381a7acdaebc74ad937f6451c4c1ddd6f47ae08abaf018867fdf47c6",
+      "retrieved_utc": "2026-10-29T14:37:11.461630+00:00"
+    },
+    "3930180": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930180.json",
+      "sha256": "aff9750bc5b7223c89c805e048d412616e627f45378ded0ac79f642e498f5b3b",
+      "retrieved_utc": "2026-10-29T14:37:13.648270+00:00"
+    },
+    "3930181": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930181.json",
+      "sha256": "3cf0b798289f035d0880f789126b1eee83cd947280d16488ba62978b69c294c7",
+      "retrieved_utc": "2026-10-29T14:37:15.607755+00:00"
+    },
+    "3930182": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930182.json",
+      "sha256": "48cd23ecd5e033fb3a5d3084757a833fe024d26ff02ee05ff206e2577027e768",
+      "retrieved_utc": "2026-10-29T14:37:17.548438+00:00"
+    },
+    "3930183": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930183.json",
+      "sha256": "d9127adb5f8ca29137912a8d30744496e011599fdfcdae41434a937ceb39ca80",
+      "retrieved_utc": "2026-10-29T14:37:19.754887+00:00"
+    },
+    "3930184": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3930184.json",
+      "sha256": "b32ec79b13e1a1606634f677bd7713ad272bbe38e9c7ef955d6237ac1b689765",
+      "retrieved_utc": "2026-10-29T14:37:21.699454+00:00"
+    },
+    "3938637": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938637.json",
+      "sha256": "031b6bcc24b43b9d5e0ef444f65db4dba2f7504391532eafe891ecd1e7ad6130",
+      "retrieved_utc": "2026-10-29T14:37:23.651246+00:00"
+    },
+    "3938638": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938638.json",
+      "sha256": "b642135a6ac4e0b10c5a96d26498eb1d9a7a3c00abc2cef989f873bbc4cccfef",
+      "retrieved_utc": "2026-10-29T14:37:25.693726+00:00"
+    },
+    "3938639": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938639.json",
+      "sha256": "328aca7629193a2780f449d0026e8d356096fc20b47a0305219c192fe661c15f",
+      "retrieved_utc": "2026-10-29T14:37:27.858038+00:00"
+    },
+    "3938640": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938640.json",
+      "sha256": "eb9e13650dcab1bc41738f5b9577377b5e3c55c9528fcfbaf947dd28a62d9975",
+      "retrieved_utc": "2026-10-29T14:37:30.752323+00:00"
+    },
+    "3938641": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938641.json",
+      "sha256": "6ca66b263f739a45abb783ea10f8d4ba7ca58e4634fbdde0fbbf557328e9ab48",
+      "retrieved_utc": "2026-10-29T14:37:32.755094+00:00"
+    },
+    "3938642": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938642.json",
+      "sha256": "a370edcf9fc4d809314c3768579eee2926e7136a4e1a9eec618749fd1171766e",
+      "retrieved_utc": "2026-10-29T14:37:34.835630+00:00"
+    },
+    "3938643": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938643.json",
+      "sha256": "6dfb69ed3be4797cb610756c07e72e81c86c211479b3ff16fa668d73141581ea",
+      "retrieved_utc": "2026-10-29T14:37:36.835964+00:00"
+    },
+    "3938644": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938644.json",
+      "sha256": "e3505f31e5ecb6ea6b94514dccdff7c63d82ec2e4244dff40b91dabe8f1b1494",
+      "retrieved_utc": "2026-10-29T14:37:38.857357+00:00"
+    },
+    "3938645": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3938645.json",
+      "sha256": "f93b68287bf0c334574d8331c8bf298db1ebb363b6e8d764f3872d64a0e9a1bf",
+      "retrieved_utc": "2026-10-29T14:37:41.051512+00:00"
+    },
+    "3939969": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939969.json",
+      "sha256": "eed071b6914cb1cffd6d0dc4ae55611ac06681c76f14c9cc711e614118f86cba",
+      "retrieved_utc": "2026-10-29T14:37:42.996337+00:00"
+    },
+    "3939970": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939970.json",
+      "sha256": "3ff13c7e6a78f272d1d9af9dbad88c1607911a149b88b70c0464479bd72a6a27",
+      "retrieved_utc": "2026-10-29T14:37:44.919159+00:00"
+    },
+    "3939971": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939971.json",
+      "sha256": "91beb2897804fbd30457b8e99da404ef8797fa62c6af8d938868c229081cbb83",
+      "retrieved_utc": "2026-10-29T14:37:46.852838+00:00"
+    },
+    "3939972": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939972.json",
+      "sha256": "b608a9b94c4a566f4730687fec4983767cb35e03f02241ad2e0de7099bca0d33",
+      "retrieved_utc": "2026-10-29T14:37:48.708208+00:00"
+    },
+    "3939973": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939973.json",
+      "sha256": "0cfe02b9437829e686269b4d551267989d0ecf3c326c94dbf6c6bbf67b6be314",
+      "retrieved_utc": "2026-10-29T14:37:50.555645+00:00"
+    },
+    "3939974": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939974.json",
+      "sha256": "4145afd7abba55786a32caac6d4b7f81118e547bbafacd6519bf48fb18096eb6",
+      "retrieved_utc": "2026-10-29T14:37:52.474122+00:00"
+    },
+    "3939975": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939975.json",
+      "sha256": "c242229212b16f2ce7b621e162b6d0ad20f3cfc6885dd9ff930184bbfb7f9ab2",
+      "retrieved_utc": "2026-10-29T14:37:54.383035+00:00"
+    },
+    "3939976": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939976.json",
+      "sha256": "464234e632a40314f16793059210a7e54c1841628315541853d1b0f8838dffcc",
+      "retrieved_utc": "2026-10-29T14:37:56.270946+00:00"
+    },
+    "3939977": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939977.json",
+      "sha256": "ad7a12a4efbaee99c291851648c36daf7c1fb97ada69ced7b60fdce102e15c14",
+      "retrieved_utc": "2026-10-29T14:37:58.209059+00:00"
+    },
+    "3939978": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939978.json",
+      "sha256": "d97157ec56883d22d0a24c0c071edf201b17f2564e8990fd50dc3d18ccac5c76",
+      "retrieved_utc": "2026-10-29T14:38:00.091742+00:00"
+    },
+    "3939979": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939979.json",
+      "sha256": "e5a22122a712640553dc25befa86f87a8b41ec5c509df717ee9b8e2bb15ccbcb",
+      "retrieved_utc": "2026-10-29T14:38:01.964716+00:00"
+    },
+    "3939980": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939980.json",
+      "sha256": "9f473cd56acffb22aae93d0b8ae5945b2bbdbd67df7cbf48415f082135df63d1",
+      "retrieved_utc": "2026-10-29T14:38:05.465519+00:00"
+    },
+    "3939981": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939981.json",
+      "sha256": "857eacf76ed3d03e40d35fc9962a4a49a61a9924333bb41f763941d1fa89081a",
+      "retrieved_utc": "2026-10-29T14:38:07.301552+00:00"
+    },
+    "3939982": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939982.json",
+      "sha256": "8814ca7746ff1dd8742df9cd672726a4dfaccbba068c06ff76bd9ba8218984a7",
+      "retrieved_utc": "2026-10-29T14:38:09.164299+00:00"
+    },
+    "3939983": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939983.json",
+      "sha256": "2ac8b0506266174bb0714b9f47af9bd4c7375341a91cefb9cb44afe47dbef90e",
+      "retrieved_utc": "2026-10-29T14:38:11.104546+00:00"
+    },
+    "3939984": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939984.json",
+      "sha256": "2956430dbda4b321a9e7b06052ed808b75c4135cce2e6b16a2242684eb0c5443",
+      "retrieved_utc": "2026-10-29T14:38:12.998275+00:00"
+    },
+    "3939985": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939985.json",
+      "sha256": "acd1aa28c321c73376fb219bce851fc45be80e7011e5e85be5b3c18f1c838725",
+      "retrieved_utc": "2026-10-29T14:38:14.925368+00:00"
+    },
+    "3939986": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939986.json",
+      "sha256": "22c6fc3e612c55c1ffb38aea6e2dcfcb082fe2f87f92c90e0b8e60b256b762c0",
+      "retrieved_utc": "2026-10-29T14:38:19.500600+00:00"
+    },
+    "3939987": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939987.json",
+      "sha256": "92dabf7ae0ca582f39de40e4722f1ad9c03bce5628c65daaefcc08beb643a96f",
+      "retrieved_utc": "2026-10-29T14:38:21.413859+00:00"
+    },
+    "3939988": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939988.json",
+      "sha256": "a976a32f41f8f834ed06fd0e60707839e025d6d7e762a326120c4da77e911dfe",
+      "retrieved_utc": "2026-10-29T14:38:23.332355+00:00"
+    },
+    "3939989": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939989.json",
+      "sha256": "27defc76db6f75e04a6af93bf263b68947c0cb39415ce68ce1a476d1e61af595",
+      "retrieved_utc": "2026-10-29T14:38:28.024884+00:00"
+    },
+    "3939990": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939990.json",
+      "sha256": "74c888c020433f4590214574232bfe1fc4b621271525a69abcb5e781bd5e11aa",
+      "retrieved_utc": "2026-10-29T14:38:29.945617+00:00"
+    },
+    "3939991": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939991.json",
+      "sha256": "88a75f5a8987ffa7243f5c736f549365add9d97f15c84e72f6896e67a7c811ab",
+      "retrieved_utc": "2026-10-29T14:38:31.822073+00:00"
+    },
+    "3939992": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3939992.json",
+      "sha256": "2a37e893081a5e62cb9ddc6e185698657d23cc41b6402fb9f2bb3b28bb1b000b",
+      "retrieved_utc": "2026-10-29T14:38:33.732562+00:00"
+    },
+    "3940878": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3940878.json",
+      "sha256": "3fcb21720b9df15390e996f76f2e8713e6756aeedd502b62a5ea5bd955351a60",
+      "retrieved_utc": "2026-10-29T14:38:35.665731+00:00"
+    },
+    "3940983": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3940983.json",
+      "sha256": "e46855568db36550730428cbdf0251716d8e6768639482ad9c56ce0c1d5c377f",
+      "retrieved_utc": "2026-10-29T14:38:37.570904+00:00"
+    },
+    "3941017": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3941017.json",
+      "sha256": "45b618a2b04258310bb696370b83251ec79846783eac7c0e9ac9e2be7f90c07e",
+      "retrieved_utc": "2026-10-29T14:38:39.600506+00:00"
+    },
+    "3941018": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3941018.json",
+      "sha256": "62f65d56f69ce4ed8e9d7950d0c8897acbcac9db318e7abbe469c1f77f698aad",
+      "retrieved_utc": "2026-10-29T14:38:41.687932+00:00"
+    },
+    "3941019": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3941019.json",
+      "sha256": "3d2e6e72f95bf7c4aca447f8e8c082ada20f5fc78a64a4ea50456a8159f29428",
+      "retrieved_utc": "2026-10-29T14:38:44.405323+00:00"
+    },
+    "3941020": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3941020.json",
+      "sha256": "fed12f03582eb53308e6f831130e81924d17023f29b199e28e3672812f5cb696",
+      "retrieved_utc": "2026-10-29T14:38:46.441033+00:00"
+    },
+    "3941021": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3941021.json",
+      "sha256": "63913270d365347be4367a699cf6c8e77225cb4fd8e5cb4d8a33063244f6fe9e",
+      "retrieved_utc": "2026-10-29T14:38:48.401148+00:00"
+    },
+    "3941022": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3941022.json",
+      "sha256": "6d8a1604a6db456e98279f1cb31cd4f556bb55bd6534bed18e293ca7e70246a5",
+      "retrieved_utc": "2026-10-29T14:38:50.376825+00:00"
+    },
+    "3942226": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942226.json",
+      "sha256": "e4e0aba5eecdc7d136a54173fc5a3a51b3f179efc5e815be3aa8291e0ae5437c",
+      "retrieved_utc": "2026-10-29T14:38:52.414105+00:00"
+    },
+    "3942227": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942227.json",
+      "sha256": "b0bc13e5fa3b548afe8a8435ca932f304fd9d8bb994df51882d54ddaa766a6be",
+      "retrieved_utc": "2026-10-29T14:38:54.421633+00:00"
+    },
+    "3942228": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942228.json",
+      "sha256": "c4351fa3dc66fc0598d13a49f0a29fb421695ae0c8c84f872b9666b96fcac6c2",
+      "retrieved_utc": "2026-10-29T14:38:56.429745+00:00"
+    },
+    "3942229": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942229.json",
+      "sha256": "fdc8e3adddc944113ceb96e3306d484c79da63be70afc4a44cbdaf3b9c2c7916",
+      "retrieved_utc": "2026-10-29T14:38:58.371489+00:00"
+    },
+    "3942349": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942349.json",
+      "sha256": "331477f8fb6adc208588a20bc7329ba00396ae3f711bd91b441feaacf96e626a",
+      "retrieved_utc": "2026-10-29T14:39:00.684353+00:00"
+    },
+    "3942382": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942382.json",
+      "sha256": "31a3da99f63c52f83d69e5cdf2b26c14851da6d51765320d95f80b85b50a0a5f",
+      "retrieved_utc": "2026-10-29T14:39:02.702622+00:00"
+    },
+    "3942415": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942415.json",
+      "sha256": "78089410909caae6c1276552bc2edc9cad0d6b2c72fdee5bec8e81065324fe2e",
+      "retrieved_utc": "2026-10-29T14:39:04.554775+00:00"
+    },
+    "3942416": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942416.json",
+      "sha256": "b3fdfb80cf3b823dc107936813c10cf9d11b599effbeba5e3cb4a0ed1b86f6d6",
+      "retrieved_utc": "2026-10-29T14:39:06.522630+00:00"
+    },
+    "3942752": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942752.json",
+      "sha256": "2422cf9024265c773c1002e51a707db15d2b890c3851a9321ffbeb0c23c5b72d",
+      "retrieved_utc": "2026-10-29T14:39:08.504034+00:00"
+    },
+    "3942785": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942785.json",
+      "sha256": "8a56b1dde37647e5d7a1d5002c4cde562792af3d9be2dbc754925095dc86d7c8",
+      "retrieved_utc": "2026-10-29T14:39:10.454236+00:00"
+    },
+    "3942819": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942819.json",
+      "sha256": "5bf91f83b4ea6e5fa6fd3207c347b65ccce5124ae2040689509895ef5c0ab1b5",
+      "retrieved_utc": "2026-10-29T14:39:12.622372+00:00"
+    },
+    "3942852": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3942852.json",
+      "sha256": "ddebbd268782a200f9a34eb12c81b25d47b0743dbd8be3ebbb6ef970b6eeff83",
+      "retrieved_utc": "2026-10-29T14:39:14.532232+00:00"
+    },
+    "3943043": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3943043.json",
+      "sha256": "cd6ab2cf6c129cdc35d43242006582f69f6419d9041dd417405171f91ab26989",
+      "retrieved_utc": "2026-10-29T14:39:18.248712+00:00"
+    },
+    "3943076": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3943076.json",
+      "sha256": "e0429cc38678af4367f3ad31804bf21a3d80e9103aedaa7d95724784ced8a05e",
+      "retrieved_utc": "2026-10-29T14:39:20.595873+00:00"
+    },
+    "3943077": {
+      "url": "https://raw.githubusercontent.com/hudl/open-data/master/data/events/3943077.json",
+      "sha256": "5da668d7a7c199f59dfa30c3d32c076957b89b890d4b67907a8e60b7f833a677",
+      "retrieved_utc": "2026-10-29T14:39:22.469200+00:00"
+    }
+  }
+}

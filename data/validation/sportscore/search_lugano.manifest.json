@@ -1,0 +1,5 @@
+{
+  "url": "https://sportscore.com/api/v1/search/?q=Lugano&sport=football&limit=5",
+  "sha256": "7afcbf306641153972ed3bd00e8bf3bbe36a7f8ad52565263d2580524e63675e",
+  "retrieved_utc": "2026-10-29T14:27:05.978048+00:00"
+}

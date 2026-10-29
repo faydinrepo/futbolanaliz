@@ -10,3 +10,16 @@ data/validation/football_data_org/archive/
 
 data/national_workload/raw/
 data/wyscout/raw/
+
+# Local update workspaces contain raw source copies and recovery backups.
+reports/daily_update/runs/
+reports/daily_update/update.lock
+reports/daily_update/publishing.json
+reports/daily_update/state.json
+reports/daily_update/generation.json
+
+# SportScore permits local caching; no bulk feed redistribution.
+data/validation/sportscore/*-*.json
+!data/validation/sportscore/*.manifest.json
+data/uefa_curated.csv
+data/uefa_curated_report.json

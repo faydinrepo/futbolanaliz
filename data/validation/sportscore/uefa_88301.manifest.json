@@ -1,0 +1,22 @@
+{
+  "url": "https://sportscore.com/api/widget/match/?sport=football&slug=fk-jablonec-vs-brighton-hove-albion&src=football-research",
+  "sha256": "29ebe42824933109dbf4bce14825a517312c2325aa74f6b321fdff70dbcc8b4b",
+  "retrieved_utc": "2026-10-29T14:27:47.621271+00:00",
+  "terms_url": "https://sportscore.com/developers/terms/",
+  "target": {
+    "competition": "UEFA Conference League",
+    "season": "2026-27",
+    "stage": "2. Spieltag",
+    "date_utc": "2026-10-22",
+    "time_utc": "16:45",
+    "home": "FK Jablonec",
+    "away": "Brighton & Hove Albion F.C.",
+    "ft_home": "",
+    "ft_away": "",
+    "score_basis": "",
+    "status": "scheduled",
+    "source_match_id": "88301",
+    "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+    "licence": "ODbL"
+  }
+}
