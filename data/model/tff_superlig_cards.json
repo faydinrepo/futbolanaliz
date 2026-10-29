@@ -14,19 +14,18 @@
     "baseline_over_4_5_brier": 0.2450201027784688
   },
   "historical_event_sha256": "3e91466d08c02f66981fc6664ba7799fc722a02c3c9f3487a70f9316693e02ea",
-  "current_event_sha256": "4558292e1bee502aad73d16f3ad8bea8c10a007a1954cc585a93ae412a466218",
-  "current_player_event_sha256": "552ee02a37c92d46eb4e6e62000bf6eb48e44ac2647f9947b1735949074a4f00",
+  "current_event_sha256": "18ca67dd3ee20aa2360dfd407d343d2e76d791c8e3c37fa68bac5aea29ab8bf6",
+  "current_player_event_sha256": "91ffb0e97724d674991ac09371971dfbd7217e598e4994fb36e876eb3bd459dc",
   "historical_coverage": {
     "complete": 306
   },
   "current_coverage": {
-    "complete": 79,
-    "missing_event_timeline": 2
+    "complete": 81
   },
   "state": {
     "last_date": "2026-10-26",
-    "yellow": 1710.0,
-    "team_games": 770.0,
+    "yellow": 1716.0,
+    "team_games": 774.0,
     "teams": {
       "3672": {
         "yellow": 115.0,
@@ -49,24 +48,24 @@
         "games": 43.0
       },
       "3606": {
-        "yellow": 83.0,
-        "games": 42.0
+        "yellow": 86.0,
+        "games": 43.0
       },
       "3610": {
         "yellow": 90.0,
         "games": 43.0
       },
       "3600": {
-        "yellow": 106.0,
-        "games": 42.0
+        "yellow": 107.0,
+        "games": 43.0
       },
       "3631": {
         "yellow": 98.0,
         "games": 43.0
       },
       "3688": {
-        "yellow": 105.0,
-        "games": 42.0
+        "yellow": 106.0,
+        "games": 43.0
       },
       "3596": {
         "yellow": 74.0,
@@ -101,8 +100,8 @@
         "games": 34.0
       },
       "3199": {
-        "yellow": 18.0,
-        "games": 8.0
+        "yellow": 19.0,
+        "games": 9.0
       },
       "3678": {
         "yellow": 28.0,

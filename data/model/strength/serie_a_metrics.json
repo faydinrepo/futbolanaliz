@@ -1,0 +1,144 @@
+{
+  "model": "opponent_adjusted_venue_poisson_v2",
+  "league": "Serie A",
+  "data_sha256": "99817b98bc8a00b3ff4015e72ae152e1b699fb0c75e18ad05a4029943bb711c7",
+  "baseline_model_sha256": "90445e5db56d9911e055e5c42364e1ec2ff67429dab5837d13ca6bedafe38f3c",
+  "baseline_backtest_sha256": "8bb2ac345716e77ed7cfde118e7fbeca13a4a37a604f52538bb3b6aa973b29a2",
+  "code_sha256": {
+    "train_strength_model.py": "c892341503b6c62d9300e5cdc7f34353a8aa4c1d4f9a522e77558845b8b6cbe3",
+    "train_goal_model.py": "1a8624137d62138e710ac8c27d4901feb034808eff4743fdd8ae26da7b1984d7"
+  },
+  "validation_season": "2024-25",
+  "test_season": "2025-26",
+  "candidate_count": 216,
+  "selected_on_validation": {
+    "prior_goals": 10.0,
+    "half_life_days": 730.0,
+    "opponent_weight": 0.0,
+    "venue_weight": 0.5,
+    "temperature": 0.85,
+    "log_loss": 0.9659705423912064
+  },
+  "parameter_grid": {
+    "prior_goals": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "half_life_days": [
+      180,
+      365,
+      730
+    ],
+    "opponent_venue_weights": [
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0.5
+      ]
+    ],
+    "temperature": [
+      0.85,
+      0.95,
+      1.0,
+      1.05,
+      1.15,
+      1.3
+    ]
+  },
+  "validation": {
+    "all": {
+      "matches": 370,
+      "log_loss": 0.9659705423912064,
+      "baseline_log_loss": 1.0894725913933152,
+      "brier": 0.5776651809487886,
+      "baseline_brier": 0.6603314054140917,
+      "score_log_loss": 2.7548738390715366,
+      "total_goals_mae": 1.2133273787564813,
+      "over_2_5_brier": 0.24556602335408723,
+      "both_teams_score_brier": 0.25303352858360373,
+      "pooled_calibration_error": 0.03859987256940117
+    },
+    "leagues": {
+      "Serie A": {
+        "matches": 370,
+        "log_loss": 0.9659705423912064,
+        "baseline_log_loss": 1.0894725913933152,
+        "brier": 0.5776651809487886,
+        "baseline_brier": 0.6603314054140917,
+        "score_log_loss": 2.7548738390715366,
+        "total_goals_mae": 1.2133273787564813,
+        "over_2_5_brier": 0.24556602335408723,
+        "both_teams_score_brier": 0.25303352858360373,
+        "pooled_calibration_error": 0.03859987256940117
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "matches": 380,
+      "log_loss": 0.997379635125005,
+      "baseline_log_loss": 1.08868481392985,
+      "brier": 0.5958071428853278,
+      "baseline_brier": 0.6602323409047073,
+      "score_log_loss": 2.7683431937256135,
+      "total_goals_mae": 1.2586765917483371,
+      "over_2_5_brier": 0.2572275853003169,
+      "both_teams_score_brier": 0.25067966696602356,
+      "pooled_calibration_error": 0.027218451710603525
+    },
+    "leagues": {
+      "Serie A": {
+        "matches": 380,
+        "log_loss": 0.997379635125005,
+        "baseline_log_loss": 1.08868481392985,
+        "brier": 0.5958071428853278,
+        "baseline_brier": 0.6602323409047073,
+        "score_log_loss": 2.7683431937256135,
+        "total_goals_mae": 1.2586765917483371,
+        "over_2_5_brier": 0.2572275853003169,
+        "both_teams_score_brier": 0.25067966696602356,
+        "pooled_calibration_error": 0.027218451710603525
+      }
+    }
+  },
+  "baseline_test": {
+    "matches": 380,
+    "log_loss": 0.9928202859697964,
+    "baseline_log_loss": 1.089009676079159,
+    "brier": 0.5928253359124086,
+    "baseline_brier": 0.6604296863802326,
+    "score_log_loss": 2.7636173524964947,
+    "total_goals_mae": 1.2542077232985342,
+    "over_2_5_brier": 0.2562992313945563,
+    "both_teams_score_brier": 0.2507119263228454,
+    "pooled_calibration_error": 0.007473339767004659
+  },
+  "baseline_validation": {
+    "matches": 370,
+    "log_loss": 0.9720156124675206,
+    "baseline_log_loss": 1.0899107900750806,
+    "brier": 0.5806747136408922,
+    "baseline_brier": 0.6606279591878016,
+    "score_log_loss": 2.7651533202689684,
+    "total_goals_mae": 1.2225078957006734,
+    "over_2_5_brier": 0.24871576305479914,
+    "both_teams_score_brier": 0.25325229202352983,
+    "pooled_calibration_error": 0.03178519832236332
+  },
+  "score_metric": "Negative log probability from the normalized, outcome-calibrated score distribution",
+  "active_in_score_forecast": false,
+  "eligible_for_research_forecast": false,
+  "limitations": [
+    "Retrospective comparison on an already researched test season; a new prospective test is needed.",
+    "No odds, player availability or current xG features; profitability is not measured."
+  ]
+}

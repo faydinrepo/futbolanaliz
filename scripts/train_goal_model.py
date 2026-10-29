@@ -220,12 +220,13 @@ def summarize(predictions: list[dict], season: str, temperature: float) -> dict:
             base_log.append(log_loss(baseline, row["outcome"]))
             model_brier.append(brier(probabilities, row["outcome"]))
             base_brier.append(brier(baseline, row["outcome"]))
-            score_log.append(-math.log(max(poisson(row["goals_home"], row["expected_goals_home"])
-                                           * poisson(row["goals_away"], row["expected_goals_away"]), 1e-12)))
             total_goal_error.append(abs(row["expected_goals_home"] + row["expected_goals_away"]
                                         - row["goals_home"] - row["goals_away"]))
             _, scores = calibrated_score_probabilities(row["expected_goals_home"],
                                                        row["expected_goals_away"], temperature)
+            observed_score = next((prob for home, away, prob in scores
+                                   if home == row["goals_home"] and away == row["goals_away"]), 0.0)
+            score_log.append(-math.log(max(observed_score, 1e-12)))
             over_25 = sum(prob for home, away, prob in scores if home + away >= 3)
             btts = sum(prob for home, away, prob in scores if home and away)
             over_25_brier.append((over_25 - int(row["goals_home"] + row["goals_away"] >= 3)) ** 2)

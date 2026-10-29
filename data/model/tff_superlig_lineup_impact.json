@@ -4,7 +4,7 @@
   "score_data_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
   "lineup_hashes": {
     "2025-26": "66a46d3e79daded39bea35ab3db9d470623632f0761d2422bcb4625bfa307412",
-    "2026-27": "36bb614b44c02ca22014b30337928f0a36a211ec6c53708426490c4d26eb1ac7"
+    "2026-27": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1"
   },
   "selected_on_2025_26_validation": {
     "weight": 0.0,
@@ -12,14 +12,14 @@
     "matches": 104
   },
   "test_2026_27_baseline": {
-    "matches": 79,
-    "one_x_two_log_loss": 0.9757899891044243,
-    "exact_score_log_loss": 3.077930508678263
+    "matches": 81,
+    "one_x_two_log_loss": 0.9696373199148673,
+    "exact_score_log_loss": 3.0656297806702595
   },
   "test_2026_27_lineup": {
-    "matches": 79,
-    "one_x_two_log_loss": 0.9757899891044243,
-    "exact_score_log_loss": 3.077930508678263
+    "matches": 81,
+    "one_x_two_log_loss": 0.9696373199148673,
+    "exact_score_log_loss": 3.0656297806702595
   },
   "active_in_score_forecast": false,
   "method": "Prior goals per official starter compared with the team's earlier lineup strength",

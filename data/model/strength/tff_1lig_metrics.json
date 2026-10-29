@@ -1,0 +1,144 @@
+{
+  "model": "opponent_adjusted_venue_poisson_v2",
+  "league": "Türkiye 1. Lig",
+  "data_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+  "baseline_model_sha256": "407512cad86c7774ac6c7496c7c334d254ccbaa18e3d789d553caa9dfe0e572e",
+  "baseline_backtest_sha256": "5f2863a9329cb8c52e8807afc1d15071a47809b53f09077cd61e3a6a63347dc3",
+  "code_sha256": {
+    "train_strength_model.py": "c892341503b6c62d9300e5cdc7f34353a8aa4c1d4f9a522e77558845b8b6cbe3",
+    "train_goal_model.py": "1a8624137d62138e710ac8c27d4901feb034808eff4743fdd8ae26da7b1984d7"
+  },
+  "validation_season": "2024-25",
+  "test_season": "2025-26",
+  "candidate_count": 216,
+  "selected_on_validation": {
+    "prior_goals": 5.0,
+    "half_life_days": 180.0,
+    "opponent_weight": 1.0,
+    "venue_weight": 0.0,
+    "temperature": 0.85,
+    "log_loss": 0.9893460886435737
+  },
+  "parameter_grid": {
+    "prior_goals": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "half_life_days": [
+      180,
+      365,
+      730
+    ],
+    "opponent_venue_weights": [
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0.5
+      ]
+    ],
+    "temperature": [
+      0.85,
+      0.95,
+      1.0,
+      1.05,
+      1.15,
+      1.3
+    ]
+  },
+  "validation": {
+    "all": {
+      "matches": 380,
+      "log_loss": 0.9893460886435737,
+      "baseline_log_loss": 1.0667676342903647,
+      "brier": 0.5930144753857391,
+      "baseline_brier": 0.6447759331830802,
+      "score_log_loss": 2.9131688471866335,
+      "total_goals_mae": 1.3456439531526045,
+      "over_2_5_brier": 0.24882598996111832,
+      "both_teams_score_brier": 0.2522807596793635,
+      "pooled_calibration_error": 0.0217874360788234
+    },
+    "leagues": {
+      "Türkiye 1. Lig": {
+        "matches": 380,
+        "log_loss": 0.9893460886435737,
+        "baseline_log_loss": 1.0667676342903647,
+        "brier": 0.5930144753857391,
+        "baseline_brier": 0.6447759331830802,
+        "score_log_loss": 2.9131688471866335,
+        "total_goals_mae": 1.3456439531526045,
+        "over_2_5_brier": 0.24882598996111832,
+        "both_teams_score_brier": 0.2522807596793635,
+        "pooled_calibration_error": 0.0217874360788234
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "matches": 380,
+      "log_loss": 0.9469117333763772,
+      "baseline_log_loss": 1.070048267539628,
+      "brier": 0.5623514255193874,
+      "baseline_brier": 0.6470605435498119,
+      "score_log_loss": 2.973529065180391,
+      "total_goals_mae": 1.3580589020833733,
+      "over_2_5_brier": 0.23597162087811593,
+      "both_teams_score_brier": 0.25078914417342657,
+      "pooled_calibration_error": 0.019947250356057274
+    },
+    "leagues": {
+      "Türkiye 1. Lig": {
+        "matches": 380,
+        "log_loss": 0.9469117333763772,
+        "baseline_log_loss": 1.070048267539628,
+        "brier": 0.5623514255193874,
+        "baseline_brier": 0.6470605435498119,
+        "score_log_loss": 2.973529065180391,
+        "total_goals_mae": 1.3580589020833733,
+        "over_2_5_brier": 0.23597162087811593,
+        "both_teams_score_brier": 0.25078914417342657,
+        "pooled_calibration_error": 0.019947250356057274
+      }
+    }
+  },
+  "baseline_test": {
+    "matches": 380,
+    "log_loss": 0.9452553578364072,
+    "baseline_log_loss": 1.070048267539628,
+    "brier": 0.5613580279202938,
+    "baseline_brier": 0.6470605435498119,
+    "score_log_loss": 2.9733505526403317,
+    "total_goals_mae": 1.3651380048611244,
+    "over_2_5_brier": 0.23630707702132644,
+    "both_teams_score_brier": 0.2511358332601213,
+    "pooled_calibration_error": 0.0236493612786363
+  },
+  "baseline_validation": {
+    "matches": 380,
+    "log_loss": 0.989648464104216,
+    "baseline_log_loss": 1.0667676342903647,
+    "brier": 0.5932814706691094,
+    "baseline_brier": 0.6447759331830802,
+    "score_log_loss": 2.9116045090197087,
+    "total_goals_mae": 1.3432555142198417,
+    "over_2_5_brier": 0.24892761216188572,
+    "both_teams_score_brier": 0.25153779980302055,
+    "pooled_calibration_error": 0.017427338411082353
+  },
+  "score_metric": "Negative log probability from the normalized, outcome-calibrated score distribution",
+  "active_in_score_forecast": false,
+  "eligible_for_research_forecast": false,
+  "limitations": [
+    "Retrospective comparison on an already researched test season; a new prospective test is needed.",
+    "No odds, player availability or current xG features; profitability is not measured."
+  ]
+}

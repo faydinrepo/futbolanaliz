@@ -409,7 +409,7 @@
       "backtest_file": "data/model/backtest_predictions.csv",
       "backtest_sha256": "8bb2ac345716e77ed7cfde118e7fbeca13a4a37a604f52538bb3b6aa973b29a2",
       "model_file": "data/model/goal_model.json",
-      "model_sha256": "90445e5db56d9911e055e5c42364e1ec2ff67429dab5837d13ca6bedafe38f3c"
+      "model_sha256": "b9949baacec2d70aaeeb85ff881f2c9821b64406b462bffd97df65a385b3fbe1"
     },
     {
       "backtest_file": "data/model/tff_superlig_backtest.csv",

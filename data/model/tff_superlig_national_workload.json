@@ -4,7 +4,7 @@
   "national_minutes_sha256": "19454673f9bcf8da997ce2aacbbafb6f944f36c9ce7928f9e5bb200fdab16ef3",
   "lineup_hashes": {
     "2025-26": "66a46d3e79daded39bea35ab3db9d470623632f0761d2422bcb4625bfa307412",
-    "2026-27": "36bb614b44c02ca22014b30337928f0a36a211ec6c53708426490c4d26eb1ac7"
+    "2026-27": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1"
   },
   "validation_season": "2025-26",
   "test_season": "2026-27",
@@ -47,15 +47,15 @@
   ],
   "selected_weight": 0.0,
   "test_baseline": {
-    "matches": 79,
-    "one_x_two_log_loss": 0.9757899891044243,
-    "exact_score_log_loss": 3.077930508678263,
+    "matches": 81,
+    "one_x_two_log_loss": 0.9696373199148673,
+    "exact_score_log_loss": 3.0656297806702595,
     "matches_with_observed_minutes": 7
   },
   "test_workload": {
-    "matches": 79,
-    "one_x_two_log_loss": 0.9757899891044243,
-    "exact_score_log_loss": 3.077930508678263,
+    "matches": 81,
+    "one_x_two_log_loss": 0.9696373199148673,
+    "exact_score_log_loss": 3.0656297806702595,
     "matches_with_observed_minutes": 7
   },
   "active_in_score_forecast": false,
