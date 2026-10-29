@@ -26,6 +26,33 @@ Wyscout CC BY 4.0 arşivinden 2017/18 beş büyük lig için 1.826 maç ve 43.04
 
 `python scripts/fetch_thesportsdb_scores.py`, `python scripts/verify_ligue1_thesportsdb.py`, `python scripts/fetch_tff_cup.py --season all`, `python scripts/audit_statsbomb_coverage.py` ve `python scripts/build_statsbomb_event_pilot.py` ilgili veri dosyalarını yeniden üretir. `python scripts/refresh_current_results.py` yeni tamamlanmış altı lig skorlarını kontrol eder ve gerekiyorsa modelleri yeniler. 2024/25 doğrulama ve 2025/26 test dönemleri sabit kalır.
 
+## 29 Ekim: birleşik işletim akışı
+
+[Uygulama planının](UYGULAMA_PLANI.md) ikinci aşaması tamamlandı. `python scripts/daily_update.py`
+sekiz ligde sonuç çekme, denetim, gerekli ana gol/bağlam modellerini yenileme,
+pazar raporu ve arşiv değerlendirmesini yönetir. 28 Ekim'in 5 Serie A sonucu
+eklendi; [işletim raporu](reports/daily_update/report.md) bütün liglerin durumunu
+ayrı gösterir. Çıktılar önce ayrı çalışma alanında doğrulanır; yayın hatası eski
+dosyalara döner, kesinti `--resume` ile sürdürülebilir. Kaynak/kod/çıktı hash'leri
+aynıysa yeniden eğitim atlanır. Güncelleme araştırma adaylarını etkinleştirmez;
+eski veri sürümünde kalan araştırma modelleri ayrıca işaretlenir. Olay/kadro
+indirme, mevcut skor düzeltmeleri ve erteleme durumu taraması ayrı işlerdir.
+133 test geçti; zamanlanmış görev kurulmadı. Sırada ortak tahmin komutu var.
+
+## 28 Ekim: dönemsel hata analizi ve kalibrasyon
+
+**İleri arşiv değerlendirmesi:** [Uygulama planının](UYGULAMA_PLANI.md) ilk aşaması tamamlandı. `scripts/evaluate_prematch_forecasts.py` kaydedilmiş skor dağılımlarını yeniden eğitmeden kullanır; 0–0 dahil denetimli 90 dakika sonuçlarını eşleştirir, erteleme/iptal/belirsiz eşleşmeleri ayırır, maç sonrası geçersiz sayma ve sonradan iyi tahmin seçme etkisini engeller. [İlk rapor](reports/prematch_evaluation/report.md) 1 bekleyen, 2 dışlanan, 0 sonuçlanan tahmin ve 0 veri hatası gösteriyor; henüz başarı ölçüsü yok. Kaynak, denetim, tahmin ve değerlendirme kodu hash'leri rapora yazılır. Yeni kayıtlar TFF maç/takım kimliklerini de saklar. 114 test geçti. Zamanlanmış görev kurulmadı; veri yenilemesinden sonra değerlendirme komutu çalıştırılır.
+
+**Ortak gol modeli:** [Düzenlileştirilmiş ortak hücum/savunma modeli](reports/2026-10-28-joint-goal-model.md) eklendi. Gol ortalamaları rakip güçleriyle birlikte öğrenilir; pozitif önseller parametreleri tanımlar. Ters Hessian ve 3×3 Gauss–Hermite integrali yerel parametre belirsizliğini skor dağılımına aktarabilir. 32 dönemde 217 aday yalnız önceki doğrulama sezonlarında seçildi; aylık yeniden eğitim gelecekteki sonuçları dışlar. La Liga son üç dönemde iki ana kayıpta iyileşti; Serie A 2026/27 maç sonucu kaybı 0,90113'ten 0,89416'ya indi. Süper Lig güncel döneminde sıfır birleşim seçildi; kusursuzluk veya bütün liglerde üstünlük gösterilmedi. Ana model değiştirilmedi. Gradyan, Hessian, kovaryans, skor kuyruğu ve zaman sırası kontrolleriyle 92 test geçti.
+
+**Güncellenen birleşim ve ileri arşiv:** [Yeni birleşim](reports/2026-10-28-adaptive-score.md) her test sezonuna sıfır gözlemle başlar; aynı günün ağırlıklarını sonuçlardan önce sabitler ve ancak gün tamamlandıktan sonra tam skor olasılıklarıyla öğrenir. 90 günlük kanıt yarı ömrü, %80 sıfır düzeltme önseli ve 30 etkili maçlık küçültme testte ayarlanmadı. Süper Lig 2026/27 kaybı sabit düzeltmenin 1,00281'inden 0,98293'e düştü, mevcut modelin 0,98268 değerini geçmedi. Varsayılan model değiştirilmedi. Maç öncesi araştırma tahminlerini tam model/kod durumuyla ve üzerine yazmadan saklayan komut eklendi; ilk geçerli kayıt 30 Ekim Konyaspor–Galatasaray için alındı. 77 test geçti. Yeni maçların sonuçlarıyla bu arşivin değerlendirilmesi bir sonraki ileri doğrulama aşamasıdır.
+
+**Düşük skor deneyi:** [Dixon–Coles düzeltmesi](reports/2026-10-28-low-score.md) 0–0, 0–1, 1–0 ve 1–1 skorlarına bağımlılık katsayısı ekledi. Sekiz ligde 32 dönemde sıfır düzeltme dahil yedi aday yalnız önceki doğrulama sezonlarında seçildi. Süper Lig 2025/26'da maç sonucu kaybı 1,0010'dan 0,9936'ya ve tam skor kaybı 2,8388'den 2,8276'ya düştü; 2026/27'nin ilk 81 maçında ikisi de kötüleşti. Güncel sezonun daha düşük beraberlik oranına geçmiş katsayı fazla düzeltme uyguladı. Ana modelde etkin değil. Olasılık tutarlılığı ve zaman sırası dahil 62 test geçti. Sonraki araştırma hedefi katsayı belirsizliğini ve yalnız geçmiş maçlardan güncellemeyi hesaba katmak.
+
+**2026/27 eklentisi:** Değerlendirme sekiz ligde 32 döneme ve 9.726 ayrı maça genişletildi. 28 Ekim tarih sınırıyla 2026/27'nin 741 kayıtlı tamamlanmış maçı, Süper Lig'de 81 maç, ayrı ara değerlendirmeye alındı. Parametreler 2025/26 doğrulamasında seçilir; güncel sezon sonuçları seçimde kullanılmaz. Geçmiş ve güncel kalibrasyon grafikleri ayrıdır. `--as-of` tarih sınırı ve `--through-season` son sezon seçeneği eklendi; 50 test geçti. Kaynaklar güncellendikten sonra değerlendirme yeniden çalıştırılabilir; zamanlanmış güncelleme kurulmadı.
+
+[Dönemsel rapor](reports/model_evaluation/report.md) sekiz lig için 2023/24, 2024/25 ve 2025/26 sezonlarında, yalnız önceki sezonlarda seçilen parametrelerle 8.985 ayrı tahmin üretti. 24 dönem için maç bazlı CSV, veri/kod hash'li JSON, maç türlerine göre hata dilimleri, kalibrasyon grafikleri ve dört haftalık bloklardan yaklaşık %95 güven aralıkları kaydedildi. Süper Lig 2025/26'da modelin ortalama beraberlik olasılığı %23,1 iken gerçek oran %29,1; beraberlikle biten 89 maçta log kaybı 1,4620 ve lig sıklığı referansı 1,3138. Beraberlik ve düşük skor bağımlılığı bir sonraki adayın araştırma önceliğidir. Bu dilimler maç sonrasında teşhis için kullanılır; tahmin özelliği sayılmaz. Mevcut sıcaklık kalibrasyonunun bu dönemdeki ek katkısı belirsizdir. Ana model değiştirilmedi; 46 test geçti. Yeni adaylar için ayrıca maç öncesinde kaydedilmiş yeni bir ileri değerlendirme dönemi gereklidir.
+
 ## Sonraki geliştirme aşaması — kalan işler
 
 Skor boşlukları 27 Ekim'de kapatıldı. Takvim ve olay verisi çalışmaları başladı; mevcut tahmin yüzdelerine henüz yeni yorgunluk veya xG katsayısı eklenmiş değildir.

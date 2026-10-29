@@ -1,0 +1,34 @@
+{
+  "model": "tff_superlig_time_ordered_poisson_v1",
+  "model_sha256": "cf6a8193be40868012a28dcd6401908da39a0323e0d072b3f45281ac36c63867",
+  "latest_result": "2026-10-26",
+  "probabilities": {
+    "GS": 0.36979506565380243,
+    "FB_old": 0.544501039472828,
+    "FB_new": 0.5321820648355492,
+    "Amed": 0.7125589661459344,
+    "TS_old": 0.5570015567160563,
+    "TS_new": 0.6723041254562399,
+    "Basak": 0.6555089654130318,
+    "Kas_BJK": 0.5484264511247336
+  },
+  "scenario_changes": {
+    "FB_newly_covered": 0.1427914537549907,
+    "FB_newly_lost": 0.1551104283922695,
+    "FB_3_0": 0.07489980412739712,
+    "TS_2_0": 0.1153025687401835
+  },
+  "coupon": {
+    "assumption": "Independence across matches; calibrated score distribution within each match",
+    "old": 0.028729897209278713,
+    "new": 0.03389260580425997,
+    "absolute_percentage_point_change": 0.5162708594981257,
+    "relative_percent_change": 17.969812273863226,
+    "new_fair_decimal_odds": 29.504960632867885
+  },
+  "limitations": [
+    "No odds supplied: positive expected value cannot be established",
+    "Model probability uncertainty is not included in coupon independence estimate",
+    "BTTS historical test was worse than league-frequency baseline"
+  ]
+}
