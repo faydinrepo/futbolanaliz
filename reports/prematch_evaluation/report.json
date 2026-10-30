@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "evaluation_id": "bc02865e63134288aa9dc7f60dadda5c",
+  "evaluation_id": "fc46a7d96c9a428497b7d74cc99a8bf1",
   "evaluator_sha256": "11798b0bbe9d32f847bd59a57830437d8d4c336509841d1ad81afe9216f7f5e2",
-  "evaluated_at": "2026-10-29T19:57:02.058731+03:00",
-  "as_of": "2026-10-29T19:57:01.187670+03:00",
+  "evaluated_at": "2026-10-30T15:32:42.037015+03:00",
+  "as_of": "2026-10-30T15:32:41.364721+03:00",
   "policy": "earliest_generated_at_per_model_family_fixture_lead_bucket_then_filename_v1",
   "archive": {
     "files": 261,
@@ -1672,7 +1672,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2223415784e149008c837e2821c00807.json",
@@ -1731,7 +1731,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "230eb0faafb440bbaa2a971505b87816.json",
@@ -1934,7 +1934,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2823eb6ba62043c6b6dec9e2c868a09e.json",
@@ -2726,7 +2726,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "3faf76b3393f47eb82db9328403f48b5.json",
@@ -4278,7 +4278,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "72e5d3f5419945148d2ddc2c758f42e3.json",
@@ -4633,7 +4633,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "7df04091c1c94cf4ad8178b015726b40.json",
@@ -5084,7 +5084,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "87bcec970def47e590bc995a243c80ca.json",
@@ -5113,7 +5113,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "8805e05459c64c4d939d2cf48ad6899f.json",
@@ -5643,7 +5643,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "96542c5969024ad3adee335af1c2cacc.json",
@@ -6112,7 +6112,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "a8a3e26a400642c387e06e8ce7096c8c.json",
@@ -6522,7 +6522,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "b8ff308463224eb2b5139f64534ffc8e.json",
@@ -6843,7 +6843,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c416de5ef80b495182213ada64f17333.json",
@@ -7049,7 +7049,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "cd8efcc304ae4891b98cc6e9d1d984b1.json",
@@ -7370,7 +7370,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "dc5d4d951be7417288448cd84ad64621.json",
@@ -8309,7 +8309,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "fee61368118a4bf2a1458c7290d1b400.json",

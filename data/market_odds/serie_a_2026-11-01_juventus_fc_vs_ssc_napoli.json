@@ -1,0 +1,24 @@
+{
+  "league": "Serie A",
+  "home": "Juventus FC",
+  "away": "SSC Napoli",
+  "date": "2026-11-01",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.43,
+      "X": 3.05,
+      "2": 2.67
+    },
+    "total_goals_2_5": {
+      "under": 1.47,
+      "over": 2.51
+    },
+    "both_teams_score": {
+      "yes": 2.1,
+      "no": 1.64
+    }
+  }
+}

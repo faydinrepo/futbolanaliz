@@ -189,6 +189,25 @@ def load_validation_benchmarks(root: Path = ROOT) -> dict:
     return benchmarks
 
 
+def load_market_odds_summary(root: Path = ROOT) -> dict | None:
+    """Load latest market odds evaluation summary if available."""
+    odds_report_path = root / "reports/market_odds/odds_comparison_report.json"
+    if not odds_report_path.exists():
+        return None
+    try:
+        data = json.loads(odds_report_path.read_text(encoding="utf-8"))
+        return {
+            "evaluated_at": data.get("evaluated_at"),
+            "matched_fixtures": data.get("matched_fixtures", 0),
+            "total_odds_files": data.get("total_odds_files", 0),
+            "preferred_model": data.get("preferred_model"),
+            "overround_summary_by_market": data.get("overround_summary_by_market", {}),
+            "edge_distribution": data.get("edge_distribution", {}),
+        }
+    except Exception:
+        return None
+
+
 def verify_source_integrity(source_path: Path, audit_path: Path, hash_key: str) -> tuple[str, str, str]:
     """Cryptographically verify source file SHA-256 against audited quality report."""
     if not source_path.exists():
@@ -756,7 +775,8 @@ def generate_calibration_plots(benchmarks: dict, output_dir: Path) -> list[str]:
 
 
 def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
-                             league_matrix: list[dict], benchmarks: dict) -> str:
+                             league_matrix: list[dict], benchmarks: dict,
+                             market_odds: dict | None = None) -> str:
     """Build a clean, concise, publication-grade Markdown dashboard."""
     summary = performance["summary"]
     counts = summary["counts"]
@@ -871,9 +891,24 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
             f"{c_str} | {over_str} | {fix['freshness']['badge']} | {caveat_str} |"
         )
 
+    if market_odds and market_odds.get("matched_fixtures", 0) > 0:
+        ov = market_odds.get("overround_summary_by_market", {})
+        res_ov = f"+%{ov.get('result', {}).get('mean', 0)*100:.1f}" if 'result' in ov else "-"
+        tot_ov = f"+%{ov.get('total_goals_2_5', {}).get('mean', 0)*100:.1f}" if 'total_goals_2_5' in ov else "-"
+        btts_ov = f"+%{ov.get('both_teams_score', {}).get('mean', 0)*100:.1f}" if 'both_teams_score' in ov else "-"
+        lines += [
+            "",
+            "## 6. Piyasa Oranları ve Kitapçı Marjı Özeti",
+            "",
+            f"- **Fiyatlanan Fikstür:** {market_odds['matched_fixtures']} / {market_odds['total_odds_files']} fikstür (`{market_odds.get('preferred_model')}`)",
+            f"- **Kitapçı Marjı (Overround):** 1X2: {res_ov} | 2.5 Alt/Üst: {tot_ov} | KG Var/Yok: {btts_ov}",
+            "- **Kapsam:** iddaa.com resmî fikstür oran kayıtları ve orantısal marjdan arındırılmış (no-vig) karşılaştırma.",
+            "- **Ayrıntılı Rapor:** `reports/market_odds/odds_comparison_report.md`",
+        ]
+
     lines += [
         "",
-        "## 6. Kalibrasyon Grafikleri",
+        "## 7. Kalibrasyon Grafikleri",
         "",
         "- Tüm Modeller Kalibrasyonu: `reports/dashboard/calibration_plots/all_models_calibration.png`",
         "- Lig Kalibrasyon Grafikleri: `reports/dashboard/calibration_plots/league_calibration_<slug>.png`",
@@ -1390,8 +1425,11 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
     if generate_plots:
         plot_paths = generate_calibration_plots(benchmarks, output_dir)
 
-    # 6. Build Reports
-    markdown_content = build_markdown_dashboard(performance, quality_fixtures, league_matrix, benchmarks)
+    # 6. Market Odds Summary
+    market_odds = load_market_odds_summary(root)
+
+    # 7. Build Reports
+    markdown_content = build_markdown_dashboard(performance, quality_fixtures, league_matrix, benchmarks, market_odds=market_odds)
     html_content = build_html_dashboard(performance, quality_fixtures, league_matrix, benchmarks)
 
     dashboard_json = {
@@ -1416,6 +1454,7 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
         },
         "benchmarks": benchmarks["overall"],
         "calibration_plots": plot_paths,
+        "market_odds": market_odds,
     }
 
     # Write outputs atomically

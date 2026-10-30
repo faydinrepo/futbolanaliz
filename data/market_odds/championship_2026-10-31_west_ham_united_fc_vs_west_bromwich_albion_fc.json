@@ -1,0 +1,24 @@
+{
+  "league": "Championship",
+  "home": "West Ham United FC",
+  "away": "West Bromwich Albion FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.4,
+      "X": 4.68,
+      "2": 5.32
+    },
+    "total_goals_2_5": {
+      "under": 2.6,
+      "over": 1.44
+    },
+    "both_teams_score": {
+      "yes": 1.57,
+      "no": 2.23
+    }
+  }
+}

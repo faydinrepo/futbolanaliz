@@ -1,0 +1,24 @@
+{
+  "league": "Bundesliga",
+  "home": "FC Schalke 04",
+  "away": "RB Leipzig",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 4.74,
+      "X": 3.93,
+      "2": 1.54
+    },
+    "total_goals_2_5": {
+      "under": 1.8,
+      "over": 1.91
+    },
+    "both_teams_score": {
+      "yes": 1.91,
+      "no": 1.78
+    }
+  }
+}

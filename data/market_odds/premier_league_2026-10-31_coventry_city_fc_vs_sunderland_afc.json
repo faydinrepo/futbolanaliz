@@ -1,0 +1,24 @@
+{
+  "league": "Premier League",
+  "home": "Coventry City FC",
+  "away": "Sunderland AFC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.73,
+      "X": 3.0,
+      "2": 2.4
+    },
+    "total_goals_2_5": {
+      "under": 1.48,
+      "over": 2.48
+    },
+    "both_teams_score": {
+      "yes": 2.07,
+      "no": 1.66
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "league": "Championship",
+  "home": "Stoke City FC",
+  "away": "Preston North End FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.73,
+      "X": 3.67,
+      "2": 3.79
+    },
+    "total_goals_2_5": {
+      "under": 1.93,
+      "over": 1.78
+    },
+    "both_teams_score": {
+      "yes": 1.73,
+      "no": 1.98
+    }
+  }
+}

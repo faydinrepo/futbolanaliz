@@ -207,6 +207,12 @@ tamamlanmış gibi sunulmamalı.
 2. **Simülasyon Girdi Güvenliği ve Format Koruma:** `scripts/simulate_match.py` içinde eksik kart oranı veya eksik yayılım parametresi ($r$) durumunda sessizce varsayılan atama davranışı kaldırıldı; eksik girdilerde hesaplama güvenle durdurularak "Hesaplanamadı / Girdi eksik" statüsü üretildi. Metin ve Markdown çıktı biçimlendiricilerinin `None` değerlerde `TypeError` vermesi engellendi; her iki formatlayıcı da birim testlerle denetlendi.
 3. **Kriptografik Veri Bütünlüğü Doğrulaması:** `scripts/dashboard.py` içindeki statik eşleşme yerine `data/matches_curated.csv` ve TFF doğrulanmış CSV dosyalarının gerçek SHA-256 özetleri çalışma anında hesaplanıp denetim raporlarındaki özetlerle karşılaştırıldı. Toplam **196 birim test eksiksiz geçti**.
 
+**İlerleme — 30 Ekim (Tarihli Oran Arşivi ve Marjı Arındırılmış Piyasa Karşılaştırması):**
+1. **Zaman Damgalı Oran Arşivi:** Hafta sonundaki 79 fikstür (30 Ekim – 2 Kasım 2026) için iddaa.com HTTPS kaynaklı, tarih ve zaman damgalı oran anlık görüntüleri `data/market_odds/` altında arşivlendi. `scripts/record_market_odds.py` ile tekil ve toplu arşivleme hattı oluşturuldu; `load_odds` kontrol kuralları (HTTPS URL, saat dilimli `captured_at`, başlama vuruşu öncesi olma, oranların 1.0'dan büyük olması) doğrulandı.
+2. **Orantısal Marj Arındırma ve Karşılaştırma:** `scripts/evaluate_market_odds.py` geliştirilerek 79 fikstürün kilitli ortak model tahminleri (`joint_regularized_poisson_laplace_selected_v1`) ile oranlar karşılaştırıldı. 1X2 pazarında ortalama +%11.52, 2.5 Alt/Üst pazarında +%7.99, KG Var/Yok pazarında +%8.52 kitapçı marjı tespit edildi. Orantısal marjsız (no-vig) piyasa olasılıkları ile model arasındaki Ortalama Mutlak Sapma (MAD) %0.90 – %1.24 aralığında ölçüldü. 553 fiyatlanan seçimin %96.6'sının marj altında kaldığı [piyasa raporunda](reports/market_odds/odds_comparison_report.md) belgelendi.
+3. **Panel Entegrasyonu ve Testler:** `scripts/dashboard.py` özet görünümüne piyasa oranları ve marj tablosu entegre edildi. `tests/test_evaluate_market_odds.py` eklenerek toplam birim test sayısı **201'e çıktı ve tümü başarıyla geçti**.
+
+
 
 ## İlk teslimat — tamamlandı
 

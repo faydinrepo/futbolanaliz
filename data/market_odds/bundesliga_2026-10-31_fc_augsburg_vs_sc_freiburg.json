@@ -1,0 +1,24 @@
+{
+  "league": "Bundesliga",
+  "home": "FC Augsburg",
+  "away": "SC Freiburg",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.32,
+      "X": 3.77,
+      "2": 2.38
+    },
+    "total_goals_2_5": {
+      "under": 2.26,
+      "over": 1.57
+    },
+    "both_teams_score": {
+      "yes": 1.5,
+      "no": 2.38
+    }
+  }
+}

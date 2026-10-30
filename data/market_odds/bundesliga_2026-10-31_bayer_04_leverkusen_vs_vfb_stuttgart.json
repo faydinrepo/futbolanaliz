@@ -1,0 +1,24 @@
+{
+  "league": "Bundesliga",
+  "home": "Bayer 04 Leverkusen",
+  "away": "VfB Stuttgart",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.6,
+      "X": 4.52,
+      "2": 3.7
+    },
+    "total_goals_2_5": {
+      "under": 3.35,
+      "over": 1.28
+    },
+    "both_teams_score": {
+      "yes": 1.33,
+      "no": 2.99
+    }
+  }
+}

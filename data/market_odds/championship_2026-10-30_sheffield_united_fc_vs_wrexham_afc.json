@@ -1,0 +1,24 @@
+{
+  "league": "Championship",
+  "home": "Sheffield United FC",
+  "away": "Wrexham AFC",
+  "date": "2026-10-30",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.85,
+      "X": 3.79,
+      "2": 3.21
+    },
+    "total_goals_2_5": {
+      "under": 2.27,
+      "over": 1.56
+    },
+    "both_teams_score": {
+      "yes": 1.52,
+      "no": 2.33
+    }
+  }
+}

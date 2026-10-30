@@ -1,0 +1,24 @@
+{
+  "league": "La Liga",
+  "home": "Getafe CF",
+  "away": "Sevilla FC",
+  "date": "2026-11-01",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.18,
+      "X": 3.07,
+      "2": 3.02
+    },
+    "total_goals_2_5": {
+      "under": 1.5,
+      "over": 2.43
+    },
+    "both_teams_score": {
+      "yes": 2.06,
+      "no": 1.67
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "league": "Süper Lig",
+  "home": "AMED SPORTİF FAALİYETLER",
+  "away": "EYÜPSPOR",
+  "date": "2026-11-01",
+  "kickoff": "2026-11-01T13:30:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.31,
+      "X": 4.87,
+      "2": 6.78
+    },
+    "total_goals_2_5": {
+      "under": 2.33,
+      "over": 1.54
+    },
+    "both_teams_score": {
+      "yes": 1.77,
+      "no": 1.93
+    }
+  }
+}

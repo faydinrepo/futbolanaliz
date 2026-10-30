@@ -1,0 +1,24 @@
+{
+  "league": "Türkiye 1. Lig",
+  "home": "EKENLER BETON SİVASSPOR",
+  "away": "BOLUSPOR",
+  "date": "2026-11-01",
+  "kickoff": "2026-11-01T13:30:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.61,
+      "X": 3.84,
+      "2": 4.27
+    },
+    "total_goals_2_5": {
+      "under": 1.95,
+      "over": 1.76
+    },
+    "both_teams_score": {
+      "yes": 1.75,
+      "no": 1.95
+    }
+  }
+}

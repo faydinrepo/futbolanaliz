@@ -1,0 +1,24 @@
+{
+  "league": "Premier League",
+  "home": "Newcastle United FC",
+  "away": "Everton FC",
+  "date": "2026-11-02",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.84,
+      "X": 3.48,
+      "2": 3.51
+    },
+    "total_goals_2_5": {
+      "under": 1.73,
+      "over": 1.99
+    },
+    "both_teams_score": {
+      "yes": 1.84,
+      "no": 1.84
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "league": "Premier League",
+  "home": "Hull City AFC",
+  "away": "Ipswich Town FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.51,
+      "X": 3.92,
+      "2": 5.11
+    },
+    "total_goals_2_5": {
+      "under": 1.82,
+      "over": 1.88
+    },
+    "both_teams_score": {
+      "yes": 1.93,
+      "no": 1.77
+    }
+  }
+}

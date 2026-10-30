@@ -1,0 +1,24 @@
+{
+  "league": "Ligue 1",
+  "home": "FC Lorient",
+  "away": "Stade Brestois 29",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.18,
+      "X": 3.62,
+      "2": 2.62
+    },
+    "total_goals_2_5": {
+      "under": 2.04,
+      "over": 1.69
+    },
+    "both_teams_score": {
+      "yes": 1.59,
+      "no": 2.18
+    }
+  }
+}

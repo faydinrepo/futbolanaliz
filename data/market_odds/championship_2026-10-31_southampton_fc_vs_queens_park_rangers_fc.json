@@ -1,0 +1,24 @@
+{
+  "league": "Championship",
+  "home": "Southampton FC",
+  "away": "Queens Park Rangers FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.53,
+      "X": 4.26,
+      "2": 4.38
+    },
+    "total_goals_2_5": {
+      "under": 2.54,
+      "over": 1.46
+    },
+    "both_teams_score": {
+      "yes": 1.52,
+      "no": 2.34
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "league": "Premier League",
+  "home": "Tottenham Hotspur FC",
+  "away": "Crystal Palace FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.9,
+      "X": 3.57,
+      "2": 3.23
+    },
+    "total_goals_2_5": {
+      "under": 1.89,
+      "over": 1.82
+    },
+    "both_teams_score": {
+      "yes": 1.71,
+      "no": 2.0
+    }
+  }
+}

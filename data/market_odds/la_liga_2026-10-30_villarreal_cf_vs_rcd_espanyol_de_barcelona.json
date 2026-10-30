@@ -1,0 +1,24 @@
+{
+  "league": "La Liga",
+  "home": "Villarreal CF",
+  "away": "RCD Espanyol de Barcelona",
+  "date": "2026-10-30",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.3,
+      "X": 5.16,
+      "2": 6.6
+    },
+    "total_goals_2_5": {
+      "under": 2.62,
+      "over": 1.43
+    },
+    "both_teams_score": {
+      "yes": 1.61,
+      "no": 2.15
+    }
+  }
+}

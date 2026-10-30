@@ -1,0 +1,24 @@
+{
+  "league": "Süper Lig",
+  "home": "TRABZONSPOR A.Ş.",
+  "away": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+  "date": "2026-11-01",
+  "kickoff": "2026-11-01T16:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.35,
+      "X": 4.76,
+      "2": 6.09
+    },
+    "total_goals_2_5": {
+      "under": 2.42,
+      "over": 1.5
+    },
+    "both_teams_score": {
+      "yes": 1.68,
+      "no": 2.04
+    }
+  }
+}

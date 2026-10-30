@@ -1,0 +1,24 @@
+{
+  "league": "Türkiye 1. Lig",
+  "home": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
+  "away": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
+  "date": "2026-10-31",
+  "kickoff": "2026-10-31T16:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.88,
+      "X": 3.38,
+      "2": 3.47
+    },
+    "total_goals_2_5": {
+      "under": 1.65,
+      "over": 2.11
+    },
+    "both_teams_score": {
+      "yes": 1.92,
+      "no": 1.77
+    }
+  }
+}

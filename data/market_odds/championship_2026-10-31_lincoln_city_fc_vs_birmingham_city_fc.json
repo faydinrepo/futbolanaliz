@@ -1,0 +1,24 @@
+{
+  "league": "Championship",
+  "home": "Lincoln City FC",
+  "away": "Birmingham City FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.82,
+      "X": 3.48,
+      "2": 2.11
+    },
+    "total_goals_2_5": {
+      "under": 1.86,
+      "over": 1.85
+    },
+    "both_teams_score": {
+      "yes": 1.7,
+      "no": 2.01
+    }
+  }
+}

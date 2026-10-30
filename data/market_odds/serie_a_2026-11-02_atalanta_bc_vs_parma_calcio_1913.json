@@ -1,0 +1,24 @@
+{
+  "league": "Serie A",
+  "home": "Atalanta BC",
+  "away": "Parma Calcio 1913",
+  "date": "2026-11-02",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.4,
+      "X": 4.06,
+      "2": 6.41
+    },
+    "total_goals_2_5": {
+      "under": 1.71,
+      "over": 2.02
+    },
+    "both_teams_score": {
+      "yes": 2.18,
+      "no": 1.6
+    }
+  }
+}

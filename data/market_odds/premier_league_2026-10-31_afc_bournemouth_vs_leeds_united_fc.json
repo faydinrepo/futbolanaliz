@@ -1,0 +1,24 @@
+{
+  "league": "Premier League",
+  "home": "AFC Bournemouth",
+  "away": "Leeds United FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.04,
+      "X": 3.32,
+      "2": 3.09
+    },
+    "total_goals_2_5": {
+      "under": 1.77,
+      "over": 1.94
+    },
+    "both_teams_score": {
+      "yes": 1.76,
+      "no": 1.93
+    }
+  }
+}

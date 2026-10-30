@@ -1,0 +1,24 @@
+{
+  "league": "La Liga",
+  "home": "Levante UD",
+  "away": "Club Atlético de Madrid",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 3.64,
+      "X": 4.14,
+      "2": 1.67
+    },
+    "total_goals_2_5": {
+      "under": 2.41,
+      "over": 1.51
+    },
+    "both_teams_score": {
+      "yes": 1.51,
+      "no": 2.36
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dashboard_id": "d6f15caa6b774fd5a06c56575d276887",
-  "generated_at": "2026-10-30T15:11:36.136666+03:00",
-  "as_of": "2026-10-30T15:11:32.311003+03:00",
+  "dashboard_id": "c67d48fe349a4165931407bdce9def18",
+  "generated_at": "2026-10-30T15:39:06.450609+03:00",
+  "as_of": "2026-10-30T15:39:01.705987+03:00",
   "performance": {
     "summary": {
       "total_records": 259,
@@ -15764,5 +15764,36 @@
     "calibration_plots\\league_calibration_ligue_1.png",
     "calibration_plots\\league_calibration_tff_superlig.png",
     "calibration_plots\\league_calibration_tff_1lig.png"
-  ]
+  ],
+  "market_odds": {
+    "evaluated_at": "2026-10-30T15:36:25.597570+03:00",
+    "matched_fixtures": 79,
+    "total_odds_files": 79,
+    "preferred_model": "joint_regularized_poisson_laplace_selected_v1",
+    "overround_summary_by_market": {
+      "result": {
+        "mean": 0.1152,
+        "min": 0.1107,
+        "max": 0.1175,
+        "count": 79
+      },
+      "total_goals_2_5": {
+        "mean": 0.0799,
+        "min": 0.077,
+        "max": 0.0831,
+        "count": 79
+      },
+      "both_teams_score": {
+        "mean": 0.0852,
+        "min": 0.082,
+        "max": 0.0876,
+        "count": 79
+      }
+    },
+    "edge_distribution": {
+      "strong_positive_above_5pct": 2,
+      "positive_0_to_5pct": 17,
+      "negative_under_margin": 534
+    }
+  }
 }

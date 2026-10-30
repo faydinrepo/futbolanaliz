@@ -1,0 +1,24 @@
+{
+  "league": "Ligue 1",
+  "home": "Le Havre AC",
+  "away": "Paris Saint-Germain FC",
+  "date": "2026-10-30",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 7.71,
+      "X": 5.34,
+      "2": 1.25
+    },
+    "total_goals_2_5": {
+      "under": 2.34,
+      "over": 1.53
+    },
+    "both_teams_score": {
+      "yes": 1.81,
+      "no": 1.88
+    }
+  }
+}

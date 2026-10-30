@@ -1,0 +1,24 @@
+{
+  "league": "Ligue 1",
+  "home": "Lille OSC",
+  "away": "Racing Club de Lens",
+  "date": "2026-10-30",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.09,
+      "X": 3.39,
+      "2": 2.92
+    },
+    "total_goals_2_5": {
+      "under": 1.75,
+      "over": 1.97
+    },
+    "both_teams_score": {
+      "yes": 1.79,
+      "no": 1.9
+    }
+  }
+}

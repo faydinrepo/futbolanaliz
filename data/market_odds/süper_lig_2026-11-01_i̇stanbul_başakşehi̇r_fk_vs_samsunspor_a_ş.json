@@ -1,0 +1,24 @@
+{
+  "league": "Süper Lig",
+  "home": "İSTANBUL BAŞAKŞEHİR FK",
+  "away": "SAMSUNSPOR A.Ş.",
+  "date": "2026-11-01",
+  "kickoff": "2026-11-01T16:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.37,
+      "X": 4.85,
+      "2": 5.62
+    },
+    "total_goals_2_5": {
+      "under": 2.36,
+      "over": 1.53
+    },
+    "both_teams_score": {
+      "yes": 1.66,
+      "no": 2.07
+    }
+  }
+}

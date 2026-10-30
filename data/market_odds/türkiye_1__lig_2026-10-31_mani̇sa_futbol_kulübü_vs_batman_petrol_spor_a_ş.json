@@ -1,0 +1,24 @@
+{
+  "league": "Türkiye 1. Lig",
+  "home": "MANİSA FUTBOL KULÜBÜ",
+  "away": "BATMAN PETROL SPOR A.Ş.",
+  "date": "2026-10-31",
+  "kickoff": "2026-10-31T19:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.25,
+      "X": 4.04,
+      "2": 2.36
+    },
+    "total_goals_2_5": {
+      "under": 2.91,
+      "over": 1.36
+    },
+    "both_teams_score": {
+      "yes": 1.35,
+      "no": 2.93
+    }
+  }
+}

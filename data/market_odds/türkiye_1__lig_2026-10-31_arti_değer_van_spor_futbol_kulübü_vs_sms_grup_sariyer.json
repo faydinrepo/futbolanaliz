@@ -1,0 +1,24 @@
+{
+  "league": "Türkiye 1. Lig",
+  "home": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
+  "away": "SMS GRUP SARIYER",
+  "date": "2026-10-31",
+  "kickoff": "2026-10-31T13:30:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 2.26,
+      "X": 3.29,
+      "2": 2.71
+    },
+    "total_goals_2_5": {
+      "under": 1.69,
+      "over": 2.05
+    },
+    "both_teams_score": {
+      "yes": 1.82,
+      "no": 1.86
+    }
+  }
+}

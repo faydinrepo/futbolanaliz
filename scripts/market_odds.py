@@ -72,8 +72,9 @@ def market_probabilities(scores: list[tuple[int, int, float]], market: str) -> d
 
 
 def load_odds(path: Path, league: str, home: str, away: str, match_date: date,
-              kickoff: datetime | None = None, now: datetime | None = None) -> dict:
-    """Validate a fresh, cited iddaa.com odds snapshot for the selected fixture."""
+              kickoff: datetime | None = None, now: datetime | None = None,
+              allow_historical: bool = False) -> dict:
+    """Validate a fresh or archived, cited iddaa.com odds snapshot for the selected fixture."""
     data = json.loads(path.read_text(encoding="utf-8"))
     if (data.get("league"), data.get("home"), data.get("away"), data.get("date")) != (
             league, home, away, str(match_date)):
@@ -85,8 +86,10 @@ def load_odds(path: Path, league: str, home: str, away: str, match_date: date,
     if captured.tzinfo is None:
         raise ValueError("Odds captured_at must include a timezone")
     current = now or datetime.now(timezone.utc)
-    if captured > current or current - captured > timedelta(hours=12):
+    if not allow_historical and (captured > current or current - captured > timedelta(hours=12)):
         raise ValueError("Odds snapshot is future-dated or older than 12 hours")
+    elif allow_historical and captured > current:
+        raise ValueError("Odds snapshot cannot be future-dated")
     if captured.astimezone(ZoneInfo("Europe/Istanbul")).date() > match_date:
         raise ValueError("Odds snapshot cannot postdate the fixture")
     if kickoff is not None and captured >= kickoff:
@@ -131,3 +134,59 @@ def compare_odds(scores: list[tuple[int, int, float]], snapshot: dict) -> dict:
             "markets": output,
             "scope_note": "Research comparison only. Model edge is unverified against odds; "
                           "prices and team news can change before kickoff."}
+
+
+def main() -> None:
+    import argparse
+    import sys
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--odds", type=Path, required=True, help="Path to validated odds JSON file")
+    parser.add_argument("--forecast", type=Path, required=True, help="Path to prematch forecast JSON file")
+    parser.add_argument("--format", choices=("json", "text"), default="text")
+    args = parser.parse_args()
+
+    forecast_data = json.loads(args.forecast.read_text(encoding="utf-8"))
+    scores = forecast_data.get("scores")
+    if not scores:
+        sys.exit(f"Forecast file {args.forecast} contains no score distribution.")
+
+    odds_data = load_odds(
+        args.odds,
+        forecast_data["league"],
+        forecast_data["home"],
+        forecast_data["away"],
+        date.fromisoformat(forecast_data["date"]),
+        allow_historical=True,
+    )
+
+    comparison = compare_odds(scores, odds_data)
+
+    if args.format == "json":
+        print(json.dumps(comparison, ensure_ascii=False, indent=2))
+        return
+
+    print("=" * 80)
+    print(f"PİYASA ORAN VE MODEL KARŞILAŞTIRMASI: {forecast_data['home']} – {forecast_data['away']}")
+    print(f"Lig/Tarih   : {forecast_data['league']} | {forecast_data['date']}")
+    print(f"Kaynak URL  : {comparison['source_url']}")
+    print(f"Kayıt Zamanı: {comparison['captured_at']}")
+    print("=" * 80)
+
+    for m_name, m_info in comparison["markets"].items():
+        overround = m_info["bookmaker_overround"]
+        ov_str = f"+%{overround*100:.1f} marj" if overround is not None else "Kısmi pazar"
+        print(f"\n[Pazar: {m_name}] ({ov_str})")
+        print(f"{'Seçim':<12} {'Oran':<8} {'Model P':<10} {'Başabaş (1/O)':<14} {'Marjsız P':<12} {'Beklenen Getiri':<15}")
+        print("-" * 75)
+        for sel, vals in m_info["selections"].items():
+            novig_str = f"%{vals['no_vig_market_probability']*100:.1f}" if vals['no_vig_market_probability'] is not None else "-"
+            edge = vals["model_expected_return_per_unit"]
+            edge_str = f"%{edge*100:+.1f}"
+            print(f"{sel:<12} {vals['decimal_odds']:<8.2f} %{vals['model_probability']*100:<9.1f} %{vals['break_even_probability']*100:<13.1f} {novig_str:<12} {edge_str:<15}")
+
+    print("\n" + comparison["scope_note"])
+
+
+if __name__ == "__main__":
+    main()

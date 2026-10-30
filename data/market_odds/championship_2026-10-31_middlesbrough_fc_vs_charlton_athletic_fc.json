@@ -1,0 +1,24 @@
+{
+  "league": "Championship",
+  "home": "Middlesbrough FC",
+  "away": "Charlton Athletic FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.42,
+      "X": 4.25,
+      "2": 5.75
+    },
+    "total_goals_2_5": {
+      "under": 1.98,
+      "over": 1.74
+    },
+    "both_teams_score": {
+      "yes": 1.88,
+      "no": 1.81
+    }
+  }
+}

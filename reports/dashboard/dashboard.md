@@ -1,6 +1,6 @@
 # Tahmin Performansı ve Veri Kalitesi Paneli
 
-Raporlama Zamanı: 2026-10-30 15:11:36 (TSİ)  
+Raporlama Zamanı: 2026-10-30 15:39:06 (TSİ)  
 Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)
 
 ## 1. Yürütme ve Arşiv Özeti
@@ -69,7 +69,14 @@ Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)
 | 2026-10-31 | Championship | Stoke City FC – Preston North End FC | Resmî 11 Bekleniyor | 5.88 - 3.97 (9.85) | %52.3 | 6 gün önce güncellendi | Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor. |
 | 2026-10-31 | Premier League | Chelsea FC – Manchester United FC | Resmî 11 Bekleniyor | 6.12 - 4.45 (10.57) | %61.1 | 5 gün önce güncellendi | Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor. |
 
-## 6. Kalibrasyon Grafikleri
+## 6. Piyasa Oranları ve Kitapçı Marjı Özeti
+
+- **Fiyatlanan Fikstür:** 79 / 79 fikstür (`joint_regularized_poisson_laplace_selected_v1`)
+- **Kitapçı Marjı (Overround):** 1X2: +%11.5 | 2.5 Alt/Üst: +%8.0 | KG Var/Yok: +%8.5
+- **Kapsam:** iddaa.com resmî fikstür oran kayıtları ve orantısal marjdan arındırılmış (no-vig) karşılaştırma.
+- **Ayrıntılı Rapor:** `reports/market_odds/odds_comparison_report.md`
+
+## 7. Kalibrasyon Grafikleri
 
 - Tüm Modeller Kalibrasyonu: `reports/dashboard/calibration_plots/all_models_calibration.png`
 - Lig Kalibrasyon Grafikleri: `reports/dashboard/calibration_plots/league_calibration_<slug>.png`

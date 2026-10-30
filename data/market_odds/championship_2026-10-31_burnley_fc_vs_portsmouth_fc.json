@@ -1,0 +1,24 @@
+{
+  "league": "Championship",
+  "home": "Burnley FC",
+  "away": "Portsmouth FC",
+  "date": "2026-10-31",
+  "kickoff": null,
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-10-30T12:00:00+03:00",
+  "markets": {
+    "result": {
+      "1": 1.54,
+      "X": 3.98,
+      "2": 4.63
+    },
+    "total_goals_2_5": {
+      "under": 1.99,
+      "over": 1.73
+    },
+    "both_teams_score": {
+      "yes": 1.76,
+      "no": 1.93
+    }
+  }
+}
