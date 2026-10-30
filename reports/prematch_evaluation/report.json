@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "evaluation_id": "12e733a1bf4a4e96b77ba693a3eead70",
+  "evaluation_id": "bc02865e63134288aa9dc7f60dadda5c",
   "evaluator_sha256": "11798b0bbe9d32f847bd59a57830437d8d4c336509841d1ad81afe9216f7f5e2",
-  "evaluated_at": "2026-10-29T19:52:49.171957+03:00",
-  "as_of": "2026-10-29T19:52:44.665250+03:00",
+  "evaluated_at": "2026-10-29T19:57:02.058731+03:00",
+  "as_of": "2026-10-29T19:57:01.187670+03:00",
   "policy": "earliest_generated_at_per_model_family_fixture_lead_bucket_then_filename_v1",
   "archive": {
     "files": 261,

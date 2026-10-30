@@ -586,6 +586,12 @@ def main() -> None:
             report["settlement"] = {"status": "failed" if settlement["summary"]["counts"]["data_error"] else "completed", **settlement["summary"]}
         except Exception as error:
             report["settlement"] = {"status": "failed", "error": str(error)}
+        try:
+            from dashboard import generate_dashboard
+            generate_dashboard(ROOT, ROOT / "data/prematch_forecasts", ROOT / "reports/dashboard")
+            report["dashboard"] = {"status": "completed", "output": str(ROOT / "reports/dashboard")}
+        except Exception as error:
+            report["dashboard"] = {"status": "failed", "error": str(error)}
         report["finished_at"] = now()
         write_status(report, run_dir)
         write_status(report, folder)

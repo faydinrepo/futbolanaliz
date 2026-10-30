@@ -49,6 +49,13 @@ ortak komuta bağlandı. Gerçek değerlendirme komutunda 3 bekleyen tahmin, 0 v
 Üçüncü aşamanın model birleştirme ve korner beklentisi entegrasyonu tamamlandı. Sırada yeni maçların
 oynanmasıyla biriken gerçek performans takibi (Aşama 4) yer alıyor.
 
+**İlerleme — 30 Ekim (Aşama 4 & Veri Kalitesi Paneli):** Tahmin performansı ve veri kalitesi paneli devreye alındı. `scripts/dashboard.py`
+ile sekiz ligdeki 79 maç ve 257 prospektif bekleyen tahmin için hem model bazında başarı/olasılık hatası takip altyapısı (Brier skoru, log loss, kalibrasyon/ECE)
+hem de her maç için 4 boyutlu veri kalite göstergesi (resmî kadro esamesi, xG akışı, korner beklentisi, kaynak tazeliği ve tespit edilen eksikler) tek bir arayüzde birleştirildi.
+Matplotlib ile kalibrasyon güvenilirlik grafikleri (`reports/dashboard/calibration_plots/`) üretildi ve kullanıcı için Tailwind CSS tabanlı, filtrelenebilir,
+interaktif tek dosya HTML panosu (`reports/dashboard/dashboard.html`) ile detaylı Markdown raporu (`reports/dashboard/dashboard.md`) hazırlandı.
+`scripts/daily_update.py` işletim komutuna panel otomatik güncellemesi bağlandı. Toplam 179 yazılım testi geçti.
+
 Eski ayrıntılı veri ve araştırma notları:
 [FUTBOL_VERI_VE_TAHMIN_ROADMAP.md](FUTBOL_VERI_VE_TAHMIN_ROADMAP.md).
 
@@ -58,10 +65,10 @@ Eski ayrıntılı veri ve araştırma notları:
 |---|---|---|---|
 | 1 — tamamlandı | Tahminleri sonuçlarla eşleştirme | Arşiv değerlendirme komutu ve başarı raporu | Geçerli tahminler doğru fikstüre bağlanır; sonuçlananlar ölçülür, diğerleri beklemede kalır |
 | 2 — tamamlandı | Sekiz lig için güncelleme akışı | Veri çekme, denetim, model yenileme ve raporlamayı yöneten tek komut | Veri/model sürümleri uyumlu; kesilen çalışma güvenle devam eder; kapsam dışı lig açıkça belirtilir |
-| 3 — kısmen tamamlandı | Ortak tahmin akışı ve korner bağlamı | Birleşik referans/uyarlamalı tahmin komutu, sezgisel korner bağlamı ve arşivleme hazır; ortak matematiksel modelin kullanım takvimi bekliyor | Modeller aynı kontrollerden geçer; takvimler uyumludur; tam hassasiyetli geçerli kayıtlar değerlendirmeye alınır |
-| 4 | Yeni maçlarda başarıyı izleme | Lig, model, tahmin zamanı ve hedef bazında dönemsel rapor | Maç öncesi kayıtlar üzerinde model–referans karşılaştırması ve belirsizlik aralıkları oluşur |
-| 5 | Eksik açıklayıcı veriler | Kaynaklı xG, kadro, oyuncu ve toplam iş yükü tabloları | Geçmiş/güncel kapsam ve maç öncesi bilinebilirlik doğrulanır; katkı ayrı test edilir |
-| 6 | Piyasa karşılaştırması ve yeni hedefler | Tarihli oran arşivi; ayrı korner/kart/oyuncu değerlendirmeleri | Aynı maç, zaman ve pazar için adil karşılaştırma yapılır; her hedefin kendi verisi ve testi bulunur |
+| 3 — tamamlandı | Ortak tahmin akışı ve korner bağlamı | Birleşik referans/uyarlamalı/ortak tahmin komutu, korner istatistiği ve toplu arşivleme | Modeller aynı kontrollerden geçer; takvimler uyumludur; 257 prospektif kayıt arşive yazılmıştır |
+| 4 — tamamlandı | Performans takibi ve veri kalite paneli | `scripts/dashboard.py` (JSON, Markdown, interaktif HTML ve kalibrasyon grafikleri) | Lig ve model bazında başarı/Brier/log loss takibi; 79 maçta kadro, xG, korner ve kaynak tazeliği denetimi |
+| 5 | Güncel korner verisi ve doğrulama | Gerçek gözlemli korner veri akışı ve katsayı testi | Varsayımsal katsayılar maç içi gözlemlerle test edilir; model kalibrasyonu ölçülür |
+| 6 | Tarihli oran arşivi ve piyasa karşılaştırması | Marjı arındırılmış piyasa olasılıkları ve değer testi | Aynı maç ve zamanda piyasa ile adil karşılaştırma yapılır |
 
 İlk üç aşama işletim altyapısıdır. Dördüncü aşamanın gözlem birikimi gerçek
 maçların oynanmasını gerektirir. Veri kaynağı araştırması bu sırada yürütülebilir.

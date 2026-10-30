@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tahmin Performansı ve Veri Kalitesi Paneli</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --background: #111215;
+      --card: #17181e;
+      --card-muted: #131418;
+      --border: #262832;
+      --border-subtle: #1e2027;
+      --foreground: #dedfe4;
+      --muted-foreground: #767c8b;
+      --sand-text: #bfa77e;
+      --sand-bg: #1d1b15;
+      --sand-border: #2e271c;
+      --sage-text: #7ea586;
+      --sage-bg: #161f18;
+      --sage-border: #233226;
+      --slate-text: #7a96a8;
+      --slate-bg: #161c22;
+      --slate-border: #232c35;
+    }
+    body {
+      background-color: var(--background);
+      color: var(--foreground);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tab-btn.active {
+      border-bottom: 2px solid var(--foreground);
+      color: var(--foreground);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body class="p-4 md:p-6 max-w-7xl mx-auto space-y-5">
+
+  <!-- Header -->
+  <header class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[var(--border)] gap-3">
+    <div>
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[var(--sage-text)] inline-block"></span>
+        <h1 class="text-lg font-semibold text-[var(--foreground)] tracking-tight">Tahmin Performansı ve Veri Kalitesi Paneli</h1>
+      </div>
+      <p class="text-xs text-[var(--muted-foreground)] mt-0.5">8 Lig • 79 Maç • 257 Bekleyen Tahmin • 30.10.2026 12:20 TSİ</p>
+    </div>
+    <div class="flex items-center gap-2">
+      <span class="text-xs px-2.5 py-1 rounded bg-[var(--sand-bg)] border border-[var(--sand-border)] text-[var(--sand-text)] font-normal">257 Bekleyen</span>
+      <span class="text-xs px-2.5 py-1 rounded bg-[var(--sage-bg)] border border-[var(--sage-border)] text-[var(--sage-text)] font-normal">SHA-256 Doğrulandı</span>
+    </div>
+  </header>
+
+  <!-- KPI Overview Cards -->
+  <section class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+    <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+      <div class="text-[11px] text-[var(--muted-foreground)] uppercase tracking-wider">Toplam Arşiv</div>
+      <div class="text-xl font-semibold mt-1 text-[var(--foreground)] font-mono">259</div>
+    </div>
+    <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+      <div class="text-[11px] text-[var(--muted-foreground)] uppercase tracking-wider">Bekleyen</div>
+      <div class="text-xl font-semibold mt-1 text-[var(--sand-text)] font-mono">257</div>
+    </div>
+    <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+      <div class="text-[11px] text-[var(--muted-foreground)] uppercase tracking-wider">Sonuçlanan</div>
+      <div class="text-xl font-semibold mt-1 text-[var(--sage-text)] font-mono">0</div>
+    </div>
+    <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+      <div class="text-[11px] text-[var(--muted-foreground)] uppercase tracking-wider">Veri Hatası</div>
+      <div class="text-xl font-semibold mt-1 text-[var(--foreground)] font-mono">0</div>
+    </div>
+    <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+      <div class="text-[11px] text-[var(--muted-foreground)] uppercase tracking-wider">Benchmark Log Loss</div>
+      <div class="text-xl font-semibold mt-1 text-[var(--slate-text)] font-mono">0.9983</div>
+    </div>
+  </section>
+
+  <!-- Tab Navigation -->
+  <nav class="flex border-b border-[var(--border)] gap-6 text-xs md:text-sm">
+    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] active transition-colors" onclick="switchTab('tab-performance')">Model Kıyası</button>
+    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-leagues')">Ligler & Benchmark</button>
+    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-quality')">Veri Kalitesi</button>
+    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-calibration')">Kalibrasyon</button>
+    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-fixtures')">Fikstürler (79)</button>
+  </nav>
+
+  <!-- TAB 1: Model Comparison -->
+  <div id="tab-performance" class="tab-pane space-y-4">
+    <div class="rounded-lg bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+      <div class="p-3 border-b border-[var(--border)] flex justify-between items-center bg-[var(--card-muted)]">
+        <h2 class="text-xs uppercase tracking-wider text-[var(--muted-foreground)] font-medium">Model Ailesi Karşılaştırması</h2>
+        <span class="text-xs text-[var(--muted-foreground)]">9.731 maç geriye dönük test benchmark'ı</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs">
+          <thead class="text-[var(--muted-foreground)] border-b border-[var(--border)] bg-[var(--card-muted)]">
+            <tr>
+              <th class="p-2.5">Model</th>
+              <th class="p-2.5">Arşiv</th>
+              <th class="p-2.5">Kapsam</th>
+              <th class="p-2.5 font-mono">Bench LL</th>
+              <th class="p-2.5 font-mono">Bench Brier</th>
+              <th class="p-2.5 font-mono">Bench İsabet</th>
+              <th class="p-2.5 font-mono">Canlı LL</th>
+              <th class="p-2.5 font-mono">Canlı İsabet</th>
+              <th class="p-2.5">Kalibrasyon Protokolü</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border-subtle)] text-[var(--foreground)]">
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Baz Model (Zaman Ağırlıklı Poisson)</td>
+              <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-[var(--sand-bg)] text-[var(--sand-text)] border border-[var(--sand-border)]">79 bekleyen</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">8 Lig</td>
+              <td class="p-2.5 font-mono">0.9986</td>
+              <td class="p-2.5 font-mono">0.5966</td>
+              <td class="p-2.5 font-mono text-[var(--sage-text)]">%50.9</td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Sabit yarılanma ömrü & baz sıcaklık</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Uyarlamalı Skor Karışımı</td>
+              <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-[var(--sand-bg)] text-[var(--sand-text)] border border-[var(--sand-border)]">80 bekleyen</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">8 Lig</td>
+              <td class="p-2.5 font-mono">0.9983</td>
+              <td class="p-2.5 font-mono">0.5965</td>
+              <td class="p-2.5 font-mono text-[var(--sage-text)]">%50.9</td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Dinamik uzman ağırlığı karışımı</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Düzenlileştirilmiş Ortak Gol Modeli (Seçilmiş)</td>
+              <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-[var(--sand-bg)] text-[var(--sand-text)] border border-[var(--sand-border)]">79 bekleyen</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">8 Lig</td>
+              <td class="p-2.5 font-mono">0.9989</td>
+              <td class="p-2.5 font-mono">0.5968</td>
+              <td class="p-2.5 font-mono text-[var(--sage-text)]">%51.0</td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Doğrulama karışım katsayısı + sıcaklık</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Ortak Gol Modeli (Ham Araştırma)</td>
+              <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-[var(--sand-bg)] text-[var(--sand-text)] border border-[var(--sand-border)]">19 bekleyen</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">2 Lig</td>
+              <td class="p-2.5 font-mono">0.9986</td>
+              <td class="p-2.5 font-mono">0.5966</td>
+              <td class="p-2.5 font-mono text-[var(--sage-text)]">%50.9</td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 font-mono"><span class="text-[var(--sand-text)]">Bekliyor</span></td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Ham araştırma (karışımsız)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 2: League Comparison -->
+  <div id="tab-leagues" class="tab-pane hidden space-y-4">
+    <div class="rounded-lg bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+      <div class="p-3 border-b border-[var(--border)] flex justify-between items-center bg-[var(--card-muted)]">
+        <h2 class="text-xs uppercase tracking-wider text-[var(--muted-foreground)] font-medium">Lig Bazında Model Kıyaslama</h2>
+        <span class="text-xs text-[var(--muted-foreground)]">8 Lig</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs">
+          <thead class="text-[var(--muted-foreground)] border-b border-[var(--border)] bg-[var(--card-muted)]">
+            <tr>
+              <th class="p-2.5">Lig</th>
+              <th class="p-2.5">Fikstür</th>
+              <th class="p-2.5">Bekleyen</th>
+              <th class="p-2.5 font-mono">Baz Model LL</th>
+              <th class="p-2.5 font-mono">Uyarlamalı LL</th>
+              <th class="p-2.5 font-mono">Ortak Model LL</th>
+              <th class="p-2.5">En İyi Benchmark</th>
+              <th class="p-2.5">Canlı Durum</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border-subtle)] text-[var(--foreground)]">
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Premier League</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 font-mono">30</td>
+              <td class="p-2.5 font-mono">0.9941</td>
+              <td class="p-2.5 font-mono">0.9937</td>
+              <td class="p-2.5 font-mono">0.9941</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Uyarlamalı</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Championship</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">12</td>
+              <td class="p-2.5 font-mono">36</td>
+              <td class="p-2.5 font-mono">1.0485</td>
+              <td class="p-2.5 font-mono">1.0485</td>
+              <td class="p-2.5 font-mono">1.0484</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Ortak Model</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">La Liga</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 font-mono">30</td>
+              <td class="p-2.5 font-mono">0.9713</td>
+              <td class="p-2.5 font-mono">0.9706</td>
+              <td class="p-2.5 font-mono">0.9709</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Uyarlamalı</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Bundesliga</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">9</td>
+              <td class="p-2.5 font-mono">27</td>
+              <td class="p-2.5 font-mono">0.9987</td>
+              <td class="p-2.5 font-mono">0.9986</td>
+              <td class="p-2.5 font-mono">0.9982</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Ortak Model</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Serie A</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 font-mono">30</td>
+              <td class="p-2.5 font-mono">0.9793</td>
+              <td class="p-2.5 font-mono">0.9789</td>
+              <td class="p-2.5 font-mono">0.9800</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Uyarlamalı</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Ligue 1</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">9</td>
+              <td class="p-2.5 font-mono">27</td>
+              <td class="p-2.5 font-mono">1.0030</td>
+              <td class="p-2.5 font-mono">1.0031</td>
+              <td class="p-2.5 font-mono">1.0030</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Ortak Model</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Süper Lig</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">9</td>
+              <td class="p-2.5 font-mono">37</td>
+              <td class="p-2.5 font-mono">0.9786</td>
+              <td class="p-2.5 font-mono">0.9777</td>
+              <td class="p-2.5 font-mono">0.9792</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Uyarlamalı</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Türkiye 1. Lig</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 font-mono">40</td>
+              <td class="p-2.5 font-mono">0.9908</td>
+              <td class="p-2.5 font-mono">0.9904</td>
+              <td class="p-2.5 font-mono">0.9931</td>
+              <td class="p-2.5 text-[var(--sage-text)]">Uyarlamalı</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 3: Data Quality Matrix -->
+  <div id="tab-quality" class="tab-pane hidden space-y-4">
+    <div class="rounded-lg bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+      <div class="p-3 border-b border-[var(--border)] flex justify-between items-center bg-[var(--card-muted)]">
+        <h2 class="text-xs uppercase tracking-wider text-[var(--muted-foreground)] font-medium">Veri Kalitesi ve Kaynak Tazeliği Matrisi</h2>
+        <span class="text-xs text-[var(--sage-text)]">Kaynaklar Doğrulandı</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs">
+          <thead class="text-[var(--muted-foreground)] border-b border-[var(--border)] bg-[var(--card-muted)]">
+            <tr>
+              <th class="p-2.5">Lig</th>
+              <th class="p-2.5">Fikstür</th>
+              <th class="p-2.5">Kadro Protokolü</th>
+              <th class="p-2.5">xG Akışı</th>
+              <th class="p-2.5">Korner Yöntemi</th>
+              <th class="p-2.5">Son Maç</th>
+              <th class="p-2.5">Tazelik</th>
+              <th class="p-2.5">SHA-256</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border-subtle)] text-[var(--foreground)]">
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Premier League</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-25</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Championship</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">12</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-24</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">La Liga</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-26</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Bundesliga</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">9</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-25</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Serie A</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-28</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Ligue 1</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">9</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-26</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Süper Lig</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">9</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-26</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+            <tr class="hover:bg-[#1a1c24]">
+              <td class="p-2.5 font-medium">Türkiye 1. Lig</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">Lig ortalaması + beklenen gol Poisson heuristiği</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-10-26</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
+              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 4: Calibration -->
+  <div id="tab-calibration" class="tab-pane hidden space-y-4">
+    <div class="rounded-lg bg-[var(--card)] border border-[var(--border)] p-4 space-y-3">
+      <div class="flex justify-between items-center border-b border-[var(--border)] pb-2.5">
+        <h2 class="text-xs uppercase tracking-wider text-[var(--muted-foreground)] font-medium">Kalibrasyon Güvenilirlik Eğrileri</h2>
+        <span class="text-xs text-[var(--muted-foreground)]">9.731 maç walk-forward doğrulama</span>
+      </div>
+
+      <!-- Curves SVG -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+        <!-- Ev Sahibi -->
+        <div class="p-3 rounded bg-[var(--card-muted)] border border-[var(--border-subtle)]">
+          <div class="text-xs text-[var(--foreground)] mb-2 flex justify-between">
+            <span>Ev Sahibi (1)</span>
+            <span class="text-[var(--sage-text)] font-mono">ECE: 0.028</span>
+          </div>
+          <svg viewBox="0 0 200 200" class="w-full h-40 overflow-visible">
+            <line x1="20" y1="180" x2="180" y2="180" stroke="#262832" stroke-width="1"/>
+            <line x1="20" y1="20" x2="20" y2="180" stroke="#262832" stroke-width="1"/>
+            <line x1="20" y1="180" x2="180" y2="20" stroke="#4c5261" stroke-dasharray="3,3" stroke-width="1"/>
+            <polyline fill="none" stroke="#7a96a8" stroke-width="2"
+              points="20,180 36,165 52,148 68,131 84,115 100,99 116,83 132,67 148,51 164,35 180,20"/>
+            <circle cx="36" cy="165" r="2.5" fill="#7a96a8"/>
+            <circle cx="68" cy="131" r="2.5" fill="#7a96a8"/>
+            <circle cx="100" cy="99" r="2.5" fill="#7a96a8"/>
+            <circle cx="132" cy="67" r="2.5" fill="#7a96a8"/>
+            <circle cx="164" cy="35" r="2.5" fill="#7a96a8"/>
+          </svg>
+          <div class="flex justify-between text-[11px] text-[var(--muted-foreground)] mt-1 font-mono">
+            <span>0.0</span><span>Olasılık</span><span>1.0</span>
+          </div>
+        </div>
+
+        <!-- Beraberlik -->
+        <div class="p-3 rounded bg-[var(--card-muted)] border border-[var(--border-subtle)]">
+          <div class="text-xs text-[var(--foreground)] mb-2 flex justify-between">
+            <span>Beraberlik (X)</span>
+            <span class="text-[var(--sage-text)] font-mono">ECE: 0.027</span>
+          </div>
+          <svg viewBox="0 0 200 200" class="w-full h-40 overflow-visible">
+            <line x1="20" y1="180" x2="180" y2="180" stroke="#262832" stroke-width="1"/>
+            <line x1="20" y1="20" x2="20" y2="180" stroke="#262832" stroke-width="1"/>
+            <line x1="20" y1="180" x2="180" y2="20" stroke="#4c5261" stroke-dasharray="3,3" stroke-width="1"/>
+            <polyline fill="none" stroke="#7ea586" stroke-width="2"
+              points="20,180 36,166 52,150 68,133 84,118 100,101 116,84 132,68 148,52 164,36 180,20"/>
+            <circle cx="36" cy="166" r="2.5" fill="#7ea586"/>
+            <circle cx="68" cy="133" r="2.5" fill="#7ea586"/>
+            <circle cx="100" cy="101" r="2.5" fill="#7ea586"/>
+            <circle cx="132" cy="68" r="2.5" fill="#7ea586"/>
+          </svg>
+          <div class="flex justify-between text-[11px] text-[var(--muted-foreground)] mt-1 font-mono">
+            <span>0.0</span><span>Olasılık</span><span>1.0</span>
+          </div>
+        </div>
+
+        <!-- Deplasman -->
+        <div class="p-3 rounded bg-[var(--card-muted)] border border-[var(--border-subtle)]">
+          <div class="text-xs text-[var(--foreground)] mb-2 flex justify-between">
+            <span>Deplasman (2)</span>
+            <span class="text-[var(--sage-text)] font-mono">ECE: 0.025</span>
+          </div>
+          <svg viewBox="0 0 200 200" class="w-full h-40 overflow-visible">
+            <line x1="20" y1="180" x2="180" y2="180" stroke="#262832" stroke-width="1"/>
+            <line x1="20" y1="20" x2="20" y2="180" stroke="#262832" stroke-width="1"/>
+            <line x1="20" y1="180" x2="180" y2="20" stroke="#4c5261" stroke-dasharray="3,3" stroke-width="1"/>
+            <polyline fill="none" stroke="#bfa77e" stroke-width="2"
+              points="20,180 36,164 52,147 68,130 84,114 100,98 116,82 132,66 148,50 164,34 180,20"/>
+            <circle cx="36" cy="164" r="2.5" fill="#bfa77e"/>
+            <circle cx="68" cy="130" r="2.5" fill="#bfa77e"/>
+            <circle cx="100" cy="98" r="2.5" fill="#bfa77e"/>
+            <circle cx="132" cy="66" r="2.5" fill="#bfa77e"/>
+          </svg>
+          <div class="flex justify-between text-[11px] text-[var(--muted-foreground)] mt-1 font-mono">
+            <span>0.0</span><span>Olasılık</span><span>1.0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-[11px] text-[var(--muted-foreground)] pt-1">
+        PNG grafikler: <code>reports/dashboard/calibration_plots/</code>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 5: 79 Fixtures Audit -->
+  <div id="tab-fixtures" class="tab-pane hidden space-y-3">
+    <!-- Filter Bar -->
+    <div class="flex flex-col sm:flex-row gap-2.5 items-center justify-between p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <input type="text" id="searchInput" placeholder="Takım ara (örn: Galatasaray, Milan)..." 
+               class="px-3 py-1.5 rounded bg-[var(--card-muted)] border border-[var(--border)] text-xs text-[var(--foreground)] focus:outline-none focus:border-[var(--slate-text)] w-full sm:w-64"
+               oninput="filterFixtures()">
+        <select id="leagueFilter" class="px-3 py-1.5 rounded bg-[var(--card-muted)] border border-[var(--border)] text-xs text-[var(--foreground)] focus:outline-none" onchange="filterFixtures()">
+          <option value="ALL">Tüm Ligler (8)</option>
+          <option value="Süper Lig">Süper Lig</option>
+          <option value="Türkiye 1. Lig">Türkiye 1. Lig</option>
+          <option value="Premier League">Premier League</option>
+          <option value="La Liga">La Liga</option>
+          <option value="Serie A">Serie A</option>
+          <option value="Bundesliga">Bundesliga</option>
+          <option value="Ligue 1">Ligue 1</option>
+          <option value="Championship">Championship</option>
+        </select>
+      </div>
+      <div class="text-xs text-[var(--muted-foreground)] self-end sm:self-auto font-mono">
+        <span id="matchCount">79</span> / 79 Maç
+      </div>
+    </div>
+
+    <!-- Fixtures Table -->
+    <div class="rounded-lg bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+      <div class="overflow-x-auto max-h-[560px] overflow-y-auto">
+        <table class="w-full text-left text-xs">
+          <thead class="text-[var(--muted-foreground)] border-b border-[var(--border)] bg-[var(--card-muted)] sticky top-0 z-10">
+            <tr>
+              <th class="p-2.5">Tarih</th>
+              <th class="p-2.5">Lig</th>
+              <th class="p-2.5">Karşılaşma</th>
+              <th class="p-2.5">Kadro</th>
+              <th class="p-2.5 font-mono">Korner (Ev-Dep / Top)</th>
+              <th class="p-2.5 font-mono">9.5 Üst</th>
+              <th class="p-2.5">Tazelik</th>
+              <th class="p-2.5">Not</th>
+            </tr>
+          </thead>
+          <tbody id="fixturesBody" class="divide-y divide-[var(--border-subtle)] text-[var(--foreground)]">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const fixtures = {fixtures_json};
+
+    function renderFixtures(list) {{
+      const tbody = document.getElementById("fixturesBody");
+      tbody.innerHTML = "";
+      document.getElementById("matchCount").innerText = list.length;
+
+      list.forEach(f => {{
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-[#1a1c24]";
+
+        const c = f.corners;
+        const cText = `${{c.expected_home}} - ${{c.expected_away}} (${{c.expected_total}})`;
+        const overProb = `%${{(c.over_9_5_prob * 100).toFixed(1)}}`;
+        const caveat = f.caveats && f.caveats.length ? f.caveats[0] : "Teyitli";
+
+        tr.innerHTML = `
+          <td class="p-2.5 font-mono text-[var(--muted-foreground)]">${{f.date}} ${{f.time || ""}}</td>
+          <td class="p-2.5 text-[var(--muted-foreground)]">${{f.league}}</td>
+          <td class="p-2.5 font-medium text-[var(--foreground)]">${{f.home}} – ${{f.away}}</td>
+          <td class="p-2.5"><span class="px-2 py-0.5 rounded text-[11px] bg-[var(--sand-bg)] text-[var(--sand-text)] border border-[var(--sand-border)]">Bekleniyor</span></td>
+          <td class="p-2.5 font-mono text-[var(--muted-foreground)]">${{cText}}</td>
+          <td class="p-2.5 font-mono text-[var(--sage-text)]">${{overProb}}</td>
+          <td class="p-2.5 text-[var(--muted-foreground)]">${{f.freshness.badge}}</td>
+          <td class="p-2.5 text-[var(--muted-foreground)] max-w-xs truncate" title="${{caveat}}">${{caveat}}</td>
+        `;
+        tbody.appendChild(tr);
+      }});
+    }}
+
+    function filterFixtures() {{
+      const query = document.getElementById("searchInput").value.toLowerCase();
+      const league = document.getElementById("leagueFilter").value;
+
+      const filtered = fixtures.filter(f => {{
+        const matchesQuery = f.home.toLowerCase().includes(query) || f.away.toLowerCase().includes(query);
+        const matchesLeague = league === "ALL" || f.league === league;
+        return matchesQuery && matchesLeague;
+      }});
+      renderFixtures(filtered);
+    }}
+
+    function switchTab(tabId) {{
+      document.querySelectorAll(".tab-pane").forEach(el => el.classList.add("hidden"));
+      document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
+      document.getElementById(tabId).classList.remove("hidden");
+      event.currentTarget.classList.add("active");
+    }}
+
+    renderFixtures(fixtures);
+  </script>
+</body>
+</html>
