@@ -202,6 +202,12 @@ Korner, kart ve oyuncu golü için hedefe uygun veri, dağılım ve ayrı testle
 gerekir. Mevcut tarihsel veya kısmi araştırma modelleri güncel kapsamı
 tamamlanmış gibi sunulmamalı.
 
+**İlerleme — 30 Ekim (Doğrulama Bütünlüğü, Sıfır Sızıntılı Korner Bölünmesi ve Simülasyon Güvenliği):**
+1. **Zaman Sıralı 3 Aşamalı Korner Doğrulaması:** 1.825 maçlık Wyscout veri kümesi kesin zaman sıralı olarak üçe bölündü: 2018 öncesi (908 maç) eğitim taban katsayıları için; Ocak–Şubat 2018 (372 maç) hiper-parametre taraması için ($\alpha=0.25$ doğrulama MAE'sini 2.5292 ile minimize etti); 1 Mart 2018 sonrası (545 maç) kör test olarak korundu. Test kümesinde mutlak yanlılık %92.9 azaldı (-0.544 -> -0.038). Kalibre Poisson ile Negatif Binom ($r=65$) standart çizgilerde (9.5 Üst Brier 0.2445 vs 0.2448) eşdeğer performans gösterdi; kazancın dağılım ailesinden değil lig taban oranları ve $\alpha$ esnekliğinden geldiği açıkça belgelendi.
+2. **Simülasyon Girdi Güvenliği ve Format Koruma:** `scripts/simulate_match.py` içinde eksik kart oranı veya eksik yayılım parametresi ($r$) durumunda sessizce varsayılan atama davranışı kaldırıldı; eksik girdilerde hesaplama güvenle durdurularak "Hesaplanamadı / Girdi eksik" statüsü üretildi. Metin ve Markdown çıktı biçimlendiricilerinin `None` değerlerde `TypeError` vermesi engellendi; her iki formatlayıcı da birim testlerle denetlendi.
+3. **Kriptografik Veri Bütünlüğü Doğrulaması:** `scripts/dashboard.py` içindeki statik eşleşme yerine `data/matches_curated.csv` ve TFF doğrulanmış CSV dosyalarının gerçek SHA-256 özetleri çalışma anında hesaplanıp denetim raporlarındaki özetlerle karşılaştırıldı. Toplam **196 birim test eksiksiz geçti**.
+
+
 ## İlk teslimat — tamamlandı
 
 **Arşivi sonuçlarla eşleştiren değerlendirme komutu ve dürüst bir durum raporu.**

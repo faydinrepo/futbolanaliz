@@ -1,44 +1,62 @@
 {
   "schema_version": 1,
-  "evaluated_at": "2026-10-30T12:35:38.542001+03:00",
+  "evaluated_at": "2026-10-30T15:11:19.535754+03:00",
   "dataset_summary": {
     "total_matches": 1825,
+    "training_matches": 908,
+    "validation_matches": 372,
     "heldout_test_matches": 545,
     "event_features_sha256": "021059e3787e4b9ab60585fcd10fe51a0833fadbfe4f9f848d34c3b0ccb6fd5d",
     "event_backtest_sha256": "ad2a54da8cdbd9425c8f9a5477ab1064c3c3b997d773f38b44df13624a6e66b5"
   },
+  "validation_selection_log": {
+    "validation_matches": 372,
+    "alpha_grid": [
+      0.0,
+      0.15,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ],
+    "selected_alpha": 0.25,
+    "selected_alpha_reason": "Minimizes validation MAE at 2.5292",
+    "selected_dispersion_r": 65.0
+  },
   "calibrated_hyperparameters": {
-    "elasticity_alpha": 0.35,
+    "elasticity_alpha": 0.25,
     "dispersion_r": 65.0,
     "baselines": {
       "Premier League": {
-        "home": 5.75,
-        "away": 4.53,
-        "avg_goals": 1.34
+        "home": 5.88,
+        "away": 4.59,
+        "avg_goals": 1.33
       },
       "Serie A": {
-        "home": 5.58,
-        "away": 4.73,
-        "avg_goals": 1.34
+        "home": 5.47,
+        "away": 4.85,
+        "avg_goals": 1.37
       },
       "La Liga": {
-        "home": 5.61,
-        "away": 4.19,
-        "avg_goals": 1.35
+        "home": 5.67,
+        "away": 4.24,
+        "avg_goals": 1.33
       },
       "Ligue 1": {
-        "home": 5.47,
-        "away": 4.37,
-        "avg_goals": 1.36
+        "home": 5.63,
+        "away": 4.11,
+        "avg_goals": 1.32
       },
       "Bundesliga": {
-        "home": 5.15,
-        "away": 4.29,
+        "home": 5.35,
+        "away": 4.36,
         "avg_goals": 1.39
       },
       "Süper Lig": {
-        "home": 5.53,
-        "away": 4.43,
+        "home": 5.61,
+        "away": 4.44,
         "avg_goals": 1.35
       },
       "Türkiye 1. Lig": {
@@ -55,49 +73,49 @@
   },
   "league_empirical_profiles": {
     "Bundesliga": {
-      "matches": 306,
-      "home_mean": 5.15,
-      "away_mean": 4.29,
-      "total_mean": 9.45,
-      "total_variance": 11.82,
-      "dispersion_ratio": 1.25,
-      "over_9_5_rate": 0.4739
+      "matches": 153,
+      "home_mean": 5.35,
+      "away_mean": 4.36,
+      "total_mean": 9.71,
+      "total_variance": 13.24,
+      "dispersion_ratio": 1.36,
+      "over_9_5_rate": 0.4837
     },
     "La Liga": {
-      "matches": 380,
-      "home_mean": 5.61,
-      "away_mean": 4.19,
-      "total_mean": 9.81,
-      "total_variance": 9.99,
-      "dispersion_ratio": 1.02,
-      "over_9_5_rate": 0.5289
+      "matches": 169,
+      "home_mean": 5.67,
+      "away_mean": 4.24,
+      "total_mean": 9.91,
+      "total_variance": 11.97,
+      "dispersion_ratio": 1.21,
+      "over_9_5_rate": 0.5325
     },
     "Ligue 1": {
-      "matches": 380,
-      "home_mean": 5.47,
-      "away_mean": 4.37,
-      "total_mean": 9.84,
-      "total_variance": 11.2,
-      "dispersion_ratio": 1.14,
-      "over_9_5_rate": 0.5
+      "matches": 190,
+      "home_mean": 5.63,
+      "away_mean": 4.11,
+      "total_mean": 9.73,
+      "total_variance": 12.19,
+      "dispersion_ratio": 1.25,
+      "over_9_5_rate": 0.4684
     },
     "Premier League": {
-      "matches": 379,
-      "home_mean": 5.75,
-      "away_mean": 4.53,
-      "total_mean": 10.28,
-      "total_variance": 11.21,
-      "dispersion_ratio": 1.09,
-      "over_9_5_rate": 0.5778
+      "matches": 208,
+      "home_mean": 5.88,
+      "away_mean": 4.59,
+      "total_mean": 10.47,
+      "total_variance": 11.29,
+      "dispersion_ratio": 1.08,
+      "over_9_5_rate": 0.5962
     },
     "Serie A": {
-      "matches": 380,
-      "home_mean": 5.58,
-      "away_mean": 4.73,
+      "matches": 188,
+      "home_mean": 5.47,
+      "away_mean": 4.85,
       "total_mean": 10.31,
-      "total_variance": 12.84,
-      "dispersion_ratio": 1.25,
-      "over_9_5_rate": 0.5658
+      "total_variance": 13.65,
+      "dispersion_ratio": 1.32,
+      "over_9_5_rate": 0.5638
     }
   },
   "heldout_test_evaluation": {
@@ -296,328 +314,308 @@
       }
     },
     "calibrated_poisson": {
-      "total_mae": 2.5143,
-      "home_mae": 2.1363,
-      "away_mae": 2.0314,
-      "total_bias": -0.1758,
-      "total_rmse": 3.1469,
+      "total_mae": 2.5172,
+      "home_mae": 2.1595,
+      "away_mae": 2.0432,
+      "total_bias": -0.0385,
+      "total_rmse": 3.1465,
       "lines": {
         "over_7_5": {
           "threshold": 7.5,
           "observed_rate": 0.7725,
-          "mean_predicted_prob": 0.7546,
-          "prob_bias": -0.0179,
-          "brier_score": 0.1784,
-          "log_loss": 0.5433,
-          "ece": 0.0448,
+          "mean_predicted_prob": 0.7692,
+          "prob_bias": -0.0032,
+          "brier_score": 0.1776,
+          "log_loss": 0.5418,
+          "ece": 0.0284,
           "calibration_points": [
             {
-              "count": 1,
-              "mean_predicted": 0.5907,
-              "observed_frequency": 1.0
+              "count": 32,
+              "mean_predicted": 0.6857,
+              "observed_frequency": 0.7188
             },
             {
-              "count": 86,
-              "mean_predicted": 0.6655,
-              "observed_frequency": 0.7791
+              "count": 387,
+              "mean_predicted": 0.7582,
+              "observed_frequency": 0.7778
             },
             {
-              "count": 339,
-              "mean_predicted": 0.7525,
-              "observed_frequency": 0.7729
-            },
-            {
-              "count": 119,
-              "mean_predicted": 0.8263,
-              "observed_frequency": 0.7647
+              "count": 126,
+              "mean_predicted": 0.8243,
+              "observed_frequency": 0.7698
             }
           ]
         },
         "over_8_5": {
           "threshold": 8.5,
           "observed_rate": 0.6624,
-          "mean_predicted_prob": 0.6381,
-          "prob_bias": -0.0243,
-          "brier_score": 0.226,
-          "log_loss": 0.6445,
-          "ece": 0.0481,
+          "mean_predicted_prob": 0.6553,
+          "prob_bias": -0.0071,
+          "brier_score": 0.2245,
+          "log_loss": 0.6415,
+          "ece": 0.0234,
           "calibration_points": [
             {
-              "count": 14,
-              "mean_predicted": 0.4864,
-              "observed_frequency": 0.4286
+              "count": 77,
+              "mean_predicted": 0.5733,
+              "observed_frequency": 0.5974
             },
             {
-              "count": 142,
-              "mean_predicted": 0.5614,
-              "observed_frequency": 0.6479
+              "count": 359,
+              "mean_predicted": 0.6505,
+              "observed_frequency": 0.6685
             },
             {
-              "count": 287,
-              "mean_predicted": 0.65,
-              "observed_frequency": 0.676
-            },
-            {
-              "count": 102,
-              "mean_predicted": 0.7323,
-              "observed_frequency": 0.6765
+              "count": 109,
+              "mean_predicted": 0.7289,
+              "observed_frequency": 0.6881
             }
           ]
         },
         "over_9_5": {
           "threshold": 9.5,
           "observed_rate": 0.5413,
-          "mean_predicted_prob": 0.5124,
-          "prob_bias": -0.0289,
-          "brier_score": 0.2448,
-          "log_loss": 0.6827,
-          "ece": 0.0455,
+          "mean_predicted_prob": 0.5302,
+          "prob_bias": -0.0111,
+          "brier_score": 0.2445,
+          "log_loss": 0.6821,
+          "ece": 0.0252,
           "calibration_points": [
             {
-              "count": 40,
-              "mean_predicted": 0.3749,
-              "observed_frequency": 0.325
+              "count": 2,
+              "mean_predicted": 0.3895,
+              "observed_frequency": 0.5
             },
             {
-              "count": 192,
-              "mean_predicted": 0.4581,
-              "observed_frequency": 0.4896
+              "count": 167,
+              "mean_predicted": 0.4662,
+              "observed_frequency": 0.4431
             },
             {
-              "count": 249,
-              "mean_predicted": 0.5453,
-              "observed_frequency": 0.6024
+              "count": 311,
+              "mean_predicted": 0.5448,
+              "observed_frequency": 0.5691
             },
             {
-              "count": 64,
-              "mean_predicted": 0.633,
-              "observed_frequency": 0.5938
+              "count": 65,
+              "mean_predicted": 0.6294,
+              "observed_frequency": 0.6615
             }
           ]
         },
         "over_10_5": {
           "threshold": 10.5,
           "observed_rate": 0.4275,
-          "mean_predicted_prob": 0.3897,
-          "prob_bias": -0.0378,
+          "mean_predicted_prob": 0.4065,
+          "prob_bias": -0.021,
           "brier_score": 0.2395,
-          "log_loss": 0.6715,
-          "ece": 0.0378,
+          "log_loss": 0.6716,
+          "ece": 0.0232,
           "calibration_points": [
             {
-              "count": 61,
-              "mean_predicted": 0.2713,
-              "observed_frequency": 0.2787
+              "count": 9,
+              "mean_predicted": 0.2876,
+              "observed_frequency": 0.2222
             },
             {
-              "count": 242,
-              "mean_predicted": 0.355,
-              "observed_frequency": 0.405
+              "count": 248,
+              "mean_predicted": 0.3609,
+              "observed_frequency": 0.3629
             },
             {
-              "count": 207,
-              "mean_predicted": 0.4411,
-              "observed_frequency": 0.4783
+              "count": 252,
+              "mean_predicted": 0.4387,
+              "observed_frequency": 0.4762
             },
             {
-              "count": 35,
-              "mean_predicted": 0.5317,
-              "observed_frequency": 0.5429
+              "count": 36,
+              "mean_predicted": 0.5246,
+              "observed_frequency": 0.5833
             }
           ]
         },
         "over_11_5": {
           "threshold": 11.5,
           "observed_rate": 0.3064,
-          "mean_predicted_prob": 0.2806,
-          "prob_bias": -0.0258,
-          "brier_score": 0.2094,
+          "mean_predicted_prob": 0.2949,
+          "prob_bias": -0.0115,
+          "brier_score": 0.2093,
           "log_loss": 0.6083,
-          "ece": 0.033,
+          "ece": 0.0184,
           "calibration_points": [
             {
-              "count": 61,
-              "mean_predicted": 0.1788,
-              "observed_frequency": 0.1967
+              "count": 8,
+              "mean_predicted": 0.1907,
+              "observed_frequency": 0.0
             },
             {
-              "count": 290,
-              "mean_predicted": 0.2561,
-              "observed_frequency": 0.3
+              "count": 304,
+              "mean_predicted": 0.2608,
+              "observed_frequency": 0.2763
             },
             {
-              "count": 173,
-              "mean_predicted": 0.3398,
-              "observed_frequency": 0.3526
+              "count": 213,
+              "mean_predicted": 0.3361,
+              "observed_frequency": 0.3521
             },
             {
-              "count": 21,
-              "mean_predicted": 0.4264,
-              "observed_frequency": 0.3333
+              "count": 20,
+              "mean_predicted": 0.4174,
+              "observed_frequency": 0.4
             }
           ]
         }
       }
     },
     "calibrated_negative_binomial": {
-      "total_mae": 2.5143,
-      "home_mae": 2.1363,
-      "away_mae": 2.0314,
-      "total_bias": -0.1758,
-      "total_rmse": 3.1469,
+      "total_mae": 2.5172,
+      "home_mae": 2.1595,
+      "away_mae": 2.0432,
+      "total_bias": -0.0385,
+      "total_rmse": 3.1465,
       "lines": {
         "over_7_5": {
           "threshold": 7.5,
           "observed_rate": 0.7725,
-          "mean_predicted_prob": 0.7364,
-          "prob_bias": -0.0361,
-          "brier_score": 0.1792,
-          "log_loss": 0.5448,
-          "ece": 0.051,
+          "mean_predicted_prob": 0.7504,
+          "prob_bias": -0.0221,
+          "brier_score": 0.178,
+          "log_loss": 0.5422,
+          "ece": 0.0322,
           "calibration_points": [
             {
-              "count": 3,
-              "mean_predicted": 0.5898,
-              "observed_frequency": 0.6667
+              "count": 66,
+              "mean_predicted": 0.6818,
+              "observed_frequency": 0.7424
             },
             {
-              "count": 138,
-              "mean_predicted": 0.6675,
-              "observed_frequency": 0.7826
+              "count": 417,
+              "mean_predicted": 0.7511,
+              "observed_frequency": 0.777
             },
             {
-              "count": 343,
-              "mean_predicted": 0.7504,
-              "observed_frequency": 0.7726
-            },
-            {
-              "count": 61,
-              "mean_predicted": 0.8208,
-              "observed_frequency": 0.7541
+              "count": 62,
+              "mean_predicted": 0.8185,
+              "observed_frequency": 0.7742
             }
           ]
         },
         "over_8_5": {
           "threshold": 8.5,
           "observed_rate": 0.6624,
-          "mean_predicted_prob": 0.624,
-          "prob_bias": -0.0383,
-          "brier_score": 0.2265,
-          "log_loss": 0.6455,
-          "ece": 0.047,
+          "mean_predicted_prob": 0.6401,
+          "prob_bias": -0.0222,
+          "brier_score": 0.2248,
+          "log_loss": 0.6419,
+          "ece": 0.0222,
           "calibration_points": [
             {
-              "count": 20,
-              "mean_predicted": 0.4861,
-              "observed_frequency": 0.5
+              "count": 114,
+              "mean_predicted": 0.5732,
+              "observed_frequency": 0.6404
             },
             {
-              "count": 167,
-              "mean_predicted": 0.5616,
-              "observed_frequency": 0.6766
+              "count": 369,
+              "mean_predicted": 0.6467,
+              "observed_frequency": 0.6585
             },
             {
-              "count": 297,
-              "mean_predicted": 0.6472,
-              "observed_frequency": 0.6599
-            },
-            {
-              "count": 61,
-              "mean_predicted": 0.7273,
-              "observed_frequency": 0.6885
+              "count": 62,
+              "mean_predicted": 0.7242,
+              "observed_frequency": 0.7258
             }
           ]
         },
         "over_9_5": {
           "threshold": 9.5,
           "observed_rate": 0.5413,
-          "mean_predicted_prob": 0.5055,
-          "prob_bias": -0.0358,
-          "brier_score": 0.2452,
-          "log_loss": 0.6835,
-          "ece": 0.0434,
+          "mean_predicted_prob": 0.5222,
+          "prob_bias": -0.0191,
+          "brier_score": 0.2448,
+          "log_loss": 0.6827,
+          "ece": 0.029,
           "calibration_points": [
             {
-              "count": 40,
-              "mean_predicted": 0.3769,
-              "observed_frequency": 0.325
+              "count": 2,
+              "mean_predicted": 0.3908,
+              "observed_frequency": 0.5
             },
             {
-              "count": 207,
-              "mean_predicted": 0.4579,
-              "observed_frequency": 0.4879
+              "count": 186,
+              "mean_predicted": 0.4661,
+              "observed_frequency": 0.4516
             },
             {
-              "count": 251,
-              "mean_predicted": 0.5424,
-              "observed_frequency": 0.6016
+              "count": 313,
+              "mean_predicted": 0.5419,
+              "observed_frequency": 0.5815
             },
             {
-              "count": 47,
-              "mean_predicted": 0.6274,
-              "observed_frequency": 0.6383
+              "count": 44,
+              "mean_predicted": 0.6246,
+              "observed_frequency": 0.6364
             }
           ]
         },
         "over_10_5": {
           "threshold": 10.5,
           "observed_rate": 0.4275,
-          "mean_predicted_prob": 0.391,
-          "prob_bias": -0.0365,
-          "brier_score": 0.2395,
-          "log_loss": 0.6715,
-          "ece": 0.0399,
+          "mean_predicted_prob": 0.4068,
+          "prob_bias": -0.0207,
+          "brier_score": 0.2397,
+          "log_loss": 0.672,
+          "ece": 0.0246,
           "calibration_points": [
             {
-              "count": 54,
-              "mean_predicted": 0.2766,
-              "observed_frequency": 0.2593
+              "count": 7,
+              "mean_predicted": 0.293,
+              "observed_frequency": 0.1429
             },
             {
-              "count": 247,
-              "mean_predicted": 0.3569,
-              "observed_frequency": 0.4008
+              "count": 248,
+              "mean_predicted": 0.3635,
+              "observed_frequency": 0.3669
             },
             {
-              "count": 214,
-              "mean_predicted": 0.4402,
-              "observed_frequency": 0.486
+              "count": 260,
+              "mean_predicted": 0.438,
+              "observed_frequency": 0.4731
             },
             {
               "count": 30,
-              "mean_predicted": 0.5273,
-              "observed_frequency": 0.5333
+              "mean_predicted": 0.5205,
+              "observed_frequency": 0.6
             }
           ]
         },
         "over_11_5": {
           "threshold": 11.5,
           "observed_rate": 0.3064,
-          "mean_predicted_prob": 0.289,
-          "prob_bias": -0.0175,
-          "brier_score": 0.209,
-          "log_loss": 0.6073,
-          "ece": 0.0272,
+          "mean_predicted_prob": 0.3027,
+          "prob_bias": -0.0037,
+          "brier_score": 0.2092,
+          "log_loss": 0.6081,
+          "ece": 0.0168,
           "calibration_points": [
             {
-              "count": 40,
-              "mean_predicted": 0.1829,
-              "observed_frequency": 0.15
+              "count": 2,
+              "mean_predicted": 0.1928,
+              "observed_frequency": 0.0
             },
             {
-              "count": 275,
-              "mean_predicted": 0.2567,
-              "observed_frequency": 0.2873
+              "count": 271,
+              "mean_predicted": 0.2643,
+              "observed_frequency": 0.2583
             },
             {
-              "count": 208,
-              "mean_predicted": 0.3377,
-              "observed_frequency": 0.3558
+              "count": 249,
+              "mean_predicted": 0.335,
+              "observed_frequency": 0.3574
             },
             {
-              "count": 22,
-              "mean_predicted": 0.4246,
-              "observed_frequency": 0.3636
+              "count": 23,
+              "mean_predicted": 0.4152,
+              "observed_frequency": 0.3478
             }
           ]
         }
@@ -791,34 +789,34 @@
         }
       },
       "calibrated_poisson": {
-        "total_mae": 2.585,
-        "home_mae": 2.175,
-        "away_mae": 1.9093,
-        "total_bias": -0.0208,
-        "total_rmse": 3.255,
+        "total_mae": 2.596,
+        "home_mae": 2.2219,
+        "away_mae": 1.9101,
+        "total_bias": 0.2718,
+        "total_rmse": 3.2542,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.7111,
-            "mean_predicted_prob": 0.7118,
-            "prob_bias": 0.0007,
-            "brier_score": 0.2125,
-            "log_loss": 0.6194,
-            "ece": 0.1059,
+            "mean_predicted_prob": 0.7432,
+            "prob_bias": 0.0321,
+            "brier_score": 0.2109,
+            "log_loss": 0.6162,
+            "ece": 0.0321,
             "calibration_points": [
               {
-                "count": 29,
-                "mean_predicted": 0.6643,
-                "observed_frequency": 0.8276
-              },
-              {
-                "count": 60,
-                "mean_predicted": 0.7331,
+                "count": 6,
+                "mean_predicted": 0.6846,
                 "observed_frequency": 0.6667
               },
               {
+                "count": 83,
+                "mean_predicted": 0.7467,
+                "observed_frequency": 0.7229
+              },
+              {
                 "count": 1,
-                "mean_predicted": 0.8097,
+                "mean_predicted": 0.8113,
                 "observed_frequency": 0.0
               }
             ]
@@ -826,30 +824,25 @@
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6222,
-            "mean_predicted_prob": 0.5862,
-            "prob_bias": -0.036,
-            "brier_score": 0.2391,
-            "log_loss": 0.6716,
-            "ece": 0.0724,
+            "mean_predicted_prob": 0.6229,
+            "prob_bias": 0.0007,
+            "brier_score": 0.2366,
+            "log_loss": 0.6664,
+            "ece": 0.0158,
             "calibration_points": [
               {
-                "count": 6,
-                "mean_predicted": 0.4885,
-                "observed_frequency": 0.3333
+                "count": 23,
+                "mean_predicted": 0.579,
+                "observed_frequency": 0.6087
               },
               {
-                "count": 49,
-                "mean_predicted": 0.5643,
-                "observed_frequency": 0.6327
-              },
-              {
-                "count": 34,
-                "mean_predicted": 0.6315,
-                "observed_frequency": 0.6765
+                "count": 66,
+                "mean_predicted": 0.6369,
+                "observed_frequency": 0.6364
               },
               {
                 "count": 1,
-                "mean_predicted": 0.7052,
+                "mean_predicted": 0.7073,
                 "observed_frequency": 0.0
               }
             ]
@@ -857,217 +850,192 @@
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.4778,
-            "mean_predicted_prob": 0.4563,
-            "prob_bias": -0.0215,
-            "brier_score": 0.2467,
-            "log_loss": 0.6865,
-            "ece": 0.0459,
+            "mean_predicted_prob": 0.4943,
+            "prob_bias": 0.0166,
+            "brier_score": 0.247,
+            "log_loss": 0.6871,
+            "ece": 0.06,
             "calibration_points": [
               {
-                "count": 11,
-                "mean_predicted": 0.3724,
-                "observed_frequency": 0.2727
+                "count": 52,
+                "mean_predicted": 0.4701,
+                "observed_frequency": 0.4038
               },
               {
-                "count": 62,
-                "mean_predicted": 0.4506,
-                "observed_frequency": 0.4839
-              },
-              {
-                "count": 17,
-                "mean_predicted": 0.5311,
-                "observed_frequency": 0.5882
+                "count": 38,
+                "mean_predicted": 0.5275,
+                "observed_frequency": 0.5789
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.3556,
-            "mean_predicted_prob": 0.335,
-            "prob_bias": -0.0205,
-            "brier_score": 0.2228,
-            "log_loss": 0.6365,
-            "ece": 0.0282,
+            "mean_predicted_prob": 0.3706,
+            "prob_bias": 0.0151,
+            "brier_score": 0.2239,
+            "log_loss": 0.6395,
+            "ece": 0.0554,
             "calibration_points": [
               {
-                "count": 23,
-                "mean_predicted": 0.2759,
-                "observed_frequency": 0.2609
+                "count": 2,
+                "mean_predicted": 0.2934,
+                "observed_frequency": 0.0
               },
               {
-                "count": 58,
-                "mean_predicted": 0.3447,
-                "observed_frequency": 0.3621
+                "count": 71,
+                "mean_predicted": 0.3604,
+                "observed_frequency": 0.3239
               },
               {
-                "count": 9,
-                "mean_predicted": 0.4235,
-                "observed_frequency": 0.5556
+                "count": 17,
+                "mean_predicted": 0.4226,
+                "observed_frequency": 0.5294
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.2778,
-            "mean_predicted_prob": 0.232,
-            "prob_bias": -0.0458,
-            "brier_score": 0.2005,
-            "log_loss": 0.5901,
-            "ece": 0.0658,
+            "mean_predicted_prob": 0.2623,
+            "prob_bias": -0.0154,
+            "brier_score": 0.1987,
+            "log_loss": 0.5858,
+            "ece": 0.0197,
             "calibration_points": [
               {
-                "count": 23,
-                "mean_predicted": 0.1825,
-                "observed_frequency": 0.2174
+                "count": 1,
+                "mean_predicted": 0.1922,
+                "observed_frequency": 0.0
               },
               {
-                "count": 61,
-                "mean_predicted": 0.2424,
-                "observed_frequency": 0.3115
+                "count": 78,
+                "mean_predicted": 0.2557,
+                "observed_frequency": 0.2692
               },
               {
-                "count": 6,
-                "mean_predicted": 0.3166,
-                "observed_frequency": 0.1667
+                "count": 11,
+                "mean_predicted": 0.3161,
+                "observed_frequency": 0.3636
               }
             ]
           }
         }
       },
       "calibrated_negative_binomial": {
-        "total_mae": 2.585,
-        "home_mae": 2.175,
-        "away_mae": 1.9093,
-        "total_bias": -0.0208,
-        "total_rmse": 3.255,
+        "total_mae": 2.596,
+        "home_mae": 2.2219,
+        "away_mae": 1.9101,
+        "total_bias": 0.2718,
+        "total_rmse": 3.2542,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.7111,
-            "mean_predicted_prob": 0.6952,
-            "prob_bias": -0.016,
-            "brier_score": 0.2124,
-            "log_loss": 0.6182,
-            "ece": 0.1313,
+            "mean_predicted_prob": 0.7252,
+            "prob_bias": 0.0141,
+            "brier_score": 0.2099,
+            "log_loss": 0.6128,
+            "ece": 0.0508,
             "calibration_points": [
               {
-                "count": 1,
-                "mean_predicted": 0.5927,
-                "observed_frequency": 0.0
+                "count": 18,
+                "mean_predicted": 0.6859,
+                "observed_frequency": 0.7778
               },
               {
-                "count": 47,
-                "mean_predicted": 0.6675,
-                "observed_frequency": 0.8085
-              },
-              {
-                "count": 42,
-                "mean_predicted": 0.7285,
-                "observed_frequency": 0.619
+                "count": 72,
+                "mean_predicted": 0.735,
+                "observed_frequency": 0.6944
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6222,
-            "mean_predicted_prob": 0.5751,
-            "prob_bias": -0.0471,
-            "brier_score": 0.2398,
-            "log_loss": 0.6728,
-            "ece": 0.1153,
+            "mean_predicted_prob": 0.6096,
+            "prob_bias": -0.0127,
+            "brier_score": 0.2366,
+            "log_loss": 0.6664,
+            "ece": 0.0488,
             "calibration_points": [
               {
-                "count": 6,
-                "mean_predicted": 0.4835,
-                "observed_frequency": 0.3333
+                "count": 30,
+                "mean_predicted": 0.5745,
+                "observed_frequency": 0.6667
               },
               {
                 "count": 60,
-                "mean_predicted": 0.5616,
-                "observed_frequency": 0.6833
-              },
-              {
-                "count": 24,
-                "mean_predicted": 0.632,
-                "observed_frequency": 0.5417
+                "mean_predicted": 0.6271,
+                "observed_frequency": 0.6
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.4778,
-            "mean_predicted_prob": 0.4532,
-            "prob_bias": -0.0246,
+            "mean_predicted_prob": 0.4887,
+            "prob_bias": 0.011,
             "brier_score": 0.2469,
-            "log_loss": 0.6869,
-            "ece": 0.0495,
+            "log_loss": 0.687,
+            "ece": 0.0273,
             "calibration_points": [
               {
-                "count": 11,
-                "mean_predicted": 0.3746,
-                "observed_frequency": 0.2727
+                "count": 59,
+                "mean_predicted": 0.4699,
+                "observed_frequency": 0.4407
               },
               {
-                "count": 63,
-                "mean_predicted": 0.4488,
-                "observed_frequency": 0.4921
-              },
-              {
-                "count": 16,
-                "mean_predicted": 0.5245,
-                "observed_frequency": 0.5625
+                "count": 31,
+                "mean_predicted": 0.5246,
+                "observed_frequency": 0.5484
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.3556,
-            "mean_predicted_prob": 0.3399,
-            "prob_bias": -0.0157,
-            "brier_score": 0.2229,
-            "log_loss": 0.6368,
-            "ece": 0.0159,
+            "mean_predicted_prob": 0.3734,
+            "prob_bias": 0.0179,
+            "brier_score": 0.2243,
+            "log_loss": 0.6403,
+            "ece": 0.0584,
             "calibration_points": [
               {
-                "count": 18,
-                "mean_predicted": 0.2784,
-                "observed_frequency": 0.2778
+                "count": 1,
+                "mean_predicted": 0.2957,
+                "observed_frequency": 0.0
               },
               {
-                "count": 63,
-                "mean_predicted": 0.3456,
-                "observed_frequency": 0.3492
+                "count": 72,
+                "mean_predicted": 0.363,
+                "observed_frequency": 0.3194
               },
               {
-                "count": 9,
-                "mean_predicted": 0.4228,
-                "observed_frequency": 0.5556
+                "count": 17,
+                "mean_predicted": 0.422,
+                "observed_frequency": 0.5294
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.2778,
-            "mean_predicted_prob": 0.2428,
-            "prob_bias": -0.035,
-            "brier_score": 0.1996,
-            "log_loss": 0.5878,
-            "ece": 0.035,
+            "mean_predicted_prob": 0.272,
+            "prob_bias": -0.0058,
+            "brier_score": 0.1986,
+            "log_loss": 0.5855,
+            "ece": 0.0082,
             "calibration_points": [
               {
-                "count": 11,
-                "mean_predicted": 0.1812,
-                "observed_frequency": 0.1818
+                "count": 73,
+                "mean_predicted": 0.2618,
+                "observed_frequency": 0.2603
               },
               {
-                "count": 70,
-                "mean_predicted": 0.243,
-                "observed_frequency": 0.2857
-              },
-              {
-                "count": 9,
-                "mean_predicted": 0.3165,
-                "observed_frequency": 0.3333
+                "count": 17,
+                "mean_predicted": 0.3158,
+                "observed_frequency": 0.3529
               }
             ]
           }
@@ -1260,39 +1228,34 @@
         }
       },
       "calibrated_poisson": {
-        "total_mae": 2.2596,
-        "home_mae": 2.0371,
-        "away_mae": 1.936,
-        "total_bias": -0.5272,
-        "total_rmse": 2.8614,
+        "total_mae": 2.228,
+        "home_mae": 2.025,
+        "away_mae": 1.933,
+        "total_bias": -0.3319,
+        "total_rmse": 2.8261,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.8293,
-            "mean_predicted_prob": 0.7332,
-            "prob_bias": -0.0961,
-            "brier_score": 0.1503,
-            "log_loss": 0.4817,
-            "ece": 0.1087,
+            "mean_predicted_prob": 0.7548,
+            "prob_bias": -0.0745,
+            "brier_score": 0.1461,
+            "log_loss": 0.4706,
+            "ece": 0.0857,
             "calibration_points": [
               {
-                "count": 1,
-                "mean_predicted": 0.5907,
-                "observed_frequency": 1.0
+                "count": 14,
+                "mean_predicted": 0.6878,
+                "observed_frequency": 0.7143
               },
               {
-                "count": 30,
-                "mean_predicted": 0.6595,
-                "observed_frequency": 0.7
-              },
-              {
-                "count": 79,
-                "mean_predicted": 0.7472,
-                "observed_frequency": 0.8861
+                "count": 96,
+                "mean_predicted": 0.7554,
+                "observed_frequency": 0.8542
               },
               {
                 "count": 13,
-                "mean_predicted": 0.8293,
+                "mean_predicted": 0.8224,
                 "observed_frequency": 0.7692
               }
             ]
@@ -1300,30 +1263,25 @@
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.7154,
-            "mean_predicted_prob": 0.6125,
-            "prob_bias": -0.103,
-            "brier_score": 0.2176,
-            "log_loss": 0.6273,
-            "ece": 0.1049,
+            "mean_predicted_prob": 0.6374,
+            "prob_bias": -0.0781,
+            "brier_score": 0.2111,
+            "log_loss": 0.6137,
+            "ece": 0.0781,
             "calibration_points": [
               {
-                "count": 5,
-                "mean_predicted": 0.4823,
-                "observed_frequency": 0.6
+                "count": 24,
+                "mean_predicted": 0.5661,
+                "observed_frequency": 0.5833
               },
               {
-                "count": 47,
-                "mean_predicted": 0.5541,
-                "observed_frequency": 0.7021
-              },
-              {
-                "count": 60,
-                "mean_predicted": 0.6459,
-                "observed_frequency": 0.7333
+                "count": 88,
+                "mean_predicted": 0.6456,
+                "observed_frequency": 0.75
               },
               {
                 "count": 11,
-                "mean_predicted": 0.7381,
+                "mean_predicted": 0.7267,
                 "observed_frequency": 0.7273
               }
             ]
@@ -1331,194 +1289,184 @@
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5691,
-            "mean_predicted_prob": 0.4849,
-            "prob_bias": -0.0842,
-            "brier_score": 0.2511,
-            "log_loss": 0.6954,
-            "ece": 0.0973,
+            "mean_predicted_prob": 0.5105,
+            "prob_bias": -0.0586,
+            "brier_score": 0.2467,
+            "log_loss": 0.6865,
+            "ece": 0.0711,
             "calibration_points": [
               {
-                "count": 22,
-                "mean_predicted": 0.3775,
-                "observed_frequency": 0.3636
+                "count": 1,
+                "mean_predicted": 0.3928,
+                "observed_frequency": 1.0
               },
               {
-                "count": 48,
-                "mean_predicted": 0.4593,
-                "observed_frequency": 0.6667
+                "count": 52,
+                "mean_predicted": 0.4632,
+                "observed_frequency": 0.5
               },
               {
-                "count": 46,
-                "mean_predicted": 0.5389,
-                "observed_frequency": 0.5652
+                "count": 64,
+                "mean_predicted": 0.5397,
+                "observed_frequency": 0.625
               },
               {
-                "count": 7,
-                "mean_predicted": 0.643,
-                "observed_frequency": 0.5714
+                "count": 6,
+                "mean_predicted": 0.6285,
+                "observed_frequency": 0.5
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.4472,
-            "mean_predicted_prob": 0.3632,
-            "prob_bias": -0.084,
-            "brier_score": 0.2538,
-            "log_loss": 0.7021,
-            "ece": 0.0869,
+            "mean_predicted_prob": 0.3869,
+            "prob_bias": -0.0603,
+            "brier_score": 0.2497,
+            "log_loss": 0.6928,
+            "ece": 0.0603,
             "calibration_points": [
               {
-                "count": 24,
-                "mean_predicted": 0.2654,
-                "observed_frequency": 0.3333
-              },
-              {
-                "count": 64,
-                "mean_predicted": 0.3522,
-                "observed_frequency": 0.4844
-              },
-              {
-                "count": 31,
-                "mean_predicted": 0.4383,
-                "observed_frequency": 0.4516
-              },
-              {
-                "count": 4,
-                "mean_predicted": 0.5444,
+                "count": 2,
+                "mean_predicted": 0.284,
                 "observed_frequency": 0.5
+              },
+              {
+                "count": 72,
+                "mean_predicted": 0.3552,
+                "observed_frequency": 0.4444
+              },
+              {
+                "count": 46,
+                "mean_predicted": 0.432,
+                "observed_frequency": 0.4348
+              },
+              {
+                "count": 3,
+                "mean_predicted": 0.524,
+                "observed_frequency": 0.6667
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.2846,
-            "mean_predicted_prob": 0.2573,
-            "prob_bias": -0.0273,
-            "brier_score": 0.2031,
-            "log_loss": 0.5959,
-            "ece": 0.0323,
+            "mean_predicted_prob": 0.2772,
+            "prob_bias": -0.0073,
+            "brier_score": 0.202,
+            "log_loss": 0.593,
+            "ece": 0.0278,
             "calibration_points": [
               {
-                "count": 24,
-                "mean_predicted": 0.174,
-                "observed_frequency": 0.2083
+                "count": 2,
+                "mean_predicted": 0.1889,
+                "observed_frequency": 0.0
               },
               {
-                "count": 71,
-                "mean_predicted": 0.2509,
-                "observed_frequency": 0.2817
+                "count": 86,
+                "mean_predicted": 0.256,
+                "observed_frequency": 0.2791
               },
               {
-                "count": 25,
-                "mean_predicted": 0.334,
-                "observed_frequency": 0.36
+                "count": 33,
+                "mean_predicted": 0.3296,
+                "observed_frequency": 0.303
               },
               {
-                "count": 3,
-                "mean_predicted": 0.4351,
-                "observed_frequency": 0.3333
+                "count": 2,
+                "mean_predicted": 0.4123,
+                "observed_frequency": 0.5
               }
             ]
           }
         }
       },
       "calibrated_negative_binomial": {
-        "total_mae": 2.2596,
-        "home_mae": 2.0371,
-        "away_mae": 1.936,
-        "total_bias": -0.5272,
-        "total_rmse": 2.8614,
+        "total_mae": 2.228,
+        "home_mae": 2.025,
+        "away_mae": 1.933,
+        "total_bias": -0.3319,
+        "total_rmse": 2.8261,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.8293,
-            "mean_predicted_prob": 0.7158,
-            "prob_bias": -0.1134,
-            "brier_score": 0.1539,
-            "log_loss": 0.4905,
-            "ece": 0.1261,
+            "mean_predicted_prob": 0.7364,
+            "prob_bias": -0.0929,
+            "brier_score": 0.1492,
+            "log_loss": 0.4787,
+            "ece": 0.1287,
             "calibration_points": [
               {
-                "count": 1,
-                "mean_predicted": 0.5802,
-                "observed_frequency": 1.0
+                "count": 24,
+                "mean_predicted": 0.6792,
+                "observed_frequency": 0.625
               },
               {
-                "count": 48,
-                "mean_predicted": 0.6624,
-                "observed_frequency": 0.7708
+                "count": 93,
+                "mean_predicted": 0.7459,
+                "observed_frequency": 0.8925
               },
               {
-                "count": 67,
-                "mean_predicted": 0.7446,
-                "observed_frequency": 0.8806
-              },
-              {
-                "count": 7,
-                "mean_predicted": 0.8259,
-                "observed_frequency": 0.7143
+                "count": 6,
+                "mean_predicted": 0.8171,
+                "observed_frequency": 0.6667
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.7154,
-            "mean_predicted_prob": 0.5999,
-            "prob_bias": -0.1156,
-            "brier_score": 0.2199,
-            "log_loss": 0.632,
-            "ece": 0.1178,
+            "mean_predicted_prob": 0.6232,
+            "prob_bias": -0.0922,
+            "brier_score": 0.2133,
+            "log_loss": 0.6183,
+            "ece": 0.0976,
             "calibration_points": [
               {
-                "count": 9,
-                "mean_predicted": 0.486,
-                "observed_frequency": 0.5556
+                "count": 35,
+                "mean_predicted": 0.5683,
+                "observed_frequency": 0.6857
               },
               {
-                "count": 52,
-                "mean_predicted": 0.5576,
-                "observed_frequency": 0.75
+                "count": 82,
+                "mean_predicted": 0.6394,
+                "observed_frequency": 0.7317
               },
               {
-                "count": 55,
-                "mean_predicted": 0.6414,
-                "observed_frequency": 0.7091
-              },
-              {
-                "count": 7,
-                "mean_predicted": 0.7339,
-                "observed_frequency": 0.7143
+                "count": 6,
+                "mean_predicted": 0.7224,
+                "observed_frequency": 0.6667
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5691,
-            "mean_predicted_prob": 0.4799,
-            "prob_bias": -0.0893,
-            "brier_score": 0.2517,
-            "log_loss": 0.6965,
-            "ece": 0.1079,
+            "mean_predicted_prob": 0.5038,
+            "prob_bias": -0.0653,
+            "brier_score": 0.2475,
+            "log_loss": 0.688,
+            "ece": 0.0733,
             "calibration_points": [
               {
-                "count": 22,
-                "mean_predicted": 0.3795,
-                "observed_frequency": 0.3636
+                "count": 1,
+                "mean_predicted": 0.3939,
+                "observed_frequency": 1.0
               },
               {
-                "count": 56,
-                "mean_predicted": 0.4619,
-                "observed_frequency": 0.6429
+                "count": 55,
+                "mean_predicted": 0.4617,
+                "observed_frequency": 0.5091
               },
               {
-                "count": 39,
-                "mean_predicted": 0.5388,
-                "observed_frequency": 0.5897
+                "count": 63,
+                "mean_predicted": 0.5347,
+                "observed_frequency": 0.619
               },
               {
-                "count": 6,
-                "mean_predicted": 0.6328,
+                "count": 4,
+                "mean_predicted": 0.6229,
                 "observed_frequency": 0.5
               }
             ]
@@ -1526,62 +1474,62 @@
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.4472,
-            "mean_predicted_prob": 0.3662,
-            "prob_bias": -0.081,
-            "brier_score": 0.253,
-            "log_loss": 0.7003,
-            "ece": 0.0832,
+            "mean_predicted_prob": 0.3885,
+            "prob_bias": -0.0586,
+            "brier_score": 0.2494,
+            "log_loss": 0.6922,
+            "ece": 0.0621,
             "calibration_points": [
               {
-                "count": 23,
-                "mean_predicted": 0.2727,
-                "observed_frequency": 0.3043
-              },
-              {
-                "count": 65,
-                "mean_predicted": 0.3553,
-                "observed_frequency": 0.4923
-              },
-              {
-                "count": 31,
-                "mean_predicted": 0.4365,
-                "observed_frequency": 0.4516
-              },
-              {
-                "count": 4,
-                "mean_predicted": 0.5348,
+                "count": 2,
+                "mean_predicted": 0.2917,
                 "observed_frequency": 0.5
+              },
+              {
+                "count": 71,
+                "mean_predicted": 0.3584,
+                "observed_frequency": 0.4507
+              },
+              {
+                "count": 47,
+                "mean_predicted": 0.4301,
+                "observed_frequency": 0.4255
+              },
+              {
+                "count": 3,
+                "mean_predicted": 0.516,
+                "observed_frequency": 0.6667
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.2846,
-            "mean_predicted_prob": 0.2667,
-            "prob_bias": -0.0178,
-            "brier_score": 0.2025,
-            "log_loss": 0.5943,
-            "ece": 0.024,
+            "mean_predicted_prob": 0.286,
+            "prob_bias": 0.0014,
+            "brier_score": 0.2019,
+            "log_loss": 0.5928,
+            "ece": 0.0122,
             "calibration_points": [
               {
-                "count": 22,
-                "mean_predicted": 0.1847,
-                "observed_frequency": 0.1818
+                "count": 1,
+                "mean_predicted": 0.1951,
+                "observed_frequency": 0.0
               },
               {
-                "count": 68,
-                "mean_predicted": 0.2563,
-                "observed_frequency": 0.2941
+                "count": 79,
+                "mean_predicted": 0.2613,
+                "observed_frequency": 0.2532
               },
               {
-                "count": 30,
-                "mean_predicted": 0.3337,
-                "observed_frequency": 0.3333
+                "count": 41,
+                "mean_predicted": 0.3296,
+                "observed_frequency": 0.3415
               },
               {
-                "count": 3,
-                "mean_predicted": 0.4337,
-                "observed_frequency": 0.3333
+                "count": 2,
+                "mean_predicted": 0.4128,
+                "observed_frequency": 0.5
               }
             ]
           }
@@ -1774,323 +1722,283 @@
         }
       },
       "calibrated_poisson": {
-        "total_mae": 2.3069,
-        "home_mae": 1.8457,
-        "away_mae": 1.913,
-        "total_bias": -0.1611,
-        "total_rmse": 2.9414,
+        "total_mae": 2.3264,
+        "home_mae": 1.8769,
+        "away_mae": 1.9031,
+        "total_bias": -0.1465,
+        "total_rmse": 2.9469,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.8,
-            "mean_predicted_prob": 0.7471,
-            "prob_bias": -0.0529,
-            "brier_score": 0.166,
-            "log_loss": 0.5156,
-            "ece": 0.078,
+            "mean_predicted_prob": 0.7504,
+            "prob_bias": -0.0496,
+            "brier_score": 0.1639,
+            "log_loss": 0.5105,
+            "ece": 0.0659,
             "calibration_points": [
               {
-                "count": 23,
-                "mean_predicted": 0.6701,
-                "observed_frequency": 0.8261
-              },
-              {
-                "count": 67,
-                "mean_predicted": 0.752,
-                "observed_frequency": 0.806
-              },
-              {
-                "count": 20,
-                "mean_predicted": 0.819,
+                "count": 12,
+                "mean_predicted": 0.6838,
                 "observed_frequency": 0.75
+              },
+              {
+                "count": 87,
+                "mean_predicted": 0.7522,
+                "observed_frequency": 0.8161
+              },
+              {
+                "count": 11,
+                "mean_predicted": 0.8088,
+                "observed_frequency": 0.7273
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6636,
-            "mean_predicted_prob": 0.6287,
-            "prob_bias": -0.0349,
-            "brier_score": 0.2215,
-            "log_loss": 0.635,
-            "ece": 0.0552,
+            "mean_predicted_prob": 0.6319,
+            "prob_bias": -0.0318,
+            "brier_score": 0.221,
+            "log_loss": 0.6339,
+            "ece": 0.0556,
             "calibration_points": [
               {
-                "count": 3,
-                "mean_predicted": 0.4887,
-                "observed_frequency": 0.3333
+                "count": 28,
+                "mean_predicted": 0.5732,
+                "observed_frequency": 0.5714
               },
               {
-                "count": 33,
-                "mean_predicted": 0.562,
-                "observed_frequency": 0.6061
+                "count": 76,
+                "mean_predicted": 0.6473,
+                "observed_frequency": 0.7105
               },
               {
-                "count": 55,
-                "mean_predicted": 0.6454,
-                "observed_frequency": 0.7091
-              },
-              {
-                "count": 19,
-                "mean_predicted": 0.7184,
-                "observed_frequency": 0.6842
+                "count": 6,
+                "mean_predicted": 0.71,
+                "observed_frequency": 0.5
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5273,
-            "mean_predicted_prob": 0.5019,
-            "prob_bias": -0.0253,
-            "brier_score": 0.2384,
-            "log_loss": 0.6698,
-            "ece": 0.0889,
+            "mean_predicted_prob": 0.5044,
+            "prob_bias": -0.0229,
+            "brier_score": 0.2403,
+            "log_loss": 0.6737,
+            "ece": 0.087,
             "calibration_points": [
               {
-                "count": 7,
-                "mean_predicted": 0.3703,
-                "observed_frequency": 0.2857
+                "count": 1,
+                "mean_predicted": 0.3863,
+                "observed_frequency": 0.0
               },
               {
-                "count": 48,
-                "mean_predicted": 0.4563,
-                "observed_frequency": 0.3958
+                "count": 50,
+                "mean_predicted": 0.4628,
+                "observed_frequency": 0.4
               },
               {
-                "count": 47,
-                "mean_predicted": 0.5485,
-                "observed_frequency": 0.6809
+                "count": 58,
+                "mean_predicted": 0.5406,
+                "observed_frequency": 0.6379
               },
               {
-                "count": 8,
-                "mean_predicted": 0.617,
-                "observed_frequency": 0.625
+                "count": 1,
+                "mean_predicted": 0.6029,
+                "observed_frequency": 1.0
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.4091,
-            "mean_predicted_prob": 0.3793,
-            "prob_bias": -0.0298,
-            "brier_score": 0.2308,
-            "log_loss": 0.653,
-            "ece": 0.045,
+            "mean_predicted_prob": 0.3808,
+            "prob_bias": -0.0283,
+            "brier_score": 0.2331,
+            "log_loss": 0.6581,
+            "ece": 0.0362,
             "calibration_points": [
               {
-                "count": 14,
-                "mean_predicted": 0.274,
-                "observed_frequency": 0.2143
+                "count": 5,
+                "mean_predicted": 0.2867,
+                "observed_frequency": 0.2
               },
               {
-                "count": 50,
-                "mean_predicted": 0.3499,
-                "observed_frequency": 0.36
+                "count": 64,
+                "mean_predicted": 0.3566,
+                "observed_frequency": 0.3594
               },
               {
-                "count": 43,
-                "mean_predicted": 0.4384,
-                "observed_frequency": 0.5116
-              },
-              {
-                "count": 3,
-                "mean_predicted": 0.5115,
-                "observed_frequency": 0.6667
+                "count": 41,
+                "mean_predicted": 0.4299,
+                "observed_frequency": 0.5122
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.3,
-            "mean_predicted_prob": 0.271,
-            "prob_bias": -0.029,
-            "brier_score": 0.2044,
-            "log_loss": 0.5961,
-            "ece": 0.0461,
+            "mean_predicted_prob": 0.2716,
+            "prob_bias": -0.0284,
+            "brier_score": 0.2055,
+            "log_loss": 0.5992,
+            "ece": 0.0458,
             "calibration_points": [
               {
-                "count": 14,
-                "mean_predicted": 0.181,
-                "observed_frequency": 0.1429
-              },
-              {
-                "count": 62,
-                "mean_predicted": 0.2541,
-                "observed_frequency": 0.3065
-              },
-              {
-                "count": 33,
-                "mean_predicted": 0.337,
-                "observed_frequency": 0.3636
-              },
-              {
-                "count": 1,
-                "mean_predicted": 0.4076,
+                "count": 5,
+                "mean_predicted": 0.1911,
                 "observed_frequency": 0.0
+              },
+              {
+                "count": 77,
+                "mean_predicted": 0.2573,
+                "observed_frequency": 0.2857
+              },
+              {
+                "count": 28,
+                "mean_predicted": 0.3253,
+                "observed_frequency": 0.3929
               }
             ]
           }
         }
       },
       "calibrated_negative_binomial": {
-        "total_mae": 2.3069,
-        "home_mae": 1.8457,
-        "away_mae": 1.913,
-        "total_bias": -0.1611,
-        "total_rmse": 2.9414,
+        "total_mae": 2.3264,
+        "home_mae": 1.8769,
+        "away_mae": 1.9031,
+        "total_bias": -0.1465,
+        "total_rmse": 2.9469,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.8,
-            "mean_predicted_prob": 0.7291,
-            "prob_bias": -0.0709,
-            "brier_score": 0.168,
-            "log_loss": 0.5203,
-            "ece": 0.0833,
+            "mean_predicted_prob": 0.7321,
+            "prob_bias": -0.0679,
+            "brier_score": 0.1659,
+            "log_loss": 0.5156,
+            "ece": 0.0679,
             "calibration_points": [
               {
+                "count": 23,
+                "mean_predicted": 0.6806,
+                "observed_frequency": 0.8261
+              },
+              {
+                "count": 86,
+                "mean_predicted": 0.7451,
+                "observed_frequency": 0.7907
+              },
+              {
                 "count": 1,
-                "mean_predicted": 0.5964,
+                "mean_predicted": 0.8011,
                 "observed_frequency": 1.0
-              },
-              {
-                "count": 30,
-                "mean_predicted": 0.6672,
-                "observed_frequency": 0.7667
-              },
-              {
-                "count": 72,
-                "mean_predicted": 0.7487,
-                "observed_frequency": 0.8194
-              },
-              {
-                "count": 7,
-                "mean_predicted": 0.8115,
-                "observed_frequency": 0.7143
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6636,
-            "mean_predicted_prob": 0.6152,
-            "prob_bias": -0.0485,
-            "brier_score": 0.2226,
-            "log_loss": 0.6373,
-            "ece": 0.0668,
+            "mean_predicted_prob": 0.6181,
+            "prob_bias": -0.0456,
+            "brier_score": 0.2222,
+            "log_loss": 0.6364,
+            "ece": 0.0513,
             "calibration_points": [
               {
-                "count": 5,
-                "mean_predicted": 0.4893,
-                "observed_frequency": 0.6
-              },
-              {
                 "count": 39,
-                "mean_predicted": 0.5635,
-                "observed_frequency": 0.5897
+                "mean_predicted": 0.5721,
+                "observed_frequency": 0.5641
               },
               {
-                "count": 59,
-                "mean_predicted": 0.6481,
-                "observed_frequency": 0.7288
+                "count": 70,
+                "mean_predicted": 0.6425,
+                "observed_frequency": 0.7143
               },
               {
-                "count": 7,
-                "mean_predicted": 0.7151,
-                "observed_frequency": 0.5714
+                "count": 1,
+                "mean_predicted": 0.7018,
+                "observed_frequency": 1.0
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5273,
-            "mean_predicted_prob": 0.4958,
-            "prob_bias": -0.0315,
-            "brier_score": 0.2393,
-            "log_loss": 0.6715,
-            "ece": 0.0926,
+            "mean_predicted_prob": 0.4981,
+            "prob_bias": -0.0292,
+            "brier_score": 0.2411,
+            "log_loss": 0.6754,
+            "ece": 0.108,
             "calibration_points": [
               {
-                "count": 7,
-                "mean_predicted": 0.3727,
-                "observed_frequency": 0.2857
+                "count": 1,
+                "mean_predicted": 0.3877,
+                "observed_frequency": 0.0
               },
               {
-                "count": 50,
-                "mean_predicted": 0.455,
-                "observed_frequency": 0.4
+                "count": 56,
+                "mean_predicted": 0.4634,
+                "observed_frequency": 0.3929
               },
               {
-                "count": 49,
-                "mean_predicted": 0.5453,
-                "observed_frequency": 0.6735
-              },
-              {
-                "count": 4,
-                "mean_predicted": 0.6143,
-                "observed_frequency": 0.75
+                "count": 53,
+                "mean_predicted": 0.5369,
+                "observed_frequency": 0.6792
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.4091,
-            "mean_predicted_prob": 0.3813,
-            "prob_bias": -0.0278,
-            "brier_score": 0.2311,
-            "log_loss": 0.6538,
-            "ece": 0.0578,
+            "mean_predicted_prob": 0.3828,
+            "prob_bias": -0.0263,
+            "brier_score": 0.2334,
+            "log_loss": 0.6589,
+            "ece": 0.0476,
             "calibration_points": [
               {
-                "count": 13,
-                "mean_predicted": 0.2807,
-                "observed_frequency": 0.1538
+                "count": 4,
+                "mean_predicted": 0.2929,
+                "observed_frequency": 0.0
               },
               {
-                "count": 51,
-                "mean_predicted": 0.353,
-                "observed_frequency": 0.3725
+                "count": 65,
+                "mean_predicted": 0.3594,
+                "observed_frequency": 0.3692
               },
               {
-                "count": 45,
-                "mean_predicted": 0.4393,
-                "observed_frequency": 0.5111
-              },
-              {
-                "count": 1,
-                "mean_predicted": 0.5187,
-                "observed_frequency": 1.0
+                "count": 41,
+                "mean_predicted": 0.4288,
+                "observed_frequency": 0.5122
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.3,
-            "mean_predicted_prob": 0.28,
-            "prob_bias": -0.02,
-            "brier_score": 0.2041,
-            "log_loss": 0.5956,
-            "ece": 0.0503,
+            "mean_predicted_prob": 0.2807,
+            "prob_bias": -0.0193,
+            "brier_score": 0.2052,
+            "log_loss": 0.5987,
+            "ece": 0.0228,
             "calibration_points": [
               {
-                "count": 7,
-                "mean_predicted": 0.1798,
-                "observed_frequency": 0.0
-              },
-              {
-                "count": 57,
-                "mean_predicted": 0.2488,
-                "observed_frequency": 0.2982
-              },
-              {
-                "count": 45,
-                "mean_predicted": 0.3321,
-                "observed_frequency": 0.3556
-              },
-              {
                 "count": 1,
-                "mean_predicted": 0.4083,
+                "mean_predicted": 0.1906,
                 "observed_frequency": 0.0
+              },
+              {
+                "count": 72,
+                "mean_predicted": 0.2593,
+                "observed_frequency": 0.2778
+              },
+              {
+                "count": 37,
+                "mean_predicted": 0.3248,
+                "observed_frequency": 0.3514
               }
             ]
           }
@@ -2263,273 +2171,253 @@
         }
       },
       "calibrated_poisson": {
-        "total_mae": 2.6269,
-        "home_mae": 2.2878,
-        "away_mae": 2.1518,
-        "total_bias": 0.2628,
-        "total_rmse": 3.2093,
+        "total_mae": 2.6563,
+        "home_mae": 2.3344,
+        "away_mae": 2.184,
+        "total_bias": 0.4516,
+        "total_rmse": 3.2357,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.703,
-            "mean_predicted_prob": 0.8032,
-            "prob_bias": 0.1002,
-            "brier_score": 0.2148,
-            "log_loss": 0.6275,
-            "ece": 0.1002,
+            "mean_predicted_prob": 0.8195,
+            "prob_bias": 0.1165,
+            "brier_score": 0.2194,
+            "log_loss": 0.6402,
+            "ece": 0.1165,
             "calibration_points": [
               {
-                "count": 48,
-                "mean_predicted": 0.7715,
-                "observed_frequency": 0.6667
+                "count": 27,
+                "mean_predicted": 0.7884,
+                "observed_frequency": 0.5556
               },
               {
-                "count": 53,
-                "mean_predicted": 0.8319,
-                "observed_frequency": 0.7358
+                "count": 74,
+                "mean_predicted": 0.8309,
+                "observed_frequency": 0.7568
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6535,
-            "mean_predicted_prob": 0.6978,
-            "prob_bias": 0.0443,
-            "brier_score": 0.2225,
-            "log_loss": 0.6369,
-            "ece": 0.0443,
+            "mean_predicted_prob": 0.7185,
+            "prob_bias": 0.065,
+            "brier_score": 0.226,
+            "log_loss": 0.6446,
+            "ece": 0.065,
             "calibration_points": [
               {
-                "count": 1,
-                "mean_predicted": 0.573,
-                "observed_frequency": 0.0
+                "count": 29,
+                "mean_predicted": 0.6793,
+                "observed_frequency": 0.5172
               },
               {
-                "count": 54,
-                "mean_predicted": 0.6639,
-                "observed_frequency": 0.6111
-              },
-              {
-                "count": 46,
-                "mean_predicted": 0.7403,
-                "observed_frequency": 0.7174
+                "count": 72,
+                "mean_predicted": 0.7342,
+                "observed_frequency": 0.7083
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5743,
-            "mean_predicted_prob": 0.5777,
-            "prob_bias": 0.0035,
-            "brier_score": 0.2374,
-            "log_loss": 0.6675,
-            "ece": 0.0397,
+            "mean_predicted_prob": 0.601,
+            "prob_bias": 0.0267,
+            "brier_score": 0.2394,
+            "log_loss": 0.6716,
+            "ece": 0.074,
             "calibration_points": [
               {
-                "count": 8,
-                "mean_predicted": 0.4844,
-                "observed_frequency": 0.375
+                "count": 51,
+                "mean_predicted": 0.5703,
+                "observed_frequency": 0.4706
               },
               {
-                "count": 58,
-                "mean_predicted": 0.5547,
-                "observed_frequency": 0.5862
-              },
-              {
-                "count": 35,
-                "mean_predicted": 0.6373,
-                "observed_frequency": 0.6
+                "count": 50,
+                "mean_predicted": 0.6323,
+                "observed_frequency": 0.68
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.4752,
-            "mean_predicted_prob": 0.4544,
-            "prob_bias": -0.0209,
-            "brier_score": 0.2423,
-            "log_loss": 0.6776,
-            "ece": 0.0209,
+            "mean_predicted_prob": 0.4779,
+            "prob_bias": 0.0026,
+            "brier_score": 0.2434,
+            "log_loss": 0.6798,
+            "ece": 0.0368,
             "calibration_points": [
               {
-                "count": 18,
-                "mean_predicted": 0.3772,
-                "observed_frequency": 0.4444
+                "count": 1,
+                "mean_predicted": 0.3807,
+                "observed_frequency": 0.0
               },
               {
-                "count": 60,
-                "mean_predicted": 0.4479,
-                "observed_frequency": 0.45
+                "count": 69,
+                "mean_predicted": 0.4582,
+                "observed_frequency": 0.4348
               },
               {
-                "count": 23,
-                "mean_predicted": 0.5317,
-                "observed_frequency": 0.5652
+                "count": 31,
+                "mean_predicted": 0.5249,
+                "observed_frequency": 0.5806
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.3366,
-            "mean_predicted_prob": 0.3389,
-            "prob_bias": 0.0022,
-            "brier_score": 0.2194,
-            "log_loss": 0.6299,
-            "ece": 0.0245,
+            "mean_predicted_prob": 0.3605,
+            "prob_bias": 0.0239,
+            "brier_score": 0.2201,
+            "log_loss": 0.6318,
+            "ece": 0.0265,
             "calibration_points": [
               {
-                "count": 28,
-                "mean_predicted": 0.2766,
-                "observed_frequency": 0.2857
-              },
-              {
-                "count": 58,
-                "mean_predicted": 0.347,
-                "observed_frequency": 0.3621
-              },
-              {
-                "count": 15,
-                "mean_predicted": 0.4234,
+                "count": 3,
+                "mean_predicted": 0.2894,
                 "observed_frequency": 0.3333
+              },
+              {
+                "count": 81,
+                "mean_predicted": 0.351,
+                "observed_frequency": 0.3333
+              },
+              {
+                "count": 17,
+                "mean_predicted": 0.4186,
+                "observed_frequency": 0.3529
               }
             ]
           }
         }
       },
       "calibrated_negative_binomial": {
-        "total_mae": 2.6269,
-        "home_mae": 2.2878,
-        "away_mae": 2.1518,
-        "total_bias": 0.2628,
-        "total_rmse": 3.2093,
+        "total_mae": 2.6563,
+        "home_mae": 2.3344,
+        "away_mae": 2.184,
+        "total_bias": 0.4516,
+        "total_rmse": 3.2357,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.703,
-            "mean_predicted_prob": 0.7833,
-            "prob_bias": 0.0804,
-            "brier_score": 0.2114,
-            "log_loss": 0.6168,
-            "ece": 0.0804,
+            "mean_predicted_prob": 0.7992,
+            "prob_bias": 0.0963,
+            "brier_score": 0.2151,
+            "log_loss": 0.6266,
+            "ece": 0.0963,
             "calibration_points": [
               {
-                "count": 1,
-                "mean_predicted": 0.6849,
-                "observed_frequency": 0.0
+                "count": 52,
+                "mean_predicted": 0.7799,
+                "observed_frequency": 0.6538
               },
               {
-                "count": 66,
-                "mean_predicted": 0.7644,
-                "observed_frequency": 0.7121
-              },
-              {
-                "count": 34,
-                "mean_predicted": 0.8231,
-                "observed_frequency": 0.7059
+                "count": 49,
+                "mean_predicted": 0.8198,
+                "observed_frequency": 0.7551
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6535,
-            "mean_predicted_prob": 0.6804,
-            "prob_bias": 0.0269,
-            "brier_score": 0.2215,
-            "log_loss": 0.6345,
-            "ece": 0.0269,
+            "mean_predicted_prob": 0.6999,
+            "prob_bias": 0.0464,
+            "brier_score": 0.2242,
+            "log_loss": 0.6402,
+            "ece": 0.0464,
             "calibration_points": [
               {
-                "count": 1,
-                "mean_predicted": 0.5627,
-                "observed_frequency": 0.0
+                "count": 52,
+                "mean_predicted": 0.6753,
+                "observed_frequency": 0.5962
               },
               {
-                "count": 66,
-                "mean_predicted": 0.6564,
-                "observed_frequency": 0.6515
-              },
-              {
-                "count": 34,
-                "mean_predicted": 0.7303,
-                "observed_frequency": 0.6765
+                "count": 49,
+                "mean_predicted": 0.726,
+                "observed_frequency": 0.7143
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5743,
-            "mean_predicted_prob": 0.5665,
-            "prob_bias": -0.0078,
-            "brier_score": 0.2377,
-            "log_loss": 0.6683,
-            "ece": 0.0347,
+            "mean_predicted_prob": 0.5881,
+            "prob_bias": 0.0138,
+            "brier_score": 0.2392,
+            "log_loss": 0.6712,
+            "ece": 0.019,
             "calibration_points": [
               {
-                "count": 9,
-                "mean_predicted": 0.4816,
-                "observed_frequency": 0.3333
+                "count": 1,
+                "mean_predicted": 0.499,
+                "observed_frequency": 0.0
               },
               {
-                "count": 65,
-                "mean_predicted": 0.5516,
-                "observed_frequency": 0.5846
+                "count": 62,
+                "mean_predicted": 0.5671,
+                "observed_frequency": 0.5484
               },
               {
-                "count": 27,
-                "mean_predicted": 0.6306,
-                "observed_frequency": 0.6296
+                "count": 38,
+                "mean_predicted": 0.6247,
+                "observed_frequency": 0.6316
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.4752,
-            "mean_predicted_prob": 0.4514,
-            "prob_bias": -0.0239,
-            "brier_score": 0.2428,
-            "log_loss": 0.6786,
-            "ece": 0.0239,
+            "mean_predicted_prob": 0.4732,
+            "prob_bias": -0.002,
+            "brier_score": 0.2437,
+            "log_loss": 0.6804,
+            "ece": 0.0368,
             "calibration_points": [
               {
-                "count": 18,
-                "mean_predicted": 0.3796,
-                "observed_frequency": 0.4444
+                "count": 1,
+                "mean_predicted": 0.383,
+                "observed_frequency": 0.0
               },
               {
-                "count": 63,
-                "mean_predicted": 0.4479,
-                "observed_frequency": 0.4603
+                "count": 75,
+                "mean_predicted": 0.4583,
+                "observed_frequency": 0.44
               },
               {
-                "count": 20,
-                "mean_predicted": 0.5268,
-                "observed_frequency": 0.55
+                "count": 25,
+                "mean_predicted": 0.5216,
+                "observed_frequency": 0.6
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.3366,
-            "mean_predicted_prob": 0.3441,
-            "prob_bias": 0.0075,
-            "brier_score": 0.2196,
-            "log_loss": 0.6302,
-            "ece": 0.0237,
+            "mean_predicted_prob": 0.3645,
+            "prob_bias": 0.0278,
+            "brier_score": 0.2205,
+            "log_loss": 0.6326,
+            "ece": 0.0278,
             "calibration_points": [
               {
-                "count": 22,
-                "mean_predicted": 0.2809,
-                "observed_frequency": 0.3182
+                "count": 1,
+                "mean_predicted": 0.2801,
+                "observed_frequency": 0.0
               },
               {
-                "count": 63,
-                "mean_predicted": 0.3465,
-                "observed_frequency": 0.3333
+                "count": 80,
+                "mean_predicted": 0.3527,
+                "observed_frequency": 0.35
               },
               {
-                "count": 16,
-                "mean_predicted": 0.4216,
-                "observed_frequency": 0.375
+                "count": 20,
+                "mean_predicted": 0.4158,
+                "observed_frequency": 0.3
               }
             ]
           }
@@ -2702,278 +2590,273 @@
         }
       },
       "calibrated_poisson": {
-        "total_mae": 2.815,
-        "home_mae": 2.346,
-        "away_mae": 2.2261,
-        "total_bias": -0.3135,
-        "total_rmse": 3.4552,
+        "total_mae": 2.8099,
+        "home_mae": 2.3606,
+        "away_mae": 2.2642,
+        "total_bias": -0.282,
+        "total_rmse": 3.4589,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.7934,
-            "mean_predicted_prob": 0.7745,
-            "prob_bias": -0.0189,
-            "brier_score": 0.1624,
-            "log_loss": 0.5041,
-            "ece": 0.0189,
+            "mean_predicted_prob": 0.7785,
+            "prob_bias": -0.0149,
+            "brier_score": 0.1626,
+            "log_loss": 0.5052,
+            "ece": 0.0149,
             "calibration_points": [
               {
-                "count": 4,
-                "mean_predicted": 0.6936,
-                "observed_frequency": 0.75
+                "count": 94,
+                "mean_predicted": 0.7683,
+                "observed_frequency": 0.7766
               },
               {
-                "count": 85,
-                "mean_predicted": 0.7608,
-                "observed_frequency": 0.7765
-              },
-              {
-                "count": 32,
-                "mean_predicted": 0.821,
-                "observed_frequency": 0.8438
+                "count": 27,
+                "mean_predicted": 0.814,
+                "observed_frequency": 0.8519
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6446,
-            "mean_predicted_prob": 0.6616,
-            "prob_bias": 0.0169,
-            "brier_score": 0.2319,
-            "log_loss": 0.6569,
-            "ece": 0.0353,
+            "mean_predicted_prob": 0.6661,
+            "prob_bias": 0.0215,
+            "brier_score": 0.2312,
+            "log_loss": 0.6553,
+            "ece": 0.0349,
             "calibration_points": [
               {
-                "count": 12,
-                "mean_predicted": 0.5756,
-                "observed_frequency": 0.6667
+                "count": 2,
+                "mean_predicted": 0.5939,
+                "observed_frequency": 1.0
               },
               {
-                "count": 84,
-                "mean_predicted": 0.6545,
-                "observed_frequency": 0.6548
+                "count": 100,
+                "mean_predicted": 0.6579,
+                "observed_frequency": 0.63
               },
               {
-                "count": 25,
-                "mean_predicted": 0.7265,
-                "observed_frequency": 0.6
+                "count": 19,
+                "mean_predicted": 0.7171,
+                "observed_frequency": 0.6842
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5455,
-            "mean_predicted_prob": 0.5369,
-            "prob_bias": -0.0085,
-            "brier_score": 0.2491,
-            "log_loss": 0.6913,
-            "ece": 0.0574,
+            "mean_predicted_prob": 0.5414,
+            "prob_bias": -0.0041,
+            "brier_score": 0.2485,
+            "log_loss": 0.6902,
+            "ece": 0.0106,
             "calibration_points": [
               {
-                "count": 26,
-                "mean_predicted": 0.4687,
-                "observed_frequency": 0.3846
+                "count": 13,
+                "mean_predicted": 0.4765,
+                "observed_frequency": 0.5385
               },
               {
-                "count": 81,
-                "mean_predicted": 0.5434,
-                "observed_frequency": 0.5926
+                "count": 100,
+                "mean_predicted": 0.5439,
+                "observed_frequency": 0.54
               },
               {
-                "count": 14,
-                "mean_predicted": 0.6265,
-                "observed_frequency": 0.5714
+                "count": 8,
+                "mean_predicted": 0.6152,
+                "observed_frequency": 0.625
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.438,
-            "mean_predicted_prob": 0.4129,
-            "prob_bias": -0.0251,
-            "brier_score": 0.2427,
-            "log_loss": 0.678,
-            "ece": 0.0362,
+            "mean_predicted_prob": 0.4168,
+            "prob_bias": -0.0212,
+            "brier_score": 0.2434,
+            "log_loss": 0.6795,
+            "ece": 0.0737,
             "calibration_points": [
               {
-                "count": 52,
-                "mean_predicted": 0.3673,
-                "observed_frequency": 0.3846
+                "count": 40,
+                "mean_predicted": 0.3784,
+                "observed_frequency": 0.3
               },
               {
-                "count": 64,
-                "mean_predicted": 0.4405,
-                "observed_frequency": 0.4844
+                "count": 79,
+                "mean_predicted": 0.4337,
+                "observed_frequency": 0.5063
               },
               {
-                "count": 5,
-                "mean_predicted": 0.5336,
-                "observed_frequency": 0.4
+                "count": 2,
+                "mean_predicted": 0.5202,
+                "observed_frequency": 0.5
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.3306,
-            "mean_predicted_prob": 0.3005,
-            "prob_bias": -0.0301,
-            "brier_score": 0.2184,
-            "log_loss": 0.6273,
-            "ece": 0.0301,
+            "mean_predicted_prob": 0.3036,
+            "prob_bias": -0.027,
+            "brier_score": 0.2191,
+            "log_loss": 0.6292,
+            "ece": 0.0376,
             "calibration_points": [
               {
-                "count": 68,
-                "mean_predicted": 0.2673,
-                "observed_frequency": 0.3088
+                "count": 60,
+                "mean_predicted": 0.2773,
+                "observed_frequency": 0.2667
               },
               {
-                "count": 51,
-                "mean_predicted": 0.3391,
-                "observed_frequency": 0.3529
+                "count": 60,
+                "mean_predicted": 0.3281,
+                "observed_frequency": 0.3833
               },
               {
-                "count": 2,
-                "mean_predicted": 0.4452,
-                "observed_frequency": 0.5
+                "count": 1,
+                "mean_predicted": 0.4076,
+                "observed_frequency": 1.0
               }
             ]
           }
         }
       },
       "calibrated_negative_binomial": {
-        "total_mae": 2.815,
-        "home_mae": 2.346,
-        "away_mae": 2.2261,
-        "total_bias": -0.3135,
-        "total_rmse": 3.4552,
+        "total_mae": 2.8099,
+        "home_mae": 2.3606,
+        "away_mae": 2.2642,
+        "total_bias": -0.282,
+        "total_rmse": 3.4589,
         "lines": {
           "over_7_5": {
             "threshold": 7.5,
             "observed_rate": 0.7934,
-            "mean_predicted_prob": 0.7555,
-            "prob_bias": -0.0379,
-            "brier_score": 0.1634,
-            "log_loss": 0.5074,
-            "ece": 0.0379,
+            "mean_predicted_prob": 0.7592,
+            "prob_bias": -0.0341,
+            "brier_score": 0.1636,
+            "log_loss": 0.5081,
+            "ece": 0.0341,
             "calibration_points": [
               {
-                "count": 12,
-                "mean_predicted": 0.6871,
-                "observed_frequency": 0.8333
+                "count": 1,
+                "mean_predicted": 0.6985,
+                "observed_frequency": 1.0
               },
               {
-                "count": 96,
-                "mean_predicted": 0.7557,
-                "observed_frequency": 0.7708
+                "count": 114,
+                "mean_predicted": 0.757,
+                "observed_frequency": 0.7807
               },
               {
-                "count": 13,
-                "mean_predicted": 0.817,
-                "observed_frequency": 0.9231
+                "count": 6,
+                "mean_predicted": 0.8119,
+                "observed_frequency": 1.0
               }
             ]
           },
           "over_8_5": {
             "threshold": 8.5,
             "observed_rate": 0.6446,
-            "mean_predicted_prob": 0.6461,
-            "prob_bias": 0.0014,
-            "brier_score": 0.2313,
-            "log_loss": 0.6555,
-            "ece": 0.0352,
+            "mean_predicted_prob": 0.6503,
+            "prob_bias": 0.0056,
+            "brier_score": 0.2306,
+            "log_loss": 0.6539,
+            "ece": 0.0354,
             "calibration_points": [
               {
-                "count": 15,
-                "mean_predicted": 0.571,
-                "observed_frequency": 0.6667
+                "count": 10,
+                "mean_predicted": 0.5907,
+                "observed_frequency": 0.7
               },
               {
-                "count": 93,
-                "mean_predicted": 0.6475,
-                "observed_frequency": 0.6237
+                "count": 105,
+                "mean_predicted": 0.6522,
+                "observed_frequency": 0.6286
               },
               {
-                "count": 13,
-                "mean_predicted": 0.7224,
-                "observed_frequency": 0.7692
+                "count": 6,
+                "mean_predicted": 0.7157,
+                "observed_frequency": 0.8333
               }
             ]
           },
           "over_9_5": {
             "threshold": 9.5,
             "observed_rate": 0.5455,
-            "mean_predicted_prob": 0.5284,
-            "prob_bias": -0.017,
-            "brier_score": 0.2491,
-            "log_loss": 0.6912,
-            "ece": 0.0595,
+            "mean_predicted_prob": 0.5326,
+            "prob_bias": -0.0129,
+            "brier_score": 0.2486,
+            "log_loss": 0.6902,
+            "ece": 0.0139,
             "calibration_points": [
               {
-                "count": 29,
-                "mean_predicted": 0.468,
-                "observed_frequency": 0.3793
+                "count": 15,
+                "mean_predicted": 0.4754,
+                "observed_frequency": 0.5333
               },
               {
-                "count": 82,
-                "mean_predicted": 0.5385,
-                "observed_frequency": 0.5854
+                "count": 104,
+                "mean_predicted": 0.539,
+                "observed_frequency": 0.5385
               },
               {
-                "count": 10,
-                "mean_predicted": 0.6208,
-                "observed_frequency": 0.7
+                "count": 2,
+                "mean_predicted": 0.6257,
+                "observed_frequency": 1.0
               }
             ]
           },
           "over_10_5": {
             "threshold": 10.5,
             "observed_rate": 0.438,
-            "mean_predicted_prob": 0.4128,
-            "prob_bias": -0.0252,
-            "brier_score": 0.2428,
-            "log_loss": 0.6782,
-            "ece": 0.043,
+            "mean_predicted_prob": 0.4166,
+            "prob_bias": -0.0215,
+            "brier_score": 0.2435,
+            "log_loss": 0.6798,
+            "ece": 0.0686,
             "calibration_points": [
               {
-                "count": 50,
-                "mean_predicted": 0.3691,
-                "observed_frequency": 0.36
+                "count": 39,
+                "mean_predicted": 0.3802,
+                "observed_frequency": 0.3077
               },
               {
-                "count": 66,
-                "mean_predicted": 0.4375,
+                "count": 80,
+                "mean_predicted": 0.4319,
                 "observed_frequency": 0.5
               },
               {
-                "count": 5,
-                "mean_predicted": 0.5249,
-                "observed_frequency": 0.4
+                "count": 2,
+                "mean_predicted": 0.5126,
+                "observed_frequency": 0.5
               }
             ]
           },
           "over_11_5": {
             "threshold": 11.5,
             "observed_rate": 0.3306,
-            "mean_predicted_prob": 0.3081,
-            "prob_bias": -0.0225,
-            "brier_score": 0.2181,
-            "log_loss": 0.6266,
-            "ece": 0.0354,
+            "mean_predicted_prob": 0.3111,
+            "prob_bias": -0.0195,
+            "brier_score": 0.2189,
+            "log_loss": 0.6287,
+            "ece": 0.0512,
             "calibration_points": [
               {
-                "count": 58,
-                "mean_predicted": 0.2721,
-                "observed_frequency": 0.2586
+                "count": 46,
+                "mean_predicted": 0.2809,
+                "observed_frequency": 0.2391
               },
               {
-                "count": 61,
-                "mean_predicted": 0.3378,
-                "observed_frequency": 0.3934
+                "count": 74,
+                "mean_predicted": 0.3286,
+                "observed_frequency": 0.3784
               },
               {
-                "count": 2,
-                "mean_predicted": 0.443,
-                "observed_frequency": 0.5
+                "count": 1,
+                "mean_predicted": 0.4083,
+                "observed_frequency": 1.0
               }
             ]
           }
@@ -3262,288 +3145,253 @@
       }
     },
     "calibrated_poisson": {
-      "total_mae": 2.6195,
-      "home_mae": 2.1045,
-      "away_mae": 1.9247,
-      "total_bias": -0.3665,
-      "total_rmse": 3.3108,
+      "total_mae": 2.6097,
+      "home_mae": 2.1494,
+      "away_mae": 1.951,
+      "total_bias": -0.188,
+      "total_rmse": 3.2936,
       "lines": {
         "over_7_5": {
           "threshold": 7.5,
           "observed_rate": 0.7573,
-          "mean_predicted_prob": 0.7275,
-          "prob_bias": -0.0298,
-          "brier_score": 0.1796,
-          "log_loss": 0.5414,
-          "ece": 0.0298,
+          "mean_predicted_prob": 0.7507,
+          "prob_bias": -0.0066,
+          "brier_score": 0.1783,
+          "log_loss": 0.5389,
+          "ece": 0.0099,
           "calibration_points": [
             {
-              "count": 40,
-              "mean_predicted": 0.4616,
-              "observed_frequency": 0.7
+              "count": 53,
+              "mean_predicted": 0.5678,
+              "observed_frequency": 0.6981
             },
             {
-              "count": 176,
-              "mean_predicted": 0.5561,
-              "observed_frequency": 0.5852
+              "count": 370,
+              "mean_predicted": 0.6594,
+              "observed_frequency": 0.6514
             },
             {
-              "count": 437,
-              "mean_predicted": 0.655,
-              "observed_frequency": 0.6979
+              "count": 920,
+              "mean_predicted": 0.7541,
+              "observed_frequency": 0.7598
             },
             {
-              "count": 699,
-              "mean_predicted": 0.7523,
-              "observed_frequency": 0.7797
+              "count": 476,
+              "mean_predicted": 0.8333,
+              "observed_frequency": 0.8382
             },
             {
-              "count": 441,
-              "mean_predicted": 0.8391,
-              "observed_frequency": 0.8413
-            },
-            {
-              "count": 32,
-              "mean_predicted": 0.9124,
-              "observed_frequency": 0.9375
+              "count": 6,
+              "mean_predicted": 0.9127,
+              "observed_frequency": 1.0
             }
           ]
         },
         "over_8_5": {
           "threshold": 8.5,
           "observed_rate": 0.6515,
-          "mean_predicted_prob": 0.6097,
-          "prob_bias": -0.0418,
-          "brier_score": 0.2184,
-          "log_loss": 0.6272,
-          "ece": 0.0418,
+          "mean_predicted_prob": 0.6347,
+          "prob_bias": -0.0168,
+          "brier_score": 0.2169,
+          "log_loss": 0.6241,
+          "ece": 0.0231,
           "calibration_points": [
             {
-              "count": 9,
-              "mean_predicted": 0.2916,
-              "observed_frequency": 0.3333
+              "count": 10,
+              "mean_predicted": 0.3882,
+              "observed_frequency": 0.3
             },
             {
-              "count": 81,
-              "mean_predicted": 0.3644,
-              "observed_frequency": 0.4444
+              "count": 124,
+              "mean_predicted": 0.4662,
+              "observed_frequency": 0.4274
             },
             {
-              "count": 256,
-              "mean_predicted": 0.4563,
-              "observed_frequency": 0.5078
+              "count": 473,
+              "mean_predicted": 0.557,
+              "observed_frequency": 0.5581
             },
             {
-              "count": 440,
-              "mean_predicted": 0.5524,
-              "observed_frequency": 0.6
+              "count": 794,
+              "mean_predicted": 0.6522,
+              "observed_frequency": 0.6902
             },
             {
-              "count": 600,
-              "mean_predicted": 0.6481,
-              "observed_frequency": 0.6917
+              "count": 397,
+              "mean_predicted": 0.7385,
+              "observed_frequency": 0.7456
             },
             {
-              "count": 378,
-              "mean_predicted": 0.7434,
-              "observed_frequency": 0.7566
-            },
-            {
-              "count": 61,
-              "mean_predicted": 0.8327,
-              "observed_frequency": 0.9016
+              "count": 27,
+              "mean_predicted": 0.8197,
+              "observed_frequency": 0.9259
             }
           ]
         },
         "over_9_5": {
           "threshold": 9.5,
           "observed_rate": 0.5315,
-          "mean_predicted_prob": 0.4861,
-          "prob_bias": -0.0454,
-          "brier_score": 0.241,
-          "log_loss": 0.6749,
-          "ece": 0.0469,
+          "mean_predicted_prob": 0.51,
+          "prob_bias": -0.0215,
+          "brier_score": 0.2389,
+          "log_loss": 0.6705,
+          "ece": 0.0396,
           "calibration_points": [
             {
-              "count": 12,
-              "mean_predicted": 0.188,
-              "observed_frequency": 0.0833
+              "count": 21,
+              "mean_predicted": 0.2772,
+              "observed_frequency": 0.2381
             },
             {
-              "count": 133,
-              "mean_predicted": 0.2648,
-              "observed_frequency": 0.3008
+              "count": 219,
+              "mean_predicted": 0.3627,
+              "observed_frequency": 0.3014
             },
             {
-              "count": 314,
-              "mean_predicted": 0.3554,
-              "observed_frequency": 0.4618
+              "count": 549,
+              "mean_predicted": 0.4527,
+              "observed_frequency": 0.4936
             },
             {
-              "count": 508,
-              "mean_predicted": 0.452,
-              "observed_frequency": 0.5
+              "count": 709,
+              "mean_predicted": 0.5454,
+              "observed_frequency": 0.5924
             },
             {
-              "count": 514,
-              "mean_predicted": 0.5466,
-              "observed_frequency": 0.5778
+              "count": 302,
+              "mean_predicted": 0.6361,
+              "observed_frequency": 0.6291
             },
             {
-              "count": 284,
-              "mean_predicted": 0.6443,
-              "observed_frequency": 0.662
-            },
-            {
-              "count": 57,
-              "mean_predicted": 0.7387,
-              "observed_frequency": 0.7368
-            },
-            {
-              "count": 3,
-              "mean_predicted": 0.8155,
-              "observed_frequency": 1.0
+              "count": 25,
+              "mean_predicted": 0.7267,
+              "observed_frequency": 0.72
             }
           ]
         },
         "over_10_5": {
           "threshold": 10.5,
           "observed_rate": 0.4121,
-          "mean_predicted_prob": 0.3683,
-          "prob_bias": -0.0438,
-          "brier_score": 0.2354,
-          "log_loss": 0.6635,
-          "ece": 0.0579,
+          "mean_predicted_prob": 0.3888,
+          "prob_bias": -0.0233,
+          "brier_score": 0.2335,
+          "log_loss": 0.6588,
+          "ece": 0.0269,
           "calibration_points": [
             {
-              "count": 151,
-              "mean_predicted": 0.1662,
-              "observed_frequency": 0.2053
+              "count": 22,
+              "mean_predicted": 0.1801,
+              "observed_frequency": 0.1818
             },
             {
-              "count": 399,
-              "mean_predicted": 0.2556,
-              "observed_frequency": 0.3283
+              "count": 305,
+              "mean_predicted": 0.2623,
+              "observed_frequency": 0.2525
             },
             {
-              "count": 563,
-              "mean_predicted": 0.3516,
-              "observed_frequency": 0.405
+              "count": 675,
+              "mean_predicted": 0.3539,
+              "observed_frequency": 0.3911
             },
             {
-              "count": 444,
-              "mean_predicted": 0.4444,
-              "observed_frequency": 0.5045
+              "count": 608,
+              "mean_predicted": 0.4445,
+              "observed_frequency": 0.4753
             },
             {
-              "count": 217,
-              "mean_predicted": 0.5393,
-              "observed_frequency": 0.4977
+              "count": 197,
+              "mean_predicted": 0.5337,
+              "observed_frequency": 0.5431
             },
             {
-              "count": 47,
-              "mean_predicted": 0.6361,
-              "observed_frequency": 0.5532
-            },
-            {
-              "count": 4,
-              "mean_predicted": 0.719,
-              "observed_frequency": 1.0
+              "count": 18,
+              "mean_predicted": 0.6261,
+              "observed_frequency": 0.6111
             }
           ]
         },
         "over_11_5": {
           "threshold": 11.5,
           "observed_rate": 0.3036,
-          "mean_predicted_prob": 0.2651,
-          "prob_bias": -0.0385,
-          "brier_score": 0.2064,
-          "log_loss": 0.6017,
-          "ece": 0.0478,
+          "mean_predicted_prob": 0.2809,
+          "prob_bias": -0.0226,
+          "brier_score": 0.2051,
+          "log_loss": 0.5977,
+          "ece": 0.0324,
           "calibration_points": [
             {
-              "count": 63,
-              "mean_predicted": 0.0816,
-              "observed_frequency": 0.127
-            },
-            {
-              "count": 481,
-              "mean_predicted": 0.1561,
-              "observed_frequency": 0.2037
-            },
-            {
-              "count": 650,
-              "mean_predicted": 0.2513,
-              "observed_frequency": 0.3062
-            },
-            {
-              "count": 426,
-              "mean_predicted": 0.3445,
-              "observed_frequency": 0.385
-            },
-            {
-              "count": 164,
-              "mean_predicted": 0.436,
-              "observed_frequency": 0.4146
-            },
-            {
-              "count": 38,
-              "mean_predicted": 0.5301,
-              "observed_frequency": 0.4211
-            },
-            {
               "count": 3,
-              "mean_predicted": 0.6188,
+              "mean_predicted": 0.0963,
               "observed_frequency": 0.3333
+            },
+            {
+              "count": 316,
+              "mean_predicted": 0.1673,
+              "observed_frequency": 0.1551
+            },
+            {
+              "count": 785,
+              "mean_predicted": 0.2532,
+              "observed_frequency": 0.2854
+            },
+            {
+              "count": 580,
+              "mean_predicted": 0.3427,
+              "observed_frequency": 0.3845
+            },
+            {
+              "count": 132,
+              "mean_predicted": 0.4336,
+              "observed_frequency": 0.4015
+            },
+            {
+              "count": 9,
+              "mean_predicted": 0.5312,
+              "observed_frequency": 0.4444
             }
           ]
         }
       }
     },
     "calibrated_negative_binomial": {
-      "total_mae": 2.6195,
-      "home_mae": 2.1045,
-      "away_mae": 1.9247,
-      "total_bias": -0.3665,
-      "total_rmse": 3.3108,
+      "total_mae": 2.6097,
+      "home_mae": 2.1494,
+      "away_mae": 1.951,
+      "total_bias": -0.188,
+      "total_rmse": 3.2936,
       "lines": {
         "over_7_5": {
           "threshold": 7.5,
           "observed_rate": 0.7573,
-          "mean_predicted_prob": 0.7109,
-          "prob_bias": -0.0463,
-          "brier_score": 0.1807,
-          "log_loss": 0.5441,
-          "ece": 0.0463,
+          "mean_predicted_prob": 0.7328,
+          "prob_bias": -0.0244,
+          "brier_score": 0.1789,
+          "log_loss": 0.5406,
+          "ece": 0.029,
           "calibration_points": [
             {
-              "count": 45,
-              "mean_predicted": 0.4625,
-              "observed_frequency": 0.7111
+              "count": 79,
+              "mean_predicted": 0.57,
+              "observed_frequency": 0.6582
             },
             {
-              "count": 210,
-              "mean_predicted": 0.5573,
-              "observed_frequency": 0.6143
+              "count": 471,
+              "mean_predicted": 0.6606,
+              "observed_frequency": 0.6518
             },
             {
-              "count": 491,
-              "mean_predicted": 0.6543,
-              "observed_frequency": 0.6986
+              "count": 960,
+              "mean_predicted": 0.7508,
+              "observed_frequency": 0.7885
             },
             {
-              "count": 741,
-              "mean_predicted": 0.7495,
-              "observed_frequency": 0.7922
+              "count": 314,
+              "mean_predicted": 0.8265,
+              "observed_frequency": 0.8439
             },
             {
-              "count": 328,
-              "mean_predicted": 0.8349,
-              "observed_frequency": 0.8567
-            },
-            {
-              "count": 10,
-              "mean_predicted": 0.909,
+              "count": 1,
+              "mean_predicted": 0.9032,
               "observed_frequency": 1.0
             }
           ]
@@ -3551,189 +3399,159 @@
         "over_8_5": {
           "threshold": 8.5,
           "observed_rate": 0.6515,
-          "mean_predicted_prob": 0.5975,
-          "prob_bias": -0.054,
-          "brier_score": 0.2194,
-          "log_loss": 0.6295,
-          "ece": 0.054,
+          "mean_predicted_prob": 0.6209,
+          "prob_bias": -0.0306,
+          "brier_score": 0.2177,
+          "log_loss": 0.6261,
+          "ece": 0.0412,
           "calibration_points": [
             {
-              "count": 6,
-              "mean_predicted": 0.295,
-              "observed_frequency": 0.3333
+              "count": 10,
+              "mean_predicted": 0.3891,
+              "observed_frequency": 0.3
             },
             {
-              "count": 84,
-              "mean_predicted": 0.3642,
-              "observed_frequency": 0.4405
+              "count": 147,
+              "mean_predicted": 0.4678,
+              "observed_frequency": 0.4082
             },
             {
-              "count": 280,
-              "mean_predicted": 0.4571,
-              "observed_frequency": 0.525
+              "count": 542,
+              "mean_predicted": 0.5578,
+              "observed_frequency": 0.5793
             },
             {
-              "count": 488,
-              "mean_predicted": 0.5532,
-              "observed_frequency": 0.6086
+              "count": 811,
+              "mean_predicted": 0.6493,
+              "observed_frequency": 0.7078
             },
             {
-              "count": 629,
-              "mean_predicted": 0.647,
-              "observed_frequency": 0.7027
+              "count": 307,
+              "mean_predicted": 0.7329,
+              "observed_frequency": 0.7492
             },
             {
-              "count": 297,
-              "mean_predicted": 0.7392,
-              "observed_frequency": 0.7677
-            },
-            {
-              "count": 41,
-              "mean_predicted": 0.8207,
-              "observed_frequency": 0.878
+              "count": 8,
+              "mean_predicted": 0.8201,
+              "observed_frequency": 1.0
             }
           ]
         },
         "over_9_5": {
           "threshold": 9.5,
           "observed_rate": 0.5315,
-          "mean_predicted_prob": 0.4808,
-          "prob_bias": -0.0507,
-          "brier_score": 0.2413,
-          "log_loss": 0.6753,
-          "ece": 0.0522,
+          "mean_predicted_prob": 0.5033,
+          "prob_bias": -0.0282,
+          "brier_score": 0.2394,
+          "log_loss": 0.6716,
+          "ece": 0.044,
           "calibration_points": [
             {
-              "count": 8,
-              "mean_predicted": 0.1951,
-              "observed_frequency": 0.125
+              "count": 19,
+              "mean_predicted": 0.2821,
+              "observed_frequency": 0.2105
             },
             {
-              "count": 125,
-              "mean_predicted": 0.2671,
-              "observed_frequency": 0.288
+              "count": 217,
+              "mean_predicted": 0.3643,
+              "observed_frequency": 0.3041
             },
             {
-              "count": 318,
-              "mean_predicted": 0.3555,
-              "observed_frequency": 0.456
+              "count": 603,
+              "mean_predicted": 0.4535,
+              "observed_frequency": 0.4942
             },
             {
-              "count": 556,
-              "mean_predicted": 0.4519,
-              "observed_frequency": 0.5036
+              "count": 738,
+              "mean_predicted": 0.5451,
+              "observed_frequency": 0.5881
             },
             {
-              "count": 520,
-              "mean_predicted": 0.5456,
-              "observed_frequency": 0.5962
+              "count": 236,
+              "mean_predicted": 0.6339,
+              "observed_frequency": 0.6737
             },
             {
-              "count": 252,
-              "mean_predicted": 0.6384,
-              "observed_frequency": 0.6548
-            },
-            {
-              "count": 45,
-              "mean_predicted": 0.7288,
-              "observed_frequency": 0.7111
-            },
-            {
-              "count": 1,
-              "mean_predicted": 0.8004,
-              "observed_frequency": 1.0
+              "count": 12,
+              "mean_predicted": 0.7229,
+              "observed_frequency": 0.75
             }
           ]
         },
         "over_10_5": {
           "threshold": 10.5,
           "observed_rate": 0.4121,
-          "mean_predicted_prob": 0.3703,
-          "prob_bias": -0.0417,
-          "brier_score": 0.2349,
-          "log_loss": 0.6622,
-          "ece": 0.0501,
+          "mean_predicted_prob": 0.39,
+          "prob_bias": -0.0221,
+          "brier_score": 0.2335,
+          "log_loss": 0.6589,
+          "ece": 0.0303,
           "calibration_points": [
             {
-              "count": 118,
-              "mean_predicted": 0.1698,
-              "observed_frequency": 0.1949
+              "count": 17,
+              "mean_predicted": 0.187,
+              "observed_frequency": 0.1765
             },
             {
-              "count": 392,
-              "mean_predicted": 0.2556,
-              "observed_frequency": 0.3291
+              "count": 266,
+              "mean_predicted": 0.2644,
+              "observed_frequency": 0.2368
             },
             {
-              "count": 598,
-              "mean_predicted": 0.3517,
-              "observed_frequency": 0.393
+              "count": 707,
+              "mean_predicted": 0.3537,
+              "observed_frequency": 0.3819
             },
             {
-              "count": 473,
-              "mean_predicted": 0.4445,
-              "observed_frequency": 0.5011
+              "count": 655,
+              "mean_predicted": 0.4444,
+              "observed_frequency": 0.484
             },
             {
-              "count": 201,
-              "mean_predicted": 0.5366,
-              "observed_frequency": 0.5124
+              "count": 171,
+              "mean_predicted": 0.5342,
+              "observed_frequency": 0.538
             },
             {
-              "count": 41,
-              "mean_predicted": 0.6283,
-              "observed_frequency": 0.561
-            },
-            {
-              "count": 2,
-              "mean_predicted": 0.707,
-              "observed_frequency": 1.0
+              "count": 9,
+              "mean_predicted": 0.6289,
+              "observed_frequency": 0.7778
             }
           ]
         },
         "over_11_5": {
           "threshold": 11.5,
           "observed_rate": 0.3036,
-          "mean_predicted_prob": 0.2732,
-          "prob_bias": -0.0303,
-          "brier_score": 0.2055,
-          "log_loss": 0.5993,
-          "ece": 0.0387,
+          "mean_predicted_prob": 0.289,
+          "prob_bias": -0.0146,
+          "brier_score": 0.2047,
+          "log_loss": 0.597,
+          "ece": 0.0323,
           "calibration_points": [
             {
-              "count": 38,
-              "mean_predicted": 0.0844,
-              "observed_frequency": 0.1316
+              "count": 240,
+              "mean_predicted": 0.1701,
+              "observed_frequency": 0.125
             },
             {
-              "count": 421,
-              "mean_predicted": 0.1572,
-              "observed_frequency": 0.1971
+              "count": 790,
+              "mean_predicted": 0.2538,
+              "observed_frequency": 0.2772
             },
             {
-              "count": 680,
-              "mean_predicted": 0.2512,
-              "observed_frequency": 0.2912
+              "count": 650,
+              "mean_predicted": 0.3425,
+              "observed_frequency": 0.38
             },
             {
-              "count": 474,
-              "mean_predicted": 0.3435,
-              "observed_frequency": 0.3797
+              "count": 138,
+              "mean_predicted": 0.4323,
+              "observed_frequency": 0.3986
             },
             {
-              "count": 174,
-              "mean_predicted": 0.4342,
-              "observed_frequency": 0.408
-            },
-            {
-              "count": 36,
-              "mean_predicted": 0.5252,
-              "observed_frequency": 0.4444
-            },
-            {
-              "count": 2,
-              "mean_predicted": 0.6081,
-              "observed_frequency": 0.5
+              "count": 7,
+              "mean_predicted": 0.5302,
+              "observed_frequency": 0.4286
             }
           ]
         }

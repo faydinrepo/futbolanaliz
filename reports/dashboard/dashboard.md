@@ -1,6 +1,6 @@
 # Tahmin Performansı ve Veri Kalitesi Paneli
 
-Raporlama Zamanı: 2026-10-30 12:35:57 (TSİ)  
+Raporlama Zamanı: 2026-10-30 15:11:36 (TSİ)  
 Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)
 
 ## 1. Yürütme ve Arşiv Özeti
@@ -40,12 +40,12 @@ Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)
 
 | Lig | Fikstür | Kadro Protokolü | xG Veri Durumu | Korner Hesap Yöntemi | Son Maç Tarihi | Güncellik | Bütünlük |
 |---|---:|---|---|---|---|---|---|
-| Premier League | 10 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 1.825 maç) | 2026-10-25 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Premier League | 10 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-10-25 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
 | Championship | 12 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-10-24 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| La Liga | 10 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 1.825 maç) | 2026-10-26 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Bundesliga | 9 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 1.825 maç) | 2026-10-25 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Serie A | 10 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | 28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok | Kalibre Negatif Binom (Wyscout 1.825 maç) | 2026-10-28 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Ligue 1 | 9 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 1.825 maç) | 2026-10-26 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| La Liga | 10 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-10-26 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Bundesliga | 9 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-10-25 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Serie A | 10 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | 28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-10-28 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Ligue 1 | 9 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-10-26 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
 | Süper Lig | 9 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-10-26 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
 | Türkiye 1. Lig | 10 | Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu) | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-10-26 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
 

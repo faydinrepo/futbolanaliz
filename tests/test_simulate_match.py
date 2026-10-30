@@ -105,6 +105,67 @@ class SimulateMatchTest(unittest.TestCase):
             self.assertIsNotNone(m["simulated_prob"])
             self.assertIn("araştırma modeli", m["note"])
 
+    def test_missing_corner_and_card_inputs_return_none_without_defaulting(self):
+        empty_forecast = {
+            "league": "Premier League",
+            "home": "Team A",
+            "away": "Team B",
+            "date": "2026-10-31",
+            "score_distribution": [[0, 0, 0.5], [1, 1, 0.5]],
+            "expected_goals": {"home": 1.0, "away": 1.0},
+            # Missing corners completely
+            "corners": None,
+            # Card marked as research model but missing total
+            "yellow_cards": {"status": "research_model", "expected_yellow": {}},
+        }
+        res = simulate_match_scenarios(empty_forecast, n_simulations=500, seed=42)
+        corner_metrics = [m for m in res["metrics"] if "Korner" in m["category"]]
+        self.assertGreater(len(corner_metrics), 0)
+        for m in corner_metrics:
+            self.assertIsNone(m["analytical_prob"])
+            self.assertIsNone(m["simulated_prob"])
+            self.assertIn("eksik", m["note"])
+
+        card_metrics = [m for m in res["metrics"] if "Sarı Kart" in m["category"]]
+        for m in card_metrics:
+            self.assertIsNone(m["analytical_prob"])
+            self.assertIsNone(m["simulated_prob"])
+            self.assertIn("eksik", m["note"])
+
+        self.assertIsNone(res["summary"]["corners"]["model_expected_total"])
+        self.assertIsNone(res["summary"]["yellow_cards"]["model_expected_total"])
+
+        # Crucial check: Formatting must handle None without TypeError!
+        txt = format_text_output(res)
+        self.assertIn("girdisi bulunmuyor", txt)
+        self.assertIn("beklenti girdisi eksik", txt)
+
+        md = format_markdown_output(res)
+        self.assertIn("girdisi bulunmuyor", md)
+        self.assertIn("beklenti girdisi eksik", md)
+
+    def test_missing_dispersion_r_does_not_silently_fallback(self):
+        forecast_missing_r = {
+            "league": "Premier League",
+            "home": "Team A",
+            "away": "Team B",
+            "date": "2026-10-31",
+            "score_distribution": [[0, 0, 0.5], [1, 1, 0.5]],
+            "expected_goals": {"home": 1.0, "away": 1.0},
+            "corners": {
+                "status": "statistical_context",
+                "expected_corners": {"home": 5.0, "away": 4.0, "total": 9.0},
+                # Missing dispersion_r!
+                "distribution": {},
+            },
+        }
+        res = simulate_match_scenarios(forecast_missing_r, n_simulations=500, seed=42)
+        self.assertIsNone(res["summary"]["corners"]["model_expected_total"])
+        corner_metrics = [m for m in res["metrics"] if "Korner" in m["category"]]
+        for m in corner_metrics:
+            self.assertIsNone(m["analytical_prob"])
+            self.assertIsNone(m["simulated_prob"])
+
     def test_text_and_markdown_formatting(self):
         res = simulate_match_scenarios(self.mock_forecast, n_simulations=500, seed=42)
         txt = format_text_output(res)
@@ -120,3 +181,4 @@ class SimulateMatchTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

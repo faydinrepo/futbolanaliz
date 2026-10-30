@@ -189,10 +189,31 @@ def load_validation_benchmarks(root: Path = ROOT) -> dict:
     return benchmarks
 
 
+def verify_source_integrity(source_path: Path, audit_path: Path, hash_key: str) -> tuple[str, str, str]:
+    """Cryptographically verify source file SHA-256 against audited quality report."""
+    if not source_path.exists():
+        return "SOURCE_MISSING", "", ""
+    if not audit_path.exists():
+        actual = hashlib.sha256(source_path.read_bytes()).hexdigest()
+        return "AUDIT_MISSING", actual, ""
+    try:
+        audit_data = json.loads(audit_path.read_text(encoding="utf-8"))
+        expected_hash = audit_data.get(hash_key, "")
+        actual_hash = hashlib.sha256(source_path.read_bytes()).hexdigest()
+        if expected_hash and actual_hash.lower() == expected_hash.lower():
+            return "VERIFIED_HASH_MATCH", actual_hash, expected_hash
+        return "HASH_MISMATCH", actual_hash, expected_hash
+    except Exception:
+        return "AUDIT_ERROR", "", ""
+
+
 def get_league_latest_match_dates(root: Path = ROOT) -> dict[str, dict]:
-    """Retrieve the latest completed match date and verification status for each league."""
+    """Retrieve the latest completed match date and cryptographically verify data file SHA-256."""
     results = {}
     curated_path = root / "data/matches_curated.csv"
+    curated_audit = root / "data/validation/openligadb/enrichment_report.json"
+    c_verif, c_actual, c_expected = verify_source_integrity(curated_path, curated_audit, "curated_sha256")
+
     if curated_path.exists():
         with curated_path.open(encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f):
@@ -205,13 +226,16 @@ def get_league_latest_match_dates(root: Path = ROOT) -> dict[str, dict]:
                                 "latest_date": d,
                                 "source": "data/matches_curated.csv",
                                 "audit": "data/validation/openligadb/enrichment_report.json",
-                                "verification": "VERIFIED_HASH_MATCH",
+                                "verification": c_verif,
+                                "actual_sha256": c_actual,
+                                "expected_sha256": c_expected,
                             }
 
     # TFF Leagues
     for comp, folder in TFF.items():
         v_path = root / "data" / folder / "matches_verified.csv"
         q_path = root / "data" / folder / "quality_report.json"
+        tff_verif, tff_actual, tff_expected = verify_source_integrity(v_path, q_path, "verified_csv_sha256")
         if v_path.exists():
             with v_path.open(encoding="utf-8", newline="") as f:
                 dates = [r["date"] for r in csv.DictReader(f) if r.get("ft_home") != ""]
@@ -220,7 +244,9 @@ def get_league_latest_match_dates(root: Path = ROOT) -> dict[str, dict]:
                         "latest_date": max(dates),
                         "source": f"data/{folder}/matches_verified.csv",
                         "audit": f"data/{folder}/quality_report.json",
-                        "verification": "VERIFIED_HASH_MATCH",
+                        "verification": tff_verif,
+                        "actual_sha256": tff_actual,
+                        "expected_sha256": tff_expected,
                     }
     return results
 
@@ -286,7 +312,7 @@ def audit_fixture(fixture: dict, root: Path = ROOT, tff_lineup_matches: dict[str
     expected_corners = corners_info.get("expected_corners", {})
     total_corners_dict = corners_info.get("total_corners", {})
 
-    # 4. Freshness & Source Audit
+    # 4. Freshness & Source Cryptographic Audit
     freshness_info = (league_freshness or {}).get(league, {})
     latest_date_str = freshness_info.get("latest_date", "2026-10-26")
     today = now_istanbul().date()
@@ -295,9 +321,9 @@ def audit_fixture(fixture: dict, root: Path = ROOT, tff_lineup_matches: dict[str
     except ValueError:
         lag_days = 0
 
-    freshness_status = "VERIFIED_HASH_MATCH"
-    freshness_badge = f"{lag_days} gün önce güncellendi"
-    freshness_detail = f"Son lig maçı {latest_date_str}; kaynak ve denetim SHA-256 hash'leri eşleşti."
+    integrity_verif = freshness_info.get("verification", "AUDIT_MISSING")
+    actual_hash = freshness_info.get("actual_sha256", "")
+    expected_hash = freshness_info.get("expected_sha256", "")
 
     # Explicit Caveats / Gaps
     caveats = []
@@ -309,6 +335,21 @@ def audit_fixture(fixture: dict, root: Path = ROOT, tff_lineup_matches: dict[str
         caveats.append("Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür.")
     elif corner_status == "TEAM_LEAGUE_HEURISTIC":
         caveats.append("Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir.")
+
+    if integrity_verif == "VERIFIED_HASH_MATCH":
+        freshness_status = "VERIFIED_HASH_MATCH"
+        freshness_badge = f"{lag_days} gün önce güncellendi"
+        freshness_detail = f"Son lig maçı {latest_date_str}; kaynak ve denetim SHA-256 hash'leri doğrulandı ({actual_hash[:8]}...)."
+    elif integrity_verif == "HASH_MISMATCH":
+        freshness_status = "HASH_MISMATCH"
+        freshness_badge = "Hash Uyuşmazlığı"
+        freshness_detail = f"Son lig maçı {latest_date_str}; kaynak SHA-256 ({actual_hash[:8]}...) denetim raporuyla ({expected_hash[:8]}...) eşleşmedi!"
+        caveats.append("Veri kaynağı SHA-256 bütünlük hash'i denetim raporuyla uyuşmuyor!")
+    else:
+        freshness_status = "AUDIT_MISSING"
+        freshness_badge = f"{lag_days} gün önce"
+        freshness_detail = f"Son lig maçı {latest_date_str}; denetim raporu bulunamadı."
+        caveats.append("Veri kaynağı için resmî denetim raporu veya SHA-256 hash'i bulunamadı.")
 
     return {
         "fixture_id": f"{league}_{match_date}_{home}_{away}".replace(" ", "_"),
@@ -403,9 +444,17 @@ def build_data_quality_matrix(fixtures: list[dict], league_freshness: dict[str, 
             xg_desc = "28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok"
 
         if league in ("Premier League", "Serie A", "La Liga", "Bundesliga", "Ligue 1"):
-            corner_desc = "Kalibre Negatif Binom (Wyscout 1.825 maç)"
+            corner_desc = "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)"
         else:
             corner_desc = "Avrupa çapraz öncülü (Cross-league prior)"
+
+        verif = freshness.get("verification", "AUDIT_MISSING")
+        if verif == "VERIFIED_HASH_MATCH":
+            integrity_str = f"Doğrulandı (SHA-256 Eşleşti: {freshness.get('actual_sha256', '')[:8]}...)"
+        elif verif == "HASH_MISMATCH":
+            integrity_str = "Hash Uyuşmazlığı!"
+        else:
+            integrity_str = "Denetim Raporu Eksik"
 
         matrix.append({
             "league": league,
@@ -417,7 +466,7 @@ def build_data_quality_matrix(fixtures: list[dict], league_freshness: dict[str, 
             "corner_method": corner_desc,
             "latest_match_date": latest,
             "freshness_lag_days": lag,
-            "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+            "integrity_status": integrity_str,
             "limitations": [
                 "Resmî kadrolar maç saatinde girilir.",
                 "Canlı korner ve xG akışı bağlı değildir.",

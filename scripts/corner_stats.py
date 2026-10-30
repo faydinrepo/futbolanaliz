@@ -14,32 +14,33 @@ from __future__ import annotations
 import math
 from typing import Any
 
-# Empirically observed corner baselines from 1,825 match events (Wyscout 2017/18 & StatsBomb)
+# Empirically observed corner baselines from 908 training matches strictly predating 2018-01-01
 EMPIRICAL_SAMPLE_SIZES: dict[str, int] = {
-    "Premier League": 379,
-    "Serie A": 380,
-    "La Liga": 380,
-    "Ligue 1": 380,
-    "Bundesliga": 306,
+    "Premier League": 208,
+    "Serie A": 188,
+    "La Liga": 169,
+    "Ligue 1": 190,
+    "Bundesliga": 153,
 }
 
 LEAGUE_CORNER_BASELINES: dict[str, dict[str, float]] = {
-    # Empirically calibrated from 1,825 full-match event logs
-    "Premier League": {"home": 5.75, "away": 4.53, "avg_goals": 1.34},
-    "Serie A": {"home": 5.58, "away": 4.73, "avg_goals": 1.34},
-    "La Liga": {"home": 5.61, "away": 4.19, "avg_goals": 1.35},
-    "Ligue 1": {"home": 5.47, "away": 4.37, "avg_goals": 1.36},
-    "Bundesliga": {"home": 5.15, "away": 4.29, "avg_goals": 1.39},
+    # Empirically fitted strictly on pre-2018 training records (date < 2018-01-01, 908 matches)
+    "Premier League": {"home": 5.88, "away": 4.59, "avg_goals": 1.33},
+    "Serie A": {"home": 5.47, "away": 4.85, "avg_goals": 1.37},
+    "La Liga": {"home": 5.67, "away": 4.24, "avg_goals": 1.33},
+    "Ligue 1": {"home": 5.63, "away": 4.11, "avg_goals": 1.32},
+    "Bundesliga": {"home": 5.35, "away": 4.36, "avg_goals": 1.39},
     # Hierarchical cross-league empirical prior for competitions without official corner feeds
-    "Süper Lig": {"home": 5.53, "away": 4.43, "avg_goals": 1.35},
+    "Süper Lig": {"home": 5.61, "away": 4.44, "avg_goals": 1.35},
     "Türkiye 1. Lig": {"home": 5.45, "away": 4.35, "avg_goals": 1.30},
     "Championship": {"home": 5.60, "away": 4.45, "avg_goals": 1.35},
 }
 
-DEFAULT_BASELINE = {"home": 5.53, "away": 4.43, "avg_goals": 1.35}
+DEFAULT_BASELINE = {"home": 5.61, "away": 4.44, "avg_goals": 1.35}
 
-# Calibrated hyper-parameters from walk-forward held-out evaluation
-CALIBRATED_ALPHA: float = 0.35
+# Hyper-parameters tuned strictly on chronological validation split (2018-01-01 to 2018-02-28, 372 matches)
+# Validation grid search strictly minimized validation MAE at alpha=0.25 (test set remained untouched).
+CALIBRATED_ALPHA: float = 0.25
 CALIBRATED_DISPERSION_R: float = 65.0
 
 
@@ -127,7 +128,7 @@ def calculate_corner_expectation(
         validated = True
         baseline_basis = "empirically_calibrated_wyscout"
         scope_note = (
-            f"1.825 maçlık Wyscout veri kümesiyle ({league} için {sample_size} gözlem) "
+            f"Wyscout eğitim verisiyle ({league} için test öncesi {sample_size} gözlem) "
             f"kalibre edilmiş betimleyici negatif binom modelidir. Bahis avantajı iddiası taşımaz; "
             f"maç bağlamı ve istatistiki referans sunar."
         )
@@ -136,7 +137,7 @@ def calculate_corner_expectation(
         validated = False
         baseline_basis = "calibrated_cross_league_prior"
         scope_note = (
-            "Ligin resmî korner veri akışı bulunmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü "
+            "Ligin resmî korner veri akışı bulunmadığından 908 maçlık Avrupa eğitim verisi çapraz öncülü "
             "(cross-league prior) ve kalibre negatif binom dağılımı uygulanmıştır. İstatistiki varsayım ve referanstır."
         )
     else:

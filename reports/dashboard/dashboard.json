@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dashboard_id": "d33182d9390344f89b473ec6be63d3e7",
-  "generated_at": "2026-10-30T12:35:57.606712+03:00",
-  "as_of": "2026-10-30T12:35:54.111462+03:00",
+  "dashboard_id": "d6f15caa6b774fd5a06c56575d276887",
+  "generated_at": "2026-10-30T15:11:36.136666+03:00",
+  "as_of": "2026-10-30T15:11:32.311003+03:00",
   "performance": {
     "summary": {
       "total_records": 259,
@@ -12291,10 +12291,10 @@
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
-        "corner_method": "Kalibre Negatif Binom (Wyscout 1.825 maç)",
+        "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
         "latest_match_date": "2026-10-25",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12310,7 +12310,7 @@
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
         "latest_match_date": "2026-10-24",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12323,10 +12323,10 @@
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
-        "corner_method": "Kalibre Negatif Binom (Wyscout 1.825 maç)",
+        "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
         "latest_match_date": "2026-10-26",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12339,10 +12339,10 @@
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
-        "corner_method": "Kalibre Negatif Binom (Wyscout 1.825 maç)",
+        "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
         "latest_match_date": "2026-10-25",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12355,10 +12355,10 @@
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok",
-        "corner_method": "Kalibre Negatif Binom (Wyscout 1.825 maç)",
+        "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
         "latest_match_date": "2026-10-28",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12371,10 +12371,10 @@
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
-        "corner_method": "Kalibre Negatif Binom (Wyscout 1.825 maç)",
+        "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
         "latest_match_date": "2026-10-26",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12390,7 +12390,7 @@
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
         "latest_match_date": "2026-10-26",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 1e601127...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12406,7 +12406,7 @@
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
         "latest_match_date": "2026-10-26",
         "freshness_lag_days": 4,
-        "integrity_status": "Bütünlük Doğrulandı (SHA-256 Eşleşti)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 56248a37...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12448,7 +12448,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12490,7 +12490,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12532,7 +12532,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12574,7 +12574,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12616,7 +12616,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12658,7 +12658,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12700,7 +12700,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12742,7 +12742,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12784,7 +12784,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12826,7 +12826,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12868,7 +12868,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12910,7 +12910,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12952,7 +12952,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12994,7 +12994,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13036,7 +13036,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13078,7 +13078,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13120,7 +13120,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13162,7 +13162,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13204,7 +13204,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13246,7 +13246,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13288,7 +13288,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13330,7 +13330,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13372,7 +13372,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13414,7 +13414,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13456,7 +13456,7 @@
           "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13498,7 +13498,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13540,7 +13540,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13582,7 +13582,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13624,7 +13624,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13666,7 +13666,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13708,7 +13708,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13750,7 +13750,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13792,7 +13792,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13834,7 +13834,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13876,7 +13876,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13918,7 +13918,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13960,7 +13960,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14002,7 +14002,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14044,7 +14044,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14086,7 +14086,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14128,7 +14128,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14170,7 +14170,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14212,7 +14212,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14254,7 +14254,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14296,7 +14296,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14338,7 +14338,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14380,7 +14380,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14422,7 +14422,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14464,7 +14464,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14506,7 +14506,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14548,7 +14548,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14590,7 +14590,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14632,7 +14632,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14674,7 +14674,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14716,7 +14716,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14758,7 +14758,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14800,7 +14800,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14842,7 +14842,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14884,7 +14884,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14926,7 +14926,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14968,7 +14968,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15010,7 +15010,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15052,7 +15052,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15094,7 +15094,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15136,7 +15136,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15178,7 +15178,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15220,7 +15220,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15262,7 +15262,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15304,7 +15304,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15346,7 +15346,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15388,7 +15388,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15430,7 +15430,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15472,7 +15472,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15514,7 +15514,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15556,7 +15556,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15598,7 +15598,7 @@
           "badge": "5 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
           "lag_days": 5,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15640,7 +15640,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15682,7 +15682,7 @@
           "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15724,7 +15724,7 @@
           "badge": "2 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
           "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri eşleşti."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",

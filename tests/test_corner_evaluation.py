@@ -60,7 +60,7 @@ class CornerEvaluationTest(unittest.TestCase):
         self.assertGreater(p10, p11)
 
     def test_empirical_sample_sizes_and_baselines_integrity(self):
-        self.assertEqual(sum(EMPIRICAL_SAMPLE_SIZES.values()), 1825)
+        self.assertEqual(sum(EMPIRICAL_SAMPLE_SIZES.values()), 908)
         for league in ("Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue 1"):
             self.assertIn(league, EMPIRICAL_SAMPLE_SIZES)
             self.assertIn(league, LEAGUE_CORNER_BASELINES)
@@ -72,9 +72,9 @@ class CornerEvaluationTest(unittest.TestCase):
     def test_calibrated_vs_unverified_leagues_classification(self):
         pl = calculate_corner_expectation("Premier League", "Arsenal", "Chelsea", 1.8, 1.1)
         self.assertTrue(pl["validated"])
-        self.assertEqual(pl["observed_corner_matches"], 379)
+        self.assertEqual(pl["observed_corner_matches"], 208)
         self.assertEqual(pl["baseline_basis"], "empirically_calibrated_wyscout")
-        self.assertIn("1.825 maçlık Wyscout", pl["scope_note"])
+        self.assertIn("Wyscout eğitim verisiyle", pl["scope_note"])
 
         sl = calculate_corner_expectation("Süper Lig", "Galatasaray", "Fenerbahçe", 1.5, 1.2)
         self.assertFalse(sl["validated"])

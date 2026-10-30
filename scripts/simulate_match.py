@@ -75,20 +75,30 @@ def simulate_match_scenarios(
     sampled_total_goals = sampled_home_goals + sampled_away_goals
 
     # 3. Sample Total Corners from Calibrated Negative Binomial Distribution
-    corners_info = forecast.get("corners", {})
-    exp_corners = corners_info.get("expected_corners", {})
-    tot_corner_mu = float(exp_corners.get("total", 9.96))
-    disp_r = float(corners_info.get("distribution", {}).get("dispersion_r", 65.0))
+    corners_info = forecast.get("corners", {}) if forecast else {}
+    exp_corners = corners_info.get("expected_corners", {}) if corners_info else {}
+    raw_tot_corner = exp_corners.get("total") if exp_corners else None
 
-    # In numpy: negative_binomial(n=r, p=r/(r+mu))
-    nb_p = disp_r / (disp_r + tot_corner_mu)
-    sampled_corners = rng.negative_binomial(disp_r, nb_p, size=n_simulations)
+    dist_info = corners_info.get("distribution", {}) if corners_info else {}
+    raw_disp_r = dist_info.get("dispersion_r") if dist_info else None
+
+    if (raw_tot_corner is not None and math.isfinite(float(raw_tot_corner)) and float(raw_tot_corner) > 0
+            and raw_disp_r is not None and math.isfinite(float(raw_disp_r)) and float(raw_disp_r) > 0):
+        tot_corner_mu = float(raw_tot_corner)
+        disp_r = float(raw_disp_r)
+        nb_p = disp_r / (disp_r + tot_corner_mu)
+        sampled_corners = rng.negative_binomial(disp_r, nb_p, size=n_simulations)
+    else:
+        tot_corner_mu = None
+        disp_r = None
+        sampled_corners = None
 
     # 4. Sample Yellow Cards (TFF Research Model or None)
     yellow_info = forecast.get("yellow_cards", {})
-    has_yellow = yellow_info.get("status") == "research_model"
-    if has_yellow:
-        tot_yellow_mu = float(yellow_info.get("expected_yellow", {}).get("total", 4.5))
+    has_yellow = bool(yellow_info and yellow_info.get("status") == "research_model")
+    raw_tot_yellow = yellow_info.get("expected_yellow", {}).get("total") if has_yellow else None
+    if has_yellow and raw_tot_yellow is not None and math.isfinite(float(raw_tot_yellow)) and float(raw_tot_yellow) > 0:
+        tot_yellow_mu = float(raw_tot_yellow)
         sampled_yellow = rng.poisson(tot_yellow_mu, size=n_simulations)
     else:
         tot_yellow_mu = None
@@ -170,18 +180,24 @@ def simulate_match_scenarios(
 
     # --- Corners (Calibrated Total Negative Binomial) ---
     from corner_stats import negative_binomial_over
-    for line in LINES_CORNERS:
-        p_c_over = negative_binomial_over(line, tot_corner_mu, disp_r)
-        metrics.append(calc_metric_row(
-            p_c_over,
-            sampled_corners > line,
-            f"{line} Üst Korner",
-            "Toplam Korner",
-            "Kalibre Negatif Binom (r=65.0)" if corners_info.get("observed_corner_matches", 0) > 0 else "Avrupa çapraz öncülü (r=65.0)"
-        ))
+    if tot_corner_mu is not None and sampled_corners is not None and disp_r is not None:
+        for line in LINES_CORNERS:
+            p_c_over = negative_binomial_over(line, tot_corner_mu, disp_r)
+            metrics.append(calc_metric_row(
+                p_c_over,
+                sampled_corners > line,
+                f"{line} Üst Korner",
+                "Toplam Korner",
+                "Kalibre Negatif Binom (r=65.0)" if corners_info.get("observed_corner_matches", 0) > 0 else "Avrupa çapraz öncülü (r=65.0)"
+            ))
+    else:
+        for line in LINES_CORNERS:
+            metrics.append(calc_metric_row(
+                None, None, f"{line} Üst Korner", "Toplam Korner", "Hesaplanamadı / Korner modeli girdisi eksik"
+            ))
 
     # --- Yellow Cards (Research Model if available) ---
-    if has_yellow and tot_yellow_mu is not None:
+    if has_yellow and tot_yellow_mu is not None and sampled_yellow is not None:
         from corner_stats import poisson_over
         for line in LINES_YELLOW:
             p_y_over = poisson_over(line, tot_yellow_mu)
@@ -193,37 +209,47 @@ def simulate_match_scenarios(
                 "Geçmiş testleri bulunan zaman sıralı TFF araştırma modeli"
             ))
     else:
+        card_note = "Bu lig için kart modeli bulunmuyor" if not has_yellow else "Hesaplanamadı / Sarı kart modeli girdisi eksik"
         for line in LINES_YELLOW:
-            metrics.append(calc_metric_row(None, None, f"{line} Üst Sarı Kart", "Sarı Kart (Araştırma Modeli)", "Bu lig için kart modeli bulunmuyor"))
+            metrics.append(calc_metric_row(None, None, f"{line} Üst Sarı Kart", "Sarı Kart (Araştırma Modeli)", card_note))
 
     # --- Cross-Domain Combinations (Goals + Corners) ---
-    # Independent reference probability: P_indep(A and B) = P(A) * P(B)
-    p_c95_ana = negative_binomial_over(9.5, tot_corner_mu, disp_r)
-    p_hw_c95_indep = p_hw * p_c95_ana
-    p_o25_c95_indep = sum(p for h, a, p in dist if h + a >= 3) * p_c95_ana
-    p_btts_c95_indep = p_btts * p_c95_ana
+    if tot_corner_mu is not None and sampled_corners is not None and disp_r is not None:
+        p_c95_ana = negative_binomial_over(9.5, tot_corner_mu, disp_r)
+        p_hw_c95_indep = p_hw * p_c95_ana
+        p_o25_c95_indep = sum(p for h, a, p in dist if h + a >= 3) * p_c95_ana
+        p_btts_c95_indep = p_btts * p_c95_ana
 
-    metrics.append(calc_metric_row(
-        p_hw_c95_indep,
-        (sampled_home_goals > sampled_away_goals) & (sampled_corners > 9.5),
-        "Ev Sahibi Kazanır & 9,5 Üst Korner",
-        "Çapraz Kombinasyon",
-        "Bağımsızlık varsayımı altında referans senaryo (koşullu dinamikler modellenmemiştir)"
-    ))
-    metrics.append(calc_metric_row(
-        p_o25_c95_indep,
-        (sampled_total_goals >= 3) & (sampled_corners > 9.5),
-        "2,5 Üst Gol & 9,5 Üst Korner",
-        "Çapraz Kombinasyon",
-        "Bağımsızlık varsayımı altında referans senaryo (koşullu dinamikler modellenmemiştir)"
-    ))
-    metrics.append(calc_metric_row(
-        p_btts_c95_indep,
-        ((sampled_home_goals >= 1) & (sampled_away_goals >= 1)) & (sampled_corners > 9.5),
-        "KG Var & 9,5 Üst Korner",
-        "Çapraz Kombinasyon",
-        "Bağımsızlık varsayımı altında referans senaryo (koşullu dinamikler modellenmemiştir)"
-    ))
+        metrics.append(calc_metric_row(
+            p_hw_c95_indep,
+            (sampled_home_goals > sampled_away_goals) & (sampled_corners > 9.5),
+            "Ev Sahibi Kazanır & 9,5 Üst Korner",
+            "Çapraz Kombinasyon",
+            "Bağımsızlık varsayımı altında referans senaryo (koşullu dinamikler modellenmemiştir)"
+        ))
+        metrics.append(calc_metric_row(
+            p_o25_c95_indep,
+            (sampled_total_goals >= 3) & (sampled_corners > 9.5),
+            "2,5 Üst Gol & 9,5 Üst Korner",
+            "Çapraz Kombinasyon",
+            "Bağımsızlık varsayımı altında referans senaryo (koşullu dinamikler modellenmemiştir)"
+        ))
+        metrics.append(calc_metric_row(
+            p_btts_c95_indep,
+            ((sampled_home_goals >= 1) & (sampled_away_goals >= 1)) & (sampled_corners > 9.5),
+            "KG Var & 9,5 Üst Korner",
+            "Çapraz Kombinasyon",
+            "Bağımsızlık varsayımı altında referans senaryo (koşullu dinamikler modellenmemiştir)"
+        ))
+    else:
+        for comb_label in (
+            "Ev Sahibi Kazanır & 9,5 Üst Korner",
+            "2,5 Üst Gol & 9,5 Üst Korner",
+            "KG Var & 9,5 Üst Korner",
+        ):
+            metrics.append(calc_metric_row(
+                None, None, comb_label, "Çapraz Kombinasyon", "Hesaplanamadı / Korner modeli girdisi eksik"
+            ))
 
     # --- Top 10 Scores Ranked Strictly by Model Analytical Probability ---
     # Count simulation occurrences for all scores
@@ -260,16 +286,16 @@ def simulate_match_scenarios(
             "simulated_mean_total": round(float(np.mean(sampled_total_goals)), 3),
         },
         "corners": {
-            "basis": corners_info.get("baseline_basis", "unknown"),
-            "observed_matches": corners_info.get("observed_corner_matches", 0),
+            "basis": corners_info.get("baseline_basis", "unknown") if corners_info else "unavailable",
+            "observed_matches": corners_info.get("observed_corner_matches", 0) if corners_info else 0,
             "model_expected_total": tot_corner_mu,
-            "simulated_mean_total": round(float(np.mean(sampled_corners)), 3),
-            "simulated_variance_total": round(float(np.var(sampled_corners)), 3),
+            "simulated_mean_total": round(float(np.mean(sampled_corners)), 3) if sampled_corners is not None else None,
+            "simulated_variance_total": round(float(np.var(sampled_corners)), 3) if sampled_corners is not None else None,
         },
         "yellow_cards": {
-            "status": yellow_info.get("status", "unavailable"),
+            "status": yellow_info.get("status", "unavailable") if yellow_info else "unavailable",
             "model_expected_total": tot_yellow_mu,
-            "simulated_mean_total": round(float(np.mean(sampled_yellow)), 3) if has_yellow else None,
+            "simulated_mean_total": round(float(np.mean(sampled_yellow)), 3) if sampled_yellow is not None else None,
         },
     }
 
@@ -357,16 +383,23 @@ def format_text_output(result: dict[str, Any]) -> str:
         f"- Goller       : Ev {result['summary']['goals']['simulated_mean_home']:.2f} | "
         f"Dep {result['summary']['goals']['simulated_mean_away']:.2f} | "
         f"Toplam {result['summary']['goals']['simulated_mean_total']:.2f}",
-        f"- Kornerler    : Toplam Beklenen {result['summary']['corners']['model_expected_total']:.2f} | "
-        f"Simüle Ortalama {result['summary']['corners']['simulated_mean_total']:.2f} | "
-        f"Varyans {result['summary']['corners']['simulated_variance_total']:.2f} "
-        f"({result['summary']['corners']['basis']}, gözlem: {result['summary']['corners']['observed_matches']})",
     ])
 
+    c_sum = result["summary"]["corners"]
+    if c_sum["model_expected_total"] is not None:
+        lines.append(f"- Kornerler    : Toplam Beklenen {c_sum['model_expected_total']:.2f} | "
+                     f"Simüle Ortalama {c_sum['simulated_mean_total']:.2f} | "
+                     f"Varyans {c_sum['simulated_variance_total']:.2f} "
+                     f"({c_sum['basis']}, gözlem: {c_sum['observed_matches']})")
+    else:
+        lines.append("- Kornerler    : Bu fikstür için korner modeli girdisi bulunmuyor.")
+
     y_sum = result["summary"]["yellow_cards"]
-    if y_sum["status"] == "research_model":
+    if y_sum["status"] == "research_model" and y_sum["model_expected_total"] is not None:
         lines.append(f"- Sarı Kartlar : Beklenen {y_sum['model_expected_total']:.2f} | "
                      f"Simüle Ortalama {y_sum['simulated_mean_total']:.2f} (TFF Araştırma Modeli)")
+    elif y_sum["status"] == "research_model":
+        lines.append("- Sarı Kartlar : Model tanımlı ancak sarı kart beklenti girdisi eksik.")
     else:
         lines.append("- Sarı Kartlar : Bu lig için kart modeli bulunmamaktadır.")
 
@@ -432,15 +465,22 @@ def format_markdown_output(result: dict[str, Any]) -> str:
         f"- **Goller:** Simüle Edilen Ev: {result['summary']['goals']['simulated_mean_home']:.2f} | "
         f"Deplasman: {result['summary']['goals']['simulated_mean_away']:.2f} | "
         f"Toplam: {result['summary']['goals']['simulated_mean_total']:.2f}",
-        f"- **Kornerler:** Model Beklentisi: {result['summary']['corners']['model_expected_total']:.2f} | "
-        f"Simüle Ortalama: {result['summary']['corners']['simulated_mean_total']:.2f} "
-        f"(`{result['summary']['corners']['basis']}`, {result['summary']['corners']['observed_matches']} gözlem)",
     ])
 
+    c_sum = result["summary"]["corners"]
+    if c_sum["model_expected_total"] is not None:
+        lines.append(f"- **Kornerler:** Model Beklentisi: {c_sum['model_expected_total']:.2f} | "
+                     f"Simüle Ortalama: {c_sum['simulated_mean_total']:.2f} "
+                     f"(`{c_sum['basis']}`, {c_sum['observed_matches']} gözlem)")
+    else:
+        lines.append("- **Kornerler:** Bu fikstür için korner modeli girdisi bulunmuyor.")
+
     y_sum = result["summary"]["yellow_cards"]
-    if y_sum["status"] == "research_model":
+    if y_sum["status"] == "research_model" and y_sum["model_expected_total"] is not None:
         lines.append(f"- **Sarı Kartlar:** Model Beklentisi: {y_sum['model_expected_total']:.2f} | "
                      f"Simüle Ortalama: {y_sum['simulated_mean_total']:.2f} (TFF Araştırma Modeli)")
+    elif y_sum["status"] == "research_model":
+        lines.append("- **Sarı Kartlar:** Model tanımlı ancak sarı kart beklenti girdisi eksik.")
     else:
         lines.append("- **Sarı Kartlar:** Bu lig için kart modeli bulunmamaktadır.")
 
@@ -486,3 +526,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
