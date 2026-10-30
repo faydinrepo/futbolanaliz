@@ -49,11 +49,11 @@ class DashboardTest(unittest.TestCase):
         self.assertEqual(res["league"], "Premier League")
         self.assertEqual(res["lineup"]["status"], "UNANNOUNCED")
         self.assertEqual(res["xg"]["status"], "NOT_AVAILABLE")
-        self.assertEqual(res["corners"]["status"], "TEAM_LEAGUE_HEURISTIC")
+        self.assertEqual(res["corners"]["status"], "EMPIRICALLY_CALIBRATED")
+        self.assertEqual(res["corners"]["badge"], "Kalibre Negatif Binom")
         self.assertGreater(res["corners"]["expected_total"], 5.0)
         self.assertTrue(any("Resmî ilk 11" in c for c in res["caveats"]))
         self.assertTrue(any("xG akışı" in c for c in res["caveats"]))
-        self.assertTrue(any("Korner beklentileri" in c for c in res["caveats"]))
 
     def test_audit_fixture_confirmed_tff_lineup(self):
         fixture = {

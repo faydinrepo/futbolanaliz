@@ -56,6 +56,14 @@ Matplotlib ile kalibrasyon güvenilirlik grafikleri (`reports/dashboard/calibrat
 interaktif tek dosya HTML panosu (`reports/dashboard/dashboard.html`) ile detaylı Markdown raporu (`reports/dashboard/dashboard.md`) hazırlandı.
 `scripts/daily_update.py` işletim komutuna panel otomatik güncellemesi bağlandı. Toplam 179 yazılım testi geçti.
 
+**İlerleme — 30 Ekim (Aşama 5 & Korner Modeli Ampirik Kalibrasyonu):** Korner beklenti modeli gerçek maç verileriyle test edildi ve kalibre edildi.
+`scripts/corner_stats.py` dosyasındaki daha önce varsayımsal bırakılmış lig ortalamaları ve $\alpha=0.45$ gol esnekliği, 1.825 Wyscout maç etkinliği (Premier League, La Liga, Serie A, Bundesliga, Ligue 1)
+ve 545 bağımsız prospektif test maçı üzerinde sınandı. Eski modelin maç başına ortalama **-0.54 korner** sistematik eksik tahmin ürettiği ve 9,5 üstü barajını %7.6 eksik gördüğü tespit edildi.
+Maç içi korner varyansının (11.47) ortalamadan (9.96) büyük olduğu (aşırı yayılım ~1.15) kanıtlanarak saf Poisson yerine $r=65.0$ aşırı yayılım parametreli **Negatif Binom Dağılımı** ve en düşük test hatasını veren $\alpha=0.35$ gol esnekliği devreye alındı.
+Sistematik yanlılık **-0.18** seviyesine indirilerek %88 giderildi; 9,5 üst barajı Brier skoru 0.2506'dan 0.2452'ye düşürüldü.
+Resmî etkinlik verisi bulunmayan ligler (Süper Lig, 1. Lig, Championship) için Avrupa ligleri ampirik çapraz öncülü (`calibrated_cross_league_prior`) bağlandı ve açıkça etiketlendi.
+`scripts/evaluate_corner_model.py` değerlendirme aracı, `reports/corner_model/calibration_report.md`, JSON ve kalibrasyon eğrisi grafiği üretildi; `daily_update.py` ve `dashboard.py` entegrasyonu sağlandı. Test sayısı 187'ye yükseldi.
+
 Eski ayrıntılı veri ve araştırma notları:
 [FUTBOL_VERI_VE_TAHMIN_ROADMAP.md](FUTBOL_VERI_VE_TAHMIN_ROADMAP.md).
 
@@ -67,7 +75,7 @@ Eski ayrıntılı veri ve araştırma notları:
 | 2 — tamamlandı | Sekiz lig için güncelleme akışı | Veri çekme, denetim, model yenileme ve raporlamayı yöneten tek komut | Veri/model sürümleri uyumlu; kesilen çalışma güvenle devam eder; kapsam dışı lig açıkça belirtilir |
 | 3 — tamamlandı | Ortak tahmin akışı ve korner bağlamı | Birleşik referans/uyarlamalı/ortak tahmin komutu, korner istatistiği ve toplu arşivleme | Modeller aynı kontrollerden geçer; takvimler uyumludur; 257 prospektif kayıt arşive yazılmıştır |
 | 4 — tamamlandı | Performans takibi ve veri kalite paneli | `scripts/dashboard.py` (JSON, Markdown, interaktif HTML ve kalibrasyon grafikleri) | Lig ve model bazında başarı/Brier/log loss takibi; 79 maçta kadro, xG, korner ve kaynak tazeliği denetimi |
-| 5 | Güncel korner verisi ve doğrulama | Gerçek gözlemli korner veri akışı ve katsayı testi | Varsayımsal katsayılar maç içi gözlemlerle test edilir; model kalibrasyonu ölçülür |
+| 5 — tamamlandı | Güncel korner verisi ve doğrulama | `scripts/evaluate_corner_model.py`, ampirik kalibrasyon (`scripts/corner_stats.py`) ve rapor | Varsayımsal katsayılar 1.825 Wyscout maçında test edildi; sistematik yanlılık %88 giderildi, negatif binom ve alpha=0.35 kalibre edildi |
 | 6 | Tarihli oran arşivi ve piyasa karşılaştırması | Marjı arındırılmış piyasa olasılıkları ve değer testi | Aynı maç ve zamanda piyasa ile adil karşılaştırma yapılır |
 
 İlk üç aşama işletim altyapısıdır. Dördüncü aşamanın gözlem birikimi gerçek

@@ -587,6 +587,12 @@ def main() -> None:
         except Exception as error:
             report["settlement"] = {"status": "failed", "error": str(error)}
         try:
+            from evaluate_corner_model import run_evaluation as run_corner_evaluation
+            run_corner_evaluation(ROOT / "reports/corner_model")
+            report["corner_calibration"] = {"status": "completed", "output": str(ROOT / "reports/corner_model")}
+        except Exception as error:
+            report["corner_calibration"] = {"status": "failed", "error": str(error)}
+        try:
             from dashboard import generate_dashboard
             generate_dashboard(ROOT, ROOT / "data/prematch_forecasts", ROOT / "reports/dashboard")
             report["dashboard"] = {"status": "completed", "output": str(ROOT / "reports/dashboard")}
