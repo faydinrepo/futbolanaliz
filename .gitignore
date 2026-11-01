@@ -23,3 +23,4 @@ data/validation/sportscore/*-*.json
 !data/validation/sportscore/*.manifest.json
 data/uefa_curated.csv
 data/uefa_curated_report.json
+scratch/

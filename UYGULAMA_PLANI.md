@@ -64,6 +64,12 @@ Sistematik yanlılık **-0.18** seviyesine indirilerek %88 giderildi; 9,5 üst b
 Resmî etkinlik verisi bulunmayan ligler (Süper Lig, 1. Lig, Championship) için Avrupa ligleri ampirik çapraz öncülü (`calibrated_cross_league_prior`) bağlandı ve açıkça etiketlendi.
 `scripts/evaluate_corner_model.py` değerlendirme aracı, `reports/corner_model/calibration_report.md`, JSON ve kalibrasyon eğrisi grafiği üretildi; `daily_update.py` ve `dashboard.py` entegrasyonu sağlandı. Test sayısı 187'ye yükseldi.
 
+**İlerleme — 1 Kasım (Aşama 6 — Doğruluk Optimizasyonu & Harmanlanmış Topluluk Modeli):** Model tahmin doğruluğu ve olasılık kalibrasyonunu artırmak amacıyla 3 aşamalı çalışma tamamlandı:
+1. **Prospective Hata Analizi:** 41 sonuçlanmış prospektif tahminde referans Poisson %60.0 isabet (LL: 0.9705), Uyarlamalı Model %72.7 (8/11) isabet (LL: 0.9306, Brier: 0.5483), 1. Lig'de Joint Model %80.0 (4/5) isabet (LL: 0.9056) sağladı. Erzurumspor 1–3 Çorum FK maçında deplasman galibiyetini yalnızca uyarlamalı model öngördü. Ev sahibi ağır favori kayıpları ve beraberlik kümelenmeleri temel hata kaynakları olarak saptandı.
+2. **Sızıntısız İleriye Dönük (Walk-Forward) Doğrulama:** 8 lig ve 24 bağımsız test katlamasında hiperparametreler optimize edildi. Ortalama Log Loss: 0.99640 (Referans) $\to$ 0.99612 (Varsayılan) $\to$ **0.99591** (Optimize) seviyesine indirildi. Süper Lig'de `HL=180, Shrink=15, NullPrior=0.50` seçimiyle log loss kazancı ikiye katlandı (`1.0010` $\to$ `0.9957`).
+3. **9.731 Maçlık Çok Sezonlu Benchmark:** 32 dönemde test edilen modeller arasında 50/50 harmanlanmış topluluk modeli (Adaptive Mixture + Joint Regularized Poisson-Laplace) en yüksek sınıflandırma isabetine (%51.22 vs %51.07), 70/30 topluluk ise en düşük Brier skoruna (0.59489 vs 0.59508) ulaştı.
+4. **Mimarî Entegrasyon:** `scripts/unified_forecast.py` ve `scripts/batch_prematch_archive.py` içine `run_ensemble` entegre edildi (`blended_ensemble_score_mixture_joint_v1`). Matematiksel tutarlılık (dağılım toplamı = 1.0, 1X2 örtüşmesi) ve toplu arşiv birim testleri eklendi. Test sayısı 203'e yükseldi ve tamamı geçti.
+
 Eski ayrıntılı veri ve araştırma notları:
 [FUTBOL_VERI_VE_TAHMIN_ROADMAP.md](FUTBOL_VERI_VE_TAHMIN_ROADMAP.md).
 
@@ -76,7 +82,8 @@ Eski ayrıntılı veri ve araştırma notları:
 | 3 — tamamlandı | Ortak tahmin akışı ve korner bağlamı | Birleşik referans/uyarlamalı/ortak tahmin komutu, korner istatistiği ve toplu arşivleme | Modeller aynı kontrollerden geçer; takvimler uyumludur; 257 prospektif kayıt arşive yazılmıştır |
 | 4 — tamamlandı | Performans takibi ve veri kalite paneli | `scripts/dashboard.py` (JSON, Markdown, interaktif HTML ve kalibrasyon grafikleri) | Lig ve model bazında başarı/Brier/log loss takibi; 79 maçta kadro, xG, korner ve kaynak tazeliği denetimi |
 | 5 — tamamlandı | Güncel korner verisi ve doğrulama | `scripts/evaluate_corner_model.py`, ampirik kalibrasyon (`scripts/corner_stats.py`) ve rapor | Varsayımsal katsayılar 1.825 Wyscout maçında test edildi; sistematik yanlılık %88 giderildi, negatif binom ve alpha=0.35 kalibre edildi |
-| 6 | Tarihli oran arşivi ve piyasa karşılaştırması | Marjı arındırılmış piyasa olasılıkları ve değer testi | Aynı maç ve zamanda piyasa ile adil karşılaştırma yapılır |
+| 6 — tamamlandı | Doğruluk artırma ve harmanlanmış topluluk | `run_ensemble` (`blended_ensemble_score_mixture_joint_v1`), hiperparametre optimizasyonu | 9.731 maçta +0.15% isabet ve daha düşük Brier skoru; sızıntısız walk-forward doğrulama; 203 birim test |
+| 7 | Tarihli oran arşivi ve piyasa karşılaştırması | Marjı arındırılmış piyasa olasılıkları ve değer testi | Aynı maç ve zamanda piyasa ile adil karşılaştırma yapılır |
 
 İlk üç aşama işletim altyapısıdır. Dördüncü aşamanın gözlem birikimi gerçek
 maçların oynanmasını gerektirir. Veri kaynağı araştırması bu sırada yürütülebilir.
@@ -168,6 +175,14 @@ seçmek, genel üstünlük kanıtı sayılmamalı.
 
 > [!IMPORTANT]
 > Sistemde otomatik zamanlanmış bir arka plan görevi (cron/daemon) **kurulu değildir**. Maçlar oynandıkça `python scripts/daily_update.py` komutu kullanıcı tarafından **elle çalıştırılmalıdır**. Bu komut yeni skorları denetleyecek ve kilitlenen bu 257 tahminin gerçekleşen başarı ölçülerini hesaplayacaktır.
+
+**İlerleme — 1 Kasım (İlk Canlı Sonuçlanma ve Model Başarısı):**
+- 30-31 Ekim ve 1 Kasım tarihlerinde tamamlanan TFF maçları (`python scripts/daily_update.py --offline`) ile sisteme işlendi: Süper Lig'de 5 maç (Konyaspor 0-4 Galatasaray, Erzurumspor 1-3 Çorum FK, Kocaelispor 0-0 Çaykur Rizespor, Fenerbahçe 1-2 Göztepe, Amedspor 5-1 Eyüpspor), 1. Lig'de 5 maç (Esenler Erokspor 3-2 Keçiörengücü, Vanspor 1-0 Sarıyer, Fatih Karagümrük 0-1 Pendikspor, Bursaspor 3-0 Bandırmaspor, Manisa FK 2-1 Batman Petrolspor).
+- Kilitli maç öncesi tahminlerden **41 adedi sonuçlandı ve ölçüldü** (216 bekleyen, 2 dışlanan, 0 veri hatası).
+- **Gerçekleşen Başarı:** Canlı isabet oranı **%63.4** (41 maçın 26'sında doğru 1X2 tercihi); Log Loss 0.9599, 2.5 Alt/Üst Brier skoru 0.1825, KG Var/Yok Brier skoru 0.2065 olarak ölçüldü.
+- Uyarlamalı model canlıda %72.7 isabet ve 0.9306 Log Loss üretti. Seçilmiş ortak model Türkiye 1. Lig'de 5 maçta %80 isabet (4 doğru) kaydetti.
+- TFF üretim ve bağlam modelleri güncel maçlarla yeniden eğitilip atomik olarak yayınlandı. Toplam **201 birim test eksiksiz geçti**.
+
 
 Rapor her model için toplam tahmin, sonuçlanan, bekleyen, dışlanan ve veri
 sorunu olan kayıt sayılarını ayrı göstermeli. Sonuçlar lig ve tahmin zamanı

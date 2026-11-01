@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "evaluation_id": "fc46a7d96c9a428497b7d74cc99a8bf1",
+  "evaluation_id": "d45f7fdfadd04c4eb0ab9bdebbeee374",
   "evaluator_sha256": "11798b0bbe9d32f847bd59a57830437d8d4c336509841d1ad81afe9216f7f5e2",
-  "evaluated_at": "2026-10-30T15:32:42.037015+03:00",
-  "as_of": "2026-10-30T15:32:41.364721+03:00",
+  "evaluated_at": "2026-11-01T15:50:25.422354+03:00",
+  "as_of": "2026-11-01T15:50:24.781885+03:00",
   "policy": "earliest_generated_at_per_model_family_fixture_lead_bucket_then_filename_v1",
   "archive": {
     "files": 261,
@@ -26,19 +26,19 @@
   "summary": {
     "forecasts": 259,
     "counts": {
-      "scored": 0,
-      "pending": 257,
+      "scored": 41,
+      "pending": 216,
       "postponed": 0,
       "excluded": 2,
       "data_error": 0
     },
     "metrics": {
-      "result_log_loss": null,
-      "result_brier": null,
-      "score_log_loss": null,
-      "over_2_5_brier": null,
-      "btts_brier": null,
-      "accuracy": null
+      "result_log_loss": 0.9599126035890748,
+      "result_brier": 0.569180707951648,
+      "score_log_loss": 3.00223269482211,
+      "over_2_5_brier": 0.18250714200025644,
+      "btts_brier": 0.2064803159679972,
+      "accuracy": 0.6341463414634146
     }
   },
   "groups": [
@@ -445,19 +445,19 @@
       "horizon": "24_to_48h",
       "forecasts": 3,
       "counts": {
-        "scored": 0,
-        "pending": 3,
+        "scored": 3,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9445559515330183,
+        "result_brier": 0.5583415194699924,
+        "score_log_loss": 3.0768407470217554,
+        "over_2_5_brier": 0.20679351820503933,
+        "btts_brier": 0.21713355045601315,
+        "accuracy": 0.6666666666666666
       }
     },
     {
@@ -467,19 +467,19 @@
       "horizon": "48h_plus",
       "forecasts": 7,
       "counts": {
-        "scored": 0,
-        "pending": 7,
+        "scored": 3,
+        "pending": 4,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9241088650582824,
+        "result_brier": 0.5365565303051304,
+        "score_log_loss": 3.487834566905748,
+        "over_2_5_brier": 0.14703882136213195,
+        "btts_brier": 0.23188215733246756,
+        "accuracy": 0.6666666666666666
       }
     },
     {
@@ -489,19 +489,19 @@
       "horizon": "24_to_48h",
       "forecasts": 4,
       "counts": {
-        "scored": 0,
-        "pending": 4,
+        "scored": 4,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 1.2422487792904462,
+        "result_brier": 0.7611130256554104,
+        "score_log_loss": 3.2011995421249244,
+        "over_2_5_brier": 0.1807944561534335,
+        "btts_brier": 0.20863017636176,
+        "accuracy": 0.25
       }
     },
     {
@@ -511,19 +511,19 @@
       "horizon": "48h_plus",
       "forecasts": 5,
       "counts": {
-        "scored": 0,
-        "pending": 5,
+        "scored": 1,
+        "pending": 4,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.20798580249367926,
+        "result_brier": 0.05440318278230265,
+        "score_log_loss": 3.6289243529179522,
+        "over_2_5_brier": 0.11665943284809184,
+        "btts_brier": 0.26994803700183195,
+        "accuracy": 1.0
       }
     },
     {
@@ -533,19 +533,19 @@
       "horizon": "24_to_48h",
       "forecasts": 2,
       "counts": {
-        "scored": 0,
-        "pending": 2,
+        "scored": 2,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 1.1390584929536431,
+        "result_brier": 0.7001163144329485,
+        "score_log_loss": 2.7836777541607267,
+        "over_2_5_brier": 0.19155956216126593,
+        "btts_brier": 0.19884524172706597,
+        "accuracy": 0.0
       }
     },
     {
@@ -555,19 +555,19 @@
       "horizon": "48h_plus",
       "forecasts": 6,
       "counts": {
-        "scored": 0,
-        "pending": 6,
+        "scored": 2,
+        "pending": 4,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 1.1378346946996425,
+        "result_brier": 0.6779541228565537,
+        "score_log_loss": 3.581904711354876,
+        "over_2_5_brier": 0.13219028848914244,
+        "btts_brier": 0.19654470668253587,
+        "accuracy": 0.5
       }
     },
     {
@@ -577,19 +577,19 @@
       "horizon": "future_date_only",
       "forecasts": 1,
       "counts": {
-        "scored": 0,
-        "pending": 1,
+        "scored": 1,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.5991315275903677,
+        "result_brier": 0.30487600979919743,
+        "score_log_loss": 3.688484830677969,
+        "over_2_5_brier": 0.2263251255100531,
+        "btts_brier": 0.2780996501707376,
+        "accuracy": 1.0
       }
     },
     {
@@ -599,19 +599,19 @@
       "horizon": "24_to_48h",
       "forecasts": 3,
       "counts": {
-        "scored": 0,
-        "pending": 3,
+        "scored": 3,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9806404793734903,
+        "result_brier": 0.5855016991860581,
+        "score_log_loss": 3.164672783527006,
+        "over_2_5_brier": 0.2100514536370066,
+        "btts_brier": 0.22478617300346235,
+        "accuracy": 0.3333333333333333
       }
     },
     {
@@ -621,19 +621,19 @@
       "horizon": "48h_plus",
       "forecasts": 6,
       "counts": {
-        "scored": 0,
-        "pending": 6,
+        "scored": 2,
+        "pending": 4,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 1.1179004788722633,
+        "result_brier": 0.6713795425695548,
+        "score_log_loss": 3.4703622762178377,
+        "over_2_5_brier": 0.10491289321915065,
+        "btts_brier": 0.21517729751346254,
+        "accuracy": 0.5
       }
     },
     {
@@ -643,19 +643,19 @@
       "horizon": "24_to_48h",
       "forecasts": 4,
       "counts": {
-        "scored": 0,
-        "pending": 4,
+        "scored": 4,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9389121557926277,
+        "result_brier": 0.5554718330421797,
+        "score_log_loss": 2.7675966419681934,
+        "over_2_5_brier": 0.2294099552577806,
+        "btts_brier": 0.2239235784707073,
+        "accuracy": 0.75
       }
     },
     {
@@ -665,19 +665,19 @@
       "horizon": "48h_plus",
       "forecasts": 6,
       "counts": {
-        "scored": 0,
-        "pending": 6,
+        "scored": 1,
+        "pending": 5,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.8744562271093607,
+        "result_brier": 0.5248814199826246,
+        "score_log_loss": 2.5791541091490995,
+        "over_2_5_brier": 0.05673413165373645,
+        "btts_brier": 0.06435304974349262,
+        "accuracy": 1.0
       }
     },
     {
@@ -687,19 +687,19 @@
       "horizon": "24_to_48h",
       "forecasts": 5,
       "counts": {
-        "scored": 0,
-        "pending": 5,
+        "scored": 5,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9055753625174597,
+        "result_brier": 0.5364602786902972,
+        "score_log_loss": 2.7049848750492806,
+        "over_2_5_brier": 0.19403194862282966,
+        "btts_brier": 0.19021488121616942,
+        "accuracy": 0.8
       }
     },
     {
@@ -731,19 +731,19 @@
       "horizon": "24_to_48h",
       "forecasts": 4,
       "counts": {
-        "scored": 0,
-        "pending": 4,
+        "scored": 4,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9093484494565841,
+        "result_brier": 0.531618898542148,
+        "score_log_loss": 2.726309758162482,
+        "over_2_5_brier": 0.21294372949271378,
+        "btts_brier": 0.2196522051952609,
+        "accuracy": 0.75
       }
     },
     {
@@ -753,19 +753,19 @@
       "horizon": "48h_plus",
       "forecasts": 6,
       "counts": {
-        "scored": 0,
-        "pending": 6,
+        "scored": 1,
+        "pending": 5,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9200954687679608,
+        "result_brier": 0.5550922991760396,
+        "score_log_loss": 2.503661460088495,
+        "over_2_5_brier": 0.10100417984752713,
+        "btts_brier": 0.09928010524262179,
+        "accuracy": 1.0
       }
     },
     {
@@ -775,19 +775,19 @@
       "horizon": "24_to_48h",
       "forecasts": 4,
       "counts": {
-        "scored": 0,
-        "pending": 4,
+        "scored": 4,
+        "pending": 0,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9193239787096076,
+        "result_brier": 0.5427870255064525,
+        "score_log_loss": 2.7419875110553003,
+        "over_2_5_brier": 0.22879702136005725,
+        "btts_brier": 0.22130077967583722,
+        "accuracy": 0.75
       }
     },
     {
@@ -797,19 +797,19 @@
       "horizon": "48h_plus",
       "forecasts": 6,
       "counts": {
-        "scored": 0,
-        "pending": 6,
+        "scored": 1,
+        "pending": 5,
         "postponed": 0,
         "excluded": 0,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.8500342346608665,
+        "result_brier": 0.5107923832394956,
+        "score_log_loss": 2.5580837705525594,
+        "over_2_5_brier": 0.05515269262936484,
+        "btts_brier": 0.06637061341213482,
+        "accuracy": 1.0
       }
     }
   ],
@@ -841,7 +841,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "0301e60ec64c4e43b0ccaa705c212f3d.json",
@@ -858,20 +858,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317871",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 1.8951353351013804,
+        "result_brier": 1.2043038534663322,
+        "score_log_loss": 3.1652988250588736,
+        "over_2_5_brier": 0.10688120829429586,
+        "btts_brier": 0.164256056412918,
+        "accuracy": 0,
+        "observed_score_probability": 0.04220152905529163,
+        "score_outside_support": false
+      }
     },
     {
       "file": "041c86d11f2b4e4fb0d246812024feb3.json",
@@ -900,7 +912,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "044a468f21b84d6da1e24415661e440b.json",
@@ -929,7 +941,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "078287ca4ba64c75a4a9aa0567d9e871.json",
@@ -958,7 +970,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "07a76d798d684448943df71c5983230a.json",
@@ -987,7 +999,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "07b9cc185da74d14bf6ef2839d86e3a4.json",
@@ -1045,7 +1057,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "08e9d3ce0dfa48de9ba5beb496aaed23.json",
@@ -1074,7 +1086,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "0b050bcc44914f188e16061d305a33d7.json",
@@ -1103,7 +1115,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "0c1c6a40620f482f8fc0e71792bae9a8.json",
@@ -1120,9 +1132,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318214",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -1162,7 +1174,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "0da4bdb81c1d40c09fd1bfaf6eec44b0.json",
@@ -1179,20 +1191,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318212",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
-        "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
+        "kickoff_at_evaluation": "2026-10-31T16:03:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.6272195727060804,
+        "result_brier": 0.3260915917526546,
+        "score_log_loss": 2.9008067971838214,
+        "over_2_5_brier": 0.2801772493978153,
+        "btts_brier": 0.23788320453982795,
+        "accuracy": 1,
+        "observed_score_probability": 0.05497884538050975,
+        "score_outside_support": false
+      }
     },
     {
       "file": "0dc2a619cc084fbb97de5e5db32cb2a6.json",
@@ -1221,7 +1245,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "0e9c2297e2744d38a8dedaaf8f42b970.json",
@@ -1250,7 +1274,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "1049a43a9dca4d749af2aaf12f242da6.json",
@@ -1267,20 +1291,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318217",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.9260426977683361,
+        "result_brier": 0.5487569752421719,
+        "score_log_loss": 2.2274063390685592,
+        "over_2_5_brier": 0.20416475915224777,
+        "btts_brier": 0.2552422364042637,
+        "accuracy": 1,
+        "observed_score_probability": 0.10780768441296458,
+        "score_outside_support": false
+      }
     },
     {
       "file": "104ee3ae7d3142e89ea3e63f822a0549.json",
@@ -1309,7 +1345,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "1057fc6527cd4018b3f4baf6be1715c0.json",
@@ -1338,7 +1374,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "12104a15cd024b38a9d478163f4f3669.json",
@@ -1367,7 +1403,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "1213b72f829a48ca900c08d700022dd3.json",
@@ -1396,7 +1432,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "12df93caa5be49b989787f99c8308fa0.json",
@@ -1413,20 +1449,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318217",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.8919871935748266,
+        "result_brier": 0.5231958714252445,
+        "score_log_loss": 2.1336902119397556,
+        "over_2_5_brier": 0.18319182040265172,
+        "btts_brier": 0.23384273344026363,
+        "accuracy": 1,
+        "observed_score_probability": 0.11839956720054022,
+        "score_outside_support": false
+      }
     },
     {
       "file": "1439bed5e5274d4a923bc4a1a1641513.json",
@@ -1455,7 +1503,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "14c46984aa7542819d4cf1baaa1ba811.json",
@@ -1501,9 +1549,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318218",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -1514,7 +1562,7 @@
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "18b46708419b4fb4a0dd4efa8557f931.json",
@@ -1543,7 +1591,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "1bac476b48344577ab178f4b545a2f0c.json",
@@ -1585,7 +1633,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "1d9a67726585413c9eba9ecabd05c3ed.json",
@@ -1614,7 +1662,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "1f11b48cd8164cf7bbba7d3af11bc150.json",
@@ -1643,7 +1691,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "20fd587e912346e78f65e2c012ac5a07.json",
@@ -1689,9 +1737,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317869",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -1760,7 +1808,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "23a5f1da702a470aaf42ce670fd3c9fb.json",
@@ -1789,7 +1837,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2490e8aecafb4941b45e42961add762d.json",
@@ -1818,7 +1866,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "251598006ed44a6687a9e2dd421a10ee.json",
@@ -1876,7 +1924,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "27d07baf4be54cbe8b94c15ddc1a253c.json",
@@ -1905,7 +1953,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "27e148b5690e44ecb164f4212379e433.json",
@@ -1963,7 +2011,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2904611aaf4048e2bae0cfc3228ebebc.json",
@@ -1992,7 +2040,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "296d77c25f5b4f20a04b9026d6658d68.json",
@@ -2009,20 +2057,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317873",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 3,
+      "metrics": {
+        "result_log_loss": 0.9855880064765523,
+        "result_brier": 0.601026968226679,
+        "score_log_loss": 3.231001662644632,
+        "over_2_5_brier": 0.20439918472866314,
+        "btts_brier": 0.18117495203593226,
+        "accuracy": 0,
+        "observed_score_probability": 0.039517895357497244,
+        "score_outside_support": false
+      }
     },
     {
       "file": "2b06ca7fb45d458bbf72ceecf84a0a63.json",
@@ -2039,20 +2099,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318211",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 1.3529615896853013,
+        "result_brier": 0.8469145116994946,
+        "score_log_loss": 2.4445602996697695,
+        "over_2_5_brier": 0.19282181096998974,
+        "btts_brier": 0.23042055713796877,
+        "accuracy": 0,
+        "observed_score_probability": 0.08676427679677445,
+        "score_outside_support": false
+      }
     },
     {
       "file": "2b775fc3a29e4918b3f652037cc249ad.json",
@@ -2069,20 +2141,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317868",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-11-01T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 5,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.3805340542979043,
+        "result_brier": 0.15160439224677522,
+        "score_log_loss": 3.9985105976508786,
+        "over_2_5_brier": 0.15749936868398903,
+        "btts_brier": 0.22883335695215373,
+        "accuracy": 1,
+        "observed_score_probability": 0.018342938569378346,
+        "score_outside_support": false
+      }
     },
     {
       "file": "2b88794c0a044a97aebb9e7380b65a8c.json",
@@ -2099,9 +2183,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317869",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -2141,7 +2225,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2d50a26a553345d1a55878cefe227e86.json",
@@ -2158,9 +2242,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317866",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -2200,7 +2284,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2dd1ae1528424fd1badc2ec651eb7a01.json",
@@ -2229,7 +2313,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2ec9a210dc82442eae8e59e853387dda.json",
@@ -2246,9 +2330,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318218",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -2259,7 +2343,7 @@
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2f18ffd0b5314eccaac8b0ecfb2bf07c.json",
@@ -2288,7 +2372,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "2f1f7567f6d242bbbf19c4b0903e1603.json",
@@ -2317,7 +2401,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "30dde9a2638f48a7b8ead614d6b344f8.json",
@@ -2346,7 +2430,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "30fd1179df21461ba7ae727286f0e5af.json",
@@ -2375,7 +2459,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "329ea9bc13ee4433a1f2d377394ffcab.json",
@@ -2404,7 +2488,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "32aba1c0f03f4255b73ddbe009dd33a6.json",
@@ -2421,20 +2505,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318215",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 0.765225441860128,
+        "result_brier": 0.4302736192911986,
+        "score_log_loss": 3.426181723856583,
+        "over_2_5_brier": 0.1955840372003984,
+        "btts_brier": 0.17646232566298328,
+        "accuracy": 1,
+        "observed_score_probability": 0.032510839445362184,
+        "score_outside_support": false
+      }
     },
     {
       "file": "33805386e7b54076be192423f45b6ce1.json",
@@ -2451,9 +2547,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317867",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -2493,7 +2589,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "34aca28049d14cda8817dcff0ee64bf9.json",
@@ -2522,7 +2618,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "36fe4c4a7cf142da9f46e27d4e088c27.json",
@@ -2551,7 +2647,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "376b238a34a14bd980c63703ab62ca1e.json",
@@ -2580,7 +2676,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "37a59d1f0ea54068be3a93197f491d55.json",
@@ -2609,7 +2705,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "37c1c2d2692d49869720caf6f0d40311.json",
@@ -2638,7 +2734,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "38b84c991fdc4ad98501820cc4664bd5.json",
@@ -2655,20 +2751,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317873",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 3,
+      "metrics": {
+        "result_log_loss": 1.00159285891437,
+        "result_brier": 0.6086261307456032,
+        "score_log_loss": 3.264217233611978,
+        "over_2_5_brier": 0.21926156934948635,
+        "btts_brier": 0.18619102177428015,
+        "accuracy": 0,
+        "observed_score_probability": 0.038226846065717315,
+        "score_outside_support": false
+      }
     },
     {
       "file": "3a710d3aa6b94dfb87123c5a982dc894.json",
@@ -2697,7 +2805,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "3d236266984c4249b695a1a1bccea906.json",
@@ -2772,9 +2880,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318210",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -2843,7 +2951,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "44043d8dd52a470bb98b98052f0ac827.json",
@@ -2872,7 +2980,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "44596e60977043aeb5276b8c82b2f732.json",
@@ -2889,20 +2997,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317868",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-11-01T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 5,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.210536824503784,
+        "result_brier": 0.05582600109992803,
+        "score_log_loss": 3.492457214477442,
+        "over_2_5_brier": 0.10277537359816585,
+        "btts_brier": 0.28108390268269257,
+        "accuracy": 1,
+        "observed_score_probability": 0.030426016991823044,
+        "score_outside_support": false
+      }
     },
     {
       "file": "44a47dd6af6f4d9a9354107bd9566a7b.json",
@@ -2960,7 +3080,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "47a07eec4dc744e6b005d1499c993a5b.json",
@@ -2989,7 +3109,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "48c8917715c84e4dbf81493a9eed9183.json",
@@ -3018,7 +3138,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "49749c645d9f452bb1964edcd57a64aa.json",
@@ -3047,7 +3167,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "4a1a457a49804974b6bc99976b792c8c.json",
@@ -3076,7 +3196,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "4b41d506c2f1476fb944a94c6abc52d8.json",
@@ -3105,7 +3225,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "4b7e3a7f54674551b54c004342f018c2.json",
@@ -3134,7 +3254,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "4bf855e230a340fe8ca8eb7f912df1a9.json",
@@ -3163,7 +3283,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "4c848e88e6ca4ca8a65daf874b0c9e7b.json",
@@ -3221,7 +3341,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "4dfd175fa9ae4ddb9c4b00be4b2ebd71.json",
@@ -3238,9 +3358,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317869",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -3280,7 +3400,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "4f2f7a18ad5e4de8a8555cc08b922d10.json",
@@ -3309,7 +3429,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "50e40cce898d4299af8e9b89ebd697cc.json",
@@ -3326,9 +3446,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318210",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -3368,7 +3488,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "5332180b41014a1ba0d9205f7537f595.json",
@@ -3385,20 +3505,32 @@
       "identity_basis": "legacy_exact_league_season_date_teams",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317870",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 4,
+      "metrics": {
+        "result_log_loss": 0.6196285958789379,
+        "result_brier": 0.3201912162580403,
+        "score_log_loss": 3.75718357263818,
+        "over_2_5_brier": 0.2484963022952997,
+        "btts_brier": 0.26273517209247527,
+        "accuracy": 1,
+        "observed_score_probability": 0.023349409771508196,
+        "score_outside_support": false
+      }
     },
     {
       "file": "53a5ddca1e7e4d5d80c5ed11d4a4530a.json",
@@ -3415,9 +3547,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317867",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -3445,9 +3577,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318213",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -3487,7 +3619,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "54c450cc1af54fd69cea9df9a783d4ef.json",
@@ -3516,7 +3648,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "59262c9f24fd4028907ad8de2e85f562.json",
@@ -3545,7 +3677,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "59863e7f3a1e4adf87483be1eead8803.json",
@@ -3574,7 +3706,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "5a8f4363ac2f433ea53d36b2da675c48.json",
@@ -3603,7 +3735,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "5ac8742a3ad54877b4e3e89b07e45ee9.json",
@@ -3620,9 +3752,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318218",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -3633,7 +3765,7 @@
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "5b510362cb964079a5a9bf0134f44600.json",
@@ -3662,7 +3794,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "5c41582693264d05ba2e35dc20ab82d9.json",
@@ -3691,7 +3823,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "5d4c0d2cf79b41ee931ac87bf10f37ac.json",
@@ -3720,7 +3852,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "5e41cea41a9348a192a2e5208684cea1.json",
@@ -3749,7 +3881,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "60d21e41ba2b4b438c88a7bebd007cd6.json",
@@ -3778,7 +3910,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "612980e81157485eb7a6ce5cb4c54991.json",
@@ -3795,9 +3927,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317867",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -3825,20 +3957,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318217",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.9006261638319653,
+        "result_brier": 0.5313653947045794,
+        "score_log_loss": 2.186559979846925,
+        "over_2_5_brier": 0.20638702260979142,
+        "btts_brier": 0.25096234184552846,
+        "accuracy": 1,
+        "observed_score_probability": 0.11230240744479304,
+        "score_outside_support": false
+      }
     },
     {
       "file": "629bbb972263468d910e68879007d0c8.json",
@@ -3855,20 +3999,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317868",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-11-01T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 5,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.20798580249367926,
+        "result_brier": 0.05440318278230265,
+        "score_log_loss": 3.6289243529179522,
+        "over_2_5_brier": 0.11665943284809184,
+        "btts_brier": 0.26994803700183195,
+        "accuracy": 1,
+        "observed_score_probability": 0.026544721810615575,
+        "score_outside_support": false
+      }
     },
     {
       "file": "68e2b3cf1f704e259d52cfe407215191.json",
@@ -3897,7 +4053,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "691f6ded37294eeaaf6e71a2789baf49.json",
@@ -3914,9 +4070,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318214",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -3973,20 +4129,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317870",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 4,
+      "metrics": {
+        "result_log_loss": 0.6113131096437663,
+        "result_brier": 0.3137735131236302,
+        "score_log_loss": 3.832777870137071,
+        "over_2_5_brier": 0.23966405613899125,
+        "btts_brier": 0.2697082483191371,
+        "accuracy": 1,
+        "observed_score_probability": 0.02164939282120007,
+        "score_outside_support": false
+      }
     },
     {
       "file": "69c9884ba3a94d20a91fb5e25b4bf4cf.json",
@@ -4015,7 +4183,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "6a6fd031cfb44ebe90cf1c6a47ba5498.json",
@@ -4032,20 +4200,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318211",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 1.3723634097816244,
+        "result_brier": 0.8691443085464118,
+        "score_log_loss": 2.5584291811503945,
+        "over_2_5_brier": 0.22895271426266167,
+        "btts_brier": 0.25464733680217083,
+        "accuracy": 0,
+        "observed_score_probability": 0.07742626761034557,
+        "score_outside_support": false
+      }
     },
     {
       "file": "6b1dacebf8564009bd7b219b8b204f6b.json",
@@ -4074,7 +4254,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "6b694c06db014734b82e9c01f23e837f.json",
@@ -4103,7 +4283,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "6bc6d321347845c49a50760bc14fb748.json",
@@ -4132,7 +4312,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "6d2b5f9981b64b1ca65cc84e094e1662.json",
@@ -4161,7 +4341,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "6db0093449ab4064bf49fedc7770a435.json",
@@ -4178,20 +4358,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317870",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 4,
+      "metrics": {
+        "result_log_loss": 0.6112586317793961,
+        "result_brier": 0.31373297972292324,
+        "score_log_loss": 3.8326319226849663,
+        "over_2_5_brier": 0.239647010598451,
+        "btts_brier": 0.26971339717236587,
+        "accuracy": 1,
+        "observed_score_probability": 0.02165255272550632,
+        "score_outside_support": false
+      }
     },
     {
       "file": "6fd26145412a48d089a5e75250689dbc.json",
@@ -4220,7 +4412,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "716a99913e504d5bb953ea113253c9e2.json",
@@ -4249,7 +4441,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "72e192a94d6848de9925818cbd4fd824.json",
@@ -4295,20 +4487,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318215",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 0.8460840322018713,
+        "result_brier": 0.49514473745605725,
+        "score_log_loss": 3.39981547883564,
+        "over_2_5_brier": 0.18203183517722668,
+        "btts_brier": 0.16645601608643884,
+        "accuracy": 1,
+        "observed_score_probability": 0.033379428603140165,
+        "score_outside_support": false
+      }
     },
     {
       "file": "7383a0ce6be243d588285ab8cb83cd8d.json",
@@ -4337,7 +4541,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "741c3b4d21e44b97a586cc953078b117.json",
@@ -4366,7 +4570,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "746acb2520a34436ac31f2f5e7b1d802.json",
@@ -4395,7 +4599,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "759e2e702f684d568ebb7e936a7d7fa7.json",
@@ -4412,20 +4616,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318215",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 0.8750382509432209,
+        "result_brier": 0.5146838886670162,
+        "score_log_loss": 3.4234780045202466,
+        "over_2_5_brier": 0.1847613853660655,
+        "btts_brier": 0.1626077342071448,
+        "accuracy": 1,
+        "observed_score_probability": 0.03259885856649199,
+        "score_outside_support": false
+      }
     },
     {
       "file": "75d1073ec1fb4325a13d2a1cff4a113a.json",
@@ -4442,9 +4658,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318213",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -4472,9 +4688,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317867",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -4502,9 +4718,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318219",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -4532,9 +4748,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317865",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -4574,7 +4790,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "7c53cea7299f4fb6b990207c25d3aa54.json",
@@ -4591,20 +4807,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318216",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 2,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.9200954687679608,
+        "result_brier": 0.5550922991760396,
+        "score_log_loss": 2.503661460088495,
+        "over_2_5_brier": 0.10100417984752713,
+        "btts_brier": 0.09928010524262179,
+        "accuracy": 1,
+        "observed_score_probability": 0.08178499723428921,
+        "score_outside_support": false
+      }
     },
     {
       "file": "7ccdc2b9805a463491f9a505992da33f.json",
@@ -4675,7 +4903,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "80248b9fe0e74d1e8b32097894fcfd7d.json",
@@ -4692,20 +4920,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317872",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 1.276524126992916,
+        "result_brier": 0.7916064981202938,
+        "score_log_loss": 2.3031382747094753,
+        "over_2_5_brier": 0.16385755497304552,
+        "btts_brier": 0.21149946167985179,
+        "accuracy": 0,
+        "observed_score_probability": 0.09994469712613664,
+        "score_outside_support": false
+      }
     },
     {
       "file": "803899c552224c9c83814e2dcc5c69f1.json",
@@ -4734,7 +4974,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "80562f50d9ec46ae92bd9ae6155d37ce.json",
@@ -4763,7 +5003,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "806fef2d0d144842a64169d5220efe01.json",
@@ -4780,20 +5020,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317871",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 1.9421611747921252,
+        "result_brier": 1.233652373557423,
+        "score_log_loss": 3.2138629136016212,
+        "over_2_5_brier": 0.08984478819293029,
+        "btts_brier": 0.1518273972222349,
+        "accuracy": 0,
+        "observed_score_probability": 0.04020101987710968,
+        "score_outside_support": false
+      }
     },
     {
       "file": "80c7decd23d64e86900f9ef95f6ae903.json",
@@ -4822,7 +5074,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "8190d311b3164f5fbd42fbb74d676b85.json",
@@ -4839,9 +5091,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318219",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -4881,7 +5133,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "833af7f80e7d4ea5ac4ccabcb7a89c02.json",
@@ -4910,7 +5162,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "835ecd0e824b41a9a8ce402bb9db913f.json",
@@ -4939,7 +5191,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "844da9de7bba4d56acaabcea3a8fa7a9.json",
@@ -4968,7 +5220,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "8674ea9bb41a4dfc9be01cef9f8accd3.json",
@@ -4997,7 +5249,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "871252f1373f440f8663ed0735d5db3c.json",
@@ -5026,7 +5278,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "873cbe8ca3cf413f8e4899bc5f09613f.json",
@@ -5055,7 +5307,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "87a1217c5d344c55a2fe5327d22d2331.json",
@@ -5142,7 +5394,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "892892d828bd42c1b5bd4c521651d008.json",
@@ -5159,20 +5411,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317871",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 2.02711953575964,
+        "result_brier": 1.2880096122815146,
+        "score_log_loss": 3.3110637421094693,
+        "over_2_5_brier": 0.09314430890210391,
+        "btts_brier": 0.16020693213953827,
+        "accuracy": 0,
+        "observed_score_probability": 0.036477350614606656,
+        "score_outside_support": false
+      }
     },
     {
       "file": "8946cfe36bca42a3a567ef1492156c72.json",
@@ -5201,7 +5465,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "89fbdb5b8790434cad13d2743805c8cd.json",
@@ -5218,20 +5482,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317868",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-11-01T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 5,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.20790061559983397,
+        "result_brier": 0.054365246462466994,
+        "score_log_loss": 3.6290072869529855,
+        "over_2_5_brier": 0.11669629746944286,
+        "btts_brier": 0.2700877195477161,
+        "accuracy": 1,
+        "observed_score_probability": 0.026542520441012477,
+        "score_outside_support": false
+      }
     },
     {
       "file": "8a053d330fe14629ab216115b1160249.json",
@@ -5248,20 +5524,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318212",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
-        "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
+        "kickoff_at_evaluation": "2026-10-31T16:03:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.5583027319724002,
+        "result_brier": 0.2755474414502244,
+        "score_log_loss": 2.822787379595377,
+        "over_2_5_brier": 0.2976682137846363,
+        "btts_brier": 0.21301076222411944,
+        "accuracy": 1,
+        "observed_score_probability": 0.05944002965921553,
+        "score_outside_support": false
+      }
     },
     {
       "file": "8a1a9642b79744b2bd96e3c7825c3002.json",
@@ -5290,7 +5578,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "8ae273ccf4c54227a4ac0ba84344987c.json",
@@ -5307,9 +5595,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317866",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -5378,7 +5666,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "8d1a0243086044b2af14ddeea57c9c88.json",
@@ -5395,9 +5683,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318213",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -5437,7 +5725,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "8feddf6a6bd24819bd1a4422abe5f0aa.json",
@@ -5466,7 +5754,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "91d71abd8ab44bfe832b02488425caad.json",
@@ -5483,20 +5771,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318212",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
-        "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
+        "kickoff_at_evaluation": "2026-10-31T16:03:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.6078163377638135,
+        "result_brier": 0.31237570911875756,
+        "score_log_loss": 2.868246218144251,
+        "over_2_5_brier": 0.30351707328862326,
+        "btts_brier": 0.21825756486011602,
+        "accuracy": 1,
+        "observed_score_probability": 0.05679845137540395,
+        "score_outside_support": false
+      }
     },
     {
       "file": "923ca4fb120f480699f9f697f68fb74a.json",
@@ -5513,20 +5813,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317870",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 4,
+      "metrics": {
+        "result_log_loss": 0.5991315275903677,
+        "result_brier": 0.30487600979919743,
+        "score_log_loss": 3.688484830677969,
+        "over_2_5_brier": 0.2263251255100531,
+        "btts_brier": 0.2780996501707376,
+        "accuracy": 1,
+        "observed_score_probability": 0.025009867532750973,
+        "score_outside_support": false
+      }
     },
     {
       "file": "93e5a714e2384a27aef4d89c2bd35e02.json",
@@ -5555,7 +5867,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "93fd5e23f1294241a5f184d81c8e797b.json",
@@ -5572,9 +5884,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317865",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -5614,7 +5926,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "961145f096f94ece98c06f28930dbd45.json",
@@ -5660,20 +5972,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318211",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 1.3726146559081893,
+        "result_brier": 0.8692782739763926,
+        "score_log_loss": 2.5580722386580037,
+        "over_2_5_brier": 0.2287512759960696,
+        "btts_brier": 0.25446986844674135,
+        "accuracy": 0,
+        "observed_score_probability": 0.07745390926823058,
+        "score_outside_support": false
+      }
     },
     {
       "file": "9690718d553d4a0d9a13c78e88ae5edc.json",
@@ -5702,7 +6026,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "99a9208283fa4a9ca9ec4e93203038f2.json",
@@ -5731,7 +6055,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "9a5ec16bdb014287a488c06632574d8d.json",
@@ -5748,20 +6072,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318216",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 2,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.8500782882192256,
+        "result_brier": 0.5108217303973707,
+        "score_log_loss": 2.557962742629858,
+        "over_2_5_brier": 0.0551900060275491,
+        "btts_brier": 0.06640344188957432,
+        "accuracy": 1,
+        "observed_score_probability": 0.07746239062798894,
+        "score_outside_support": false
+      }
     },
     {
       "file": "9ccb45756c944438aee450edfab6fc0c.json",
@@ -5790,7 +6126,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "9dc5a9cc220b4d1792296b470b9309f2.json",
@@ -5848,7 +6184,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "9ee7c6f7b2db4fd3a5a8265b449b3668.json",
@@ -5877,7 +6213,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "a00cec11a5a84e578a3a1408f524d734.json",
@@ -5906,7 +6242,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "a06367bedd0243ddb25ec534049b92ec.json",
@@ -5935,7 +6271,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "a1d48c5117bd4fcbb0e4db4751298088.json",
@@ -5952,20 +6288,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318212",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
-        "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
+        "kickoff_at_evaluation": "2026-10-31T16:03:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.5582685141718147,
+        "result_brier": 0.275526825685422,
+        "score_log_loss": 2.8226823286189178,
+        "over_2_5_brier": 0.29788118593073687,
+        "btts_brier": 0.21284912075826481,
+        "accuracy": 1,
+        "observed_score_probability": 0.059446274220364866,
+        "score_outside_support": false
+      }
     },
     {
       "file": "a3965e3fee244ab28807c95d0af3c762.json",
@@ -5994,7 +6342,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "a66b5b20b1d54fcda6168bc0a13806ad.json",
@@ -6011,9 +6359,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318219",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -6053,7 +6401,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "a76c3a424f434c328620753b6962ced1.json",
@@ -6070,9 +6418,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318214",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -6141,7 +6489,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "ac0c8abdc5e94041881195ad0f2f5db0.json",
@@ -6158,20 +6506,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317872",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 1.3450289431461961,
+        "result_brier": 0.841682542390525,
+        "score_log_loss": 2.4301008410606295,
+        "over_2_5_brier": 0.18598732038451593,
+        "btts_brier": 0.2234254240992037,
+        "accuracy": 0,
+        "observed_score_probability": 0.08802795530240519,
+        "score_outside_support": false
+      }
     },
     {
       "file": "ac305dc16cdd4cdb86cc0a6b9c70c206.json",
@@ -6200,7 +6560,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "ac87107e51654f3f94c991202c767bf9.json",
@@ -6229,7 +6589,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "acfd56b389fa4677b44632f568d28ca4.json",
@@ -6258,7 +6618,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "aeeb185120e5412d91688bb8425ee42c.json",
@@ -6275,20 +6635,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317872",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 1.280293331620562,
+        "result_brier": 0.7965363125353078,
+        "score_log_loss": 2.308339313811697,
+        "over_2_5_brier": 0.1655365957940668,
+        "btts_brier": 0.21167290238245845,
+        "accuracy": 0,
+        "observed_score_probability": 0.09942623030018634,
+        "score_outside_support": false
+      }
     },
     {
       "file": "aeffd49dba72451a9e0685287ed3d838.json",
@@ -6317,7 +6689,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "afe097e00dbf4ca99d47917edc53df5e.json",
@@ -6346,7 +6718,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "b14a0db80dbd4984b44f57c15ab3065e.json",
@@ -6375,7 +6747,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "b1df06a859e143b194c5ddca782ccf0e.json",
@@ -6392,20 +6764,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317872",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 1.345161614605297,
+        "result_brier": 0.8418169884390629,
+        "score_log_loss": 2.430309618551514,
+        "over_2_5_brier": 0.1860307132838606,
+        "btts_brier": 0.22343269798305762,
+        "accuracy": 0,
+        "observed_score_probability": 0.088009578965119,
+        "score_outside_support": false
+      }
     },
     {
       "file": "b4357e90b13a481a915c340535d38f54.json",
@@ -6422,20 +6806,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318211",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T16:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 1.3467513366951402,
+        "result_brier": 0.8460707591407733,
+        "score_log_loss": 2.551256006139717,
+        "over_2_5_brier": 0.22519660322418583,
+        "btts_brier": 0.2595867784113047,
+        "accuracy": 0,
+        "observed_score_probability": 0.07798365651240075,
+        "score_outside_support": false
+      }
     },
     {
       "file": "b53d2bcb536b46a688341c01031c59e2.json",
@@ -6464,7 +6860,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "b6fddd5d05d3456aa62cb7f8988b11f5.json",
@@ -6493,7 +6889,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "b864862bc0344629988e7fc4e88b584c.json",
@@ -6551,7 +6947,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "bceb28ce101f4367bc0c1e541b4d89a0.json",
@@ -6609,7 +7005,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "be011117304c4323afc16160b1a14f44.json",
@@ -6626,20 +7022,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317870",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 0,
+      "goals_away": 4,
+      "metrics": {
+        "result_log_loss": 0.6196285958789379,
+        "result_brier": 0.3201912162580403,
+        "score_log_loss": 3.75718357263818,
+        "over_2_5_brier": 0.2484963022952997,
+        "btts_brier": 0.26273517209247527,
+        "accuracy": 1,
+        "observed_score_probability": 0.023349409771508196,
+        "score_outside_support": false
+      }
     },
     {
       "file": "bf740f866ace4aaa886477028f810c83.json",
@@ -6668,7 +7076,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "bfa5b84ddbd74c9cb0ae137e0bff9782.json",
@@ -6697,7 +7105,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "bfb25da023544727a3532434b72ea74f.json",
@@ -6714,20 +7122,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318215",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-30T20:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 3,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 0.8462891904561043,
+        "result_brier": 0.49530916868772157,
+        "score_log_loss": 3.3996470854926994,
+        "over_2_5_brier": 0.1819502525500013,
+        "btts_brier": 0.1663896331407382,
+        "accuracy": 1,
+        "observed_score_probability": 0.0333850499499935,
+        "score_outside_support": false
+      }
     },
     {
       "file": "c0c93da205f14e18b1f8a833f2518f13.json",
@@ -6756,7 +7176,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c153bd7ec10042009fb7588638e2e2db.json",
@@ -6785,7 +7205,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c197721046684750b8c54f95cc0cce39.json",
@@ -6814,7 +7234,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c2b5eb4cfbf64ca2a88012d0c6233627.json",
@@ -6872,7 +7292,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c4b21dbef9d84dbda50fb638f0d4e5ae.json",
@@ -6901,7 +7321,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c4b2b97e891e4ca6a30c500c31b5ae4c.json",
@@ -6918,9 +7338,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318218",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -6931,7 +7351,7 @@
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c76324e1ec1a4f50a735412fbf9f92b5.json",
@@ -6960,7 +7380,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "c91da9b15c574a11944738c1936fe326.json",
@@ -6977,9 +7397,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317869",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -7007,20 +7427,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317871",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 2,
+      "metrics": {
+        "result_log_loss": 2.027900342144693,
+        "result_brier": 1.2883938386766425,
+        "score_log_loss": 3.3117172654826903,
+        "over_2_5_brier": 0.09312948896885843,
+        "btts_brier": 0.16026687547920895,
+        "accuracy": 0,
+        "observed_score_probability": 0.03645351960129712,
+        "score_outside_support": false
+      }
     },
     {
       "file": "ccb0a827c6384c1aa51d616b3ab60816.json",
@@ -7066,9 +7498,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318210",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -7108,7 +7540,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "d077c31ca36e423cb481d5d141d222f2.json",
@@ -7137,7 +7569,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "d22b3cb0520b41109f6af813edd08b61.json",
@@ -7166,7 +7598,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "d28aa52b19924534877353ae18c89cf3.json",
@@ -7195,7 +7627,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "d38b4f61920d4347aee28b83863466e5.json",
@@ -7224,7 +7656,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "d3d048afd7934abebd68f4e206c4c746.json",
@@ -7253,7 +7685,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "d47ea193d5564c8bb711063cbdd7025c.json",
@@ -7270,20 +7702,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317873",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 3,
+      "metrics": {
+        "result_log_loss": 0.9854467138714076,
+        "result_brier": 0.6009145959954809,
+        "score_log_loss": 3.2309308618924324,
+        "over_2_5_brier": 0.20445959148816795,
+        "btts_brier": 0.1812175727081923,
+        "accuracy": 0,
+        "observed_score_probability": 0.03952069335326284,
+        "score_outside_support": false
+      }
     },
     {
       "file": "d64d3ecaf1694fd9a50e7d727737382d.json",
@@ -7312,7 +7756,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "d92f5da46c154922b9662d875292a113.json",
@@ -7341,7 +7785,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "db2a3b05abfd472d97a24b43881057da.json",
@@ -7399,7 +7843,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "decc18b9e14c49f6b4345b904957c706.json",
@@ -7416,20 +7860,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318217",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 0,
+      "metrics": {
+        "result_log_loss": 0.9005457408825345,
+        "result_brier": 0.5313116145731168,
+        "score_log_loss": 2.1869180046397902,
+        "over_2_5_brier": 0.20653532221570436,
+        "btts_brier": 0.25108900359061975,
+        "accuracy": 1,
+        "observed_score_probability": 0.11226220759533015,
+        "score_outside_support": false
+      }
     },
     {
       "file": "df764b8f35e24e6ba60316d287c1e12f.json",
@@ -7458,7 +7914,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "e032697861d24d42a6e47a0411a42d9a.json",
@@ -7487,7 +7943,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "e07ca22096304383a9555f0d52d67f12.json",
@@ -7516,7 +7972,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "e1cadce1a0b6414bba102baf43da5100.json",
@@ -7545,7 +8001,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "e231cce0a9564e0ab4e9abfd585a49ed.json",
@@ -7562,9 +8018,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317866",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -7592,20 +8048,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318216",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 2,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.8500342346608665,
+        "result_brier": 0.5107923832394956,
+        "score_log_loss": 2.5580837705525594,
+        "over_2_5_brier": 0.05515269262936484,
+        "btts_brier": 0.06637061341213482,
+        "accuracy": 1,
+        "observed_score_probability": 0.07745301608306603,
+        "score_outside_support": false
+      }
     },
     {
       "file": "e6f266c7076941418c28b8d2fb286c14.json",
@@ -7622,9 +8090,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317866",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -7652,9 +8120,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318219",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -7682,9 +8150,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317865",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -7724,7 +8192,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "ec2c8c2379bd4805acfa11898c1b2c12.json",
@@ -7741,9 +8209,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318214",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -7783,7 +8251,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "eecf9ba8d16043fc8bb395b89a3029c0.json",
@@ -7812,7 +8280,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f00f657d151e4a278788ed6d14c91ef5.json",
@@ -7841,7 +8309,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f0596b21676d4eb5acc1d1266f5a9442.json",
@@ -7870,7 +8338,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f164f624fc8b4f60bd3a47770c1484de.json",
@@ -7887,9 +8355,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318210",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
@@ -7929,7 +8397,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f5dbdcb40c9c4033bc3b10173d13effa.json",
@@ -7987,7 +8455,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f82ba99947534eb190119fb8212bd236.json",
@@ -8016,7 +8484,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f8492848605a4ea38c98f5c12579ff50.json",
@@ -8033,9 +8501,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317865",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
@@ -8075,7 +8543,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f9025f4fccdc4d718cdd66c30ea0c007.json",
@@ -8104,7 +8572,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "f929fc09f5bc435d9f000fbd776ffb73.json",
@@ -8121,20 +8589,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_superlig/matches_verified.csv",
-        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
         "audit_path": "data/tff_superlig/quality_report.json",
-        "audit_sha256": "7b25672aa75af12fa96790295e0ecf01af1b92f35efb0e8ef27016056174d1c1",
+        "audit_sha256": "431b628be902d3d42bd871f089a43dc26d44f9caf55cccfae11d18b8e919dda4",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "317873",
         "source_line": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T13:30:00+03:00"
       },
       "forecast_source_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 1,
+      "goals_away": 3,
+      "metrics": {
+        "result_log_loss": 0.9337459270995551,
+        "result_brier": 0.5582970296166294,
+        "score_log_loss": 3.1649993546153894,
+        "over_2_5_brier": 0.2063476565257515,
+        "btts_brier": 0.17699257689310582,
+        "accuracy": 1,
+        "observed_score_probability": 0.042214169058472736,
+        "score_outside_support": false
+      }
     },
     {
       "file": "fb6888b454e94ed6b05f311647130878.json",
@@ -8163,7 +8643,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "fbd8628369bc422b9051e74e6db8c5e9.json",
@@ -8192,7 +8672,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "fbdc3c16939f4e2b8907fd592979e793.json",
@@ -8221,7 +8701,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "fc0e726a34064a17bed786f8dc481371.json",
@@ -8250,7 +8730,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "fd714cc205b1419fa88ee5c714bf4ad7.json",
@@ -8267,20 +8747,32 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318216",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
-        "score_basis": "",
+        "score_basis": "tff_display_regular_league",
         "score_origin": null,
         "verification": null,
         "kickoff_at_evaluation": "2026-10-31T19:00:00+03:00"
       },
       "forecast_source_sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
-      "status": "pending",
-      "reason": "Awaiting kickoff"
+      "status": "scored",
+      "reason": "Audited 90-minute result matched",
+      "goals_home": 2,
+      "goals_away": 1,
+      "metrics": {
+        "result_log_loss": 0.8744562271093607,
+        "result_brier": 0.5248814199826246,
+        "score_log_loss": 2.5791541091490995,
+        "over_2_5_brier": 0.05673413165373645,
+        "btts_brier": 0.06435304974349262,
+        "accuracy": 1,
+        "observed_score_probability": 0.07583812767656697,
+        "score_outside_support": false
+      }
     },
     {
       "file": "fdc5e17d737744589aca6e7682c571a7.json",
@@ -8338,7 +8830,7 @@
       },
       "forecast_source_sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9",
       "status": "pending",
-      "reason": "Awaiting kickoff"
+      "reason": "Awaiting an audited final result"
     },
     {
       "file": "ff73bd6901364b41a439d97d3f2ca14b.json",
@@ -8355,9 +8847,9 @@
       "identity_basis": "tff_match_id",
       "result_source": {
         "path": "data/tff_1lig/matches_verified.csv",
-        "sha256": "56248a370da2c6bd24104d81ff08a09ac3fc9b3c9ffeb02870ae422a2d9fdf92",
+        "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
         "audit_path": "data/tff_1lig/quality_report.json",
-        "audit_sha256": "5cc8e198aaa6156acef07a5a0f39c3bd4f946ef12fe160f088bd376650030d49",
+        "audit_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
         "allowed_score_basis": "tff_display_regular_league",
         "source_id": "318213",
         "source_line": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",

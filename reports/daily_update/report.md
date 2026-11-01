@@ -1,20 +1,20 @@
 # Sekiz lig günlük işletim raporu
 
-Çalışma: `7cc53df3899744788c682d577f4ffa66`
-Zaman: 2026-10-29T12:11:47.379502+03:00
-Eksik sonuç kontrol tarihi: 2026-10-28
-Çevrimdışı: False
+Çalışma: `27b9e0d243b04f35b23ebad30145f28b`
+Zaman: 2026-11-01T15:50:32.606427+03:00
+Eksik sonuç kontrol tarihi: 2026-10-31
+Çevrimdışı: True
 
 | Lig | Durum | Son skor | Eksik geçmiş sonuç | Erteleme |
 |---|---|---|---:|---:|
-| Premier League | unchanged | 2026-10-25 | 0 | 0 |
-| Championship | unchanged | 2026-10-24 | 0 | 0 |
-| La Liga | unchanged | 2026-10-26 | 0 | 0 |
-| Bundesliga | unchanged | 2026-10-25 | 0 | 0 |
-| Serie A | unchanged | 2026-10-28 | 0 | 0 |
-| Ligue 1 | unchanged | 2026-10-26 | 0 | 0 |
-| Süper Lig | unchanged | 2026-10-26 | 0 | 0 |
-| Türkiye 1. Lig | unchanged | 2026-10-26 | 0 | 1 |
+| Premier League | incomplete | 2026-10-25 | 8 | 0 |
+| Championship | incomplete | 2026-10-24 | 12 | 0 |
+| La Liga | incomplete | 2026-10-26 | 5 | 0 |
+| Bundesliga | incomplete | 2026-10-25 | 7 | 0 |
+| Serie A | incomplete | 2026-10-28 | 5 | 0 |
+| Ligue 1 | incomplete | 2026-10-26 | 6 | 0 |
+| Süper Lig | unchanged | 2026-11-01 | 0 | 0 |
+| Türkiye 1. Lig | unchanged | 2026-10-31 | 0 | 1 |
 
 ## İşlem ayrıntıları
 

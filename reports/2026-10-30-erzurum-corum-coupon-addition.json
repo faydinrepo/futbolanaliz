@@ -1,0 +1,1894 @@
+{
+  "summary": {
+    "model_probability": 0.5743534893412936,
+    "fair_odds": 1.7410880556273207,
+    "offered_odds": 1.65,
+    "break_even_probability": 0.6060606060606061,
+    "model_expected_roi": -0.05231674258686558,
+    "expected_goals": {
+      "home": 1.443,
+      "away": 1.412
+    },
+    "top_scores": [
+      {
+        "home": 1,
+        "away": 1,
+        "probability": 0.1111
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "probability": 0.0864
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "probability": 0.0848
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "probability": 0.084
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "probability": 0.0824
+      }
+    ],
+    "latest_result": "2026-10-26",
+    "recent": {
+      "4123": [
+        {
+          "date": "2026-09-11",
+          "home": "BEŞİKTAŞ A.Ş.",
+          "away": "ERZURUMSPOR FK",
+          "score": "3-0"
+        },
+        {
+          "date": "2026-09-20",
+          "home": "ERZURUMSPOR FK",
+          "away": "SAMSUNSPOR A.Ş.",
+          "score": "1-0"
+        },
+        {
+          "date": "2026-10-10",
+          "home": "CORENDON ALANYASPOR",
+          "away": "ERZURUMSPOR FK",
+          "score": "0-0"
+        },
+        {
+          "date": "2026-10-17",
+          "home": "ERZURUMSPOR FK",
+          "away": "EYÜPSPOR",
+          "score": "2-0"
+        },
+        {
+          "date": "2026-10-24",
+          "home": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+          "away": "ERZURUMSPOR FK",
+          "score": "1-3"
+        }
+      ],
+      "3199": [
+        {
+          "date": "2026-09-12",
+          "home": "SAMSUNSPOR A.Ş.",
+          "away": "ARCA ÇORUM FK",
+          "score": "1-5"
+        },
+        {
+          "date": "2026-09-19",
+          "home": "ARCA ÇORUM FK",
+          "away": "CORENDON ALANYASPOR",
+          "score": "1-2"
+        },
+        {
+          "date": "2026-10-11",
+          "home": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+          "away": "ARCA ÇORUM FK",
+          "score": "0-3"
+        },
+        {
+          "date": "2026-10-16",
+          "home": "ARCA ÇORUM FK",
+          "away": "ÇAYKUR RİZESPOR A.Ş.",
+          "score": "2-1"
+        },
+        {
+          "date": "2026-10-25",
+          "home": "GÖZTEPE A.Ş.",
+          "away": "ARCA ÇORUM FK",
+          "score": "2-0"
+        }
+      ]
+    },
+    "coupon": {
+      "original_probability": 0.02044567792881396,
+      "new_probability": 0.01174304646036257,
+      "original_odds": 25.65136413504,
+      "new_odds": 42.324750822816,
+      "new_fair_odds": 85.1567779600801,
+      "new_return_50": 2116.2375411408,
+      "new_model_expected_roi": -0.5029784846644028
+    }
+  },
+  "baseline": {
+    "league": "Süper Lig",
+    "date": "2026-10-31",
+    "home": "ERZURUMSPOR FK",
+    "away": "ARCA ÇORUM FK",
+    "model": "tff_superlig_time_ordered_poisson_v1",
+    "latest_result": "2026-10-26",
+    "fixture_date_origin": "TFF official",
+    "staleness_days": 5,
+    "unknown_teams": [],
+    "earlier_fixtures_without_scores": 0,
+    "forecast_generated_at": "2026-10-30T21:56:38.073950+03:00",
+    "pending_prior_fixtures": 1,
+    "earlier_officially_postponed_fixtures": 0,
+    "expected_goals": {
+      "home": 1.443,
+      "away": 1.412
+    },
+    "probabilities": {
+      "home_win": 0.39,
+      "draw": 0.2368,
+      "away_win": 0.3732
+    },
+    "double_chance": {
+      "home_or_draw": 0.6268,
+      "away_or_draw": 0.61,
+      "either_team_wins": 0.7632
+    },
+    "total_goals": {
+      "over_0_5": 0.9455,
+      "over_1_5": 0.7783,
+      "over_2_5": 0.5479,
+      "over_3_5": 0.3207
+    },
+    "both_teams_score": 0.5744,
+    "clean_sheet": {
+      "home": 0.2445,
+      "away": 0.2357
+    },
+    "win_by_two_or_more": {
+      "home": 0.184,
+      "away": 0.173
+    },
+    "top_scores": [
+      {
+        "home": 1,
+        "away": 1,
+        "probability": 0.1111
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "probability": 0.0864
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "probability": 0.0848
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "probability": 0.084
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "probability": 0.0824
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "probability": 0.0612
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "probability": 0.0582
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "probability": 0.0566
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "probability": 0.0545
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "probability": 0.0416
+      }
+    ],
+    "warning": "Research baseline; team news, injuries and corners are absent",
+    "source_terms": "TFF attributed non-commercial research",
+    "historical_test": {
+      "matches": 306,
+      "log_loss": 1.0010381469493197,
+      "baseline_log_loss": 1.0877008055192101
+    },
+    "mode": "comprehensive",
+    "event_data": {
+      "status": "unavailable",
+      "reason": "No complete event dataset for this league"
+    },
+    "comprehensive": {
+      "team_goals": {
+        "home": {
+          "exact": {
+            "0": 0.2357,
+            "1": 0.3384,
+            "2": 0.2464,
+            "3": 0.1198,
+            "4": 0.0435,
+            "5_plus": 0.0164
+          },
+          "over_0_5": 0.7643,
+          "over_1_5": 0.426,
+          "over_2_5": 0.1796
+        },
+        "away": {
+          "exact": {
+            "0": 0.2445,
+            "1": 0.342,
+            "2": 0.2426,
+            "3": 0.1151,
+            "4": 0.0408,
+            "5_plus": 0.0149
+          },
+          "over_0_5": 0.7555,
+          "over_1_5": 0.4135,
+          "over_2_5": 0.1708
+        }
+      },
+      "exact_total_goals": {
+        "0": 0.0545,
+        "1": 0.1672,
+        "2": 0.2304,
+        "3": 0.2272,
+        "4": 0.158,
+        "5": 0.0926,
+        "6_plus": 0.0702
+      },
+      "winning_margin": {
+        "away_by_3_plus": 0.0637,
+        "away_by_2": 0.1092,
+        "away_by_1": 0.2002,
+        "draw": 0.2368,
+        "home_by_1": 0.206,
+        "home_by_2": 0.1149,
+        "home_by_3_plus": 0.0691
+      },
+      "result_and_both_teams_score": {
+        "home_win": {
+          "yes": 0.2,
+          "no": 0.19
+        },
+        "draw": {
+          "yes": 0.1822,
+          "no": 0.0545
+        },
+        "away_win": {
+          "yes": 0.1921,
+          "no": 0.1811
+        }
+      },
+      "combination_markets": {
+        "result_and_total_goals_2_5": {
+          "1_under": 0.146,
+          "1_over": 0.2441,
+          "X_under": 0.1656,
+          "X_over": 0.0712,
+          "2_under": 0.1406,
+          "2_over": 0.2326
+        },
+        "total_goals_2_5_and_btts": {
+          "under_yes": 0.1111,
+          "under_no": 0.341,
+          "over_yes": 0.4633,
+          "over_no": 0.0846
+        }
+      },
+      "historical_test": {
+        "season": "2025-26",
+        "matches": 306,
+        "one_x_two_log_loss": 1.001,
+        "baseline_log_loss": 1.0877,
+        "over_2_5_brier": 0.2475,
+        "both_teams_score_brier": 0.2539
+      },
+      "unavailable": [
+        "corners",
+        "shots",
+        "xG",
+        "player_goal_probabilities",
+        "player_card_probabilities",
+        "injuries",
+        "lineups"
+      ],
+      "scope_note": "90-minute full-time score model; detailed views are derived, not separately validated markets",
+      "provenance": {
+        "model_data_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "calibration_temperature": 0.85
+      },
+      "market_backtest": {
+        "status": "held_out_2025_26",
+        "markets": {
+          "result": {
+            "test_matches": 306,
+            "selections": 3,
+            "model_log_loss": 1.00104,
+            "baseline_log_loss": 1.09223,
+            "model_brier": 0.59823,
+            "baseline_brier": 0.66207
+          },
+          "total_goals_2_5": {
+            "test_matches": 306,
+            "selections": 2,
+            "model_log_loss": 0.68809,
+            "baseline_log_loss": 0.69247,
+            "model_brier": 0.49496,
+            "baseline_brier": 0.49932
+          },
+          "both_teams_score": {
+            "test_matches": 306,
+            "selections": 2,
+            "model_log_loss": 0.7012,
+            "baseline_log_loss": 0.68963,
+            "model_brier": 0.50787,
+            "baseline_brier": 0.49648
+          },
+          "result_and_total_goals_2_5": {
+            "test_matches": 306,
+            "selections": 6,
+            "model_log_loss": 1.60644,
+            "baseline_log_loss": 1.6989,
+            "model_brier": 0.76222,
+            "baseline_brier": 0.80692
+          },
+          "result_and_btts": {
+            "test_matches": 306,
+            "selections": 6,
+            "model_log_loss": 1.68673,
+            "baseline_log_loss": 1.76845,
+            "model_brier": 0.80079,
+            "baseline_brier": 0.82732
+          },
+          "total_goals_2_5_and_btts": {
+            "test_matches": 306,
+            "selections": 4,
+            "model_log_loss": 1.2779,
+            "baseline_log_loss": 1.2766,
+            "model_brier": 0.69912,
+            "baseline_brier": 0.69571
+          }
+        },
+        "baseline": "Validation-season league frequency with one pseudo-count per selection"
+      }
+    },
+    "scorer_candidates": {
+      "status": "candidate_ranking",
+      "home": [
+        {
+          "player": "EREN TOZLU",
+          "season_goals": 3
+        },
+        {
+          "player": "MIGUEL FILIPE NUNES CARDOSO",
+          "season_goals": 3
+        },
+        {
+          "player": "AMAR GERXHALIU",
+          "season_goals": 1
+        }
+      ],
+      "away": [
+        {
+          "player": "ALEXANDROS KYZIRIDIS",
+          "season_goals": 4
+        },
+        {
+          "player": "CENGİZ ÜNDER",
+          "season_goals": 4
+        },
+        {
+          "player": "JESUS ANDRES RAMIREZ DIAZ",
+          "season_goals": 4
+        }
+      ],
+      "as_of": "2026-10-26T05:50:00Z",
+      "source_url": "https://www.tff.org/default.aspx?pageID=821",
+      "method": "Current-season official scorer leaderboard, ordered by goals",
+      "caveat": "Lineups and availability unverified; no player scoring probabilities or backtest"
+    },
+    "yellow_cards": {
+      "status": "research_model",
+      "expected_yellow": {
+        "home": 1.87,
+        "away": 2.18,
+        "total": 4.04
+      },
+      "total_yellow": {
+        "over_2_5": 0.7682,
+        "over_3_5": 0.5749,
+        "over_4_5": 0.3796,
+        "over_5_5": 0.2217
+      },
+      "latest_card_result": "2026-10-26",
+      "staleness_days": 5,
+      "current_season_detail_gaps": 0,
+      "historical_test": {
+        "matches": 104,
+        "poisson_log_loss": 2.4817,
+        "baseline_log_loss": 2.4763,
+        "over_4_5_brier": 0.2422
+      },
+      "player_candidates": {
+        "home": [
+          {
+            "player": "ELISHA OWUSU",
+            "season_yellow": 2
+          },
+          {
+            "player": "AMAR GERXHALIU",
+            "season_yellow": 1
+          },
+          {
+            "player": "BRANDON BAIYE",
+            "season_yellow": 1
+          }
+        ],
+        "away": [
+          {
+            "player": "GÖKHAN SAZDAĞI",
+            "season_yellow": 3
+          },
+          {
+            "player": "CENGİZ ÜNDER",
+            "season_yellow": 2
+          },
+          {
+            "player": "SEBASTIAN ANDREI BORZA",
+            "season_yellow": 2
+          }
+        ]
+      },
+      "player_candidate_note": "Season yellow-card ranking only; no lineup or player-card probability",
+      "scope_note": "Unvalidated market forecast; no referee, lineup or player card features"
+    },
+    "match_context": {
+      "home_last_8_home": {
+        "matches": 4,
+        "wins": 3,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 4,
+        "goals_against": 4
+      },
+      "away_last_8_away": {
+        "matches": 5,
+        "wins": 2,
+        "draws": 1,
+        "losses": 2,
+        "goals_for": 12,
+        "goals_against": 11
+      },
+      "head_to_head_last_5": [],
+      "psychological_effect": "unmeasured",
+      "scope_note": "Historical descriptions; no causal derby or psychology coefficient",
+      "schedule": {
+        "home_rest_days": 7,
+        "home_league_matches_14d": 2,
+        "away_rest_days": 6,
+        "away_league_matches_14d": 1,
+        "rest_difference_scaled": 0.14285714285714285,
+        "congestion_difference": -1,
+        "coverage": "League matches only; actual rest may be shorter and workload higher",
+        "active_in_score_forecast": false,
+        "test_matches": 306,
+        "baseline_log_loss": 1.001,
+        "schedule_log_loss": 1.0144
+      },
+      "all_competition_schedule": {
+        "status": "partial_current_season",
+        "source_as_of": "2026-10-29",
+        "uefa_status": "partial_current_season",
+        "source_sha256": "038d1228d55910937572402ca8bd0d7aabd5f5bce33092da9343fb41dcc7e5fb",
+        "licence": "ODbL base + SportScore attributed local personal research; no bulk redistribution",
+        "source_note": "Limited cross-source additions; unqueried scores remain single-source; independent upstream origin unproven",
+        "attribution_html": "<a href=\"https://sportscore.com/\" rel=\"dofollow\" title=\"Sports data by SportScore\">Powered by SportScore</a>",
+        "cup_status": "partial_current_season",
+        "cup_source_sha256": "6d08267d30c72ffbda67cb33af79953f27f80a428a48dc7218d1b6539bce1ce0",
+        "international_player_workload": "partial_turkey_minutes_in_separate_player_context",
+        "international_calendar": {
+          "status": "calendar_only",
+          "source_url": "https://inside.fifa.com/tournament-organisation/international-match-calendars",
+          "window": {
+            "start": "2026-09-21",
+            "end": "2026-10-06",
+            "max_matches_per_team": 4
+          },
+          "days_since_window_end": 25,
+          "player_appearances_known": false
+        },
+        "home": {
+          "status": "partial",
+          "uefa_alias_status": "unmapped",
+          "last_completed_match": "2026-10-24",
+          "days_since_last_completed": 7,
+          "completed_matches_14d_min": 2,
+          "continental_matches_14d": [],
+          "cup_matches_14d": [],
+          "unresolved_continental_fixtures_14d": [],
+          "unresolved_cup_fixtures_14d": []
+        },
+        "away": {
+          "status": "partial",
+          "uefa_alias_status": "unmapped",
+          "last_completed_match": "2026-10-25",
+          "days_since_last_completed": 6,
+          "completed_matches_14d_min": 1,
+          "continental_matches_14d": [],
+          "cup_matches_14d": [],
+          "unresolved_continental_fixtures_14d": [],
+          "unresolved_cup_fixtures_14d": []
+        }
+      },
+      "national_player_workload": {
+        "status": "partial_observed_player_workload",
+        "national_teams": [
+          "Turkey"
+        ],
+        "archive_through": "2026-10-05",
+        "archive_snapshot_utc": "2026-10-28T07:36:23.917041+00:00",
+        "national_source_sha256": "19454673f9bcf8da997ce2aacbbafb6f944f36c9ce7928f9e5bb200fdab16ef3",
+        "lineup_source_sha256": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1",
+        "lineup_basis": "latest recorded club starting XI; future lineup is not inferred",
+        "active_in_score_forecast": false,
+        "limitations": [
+          "Turkey senior internationals only; foreign national teams absent",
+          "No added-time or travel measurement; match dates follow TFF venue dates",
+          "Partial workload must not be interpreted as total player fatigue"
+        ],
+        "experiment": {
+          "selected_weight": 0.0,
+          "test_baseline": {
+            "matches": 81,
+            "one_x_two_log_loss": 0.9696373199148673,
+            "exact_score_log_loss": 3.0656297806702595,
+            "matches_with_observed_minutes": 7
+          },
+          "test_workload": {
+            "matches": 81,
+            "one_x_two_log_loss": 0.9696373199148673,
+            "exact_score_log_loss": 3.0656297806702595,
+            "matches_with_observed_minutes": 7
+          },
+          "active_in_score_forecast": false
+        },
+        "home": {
+          "lineup_date": "2026-10-24",
+          "lineup_match_id": "317856",
+          "observed_players": [],
+          "players_without_national_coverage": 11,
+          "observed_minutes_14d": 0,
+          "observed_minutes_28d": 0
+        },
+        "away": {
+          "lineup_date": "2026-10-25",
+          "lineup_match_id": "317860",
+          "observed_players": [
+            {
+              "player_id": "953200",
+              "player": "ÇAĞLAR SÖYÜNCÜ",
+              "national_minutes_14d": 0,
+              "national_minutes_28d": 0,
+              "last_national_appearance": "2026-06-25"
+            },
+            {
+              "player_id": "1145571",
+              "player": "BERAT AYBERK ÖZDEMİR",
+              "national_minutes_14d": 0,
+              "national_minutes_28d": 0,
+              "last_national_appearance": "2024-06-04"
+            },
+            {
+              "player_id": "1087749",
+              "player": "CENGİZ ÜNDER",
+              "national_minutes_14d": 0,
+              "national_minutes_28d": 0,
+              "last_national_appearance": "2023-09-12"
+            }
+          ],
+          "players_without_national_coverage": 8,
+          "observed_minutes_14d": 0,
+          "observed_minutes_28d": 0
+        }
+      },
+      "multi_comp_schedule_test": {
+        "active_in_score_forecast": false,
+        "test_matches": 306,
+        "baseline_log_loss": 1.001,
+        "schedule_log_loss": 1.0086,
+        "limitations": [
+          "2025/26 UEFA Europa and Conference league phase absent from open archive",
+          "Date-only experiment excludes player minutes; separate Turkey-minute experiment available",
+          "Foreign national-team appearances/minutes and travel absent",
+          "Cup displayed results do not establish 90-minute goal scores",
+          "Workload dates are a lower bound, not a causal fatigue measurement"
+        ]
+      },
+      "tested_adjustment": {
+        "active_in_score_forecast": false,
+        "baseline_test_log_loss": 1.001,
+        "context_test_log_loss": 1.0052,
+        "test_matches": 306
+      },
+      "official_lineup_test": {
+        "active_in_score_forecast": false,
+        "selected_weight": 0.0,
+        "test_matches": 81,
+        "baseline_log_loss": 0.9696,
+        "lineup_log_loss": 0.9696
+      },
+      "player_context_test": {
+        "active_in_score_forecast": false,
+        "selected_weight": 0.0,
+        "test_matches": 81,
+        "baseline_log_loss": 0.9696,
+        "player_log_loss": 0.9696
+      }
+    },
+    "environment": {
+      "status": "unavailable",
+      "reason": "No source-bound pre-match weather file was supplied"
+    },
+    "team_news": {
+      "status": "unavailable",
+      "reason": "No sourced pre-match team-news file was supplied"
+    },
+    "corners": {
+      "status": "statistical_context",
+      "method": "calibrated_cross_league_prior_negative_binomial_v1",
+      "validated": false,
+      "baseline_basis": "calibrated_cross_league_prior",
+      "baseline_parameters": {
+        "home": 5.61,
+        "away": 4.44,
+        "avg_goals": 1.35,
+        "dispersion_r": 65.0,
+        "elasticity_alpha": 0.25
+      },
+      "observed_corner_matches": 0,
+      "league": "Süper Lig",
+      "home": "ERZURUMSPOR FK",
+      "away": "ARCA ÇORUM FK",
+      "expected_corners": {
+        "home": 5.7,
+        "away": 4.49,
+        "total": 10.19,
+        "rounded_estimate": 10
+      },
+      "total_corners": {
+        "over_7_5": 0.7765,
+        "over_8_5": 0.671,
+        "over_9_5": 0.5551,
+        "over_10_5": 0.4388,
+        "over_11_5": 0.3314
+      },
+      "distribution": {
+        "family": "negative_binomial",
+        "dispersion_r": 65.0,
+        "elasticity_alpha": 0.25
+      },
+      "summary_text": "Korner (kalibre bağlam): beklenen 5.7 + 4.5 = 10.2 (~10 korner); 9,5 üst %55.5.",
+      "scope_note": "Ligin resmî korner veri akışı bulunmadığından 908 maçlık Avrupa eğitim verisi çapraz öncülü (cross-league prior) ve kalibre negatif binom dağılımı uygulanmıştır. İstatistiki varsayım ve referanstır."
+    },
+    "score_distribution": [
+      [
+        0,
+        0,
+        0.054503277473129316
+      ],
+      [
+        0,
+        1,
+        0.08239788402434223
+      ],
+      [
+        0,
+        2,
+        0.0581740097032485
+      ],
+      [
+        0,
+        3,
+        0.027381086662806944
+      ],
+      [
+        0,
+        4,
+        0.009665706953937375
+      ],
+      [
+        0,
+        5,
+        0.0027296474261935856
+      ],
+      [
+        0,
+        6,
+        0.000642389213987264
+      ],
+      [
+        0,
+        7,
+        0.0001295815396588069
+      ],
+      [
+        0,
+        8,
+        2.2871575631864337e-05
+      ],
+      [
+        0,
+        9,
+        3.588364160590961e-06
+      ],
+      [
+        0,
+        10,
+        5.066866315046097e-07
+      ],
+      [
+        0,
+        11,
+        6.504137237519681e-08
+      ],
+      [
+        0,
+        12,
+        7.653346669576918e-09
+      ],
+      [
+        1,
+        0,
+        0.0847785340247792
+      ],
+      [
+        1,
+        1,
+        0.1110730458572889
+      ],
+      [
+        1,
+        2,
+        0.08395994126492176
+      ],
+      [
+        1,
+        3,
+        0.039517895357497244
+      ],
+      [
+        1,
+        4,
+        0.013950081699305852
+      ],
+      [
+        1,
+        5,
+        0.00393957780710379
+      ],
+      [
+        1,
+        6,
+        0.0009271315652938081
+      ],
+      [
+        1,
+        7,
+        0.0001870192292790165
+      ],
+      [
+        1,
+        8,
+        3.3009520170316104e-05
+      ],
+      [
+        1,
+        9,
+        5.17892518836541e-06
+      ],
+      [
+        1,
+        10,
+        7.312781092081492e-07
+      ],
+      [
+        1,
+        11,
+        9.387129806365211e-08
+      ],
+      [
+        1,
+        12,
+        1.1045732280370571e-08
+      ],
+      [
+        2,
+        0,
+        0.06117852949759075
+      ],
+      [
+        2,
+        1,
+        0.08638572241908313
+      ],
+      [
+        2,
+        2,
+        0.056589356126784285
+      ],
+      [
+        2,
+        3,
+        0.028517203731132187
+      ],
+      [
+        2,
+        4,
+        0.010066763887251667
+      ],
+      [
+        2,
+        5,
+        0.002842908052756705
+      ],
+      [
+        2,
+        6,
+        0.000669043720417439
+      ],
+      [
+        2,
+        7,
+        0.0001349582363823234
+      ],
+      [
+        2,
+        8,
+        2.3820580606533557e-05
+      ],
+      [
+        2,
+        9,
+        3.7372553211361595e-06
+      ],
+      [
+        2,
+        10,
+        5.277104622032849e-07
+      ],
+      [
+        2,
+        11,
+        6.774011893017316e-08
+      ],
+      [
+        2,
+        12,
+        7.97090520507973e-09
+      ],
+      [
+        3,
+        0,
+        0.029432076681058773
+      ],
+      [
+        3,
+        1,
+        0.04155888066069387
+      ],
+      [
+        3,
+        2,
+        0.029341126358258456
+      ],
+      [
+        3,
+        3,
+        0.012813810756005753
+      ],
+      [
+        3,
+        4,
+        0.004842969732892523
+      ],
+      [
+        3,
+        5,
+        0.001367680597965826
+      ],
+      [
+        3,
+        6,
+        0.0003218669399872119
+      ],
+      [
+        3,
+        7,
+        6.492639157175922e-05
+      ],
+      [
+        3,
+        8,
+        1.1459725507564653e-05
+      ],
+      [
+        3,
+        9,
+        1.7979377093839116e-06
+      ],
+      [
+        3,
+        10,
+        2.538736206396673e-07
+      ],
+      [
+        3,
+        11,
+        3.2588759342694106e-08
+      ],
+      [
+        3,
+        12,
+        3.834683427992427e-09
+      ],
+      [
+        4,
+        0,
+        0.010619499335062945
+      ],
+      [
+        4,
+        1,
+        0.014995017522029728
+      ],
+      [
+        4,
+        2,
+        0.010586683203772988
+      ],
+      [
+        4,
+        3,
+        0.004982893421871244
+      ],
+      [
+        4,
+        4,
+        0.0016320910591227044
+      ],
+      [
+        4,
+        5,
+        0.0004934780293645967
+      ],
+      [
+        4,
+        6,
+        0.000116134032681855
+      ],
+      [
+        4,
+        7,
+        2.3426337855665386e-05
+      ],
+      [
+        4,
+        8,
+        4.134827070694111e-06
+      ],
+      [
+        4,
+        9,
+        6.48720731336454e-07
+      ],
+      [
+        4,
+        10,
+        9.160110497089072e-08
+      ],
+      [
+        4,
+        11,
+        1.1758473991506902e-08
+      ],
+      [
+        4,
+        12,
+        1.3836066871879851e-09
+      ],
+      [
+        5,
+        0,
+        0.0030653295001770216
+      ],
+      [
+        5,
+        1,
+        0.004328327364189868
+      ],
+      [
+        5,
+        2,
+        0.0030558570898353526
+      ],
+      [
+        5,
+        3,
+        0.0014383173556843968
+      ],
+      [
+        5,
+        4,
+        0.0005077356584861816
+      ],
+      [
+        5,
+        5,
+        0.00013304251300673097
+      ],
+      [
+        5,
+        6,
+        3.352220901590201e-05
+      ],
+      [
+        5,
+        7,
+        6.762036725496829e-06
+      ],
+      [
+        5,
+        8,
+        1.1935221235977477e-06
+      ],
+      [
+        5,
+        9,
+        1.8725391211018495e-07
+      ],
+      [
+        5,
+        10,
+        2.6440753980650726e-08
+      ],
+      [
+        5,
+        11,
+        3.3940957163793366e-09
+      ],
+      [
+        5,
+        12,
+        3.9937950566804103e-10
+      ],
+      [
+        6,
+        0,
+        0.0007373421169388727
+      ],
+      [
+        6,
+        1,
+        0.001041146820050472
+      ],
+      [
+        6,
+        2,
+        0.0007350635993787094
+      ],
+      [
+        6,
+        3,
+        0.0003459764974072149
+      ],
+      [
+        6,
+        4,
+        0.0001221320204734707
+      ],
+      [
+        6,
+        5,
+        3.4490736883496005e-05
+      ],
+      [
+        6,
+        6,
+        7.531370300239189e-06
+      ],
+      [
+        6,
+        7,
+        1.6265574300277666e-06
+      ],
+      [
+        6,
+        8,
+        2.870928326550606e-07
+      ],
+      [
+        6,
+        9,
+        4.5042529996346526e-08
+      ],
+      [
+        6,
+        10,
+        6.360125889378957e-09
+      ],
+      [
+        6,
+        11,
+        8.164243747576812e-10
+      ],
+      [
+        6,
+        12,
+        9.606775720335053e-11
+      ],
+      [
+        7,
+        0,
+        0.00015202469071702972
+      ],
+      [
+        7,
+        1,
+        0.00021466293552618778
+      ],
+      [
+        7,
+        2,
+        0.00015155490753305105
+      ],
+      [
+        7,
+        3,
+        7.133319636216237e-05
+      ],
+      [
+        7,
+        4,
+        2.5181096010367437e-05
+      ],
+      [
+        7,
+        5,
+        7.111276416820529e-06
+      ],
+      [
+        7,
+        6,
+        1.6735521313159992e-06
+      ],
+      [
+        7,
+        7,
+        3.1323045688478247e-07
+      ],
+      [
+        7,
+        8,
+        5.919260284853611e-08
+      ],
+      [
+        7,
+        9,
+        9.28683786603064e-09
+      ],
+      [
+        7,
+        10,
+        1.3113263830206072e-09
+      ],
+      [
+        7,
+        11,
+        1.683298162617644e-10
+      ],
+      [
+        7,
+        12,
+        1.9807184129601037e-11
+      ],
+      [
+        8,
+        0,
+        2.7426302932637184e-05
+      ],
+      [
+        8,
+        1,
+        3.872667439994262e-05
+      ],
+      [
+        8,
+        2,
+        2.734155080549462e-05
+      ],
+      [
+        8,
+        3,
+        1.2869000708730282e-05
+      ],
+      [
+        8,
+        4,
+        4.5428434295692695e-06
+      ],
+      [
+        8,
+        5,
+        1.282923322031075e-06
+      ],
+      [
+        8,
+        6,
+        3.0192034932317466e-07
+      ],
+      [
+        8,
+        7,
+        6.090280295459234e-08
+      ],
+      [
+        8,
+        8,
+        9.974016275505082e-09
+      ],
+      [
+        8,
+        9,
+        1.6754096153639495e-09
+      ],
+      [
+        8,
+        10,
+        2.3657232555220604e-10
+      ],
+      [
+        8,
+        11,
+        3.0367860060202386e-11
+      ],
+      [
+        8,
+        12,
+        3.5733526548796873e-12
+      ],
+      [
+        9,
+        0,
+        4.398128219275107e-06
+      ],
+      [
+        9,
+        1,
+        6.210274856782852e-06
+      ],
+      [
+        9,
+        2,
+        4.384537225150058e-06
+      ],
+      [
+        9,
+        3,
+        2.0636946696736447e-06
+      ],
+      [
+        9,
+        4,
+        7.28498038266798e-07
+      ],
+      [
+        9,
+        5,
+        2.0573174881243408e-07
+      ],
+      [
+        9,
+        6,
+        4.84164566982696e-08
+      ],
+      [
+        9,
+        7,
+        9.766476253304767e-09
+      ],
+      [
+        9,
+        8,
+        1.723815760118463e-09
+      ],
+      [
+        9,
+        9,
+        2.5094070644134314e-10
+      ],
+      [
+        9,
+        10,
+        3.793713733368465e-11
+      ],
+      [
+        9,
+        11,
+        4.86984128403379e-12
+      ],
+      [
+        9,
+        12,
+        5.730288616533119e-13
+      ],
+      [
+        10,
+        0,
+        6.347621366476182e-07
+      ],
+      [
+        10,
+        1,
+        8.96301140104139e-07
+      ],
+      [
+        10,
+        2,
+        6.328006093705889e-07
+      ],
+      [
+        10,
+        3,
+        2.978438036820692e-07
+      ],
+      [
+        10,
+        4,
+        1.0514085725996567e-07
+      ],
+      [
+        10,
+        5,
+        2.9692341364698895e-08
+      ],
+      [
+        10,
+        6,
+        6.987730227602562e-09
+      ],
+      [
+        10,
+        7,
+        1.409551751332919e-09
+      ],
+      [
+        10,
+        8,
+        2.487906037582461e-10
+      ],
+      [
+        10,
+        9,
+        3.9033221864002646e-11
+      ],
+      [
+        10,
+        10,
+        5.113958258338004e-12
+      ],
+      [
+        10,
+        11,
+        7.028423694063097e-13
+      ],
+      [
+        10,
+        12,
+        8.270268770012332e-14
+      ],
+      [
+        11,
+        0,
+        8.328397694182931e-08
+      ],
+      [
+        11,
+        1,
+        1.1759920634145865e-07
+      ],
+      [
+        11,
+        2,
+        8.302661472206354e-08
+      ],
+      [
+        11,
+        3,
+        3.907860133109164e-08
+      ],
+      [
+        11,
+        4,
+        1.3795007966179711e-08
+      ],
+      [
+        11,
+        5,
+        3.895784154087486e-09
+      ],
+      [
+        11,
+        6,
+        9.168252634363538e-10
+      ],
+      [
+        11,
+        7,
+        1.8494026152271197e-10
+      ],
+      [
+        11,
+        8,
+        3.264257540025297e-11
+      ],
+      [
+        11,
+        9,
+        5.121354538970518e-12
+      ],
+      [
+        11,
+        10,
+        7.231489793010479e-13
+      ],
+      [
+        11,
+        11,
+        8.613067904030779e-14
+      ],
+      [
+        11,
+        12,
+        1.085100754720674e-14
+      ],
+      [
+        12,
+        0,
+        1.001666931105295e-08
+      ],
+      [
+        12,
+        1,
+        1.4143805380324563e-08
+      ],
+      [
+        12,
+        2,
+        9.985716031163917e-09
+      ],
+      [
+        12,
+        3,
+        4.700032839995414e-09
+      ],
+      [
+        12,
+        4,
+        1.65914306706411e-09
+      ],
+      [
+        12,
+        5,
+        4.685508907192368e-10
+      ],
+      [
+        12,
+        6,
+        1.102677347681813e-10
+      ],
+      [
+        12,
+        7,
+        2.2242999313860172e-11
+      ],
+      [
+        12,
+        8,
+        3.925963855854554e-12
+      ],
+      [
+        12,
+        9,
+        6.159517919918506e-13
+      ],
+      [
+        12,
+        10,
+        8.697404295838817e-14
+      ],
+      [
+        12,
+        11,
+        1.1164516218307653e-14
+      ],
+      [
+        12,
+        12,
+        1.218937509904811e-15
+      ]
+    ],
+    "fixture": {
+      "competition": "Süper Lig",
+      "season": "2026-27",
+      "round": "10",
+      "date": "2026-10-31",
+      "time": "13:30",
+      "home_id": "4123",
+      "away_id": "3199",
+      "home": "ERZURUMSPOR FK",
+      "away": "ARCA ÇORUM FK",
+      "ft_home": "",
+      "ft_away": "",
+      "score_basis": "",
+      "tff_match_id": "317873",
+      "source_url": "https://www.tff.org/Default.aspx?pageID=198&hafta=10",
+      "quality_flag": "unscored",
+      "prediction_eligible": "0"
+    },
+    "scheduled_kickoff": "2026-10-31T13:30:00+03:00",
+    "model_provenance": {
+      "model_sha256": "cf6a8193be40868012a28dcd6401908da39a0323e0d072b3f45281ac36c63867",
+      "model_path": "data/model/tff_superlig_model.json",
+      "model_snapshot": {
+        "model": "tff_superlig_time_ordered_poisson_v1",
+        "league": "Süper Lig",
+        "data_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
+        "prior_goals": 10.0,
+        "half_life_days": 180.0,
+        "temperature": 0.85,
+        "state": {
+          "last_date": "2026-10-26",
+          "prior_goals": 10.0,
+          "half_life_days": 180.0,
+          "home_goals": 335.77466526705666,
+          "away_goals": 257.1227334143391,
+          "games": 211.30481113229726,
+          "results": [
+            98.1466103198032,
+            49.71443042641345,
+            63.44377038608059
+          ],
+          "teams": {
+            "3590": {
+              "last_date": "2026-10-26",
+              "gf": 41.68040644757549,
+              "ga": 26.18502698964028,
+              "expected_gf": 32.45187290170024,
+              "expected_ga": 32.232156480616304,
+              "games": 23.31900488256362
+            },
+            "3631": {
+              "last_date": "2026-10-26",
+              "gf": 32.00852118520447,
+              "ga": 37.83095329227804,
+              "expected_gf": 31.954258732003144,
+              "expected_ga": 32.12768925501467,
+              "games": 23.08367291732044
+            },
+            "121": {
+              "last_date": "2025-05-31",
+              "gf": 40.02861955934316,
+              "ga": 57.7259749936203,
+              "expected_gf": 40.79676902179619,
+              "expected_ga": 41.12772635208918,
+              "games": 28.690129554014852
+            },
+            "39": {
+              "last_date": "2026-10-24",
+              "gf": 30.283701631899433,
+              "ga": 31.672165016774603,
+              "expected_gf": 32.30323119180139,
+              "expected_ga": 32.534080290359114,
+              "games": 23.360784115224604
+            },
+            "3591": {
+              "last_date": "2022-05-21",
+              "gf": 22.764362736978214,
+              "ga": 35.159403960677444,
+              "expected_gf": 31.44880625245355,
+              "expected_ga": 31.28206965524376,
+              "games": 23.439585264558588
+            },
+            "72": {
+              "last_date": "2026-05-17",
+              "gf": 26.66143293403491,
+              "ga": 49.39776384182991,
+              "expected_gf": 40.3671569358904,
+              "expected_ga": 40.03975377725806,
+              "games": 28.89665699136956
+            },
+            "3611": {
+              "last_date": "2026-05-16",
+              "gf": 22.603416020054212,
+              "ga": 33.75574350898669,
+              "expected_gf": 32.02856516647074,
+              "expected_ga": 31.99606436138826,
+              "games": 23.165849705486824
+            },
+            "3672": {
+              "last_date": "2026-10-24",
+              "gf": 26.686536435871172,
+              "ga": 38.87259860751617,
+              "expected_gf": 32.513725396623485,
+              "expected_ga": 32.17753127678736,
+              "games": 23.31940903961041
+            },
+            "3603": {
+              "last_date": "2025-05-31",
+              "gf": 32.3157836098587,
+              "ga": 70.9199608888343,
+              "expected_gf": 41.88983744830817,
+              "expected_ga": 41.89082014161862,
+              "games": 29.315193674086224
+            },
+            "3592": {
+              "last_date": "2026-10-26",
+              "gf": 56.26359565798084,
+              "ga": 24.56127813215648,
+              "expected_gf": 32.107897165958086,
+              "expected_ga": 32.360492272643846,
+              "games": 23.24009757663955
+            },
+            "3665": {
+              "last_date": "2026-10-26",
+              "gf": 37.20318901362766,
+              "ga": 29.796596550146322,
+              "expected_gf": 32.356307505095835,
+              "expected_ga": 32.24461460045808,
+              "games": 23.288885911969125
+            },
+            "51": {
+              "last_date": "2026-10-23",
+              "gf": 27.587715782765414,
+              "ga": 30.057171846360262,
+              "expected_gf": 32.46383405759563,
+              "expected_ga": 32.65840904834467,
+              "games": 23.464655549419266
+            },
+            "52": {
+              "last_date": "2026-05-17",
+              "gf": 28.013224578351124,
+              "ga": 45.86336499859567,
+              "expected_gf": 40.021631297486266,
+              "expected_ga": 39.85631162695134,
+              "games": 28.697439837148593
+            },
+            "3688": {
+              "last_date": "2026-10-25",
+              "gf": 35.856907706354065,
+              "ga": 30.27600213990693,
+              "expected_gf": 30.91977528971716,
+              "expected_ga": 31.15175042762608,
+              "games": 22.39481534942248
+            },
+            "3629": {
+              "last_date": "2023-06-07",
+              "gf": 28.761263804126827,
+              "ga": 43.44211602689711,
+              "expected_gf": 36.959947797204585,
+              "expected_ga": 36.52420936267425,
+              "games": 25.72739661181603
+            },
+            "3604": {
+              "last_date": "2026-10-26",
+              "gf": 51.35932355545718,
+              "ga": 24.503837907562616,
+              "expected_gf": 32.248510354830564,
+              "expected_ga": 32.07932709109397,
+              "games": 23.188132705249913
+            },
+            "4879": {
+              "last_date": "2022-05-21",
+              "gf": 15.518001737189847,
+              "ga": 46.00028365802596,
+              "expected_gf": 31.545794072402252,
+              "expected_ga": 31.581850280969235,
+              "games": 23.54832922010131
+            },
+            "3596": {
+              "last_date": "2026-10-26",
+              "gf": 46.241872928337955,
+              "ga": 25.961026185001693,
+              "expected_gf": 32.07995647658344,
+              "expected_ga": 32.42341139705097,
+              "games": 23.24345151523319
+            },
+            "74": {
+              "last_date": "2025-05-31",
+              "gf": 35.24898590498913,
+              "ga": 47.09369351657028,
+              "expected_gf": 41.21771888208731,
+              "expected_ga": 41.45405723741388,
+              "games": 28.936690270922323
+            },
+            "3600": {
+              "last_date": "2026-10-25",
+              "gf": 24.603756749521796,
+              "ga": 29.331399964058942,
+              "expected_gf": 32.46551597319046,
+              "expected_ga": 32.10486259336879,
+              "games": 23.26975377952479
+            },
+            "3617": {
+              "last_date": "2024-05-26",
+              "gf": 22.99786446495068,
+              "ga": 61.804892728049126,
+              "expected_gf": 40.80029227258125,
+              "expected_ga": 40.617765762577505,
+              "games": 28.555406690576515
+            },
+            "3661": {
+              "last_date": "2023-06-07",
+              "gf": 24.434294186559757,
+              "ga": 39.02182505566063,
+              "expected_gf": 29.460188129558194,
+              "expected_ga": 29.63471979976124,
+              "games": 20.360757791796377
+            },
+            "3595": {
+              "last_date": "2024-05-26",
+              "gf": 33.777640234313104,
+              "ga": 40.93184118787145,
+              "expected_gf": 40.903178942659345,
+              "expected_ga": 40.989316804226924,
+              "games": 28.693265617308924
+            },
+            "3623": {
+              "last_date": "2024-05-26",
+              "gf": 25.160253738124972,
+              "ga": 42.671118384481254,
+              "expected_gf": 33.06584247465072,
+              "expected_ga": 32.9162654072487,
+              "games": 23.22311379597134
+            },
+            "3597": {
+              "last_date": "2026-10-24",
+              "gf": 28.45765146354846,
+              "ga": 39.3614242803096,
+              "expected_gf": 32.346570896132185,
+              "expected_ga": 31.989217336948006,
+              "games": 23.181803834047802
+            },
+            "3610": {
+              "last_date": "2026-10-24",
+              "gf": 18.657861759975855,
+              "ga": 40.777429201883415,
+              "expected_gf": 31.06854031443948,
+              "expected_ga": 30.797788123981082,
+              "games": 22.322763523481168
+            },
+            "4824": {
+              "last_date": "2025-06-01",
+              "gf": 15.325028148426176,
+              "ga": 25.79233170383605,
+              "expected_gf": 31.236838830856577,
+              "expected_ga": 31.13878838670448,
+              "games": 21.7824915215053
+            },
+            "3606": {
+              "last_date": "2026-10-25",
+              "gf": 17.874409452117213,
+              "ga": 31.17415113553508,
+              "expected_gf": 26.638342791175294,
+              "expected_ga": 26.30224208126159,
+              "games": 19.197303715783857
+            },
+            "132": {
+              "last_date": "2026-10-23",
+              "gf": 18.007983972691736,
+              "ga": 20.884624363917098,
+              "expected_gf": 26.425674542432265,
+              "expected_ga": 26.943705034526488,
+              "games": 19.35578209281351
+            },
+            "3199": {
+              "last_date": "2026-10-25",
+              "gf": 15.500066758269787,
+              "ga": 12.706503785985044,
+              "expected_gf": 10.57514667093659,
+              "expected_ga": 10.930299434235645,
+              "games": 7.8080011774587605
+            },
+            "3678": {
+              "last_date": "2026-10-24",
+              "gf": 17.3569989921971,
+              "ga": 8.705622440996812,
+              "expected_gf": 10.936171661882298,
+              "expected_ga": 10.73718125512209,
+              "games": 7.852955170709639
+            },
+            "4123": {
+              "last_date": "2026-10-24",
+              "gf": 7.4550557774246,
+              "ga": 9.771382956001483,
+              "expected_gf": 10.65005076145675,
+              "expected_ga": 10.940381428357338,
+              "games": 7.8247979315119975
+            }
+          }
+        },
+        "team_names": {
+          "3590": "BEŞİKTAŞ A.Ş.",
+          "3631": "ÇAYKUR RİZESPOR A.Ş.",
+          "3611": "MISIRLI.COM.TR FATİH KARAGÜMRÜK",
+          "3672": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+          "3591": "ALTAY",
+          "72": "ZECORNER KAYSERİSPOR",
+          "121": "ATAKAŞ HATAYSPOR",
+          "39": "KASIMPAŞA A.Ş.",
+          "3665": "İSTANBUL BAŞAKŞEHİR FK",
+          "51": "CORENDON ALANYASPOR",
+          "52": "HESAP.COM ANTALYASPOR",
+          "3688": "GÖZTEPE A.Ş.",
+          "3603": "ADANA DEMİRSPOR A.Ş.",
+          "3592": "FENERBAHÇE A.Ş.",
+          "4879": "ÖZNUR KABLO YENİ MALATYASPOR",
+          "3596": "TRABZONSPOR A.Ş.",
+          "74": "NET GLOBAL SİVASSPOR",
+          "3600": "TÜMOSAN KONYASPOR",
+          "3629": "BITEXEN GİRESUNSPOR",
+          "3604": "GALATASARAY A.Ş.",
+          "3617": "İSTANBULSPOR A.Ş.",
+          "3595": "MKE ANKARAGÜCÜ",
+          "3661": "HANGİKREDİ ÜMRANİYESPOR",
+          "3623": "SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.",
+          "3597": "SAMSUNSPOR A.Ş.",
+          "3610": "EYÜPSPOR",
+          "4824": "SİPAY BODRUM FK",
+          "3606": "GENÇLERBİRLİĞİ",
+          "132": "KOCAELİSPOR",
+          "3199": "ARCA ÇORUM FK",
+          "3678": "AMED SPORTİF FAALİYETLER",
+          "4123": "ERZURUMSPOR FK"
+        },
+        "test_matches": 306,
+        "test_log_loss": 1.0010381469493197,
+        "test_baseline_log_loss": 1.0877008055192101
+      },
+      "source": {
+        "path": "data/tff_superlig/matches_verified.csv",
+        "sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57"
+      },
+      "model_source_code": {
+        "train_goal_model.py": "\"\"\"Train and backtest a time-ordered Poisson score model on verified-format league scores.\n\nUsage: python scripts/train_goal_model.py\nThe 2024/25 season selects parameters; 2025/26 is held out for reporting.\nNeither season is shuffled, and matches on the same calendar day are predicted\nbefore any of that day's results update the model.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport csv\nimport hashlib\nimport json\nimport math\nfrom collections import defaultdict\nfrom datetime import date\nfrom pathlib import Path\n\n\nROOT = Path(__file__).resolve().parents[1]\nCURATED = ROOT / \"data/matches_curated.csv\"\nLEAGUES = (\"Premier League\", \"Championship\", \"La Liga\", \"Bundesliga\", \"Serie A\", \"Ligue 1\")\nFIRST_SEASON = \"2021-22\"\nVALIDATION_SEASON = \"2024-25\"\nTEST_SEASON = \"2025-26\"\nGOAL_LIMIT = 12\n\n\ndef read_matches() -> list[dict]:\n    enrichment = json.loads((ROOT / \"data/validation/openligadb/enrichment_report.json\").read_text(\n        encoding=\"utf-8\"))\n    if hashlib.sha256(CURATED.read_bytes()).hexdigest() != enrichment[\"curated_sha256\"]:\n        raise ValueError(\"Curated table differs from the pinned enrichment report\")\n    rows = []\n    with CURATED.open(encoding=\"utf-8\", newline=\"\") as file:\n        for row in csv.DictReader(file):\n            if row[\"competition\"] not in LEAGUES or row[\"prediction_eligible\"] != \"1\":\n                continue\n            row[\"match_date\"] = date.fromisoformat(row[\"date\"])\n            row[\"goals_home\"] = int(row[\"ft_home\"])\n            row[\"goals_away\"] = int(row[\"ft_away\"])\n            rows.append(row)\n    return sorted(rows, key=lambda row: (row[\"competition\"], row[\"match_date\"], row[\"home\"], row[\"away\"]))\n\n\ndef poisson(goal_count: int, rate: float) -> float:\n    return math.exp(-rate + goal_count * math.log(rate) - math.lgamma(goal_count + 1))\n\n\ndef score_probabilities(home_rate: float, away_rate: float) -> tuple[list[float], list[tuple[int, int, float]]]:\n    home_probs = [poisson(goals, home_rate) for goals in range(GOAL_LIMIT + 1)]\n    away_probs = [poisson(goals, away_rate) for goals in range(GOAL_LIMIT + 1)]\n    scores = [(home, away, home_probs[home] * away_probs[away])\n              for home in range(GOAL_LIMIT + 1) for away in range(GOAL_LIMIT + 1)]\n    total = sum(prob for _, _, prob in scores)\n    scores = [(home, away, prob / total) for home, away, prob in scores]\n    outcome = [sum(prob for home, away, prob in scores if home > away),\n               sum(prob for home, away, prob in scores if home == away),\n               sum(prob for home, away, prob in scores if home < away)]\n    return outcome, scores\n\n\ndef temperature_scale(probabilities: list[float], temperature: float) -> list[float]:\n    adjusted = [max(prob, 1e-12) ** (1.0 / temperature) for prob in probabilities]\n    total = sum(adjusted)\n    return [prob / total for prob in adjusted]\n\n\ndef calibrated_score_probabilities(home_rate: float, away_rate: float, temperature: float) -> tuple[list[float], list[tuple[int, int, float]]]:\n    \"\"\"Preserve the score distribution while calibrating its 1-X-2 marginals.\"\"\"\n    raw_outcomes, raw_scores = score_probabilities(home_rate, away_rate)\n    outcomes = temperature_scale(raw_outcomes, temperature)\n    scores = [(home, away, probability * outcomes[outcome_index(home, away)]\n               / raw_outcomes[outcome_index(home, away)])\n              for home, away, probability in raw_scores]\n    return outcomes, scores\n\n\ndef outcome_index(home: int, away: int) -> int:\n    return 0 if home > away else 1 if home == away else 2\n\n\ndef log_loss(probabilities: list[float], outcome: int) -> float:\n    return -math.log(max(probabilities[outcome], 1e-12))\n\n\ndef brier(probabilities: list[float], outcome: int) -> float:\n    return sum((prob - int(index == outcome)) ** 2 for index, prob in enumerate(probabilities))\n\n\nclass RunningLeague:\n    def __init__(self, prior_goals: float, half_life_days: float) -> None:\n        self.prior_goals = prior_goals\n        self.half_life_days = half_life_days\n        self.last_date: date | None = None\n        self.home_goals = 0.0\n        self.away_goals = 0.0\n        self.games = 0.0\n        self.results = [0.0, 0.0, 0.0]\n        self.teams: dict[str, dict] = {}\n\n    def decay(self, day: date) -> None:\n        if self.last_date is not None and day > self.last_date:\n            factor = 0.5 ** ((day - self.last_date).days / self.half_life_days)\n            self.home_goals *= factor\n            self.away_goals *= factor\n            self.games *= factor\n            self.results = [value * factor for value in self.results]\n        self.last_date = day\n\n    def team(self, name: str, day: date) -> dict:\n        state = self.teams.setdefault(name, {\"last_date\": None, \"gf\": 0.0, \"ga\": 0.0,\n                                             \"expected_gf\": 0.0, \"expected_ga\": 0.0,\n                                             \"games\": 0.0})\n        previous = state[\"last_date\"]\n        if previous is not None and day > previous:\n            factor = 0.5 ** ((day - previous).days / self.half_life_days)\n            for field in (\"gf\", \"ga\", \"expected_gf\", \"expected_ga\", \"games\"):\n                state[field] *= factor\n        state[\"last_date\"] = day\n        return state\n\n    def league_means(self) -> tuple[float, float]:\n        # Priors stabilize promoted teams and the first matches of a season.\n        prior_games = 30.0\n        return ((1.45 * prior_games + self.home_goals) / (prior_games + self.games),\n                (1.15 * prior_games + self.away_goals) / (prior_games + self.games))\n\n    def predict(self, row: dict) -> tuple[list[float], list[float], float, float]:\n        day = row[\"match_date\"]\n        self.decay(day)\n        home = self.team(row[\"home\"], day)\n        away = self.team(row[\"away\"], day)\n        league_home, league_away = self.league_means()\n        prior = self.prior_goals\n        home_attack = (prior + home[\"gf\"]) / (prior + home[\"expected_gf\"])\n        home_defense = (prior + home[\"ga\"]) / (prior + home[\"expected_ga\"])\n        away_attack = (prior + away[\"gf\"]) / (prior + away[\"expected_gf\"])\n        away_defense = (prior + away[\"ga\"]) / (prior + away[\"expected_ga\"])\n        rate_home = min(4.0, max(0.2, league_home * home_attack * away_defense))\n        rate_away = min(4.0, max(0.2, league_away * away_attack * home_defense))\n        probabilities, _ = score_probabilities(rate_home, rate_away)\n        baseline = [(10.0 + value) / (30.0 + sum(self.results)) for value in self.results]\n        return probabilities, baseline, rate_home, rate_away\n\n    def update(self, row: dict) -> None:\n        day = row[\"match_date\"]\n        self.decay(day)\n        home = self.team(row[\"home\"], day)\n        away = self.team(row[\"away\"], day)\n        league_home, league_away = self.league_means()\n        goals_home, goals_away = row[\"goals_home\"], row[\"goals_away\"]\n        home[\"gf\"] += goals_home\n        home[\"ga\"] += goals_away\n        home[\"expected_gf\"] += league_home\n        home[\"expected_ga\"] += league_away\n        home[\"games\"] += 1\n        away[\"gf\"] += goals_away\n        away[\"ga\"] += goals_home\n        away[\"expected_gf\"] += league_away\n        away[\"expected_ga\"] += league_home\n        away[\"games\"] += 1\n        self.home_goals += goals_home\n        self.away_goals += goals_away\n        self.games += 1\n        self.results[outcome_index(goals_home, goals_away)] += 1\n\n    def export(self) -> dict:\n        return {\"last_date\": str(self.last_date), \"prior_goals\": self.prior_goals,\n                \"half_life_days\": self.half_life_days, \"home_goals\": self.home_goals,\n                \"away_goals\": self.away_goals, \"games\": self.games,\n                \"results\": self.results,\n                \"teams\": {name: {**state, \"last_date\": str(state[\"last_date\"])}\n                          for name, state in self.teams.items()}}\n\n\ndef run(matches: list[dict], prior: float, half_life: float,\n        league_names: tuple[str, ...] = LEAGUES) -> tuple[list[dict], dict[str, RunningLeague]]:\n    leagues = {name: RunningLeague(prior, half_life) for name in league_names}\n    predictions = []\n    groups: dict[tuple[str, date], list[dict]] = defaultdict(list)\n    for row in matches:\n        groups[(row[\"competition\"], row[\"match_date\"])].append(row)\n    for (league_name, _), day_matches in sorted(groups.items()):\n        model = leagues[league_name]\n        day_predictions = []\n        for row in day_matches:\n            probabilities, baseline, rate_home, rate_away = model.predict(row)\n            if row[\"season\"] in (VALIDATION_SEASON, TEST_SEASON):\n                day_predictions.append({\"competition\": league_name, \"season\": row[\"season\"],\n                                        \"date\": row[\"date\"], \"home\": row[\"home\"], \"away\": row[\"away\"],\n                                        \"goals_home\": row[\"goals_home\"], \"goals_away\": row[\"goals_away\"],\n                                        \"outcome\": outcome_index(row[\"goals_home\"], row[\"goals_away\"]),\n                                        \"p_home\": probabilities[0], \"p_draw\": probabilities[1],\n                                        \"p_away\": probabilities[2], \"base_home\": baseline[0],\n                                        \"base_draw\": baseline[1], \"base_away\": baseline[2],\n                                        \"expected_goals_home\": rate_home,\n                                        \"expected_goals_away\": rate_away,\n                                        \"source_id\": row[\"source_id\"], \"source_line\": row[\"source_line\"]})\n        predictions.extend(day_predictions)\n        for row in day_matches:\n            model.update(row)\n    return predictions, leagues\n\n\ndef summarize(predictions: list[dict], season: str, temperature: float) -> dict:\n    selected = [row for row in predictions if row[\"season\"] == season]\n    per_league = defaultdict(list)\n    for row in selected:\n        per_league[row[\"competition\"]].append(row)\n\n    def metrics(rows: list[dict]) -> dict:\n        model_log, base_log, model_brier, base_brier = [], [], [], []\n        score_log, total_goal_error, over_25_brier, btts_brier = [], [], [], []\n        calibration_bins = [[0.0, 0.0, 0] for _ in range(10)]\n        for row in rows:\n            probabilities = temperature_scale([row[\"p_home\"], row[\"p_draw\"], row[\"p_away\"]], temperature)\n            baseline = [row[\"base_home\"], row[\"base_draw\"], row[\"base_away\"]]\n            model_log.append(log_loss(probabilities, row[\"outcome\"]))\n            base_log.append(log_loss(baseline, row[\"outcome\"]))\n            model_brier.append(brier(probabilities, row[\"outcome\"]))\n            base_brier.append(brier(baseline, row[\"outcome\"]))\n            total_goal_error.append(abs(row[\"expected_goals_home\"] + row[\"expected_goals_away\"]\n                                        - row[\"goals_home\"] - row[\"goals_away\"]))\n            _, scores = calibrated_score_probabilities(row[\"expected_goals_home\"],\n                                                       row[\"expected_goals_away\"], temperature)\n            observed_score = next((prob for home, away, prob in scores\n                                   if home == row[\"goals_home\"] and away == row[\"goals_away\"]), 0.0)\n            score_log.append(-math.log(max(observed_score, 1e-12)))\n            over_25 = sum(prob for home, away, prob in scores if home + away >= 3)\n            btts = sum(prob for home, away, prob in scores if home and away)\n            over_25_brier.append((over_25 - int(row[\"goals_home\"] + row[\"goals_away\"] >= 3)) ** 2)\n            btts_brier.append((btts - int(bool(row[\"goals_home\"] and row[\"goals_away\"]))) ** 2)\n            for index, probability in enumerate(probabilities):\n                bin_index = min(9, int(probability * 10))\n                calibration_bins[bin_index][0] += probability\n                calibration_bins[bin_index][1] += int(index == row[\"outcome\"])\n                calibration_bins[bin_index][2] += 1\n        count = len(rows)\n        calibration_error = sum(abs(predicted - observed) for predicted, observed, _ in calibration_bins) / (count * 3)\n        return {\"matches\": count, \"log_loss\": sum(model_log) / count,\n                \"baseline_log_loss\": sum(base_log) / count,\n                \"brier\": sum(model_brier) / count,\n                \"baseline_brier\": sum(base_brier) / count,\n                \"score_log_loss\": sum(score_log) / count,\n                \"total_goals_mae\": sum(total_goal_error) / count,\n                \"over_2_5_brier\": sum(over_25_brier) / count,\n                \"both_teams_score_brier\": sum(btts_brier) / count,\n                \"pooled_calibration_error\": calibration_error}\n\n    return {\"all\": metrics(selected), \"leagues\": {name: metrics(rows) for name, rows in per_league.items()}}\n\n\ndef main() -> None:\n    matches = read_matches()\n    candidates = []\n    for prior in (5.0, 10.0, 20.0, 40.0):\n        for half_life in (180.0, 365.0, 730.0):\n            predictions, _ = run(matches, prior, half_life)\n            for temperature in (0.85, 0.95, 1.0, 1.05, 1.15, 1.30):\n                score = summarize(predictions, VALIDATION_SEASON, temperature)[\"all\"][\"log_loss\"]\n                candidates.append((score, prior, half_life, temperature))\n    validation_loss, prior, half_life, temperature = min(candidates)\n    predictions, leagues = run(matches, prior, half_life)\n    report = {\"model\": \"time_ordered_shrunk_poisson_v1\", \"train_seasons\": [\"2021-22\", \"2022-23\", \"2023-24\"],\n              \"validation_season\": VALIDATION_SEASON, \"test_season\": TEST_SEASON,\n              \"selected_on_validation\": {\"prior_goals\": prior, \"half_life_days\": half_life,\n                                         \"temperature\": temperature, \"log_loss\": validation_loss},\n              \"validation\": summarize(predictions, VALIDATION_SEASON, temperature),\n              \"test\": summarize(predictions, TEST_SEASON, temperature),\n              \"limitations\": [\"Only six domestic leagues have sufficient multi-season open results in this corpus.\",\n                              \"Club aliases across competitions and player/corner/event data are not included.\",\n                              \"This is a research baseline, not a validated betting or financial edge.\"]}\n    output = ROOT / \"data/model\"\n    output.mkdir(parents=True, exist_ok=True)\n    (output / \"metrics.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n    artifact = {\"model\": report[\"model\"], \"trained_through\": max(row[\"season\"] for row in matches),\n                \"data_sha256\": hashlib.sha256(CURATED.read_bytes()).hexdigest(),\n                \"prior_goals\": prior, \"half_life_days\": half_life,\n                \"temperature\": temperature,\n                \"leagues\": {name: model.export() for name, model in leagues.items()}}\n    (output / \"goal_model.json\").write_text(json.dumps(artifact, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n    with (output / \"backtest_predictions.csv\").open(\"w\", encoding=\"utf-8\", newline=\"\") as file:\n        writer = csv.DictWriter(file, fieldnames=list(predictions[0]), lineterminator=\"\\n\")\n        writer.writeheader()\n        writer.writerows(predictions)\n    print(json.dumps({\"selected\": report[\"selected_on_validation\"],\n                      \"validation\": report[\"validation\"][\"all\"],\n                      \"test\": report[\"test\"][\"all\"]}, indent=2))\n\n\nif __name__ == \"__main__\":\n    main()\n",
+        "predict_goal.py": "\"\"\"Inspect match forecasts from tested domestic league models.\n\nThe command refuses stale data by default. The score model covers goals and\nresults; TFF leagues also have a separate research yellow-card model and\nsource-backed player rankings. Corners are an unvalidated heuristic context;\nindividual player probabilities remain unavailable.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport csv\nimport hashlib\nimport json\nimport sys\nfrom collections import Counter\nfrom datetime import date, datetime\nfrom pathlib import Path\nfrom zoneinfo import ZoneInfo\n\nfrom train_goal_model import RunningLeague, calibrated_score_probabilities\nfrom train_tff_cards import RunningCards, poisson_at_least\nfrom match_context import match_context\nfrom match_environment import load_environment\nfrom team_news import availability_scenario, load_team_news\nfrom player_context import load_experiment, player_lineup_scenario\nfrom market_odds import compare_odds, load_odds, market_probabilities\nfrom fixture_kickoffs import verified_kickoff\nfrom event_data_context import event_model_context\nfrom update_guard import generation_token, verify_generation\nfrom corner_stats import calculate_corner_expectation\n\n\nROOT = Path(__file__).resolve().parents[1]\nSCORER_MANIFEST = ROOT / \"data/tff_scorer_leaders_2026-10-26.json\"\nMARKET_BACKTEST = ROOT / \"data/model/market_backtest.json\"\n\n\ndef restore_state(data: dict) -> RunningLeague:\n    model = RunningLeague(data[\"prior_goals\"], data[\"half_life_days\"])\n    model.last_date = date.fromisoformat(data[\"last_date\"])\n    model.home_goals = data[\"home_goals\"]\n    model.away_goals = data[\"away_goals\"]\n    model.games = data[\"games\"]\n    model.results = data[\"results\"]\n    model.teams = {name: {**state, \"last_date\": date.fromisoformat(state[\"last_date\"])}\n                   for name, state in data[\"teams\"].items()}\n    return model\n\n\ndef market_test_evidence(league: str, model_path: Path) -> dict:\n    \"\"\"Use market tests only while their model and prediction sources match.\"\"\"\n    if not MARKET_BACKTEST.exists():\n        return {\"status\": \"unavailable\", \"reason\": \"Market backtest has not been run\"}\n    report = json.loads(MARKET_BACKTEST.read_text(encoding=\"utf-8\"))\n    model_name = model_path.relative_to(ROOT).as_posix()\n    source = next((item for item in report[\"sources\"]\n                   if item[\"model_file\"] == model_name), None)\n    if source is None or hashlib.sha256(model_path.read_bytes()).hexdigest() != source[\"model_sha256\"]:\n        return {\"status\": \"unavailable\", \"reason\": \"Market backtest model version differs\"}\n    backtest = ROOT / source[\"backtest_file\"]\n    if hashlib.sha256(backtest.read_bytes()).hexdigest() != source[\"backtest_sha256\"]:\n        return {\"status\": \"unavailable\", \"reason\": \"Market backtest prediction source differs\"}\n    return {\"status\": \"held_out_2025_26\", \"markets\": report[\"markets\"][league],\n            \"baseline\": report[\"baseline\"]}\n\n\ndef comprehensive_details(scores: list[tuple[int, int, float]], metrics: dict) -> dict:\n    \"\"\"Derive every extra view from the same calibrated full-time score distribution.\"\"\"\n    def chance(predicate) -> float:\n        return round(sum(prob for home, away, prob in scores if predicate(home, away)), 4)\n\n    def goal_counts(side: str) -> dict:\n        goal = (lambda home, away: home) if side == \"home\" else (lambda home, away: away)\n        return {**{str(count): chance(lambda home, away, n=count: goal(home, away) == n)\n                   for count in range(5)},\n                \"5_plus\": chance(lambda home, away: goal(home, away) >= 5)}\n\n    result = {\"home_win\": lambda home, away: home > away,\n              \"draw\": lambda home, away: home == away,\n              \"away_win\": lambda home, away: home < away}\n    both_score = {\"yes\": lambda home, away: home > 0 and away > 0,\n                  \"no\": lambda home, away: home == 0 or away == 0}\n    return {\n        \"team_goals\": {\n            side: {\"exact\": goal_counts(side),\n                   \"over_0_5\": chance(lambda home, away, s=side: (home if s == \"home\" else away) >= 1),\n                   \"over_1_5\": chance(lambda home, away, s=side: (home if s == \"home\" else away) >= 2),\n                   \"over_2_5\": chance(lambda home, away, s=side: (home if s == \"home\" else away) >= 3)}\n            for side in (\"home\", \"away\")},\n        \"exact_total_goals\": {**{str(count): chance(lambda home, away, n=count: home + away == n)\n                                 for count in range(6)},\n                              \"6_plus\": chance(lambda home, away: home + away >= 6)},\n        \"winning_margin\": {\n            \"away_by_3_plus\": chance(lambda home, away: away - home >= 3),\n            \"away_by_2\": chance(lambda home, away: away - home == 2),\n            \"away_by_1\": chance(lambda home, away: away - home == 1),\n            \"draw\": chance(lambda home, away: home == away),\n            \"home_by_1\": chance(lambda home, away: home - away == 1),\n            \"home_by_2\": chance(lambda home, away: home - away == 2),\n            \"home_by_3_plus\": chance(lambda home, away: home - away >= 3)},\n        \"result_and_both_teams_score\": {\n            outcome: {answer: chance(lambda home, away, r=condition, b=btts: r(home, away) and b(home, away))\n                      for answer, btts in both_score.items()}\n            for outcome, condition in result.items()},\n        \"combination_markets\": {\n            market: {selection: round(probability, 4)\n                     for selection, probability in market_probabilities(scores, market).items()}\n            for market in (\"result_and_total_goals_2_5\", \"total_goals_2_5_and_btts\")},\n        \"historical_test\": {\n            \"season\": metrics[\"test_season\"],\n            \"matches\": metrics[\"matches\"],\n            \"one_x_two_log_loss\": round(metrics[\"log_loss\"], 4),\n            \"baseline_log_loss\": round(metrics[\"baseline_log_loss\"], 4),\n            \"over_2_5_brier\": round(metrics[\"over_2_5_brier\"], 4),\n            \"both_teams_score_brier\": round(metrics[\"both_teams_score_brier\"], 4)},\n        \"unavailable\": [\"corners\", \"shots\", \"xG\", \"player_goal_probabilities\",\n                        \"player_card_probabilities\", \"injuries\", \"lineups\"],\n        \"scope_note\": \"90-minute full-time score model; detailed views are derived, not separately validated markets\"\n    }\n\n\ndef apply_validated_player_forecast(output: dict, home_rate: float, away_rate: float,\n                                    temperature: float, metrics: dict) -> None:\n    \"\"\"Replace all score-derived markets together when a player model is validated.\"\"\"\n    output[\"baseline_without_player_context\"] = {\n        \"expected_goals\": output[\"expected_goals\"],\n        \"probabilities\": output[\"probabilities\"],\n        \"both_teams_score\": output[\"both_teams_score\"]}\n    probabilities, scores = calibrated_score_probabilities(home_rate, away_rate, temperature)\n    chance = lambda predicate: round(sum(p for h, a, p in scores if predicate(h, a)), 4)\n    output[\"expected_goals\"] = {\"home\": round(home_rate, 3), \"away\": round(away_rate, 3)}\n    output[\"probabilities\"] = {\"home_win\": round(probabilities[0], 4),\n                               \"draw\": round(probabilities[1], 4),\n                               \"away_win\": round(probabilities[2], 4)}\n    output[\"double_chance\"] = {\n        \"home_or_draw\": round(probabilities[0] + probabilities[1], 4),\n        \"away_or_draw\": round(probabilities[1] + probabilities[2], 4),\n        \"either_team_wins\": round(probabilities[0] + probabilities[2], 4)}\n    output[\"total_goals\"] = {\n        f\"over_{line}_5\": chance(lambda h, a, threshold=line: h + a >= threshold + 1)\n        for line in (0, 1, 2, 3)}\n    output[\"both_teams_score\"] = chance(lambda h, a: h > 0 and a > 0)\n    output[\"clean_sheet\"] = {\"home\": chance(lambda h, a: a == 0),\n                             \"away\": chance(lambda h, a: h == 0)}\n    output[\"win_by_two_or_more\"] = {\"home\": chance(lambda h, a: h - a >= 2),\n                                    \"away\": chance(lambda h, a: a - h >= 2)}\n    output[\"top_scores\"] = [{\"home\": h, \"away\": a, \"probability\": round(p, 4)}\n                            for h, a, p in sorted(scores, key=lambda item: item[2], reverse=True)[:10]]\n    provenance = output[\"comprehensive\"].get(\"provenance\", {})\n    output[\"comprehensive\"] = comprehensive_details(scores, metrics)\n    output[\"comprehensive\"][\"provenance\"] = provenance\n    output[\"player_adjustment_status\"] = \"validated_confirmed_lineups_applied\"\n\n\ndef scorer_candidates(league: str, home: str, away: str, match_date: date) -> dict:\n    \"\"\"Show source-backed candidate names without inventing player probabilities.\"\"\"\n    if league not in (\"Süper Lig\", \"Türkiye 1. Lig\") or not SCORER_MANIFEST.exists():\n        return {\"status\": \"unavailable\", \"reason\": \"No current player scoring source for this league\"}\n    manifest = json.loads(SCORER_MANIFEST.read_text(encoding=\"utf-8\"))\n    snapshot_date = date.fromisoformat(manifest[\"snapshot_utc\"][:10])\n    age = (match_date - snapshot_date).days\n    if not 0 <= age <= 7:\n        return {\"status\": \"unavailable\", \"reason\": \"Player leaderboard is outside its seven-day window\"}\n    source = SCORER_MANIFEST.parent / manifest[\"csv\"]\n    if hashlib.sha256(source.read_bytes()).hexdigest() != manifest[\"sha256\"]:\n        raise ValueError(\"TFF scorer snapshot differs from its pinned manifest\")\n    with source.open(encoding=\"utf-8\", newline=\"\") as file:\n        rows = [row for row in csv.DictReader(file)\n                if row[\"league\"] == league and row[\"season\"] == manifest[\"season\"]]\n    candidates = {}\n    for side, team in ((\"home\", home), (\"away\", away)):\n        selected = sorted((row for row in rows if row[\"team\"] == team),\n                          key=lambda row: (-int(row[\"goals\"]), row[\"player\"]))[:3]\n        candidates[side] = [{\"player\": row[\"player\"], \"season_goals\": int(row[\"goals\"])}\n                            for row in selected]\n    if not all(candidates.values()):\n        return {\"status\": \"unavailable\", \"reason\": \"No exact team match in the TFF scorer snapshot\"}\n    return {\"status\": \"candidate_ranking\", \"home\": candidates[\"home\"],\n            \"away\": candidates[\"away\"], \"as_of\": manifest[\"snapshot_utc\"],\n            \"source_url\": manifest[\"source_urls\"][league],\n            \"method\": \"Current-season official scorer leaderboard, ordered by goals\",\n            \"caveat\": \"Lineups and availability unverified; no player scoring probabilities or backtest\"}\n\n\ndef card_forecast(league: str, home_id: str, away_id: str, match_date: date) -> dict:\n    \"\"\"Use only a fresh, source-pinned, held-out-tested card artifact.\"\"\"\n    slug = {\"Süper Lig\": \"tff_superlig\", \"Türkiye 1. Lig\": \"tff_1lig\"}.get(league)\n    if not slug:\n        return {\"status\": \"unavailable\", \"reason\": \"No card model for this league\"}\n    path = ROOT / \"data/model\" / f\"{slug}_cards.json\"\n    if not path.exists():\n        return {\"status\": \"unavailable\", \"reason\": \"Card event training and backtest are not complete\"}\n    artifact = json.loads(path.read_text(encoding=\"utf-8\"))\n    folder = ROOT / \"data\" / slug\n    for season, key in ((\"2025-26\", \"historical_event_sha256\"),\n                        (\"2026-27\", \"current_event_sha256\")):\n        if hashlib.sha256((folder / f\"events_{season}.csv\").read_bytes()).hexdigest() != artifact[key]:\n            raise ValueError(\"Card model and event source versions differ; rebuild the card model\")\n    players_path = folder / \"events_2026-27_players.csv\"\n    if hashlib.sha256(players_path.read_bytes()).hexdigest() != artifact[\"current_player_event_sha256\"]:\n        raise ValueError(\"Card player events differ from the pinned card model\")\n    model = RunningCards.restore(artifact[\"state\"])\n    age = (match_date - model.last_date).days\n    if not 1 <= age <= 14:\n        return {\"status\": \"unavailable\", \"reason\": \"Card result data are too old or not before kickoff\"}\n    test = artifact[\"test\"]\n    if test[\"matches\"] < 50:\n        return {\"status\": \"unavailable\", \"reason\": \"Held-out card test has too few matches\"}\n    home, away, _ = model.predict(home_id, away_id)\n    total = home + away\n    with (folder / \"events_2026-27.csv\").open(encoding=\"utf-8\", newline=\"\") as file:\n        match_teams = {row[\"tff_match_id\"]: (row[\"home_id\"], row[\"away_id\"])\n                       for row in csv.DictReader(file) if row[\"status\"] == \"complete\"}\n    card_counts: Counter[tuple[str, str, str]] = Counter()\n    with players_path.open(encoding=\"utf-8\", newline=\"\") as file:\n        for row in csv.DictReader(file):\n            teams = match_teams.get(row[\"tff_match_id\"])\n            if teams and row[\"type\"] == \"yellow\" and row[\"player_id\"]:\n                team_id = teams[0] if row[\"side\"] == \"home\" else teams[1]\n                card_counts[team_id, row[\"player_id\"], row[\"player\"]] += 1\n    card_candidates = {}\n    for side, team_id in ((\"home\", home_id), (\"away\", away_id)):\n        ranked = sorted(((name, count) for (team, _, name), count in card_counts.items()\n                         if team == team_id), key=lambda item: (-item[1], item[0]))[:3]\n        card_candidates[side] = [{\"player\": name, \"season_yellow\": count}\n                                 for name, count in ranked]\n    detail_gaps = sum(count for status, count in artifact[\"current_coverage\"].items()\n                      if status != \"complete\")\n    return {\"status\": \"research_model\", \"expected_yellow\": {\n                \"home\": round(home, 2), \"away\": round(away, 2), \"total\": round(total, 2)},\n            \"total_yellow\": {f\"over_{line}_5\": round(poisson_at_least(total, line + 1), 4)\n                             for line in (2, 3, 4, 5)},\n            \"latest_card_result\": str(model.last_date), \"staleness_days\": age,\n            \"current_season_detail_gaps\": detail_gaps,\n            \"historical_test\": {\"matches\": test[\"matches\"],\n                                \"poisson_log_loss\": round(test[\"poisson_log_loss\"], 4),\n                                \"baseline_log_loss\": round(test[\"baseline_log_loss\"], 4),\n                                \"over_4_5_brier\": round(test[\"over_4_5_brier\"], 4)},\n            \"player_candidates\": card_candidates,\n            \"player_candidate_note\": \"Season yellow-card ranking only; no lineup or player-card probability\",\n            \"scope_note\": \"Unvalidated market forecast; no referee, lineup or player card features\"}\n\n\ndef format_forecast_text(output: dict) -> str:\n    \"\"\"Render the supported markets as a readable match report.\"\"\"\n    pct = lambda value: f\"%{100 * value:.1f}\"\n    scores = output[\"top_scores\"][:3]\n    score_list = \", \".join(f\"{item['home']}-{item['away']} ({pct(item['probability'])})\"\n                           for item in scores)\n    p = output[\"probabilities\"]\n    lines = [f\"{output['league']} | {output['date']} | {output['home']} - {output['away']}\",\n             f\"En olası tekil skorlar: {score_list}\",\n             (f\"Beklenen gol: {output['home']} {output['expected_goals']['home']:.2f}, \"\n              f\"{output['away']} {output['expected_goals']['away']:.2f}; \"\n              f\"toplam {sum(output['expected_goals'].values()):.2f}\"),\n             (f\"Maç sonucu: 1 {pct(p['home_win'])} | X {pct(p['draw'])} | \"\n              f\"2 {pct(p['away_win'])}\"),\n             (f\"Toplam gol: 1,5 üst {pct(output['total_goals']['over_1_5'])} | \"\n              f\"2,5 üst {pct(output['total_goals']['over_2_5'])} | \"\n              f\"3,5 üst {pct(output['total_goals']['over_3_5'])}\"),\n             (f\"KG: Var {pct(output['both_teams_score'])} | \"\n              f\"Yok {pct(1 - output['both_teams_score'])}\")]\n    if output.get(\"pending_prior_fixtures\"):\n        lines.append(f\"Üretim anında arada oynanmayı bekleyen {output['pending_prior_fixtures']} \"\n                     \"lig maçı var; sonuçlar geldikten sonra tahmin yenilenmelidir.\")\n    comparison = output.get(\"market_comparison\")\n    if comparison:\n        lines.append(f\"iddaa oran görüntüsü: {comparison['captured_at']} | {comparison['source_url']}\")\n        for market, group in comparison[\"markets\"].items():\n            margin = group[\"bookmaker_overround\"]\n            lines.append(f\"{market}: \" + (f\"tam piyasa, marj {pct(margin)}\"\n                                          if margin is not None else \"kısmi oran listesi\"))\n            backtest = output.get(\"comprehensive\", {}).get(\"market_backtest\", {})\n            if backtest.get(\"status\") == \"held_out_2025_26\" and market in backtest[\"markets\"]:\n                observed = backtest[\"markets\"][market]\n                lines.append(f\"  2025/26 ileri test log kaybı: model \"\n                             f\"{observed['model_log_loss']:.3f}, basit referans \"\n                             f\"{observed['baseline_log_loss']:.3f} \"\n                             f\"({observed['test_matches']} maç).\")\n            for selection, item in group[\"selections\"].items():\n                lines.append(f\"  {selection}: oran {item['decimal_odds']:.2f}; \"\n                             f\"model {pct(item['model_probability'])}; \"\n                             f\"başabaş {pct(item['break_even_probability'])}; \"\n                             f\"model farkı {pct(item['model_minus_break_even'])}\")\n        lines.append(\"Oran karşılaştırması araştırma amaçlıdır; piyasa karşısında üstünlük doğrulanmadı.\")\n    candidates = output.get(\"scorer_candidates\", {})\n    if candidates.get(\"status\") == \"candidate_ranking\":\n        for side, team in ((\"home\", output[\"home\"]), (\"away\", output[\"away\"])):\n            names = \", \".join(f\"{row['player']} ({row['season_goals']} gol\"\n                              f\"{' ; ilk 11' if row.get('confirmed_starter') else ''})\"\n                              for row in candidates[side]) or \"kaynaklı uygun aday yok\"\n            lines.append(f\"Golcü adayları — {team}: {names}\")\n        lines.append(\"Golcü listesi sezon gol sıralamasıdır; kadro ve gol atma olasılığı doğrulanmadı.\")\n    else:\n        lines.append(f\"Golcü adayları: üretilemedi ({candidates.get('reason', 'veri yok')}).\")\n    cards = output.get(\"yellow_cards\", {})\n    if cards.get(\"status\") == \"research_model\":\n        expected = cards[\"expected_yellow\"]\n        lines.append(f\"Sarı kart: beklenen {expected['home']:.2f} + {expected['away']:.2f} \"\n                     f\"= {expected['total']:.2f}; 4,5 üst {pct(cards['total_yellow']['over_4_5'])}.\")\n        for side, team in ((\"home\", output[\"home\"]), (\"away\", output[\"away\"])):\n            ranked = cards[\"player_candidates\"][side]\n            if ranked:\n                names = \", \".join(f\"{row['player']} ({row['season_yellow']} sarı\"\n                                  f\"{' ; ilk 11' if row.get('confirmed_starter') else ''})\"\n                                  for row in ranked)\n                lines.append(f\"Kart adayları — {team}: {names}\")\n        lines.append(\"Kart modeli araştırma düzeyindedir; hakem ve kadro etkisi yok, bahis üstünlüğü test edilmedi.\")\n        lines.append(f\"Kart verisi: son tamamlanan detay {cards['latest_card_result']}; \"\n                     f\"güncel sezonda eksik olay detayı {cards['current_season_detail_gaps']}.\")\n    else:\n        lines.append(f\"Sarı kart: tahmin üretilemedi ({cards.get('reason', 'veri yok')}).\")\n    corners = output.get(\"corners\", {})\n    if corners.get(\"status\") == \"statistical_context\":\n        lines.append(corners[\"summary_text\"])\n        lines.append(corners[\"scope_note\"])\n    context = output.get(\"match_context\")\n    if context:\n        home_form = context[\"home_last_8_home\"]\n        away_form = context[\"away_last_8_away\"]\n        meetings = context[\"head_to_head_last_5\"]\n        lines.append(f\"İç saha geçmişi: son {home_form['matches']} maçta \"\n                     f\"{home_form['wins']}G {home_form['draws']}B {home_form['losses']}M; \"\n                     f\"gol {home_form['goals_for']}-{home_form['goals_against']}.\")\n        lines.append(f\"Deplasman geçmişi: son {away_form['matches']} maçta \"\n                     f\"{away_form['wins']}G {away_form['draws']}B {away_form['losses']}M; \"\n                     f\"gol {away_form['goals_for']}-{away_form['goals_against']}.\")\n        if meetings:\n            shown = \", \".join(f\"{row['date']} {row['home']} {row['score']} {row['away']}\"\n                              for row in meetings[:3])\n            lines.append(f\"Son karşılaşmalar: {shown}.\")\n        else:\n            lines.append(\"Önceki karşılaşma: doğrulanmış geçmişte yok.\")\n        schedule = context.get(\"schedule\")\n        if schedule:\n            home_rest = schedule[\"home_rest_days\"]\n            away_rest = schedule[\"away_rest_days\"]\n            lines.append(\"Lig takvimi: son lig maçından bu yana \"\n                         f\"{output['home']} {home_rest if home_rest is not None else 'bilinmiyor'} gün, \"\n                         f\"{output['away']} {away_rest if away_rest is not None else 'bilinmiyor'} gün; \"\n                         \"son 14 günde kayıtlı lig maçı \"\n                         f\"{schedule['home_league_matches_14d']}-\"\n                         f\"{schedule['away_league_matches_14d']}.\")\n            expanded = context.get(\"all_competition_schedule\", {})\n            mapped = any(expanded.get(side, {}).get(\"status\") in (\"partial\", \"uncertain\")\n                         for side in (\"home\", \"away\"))\n            if mapped:\n                for side, team in ((\"home\", output[\"home\"]), (\"away\", output[\"away\"])):\n                    record = expanded.get(side, {})\n                    if record.get(\"status\") in (\"partial\", \"uncertain\"):\n                        parts = [\"Lig\"]\n                        if record.get(\"uefa_alias_status\") == \"mapped\":\n                            parts.append(\"UEFA\")\n                        if expanded.get(\"cup_status\") == \"partial_current_season\":\n                            parts.append(\"Türkiye Kupası\")\n                        days = record[\"days_since_last_completed\"]\n                        lines.append(f\"{' + '.join(parts)} kaydı — {team}: son tamamlanan maç \"\n                                     f\"{record['last_completed_match']}; aradan \"\n                                     f\"{days if days is not None else 'belirsiz'} gün; \"\n                                     f\"son 14 günde en az {record['completed_matches_14d_min']} maç.\")\n                        if record[\"unresolved_continental_fixtures_14d\"]:\n                            lines.append(f\"{team}: skoru doğrulanmamış eski UEFA fikstürü var; \"\n                                         \"dinlenme süresi kesin değil.\")\n                        if record.get(\"unresolved_cup_fixtures_14d\"):\n                            lines.append(f\"{team}: skoru doğrulanmamış eski kupa fikstürü var; \"\n                                         \"dinlenme süresi kesin değil.\")\n                lines.append(\"UEFA sonuçlarının tümü bağımsız doğrulanmış değildir; kupa kapsamı mevcut sezonla sınırlıdır. \"\n                             \"Sayısal yorgunluk düzeltmesi uygulanmıyor.\")\n            else:\n                lines.append(\"Kupa, Avrupa ve millî maçlar bu yük hesabında yok; \"\n                             \"sayısal yorgunluk düzeltmesi uygulanmıyor.\")\n        lines.extend(national_workload_lines(output))\n        test = context.get(\"tested_adjustment\")\n        if test and not test[\"active_in_score_forecast\"]:\n            lines.append(\"Önceki karşılaşma ve saha formu ek ağırlığı tarihsel testte iyileşmedi; \"\n                         \"skor yüzdeleri bu gözleme göre değiştirilmedi.\")\n        lineup_test = context.get(\"official_lineup_test\")\n        if lineup_test and not lineup_test[\"active_in_score_forecast\"]:\n            lines.append(\"Resmî ilk 11'in geçmiş oyuncu gollerinden türetilen basit etkisi \"\n                         \"doğrulamada fayda sağlamadı; temel skor yüzdelerine uygulanmıyor.\")\n        player_test = context.get(\"player_context_test\")\n        if player_test and not player_test[\"active_in_score_forecast\"]:\n            lines.append(\"Oyuncuların önceki maç gol farkıyla ilişkisi de doğrulamada sıfır \"\n                         \"ağırlık seçti; sakatlık ve ilk 11 için otomatik skor çarpanı kapalı.\")\n    news = output.get(\"team_news\")\n    if news and news.get(\"status\") == \"provided\":\n        lines.append(\"Kadro kaynak bağlantıları dosyadan alındı; içerikleri otomatik doğrulanmadı.\")\n        for entry in news[\"entries\"]:\n            lines.append(f\"Kadro bilgisi — {entry['team']}: {entry['player']} \"\n                         f\"({entry['status']}); kaynak {entry['source_url']}.\")\n        scenario = news.get(\"scenario\")\n        if scenario:\n            p = scenario[\"probabilities\"]\n            lines.append(f\"Kadro varsayımı senaryosu (test edilmemiş): \"\n                         f\"1 {pct(p['home_win'])} | X {pct(p['draw'])} | 2 {pct(p['away_win'])}; \"\n                         f\"KG {pct(scenario['both_teams_score'])}.\")\n        player_model = news.get(\"player_model\", {})\n        if player_model.get(\"status\") == \"not_validated\":\n            lines.append(\"Kaynaklı ilk 11 eşleşti, fakat oyuncu modeli ileri testten geçmedi; \"\n                         \"sayısal oyuncu etkisi uygulanmadı.\")\n        elif player_model.get(\"status\") in (\"incomplete_lineup\", \"missing_player_ids\",\n                                            \"insufficient_player_history\", \"invalid_lineup\",\n                                            \"unverified_confirmed_source\"):\n            lines.append(\"Oyuncu etkisi hesaplanamadı: \" + player_model.get(\"reason\", \"yeterli oyuncu geçmişi yok\"))\n        elif player_model.get(\"status\") == \"validated_conditional_forecast\":\n            if player_model[\"apply_to_main_forecast\"]:\n                lines.append(\"Doğrulanmış ilk 11 oyuncu düzeltmesi ana yüzdelere uygulandı.\")\n            else:\n                p = player_model[\"probabilities\"]\n                lines.append(f\"Beklenen ilk 11 koşullu senaryosu: 1 {pct(p['home_win'])} | \"\n                             f\"X {pct(p['draw'])} | 2 {pct(p['away_win'])}; \"\n                             \"ana yüzdeler doğrulanmış kadro gelene kadar değişmedi.\")\n    else:\n        lines.append(\"Sakatlık, ceza ve beklenen ilk 11: kaynaklı maç önü girişi yok.\")\n    environment = output.get(\"environment\", {})\n    if environment.get(\"status\") == \"source_bound_observation\":\n        weather = environment[\"weather\"]\n        pitch = environment[\"pitch\"]\n        surface = {\"grass\": \"çim\", \"hybrid\": \"hibrit çim\", \"artificial\": \"suni\",\n                   \"unknown\": \"bilinmiyor\"}.get(pitch[\"surface\"], \"bilinmiyor\")\n        condition = {\"dry\": \"kuru\", \"wet\": \"ıslak\", \"waterlogged\": \"su birikmiş\",\n                     \"snowy\": \"karlı\", \"unknown\": \"bilinmiyor\"}.get(pitch[\"condition\"], \"bilinmiyor\")\n        lines.append(f\"Maç saati hava tahmini: {weather['temperature_c']:.1f}°C, \"\n                     f\"yağış {weather['precipitation_mm']:.1f} mm/saat, \"\n                     f\"rüzgâr {weather['wind_kmh']:.1f} km/saat; \"\n                     f\"zemin {surface}, saha durumu {condition}.\")\n        lines.append(\"Hava stadyum ölçümü değildir; test edilmiş hava/zemin gol düzeltmesi yok.\")\n    else:\n        lines.append(\"Hava ve saha koşulu: kaynaklı maç önü gözlem dosyası yok.\")\n    events = output.get(\"event_data\", {})\n    if events.get(\"status\") == \"historical_research_only\":\n        lines.append(f\"xG, şut ve korner: {events['season']} için {events['verified_event_matches']} \"\n                     \"doğrulanmış olay maçı ve tarihsel modeller var; güncel sezon verisi yok.\")\n    else:\n        lines.append(\"Şut ve xG: bu lig için tam olay kaynağı ve test edilmiş model yok.\")\n    lines.append(f\"Veri: son skor {output['latest_result']}; önceki skorsuz fikstür \"\n                 f\"{output['earlier_fixtures_without_scores']}.\")\n    test = output.get(\"comprehensive\", {}).get(\"historical_test\")\n    if test:\n        lines.append(f\"Skor modeli testi ({test['season']}, {test['matches']} maç): \"\n                     f\"1-X-2 log kaybı {test['one_x_two_log_loss']:.3f}; \"\n                     f\"lig referansı {test['baseline_log_loss']:.3f}.\")\n    if cards.get(\"status\") == \"research_model\":\n        test = cards[\"historical_test\"]\n        lines.append(f\"Kart modeli testi ({test['matches']} maç): log kaybı \"\n                     f\"{test['poisson_log_loss']:.3f}; lig referansı \"\n                     f\"{test['baseline_log_loss']:.3f}.\")\n    if \"research demonstration only\" in output[\"warning\"]:\n        lines.append(\"Uyarı: eksik veya eski veri nedeniyle yalnız araştırma gösterimi.\")\n    credit = output.get(\"match_context\", {}).get(\"all_competition_schedule\", {}).get(\"attribution_html\")\n    if credit:\n        lines.append(credit)\n    return \"\\n\".join(lines)\n\n\ndef national_workload_lines(output: dict) -> list[str]:\n    record = output.get(\"match_context\", {}).get(\"national_player_workload\", {})\n    if record.get(\"status\") != \"partial_observed_player_workload\":\n        return []\n    lines = []\n    for side in (\"home\", \"away\"):\n        team = record.get(side, {})\n        if \"lineup_date\" not in team:\n            continue\n        lines.append(f\"Millî maç yükü — {output[side]}: {team['lineup_date']} tarihli kayıtlı ilk 11'de \"\n                     f\"Türkiye A Millî Takımı için gözlenen süre son 14 günde {team['observed_minutes_14d']}, \"\n                     f\"son 28 günde {team['observed_minutes_28d']} oyuncu-dakika. \"\n                     f\"{team['players_without_national_coverage']} oyuncunun millî yükü kapsam dışında.\")\n        for player in team[\"observed_players\"]:\n            if player[\"national_minutes_28d\"]:\n                lines.append(f\"  {player['player']}: son 14/28 gün \"\n                             f\"{player['national_minutes_14d']}/{player['national_minutes_28d']} dakika; \"\n                             f\"son millî maç {player['last_national_appearance']}.\")\n    lines.append(\"Millî yük yalnız Türkiye A maçlarında, 90 dakika üzerinden duraklama süreleri hariç ölçüldü; \"\n                 \"gelecek ilk 11 ve diğer ülkelerdeki oyuncu yükü doğrulanmadı.\")\n    return lines\n\n\ndef format_forecast_markdown(output: dict) -> str:\n    \"\"\"Create an evidence-bound narrative from the forecast JSON.\"\"\"\n    pct = lambda value: f\"%{100 * value:.1f}\"\n    p = output[\"probabilities\"]\n    scores = \", \".join(f\"{row['home']}-{row['away']} ({pct(row['probability'])})\"\n                       for row in output[\"top_scores\"][:3])\n    lines = [f\"# {output['home']} – {output['away']}\",\n             f\"**{output['league']} · {output['date']} · 90 dakika tahmini**\", \"\",\n             \"## Sayısal tahmin\", \"\",\n             \"| Gösterge | Değer |\", \"| --- | ---: |\",\n             f\"| Ev sahibi / beraberlik / deplasman | {pct(p['home_win'])} / {pct(p['draw'])} / {pct(p['away_win'])} |\",\n             f\"| Beklenen gol | {output['expected_goals']['home']:.2f} – {output['expected_goals']['away']:.2f} |\",\n             f\"| 2,5 gol üstü | {pct(output['total_goals']['over_2_5'])} |\",\n             f\"| KG Var | {pct(output['both_teams_score'])} |\",\n             f\"| En olası tekil skorlar | {scores} |\", \"\",\n             \"## Maç bağlamı\", \"\"]\n    if output.get(\"pending_prior_fixtures\"):\n        lines.append(f\"- Üretim anında arada oynanmayı bekleyen {output['pending_prior_fixtures']} \"\n                     \"lig maçı var; sonuçlar geldikten sonra tahmin yenilenmelidir.\")\n    comparison = output.get(\"market_comparison\")\n    if comparison:\n        market_lines = [\"## iddaa oran karşılaştırması\", \"\",\n                        f\"[Kaynak]({comparison['source_url']}) · {comparison['captured_at']}\", \"\",\n                        \"| Piyasa | Seçim | Oran | Model | Başabaş | Model farkı |\",\n                        \"| --- | --- | ---: | ---: | ---: | ---: |\"]\n        for market, group in comparison[\"markets\"].items():\n            for selection, item in group[\"selections\"].items():\n                market_lines.append(\n                    f\"| {market} | {selection} | {item['decimal_odds']:.2f} | \"\n                    f\"{pct(item['model_probability'])} | \"\n                    f\"{pct(item['break_even_probability'])} | \"\n                    f\"{pct(item['model_minus_break_even'])} |\")\n        market_lines.extend([\"\", \"Model farkı bahis getirisi kanıtı değildir; \"\n                             \"oranlar ve kadro haberleri değişebilir.\", \"\"])\n        backtest = output.get(\"comprehensive\", {}).get(\"market_backtest\", {})\n        if backtest.get(\"status\") == \"held_out_2025_26\":\n            for market in comparison[\"markets\"]:\n                if market not in backtest[\"markets\"]:\n                    continue\n                observed = backtest[\"markets\"][market]\n                market_lines.append(\n                    f\"{market}: 2025/26 ileri test log kaybı \"\n                    f\"{observed['model_log_loss']:.3f} (model) / \"\n                    f\"{observed['baseline_log_loss']:.3f} (basit referans), \"\n                    f\"{observed['test_matches']} maç.  \")\n            market_lines.append(\"\")\n        lines[-2:-2] = market_lines\n    context = output.get(\"match_context\", {})\n    if context:\n        home_form = context[\"home_last_8_home\"]\n        away_form = context[\"away_last_8_away\"]\n        lines.append(f\"- Son {home_form['matches']} iç saha maçında {output['home']}: \"\n                     f\"{home_form['wins']} galibiyet, {home_form['draws']} beraberlik, \"\n                     f\"{home_form['losses']} mağlubiyet; gol {home_form['goals_for']}-{home_form['goals_against']}.\")\n        lines.append(f\"- Son {away_form['matches']} deplasman maçında {output['away']}: \"\n                     f\"{away_form['wins']} galibiyet, {away_form['draws']} beraberlik, \"\n                     f\"{away_form['losses']} mağlubiyet; gol {away_form['goals_for']}-{away_form['goals_against']}.\")\n        meetings = context[\"head_to_head_last_5\"]\n        if meetings:\n            prior = \"; \".join(f\"{row['date']} {row['home']} {row['score']} {row['away']}\"\n                              for row in meetings[:3])\n            lines.append(f\"- Son karşılaşmalardan üçü: {prior}\")\n        expanded = context.get(\"all_competition_schedule\", {})\n        if expanded.get(\"status\") == \"partial_current_season\":\n            for side, team in ((\"home\", output[\"home\"]), (\"away\", output[\"away\"])):\n                record = expanded.get(side, {})\n                if record.get(\"status\") in (\"partial\", \"uncertain\"):\n                    parts = [\"lig\"]\n                    if record.get(\"uefa_alias_status\") == \"mapped\":\n                        parts.append(\"UEFA\")\n                    if expanded.get(\"cup_status\") == \"partial_current_season\":\n                        parts.append(\"Türkiye Kupası\")\n                    rest = record[\"days_since_last_completed\"]\n                    lines.append(f\"- {team}: {' + '.join(parts)} kayıtlarında son tamamlanan maç \"\n                                 f\"{record['last_completed_match']}; \"\n                                 f\"{rest if rest is not None else 'belirsiz'} gün önce. \"\n                                 f\"Son 14 günde en az {record['completed_matches_14d_min']} maç.\")\n            lines.append(\"- UEFA sonuçlarının tümü bağımsız doğrulanmış değildir; kupa kapsamı mevcut sezonla sınırlıdır. \"\n                         \"Sayısal yorgunluk düzeltmesi kapalıdır.\")\n        lines.extend(\"- \" + line.strip() for line in national_workload_lines(output))\n    corners = output.get(\"corners\", {})\n    if corners.get(\"status\") == \"statistical_context\":\n        exp = corners[\"expected_corners\"]\n        lines.append(f\"- **Korner (İstatistiki Beklenti):** Toplam ~{exp['rounded_estimate']} korner \"\n                     f\"(Ev {exp['home']:.1f} + Dep {exp['away']:.1f} = {exp['total']:.1f}). \"\n                     f\"9,5 Üst olasılığı %{corners['total_corners']['over_9_5']*100:.1f}.\")\n        lines.append(f\"  *{corners['scope_note']}*\")\n    events = output.get(\"event_data\", {})\n    if events.get(\"status\") == \"historical_research_only\":\n        lines.append(f\"- xG, şut ve korner için {events['season']} tarihli \"\n                     f\"{events['verified_event_matches']} doğrulanmış olay maçı ve araştırma modeli var. \"\n                     \"Güncel sezon olay verisi olmadığı için bu maça olay tahmini eklenmedi.\")\n    news = output.get(\"team_news\", {})\n    if news.get(\"status\") == \"provided\":\n        for team in (output[\"home\"], output[\"away\"]):\n            starters = [entry[\"player\"] for entry in news[\"entries\"]\n                        if entry[\"team\"] == team and entry[\"status\"] == \"confirmed_starter\"]\n            if starters:\n                lines.append(f\"- {team} doğrulanmış ilk 11: {', '.join(starters)}.\")\n            expected = [entry[\"player\"] for entry in news[\"entries\"]\n                        if entry[\"team\"] == team and entry[\"status\"] == \"expected_starter\"]\n            if expected:\n                lines.append(f\"- {team} kaynaklı beklenen ilk 11: {', '.join(expected)}.\")\n        for entry in news[\"entries\"]:\n            if entry[\"status\"] in (\"injured\", \"suspended\", \"doubtful\"):\n                lines.append(f\"- {entry['team']}: {entry['player']} — {entry['status']} \"\n                             f\"([kaynak]({entry['source_url']})).\")\n    else:\n        lines.append(\"- Sakatlık, ceza ve beklenen ilk 11 için kaynaklı maç önü girişi bulunmuyor.\")\n    environment = output.get(\"environment\", {})\n    if environment.get(\"status\") == \"source_bound_observation\":\n        weather = environment[\"weather\"]\n        lines.append(f\"- [Hava tahmini]({weather['source_url']}) \"\n                     f\"({environment['as_of']} gözlemi): \"\n                     f\"{weather['temperature_c']:.1f}°C, \"\n                     f\"{weather['precipitation_mm']:.1f} mm/saat yağış, \"\n                     f\"{weather['wind_kmh']:.1f} km/saat rüzgâr. \"\n                     \"Bu, stadyum içi ölçüm değildir.\")\n        if environment.get(\"licence\"):\n            lines.append(f\"- Hava verisi lisansı: {environment['licence']}.\")\n        pitch = environment[\"pitch\"]\n        if pitch.get(\"source_url\"):\n            surface = {\"grass\": \"çim\", \"hybrid\": \"hibrit çim\", \"artificial\": \"suni\",\n                       \"unknown\": \"bilinmiyor\"}.get(pitch[\"surface\"], \"bilinmiyor\")\n            condition = {\"dry\": \"kuru\", \"wet\": \"ıslak\", \"waterlogged\": \"su birikmiş\",\n                         \"snowy\": \"karlı\", \"unknown\": \"bilinmiyor\"}.get(pitch[\"condition\"], \"bilinmiyor\")\n            lines.append(f\"- [Zemin kaynağı]({pitch['source_url']}): \"\n                         f\"tür {surface}; maç anındaki durum {condition}.\")\n    lines.extend([\"\", \"## Modelin sınırları\", \"\",\n                  \"Geçmiş karşılaşma, dinlenme ve hava bilgisi bağlam olarak gösterilir. \"\n                  \"Bunların sayısal gol etkisi mevcut tarihsel testlerle doğrulanmadığı için \"\n                  \"temel skor yüzdelerine eklenmedi.\"])\n    test = output.get(\"comprehensive\", {}).get(\"historical_test\")\n    if test:\n        lines.append(f\"Skor modelinin {test['season']} ileri testinde \"\n                     f\"{test['matches']} maç için 1-X-2 log kaybı \"\n                     f\"{test['one_x_two_log_loss']:.3f}; lig referansı \"\n                     f\"{test['baseline_log_loss']:.3f}.\")\n    cards = output.get(\"yellow_cards\", {})\n    if cards.get(\"status\") == \"research_model\":\n        lines.append(f\"Sarı kart araştırma modeli toplam {cards['expected_yellow']['total']:.2f} \"\n                     f\"kart bekliyor; 4,5 üst olasılığı \"\n                     f\"{pct(cards['total_yellow']['over_4_5'])}. \"\n                     \"Oyuncu, hakem ve kadro etkisi bu sayısal kart hesabında yok.\")\n    if news.get(\"scenario\"):\n        scenario = news[\"scenario\"][\"probabilities\"]\n        lines.append(f\"Kadro etki varsayımı ayrıca bir senaryo üretir: \"\n                     f\"1/X/2 {pct(scenario['home_win'])} / {pct(scenario['draw'])} / \"\n                     f\"{pct(scenario['away_win'])}. Bu varsayımsal katsayılar test edilmedi.\")\n    player_test = context.get(\"player_context_test\", {})\n    if player_test and not player_test[\"active_in_score_forecast\"]:\n        lines.append(\"Oyuncu gol katkısı ve ilk 11 gol farkı deneyleri ileri testte \"\n                     \"güvenilir iyileşme göstermedi; sayısal oyuncu düzeltmesi kapalı.\")\n    player_model = news.get(\"player_model\", {})\n    if player_model.get(\"status\") == \"not_validated\":\n        lines.append(\"Kaynaklı ilk 11 alındı, ancak oyuncu modeli doğrulanmadığı için \"\n                     \"ana olasılıklar değiştirilmedi.\")\n    credit = output.get(\"match_context\", {}).get(\"all_competition_schedule\", {}).get(\"attribution_html\")\n    if credit:\n        lines.extend([\"\", credit])\n    return \"\\n\".join(lines) + \"\\n\"\n\n\ndef prior_fixture_gaps(fixtures: list[dict], forecast_date: date,\n                       today: date) -> tuple[int, int, int]:\n    \"\"\"Separate overdue score gaps from games still pending at forecast creation.\n\n    A forecast made today cannot contain the results of intervening future\n    fixtures. Date-only checks treat today's fixtures as pending, just as the\n    same-day forecast path does; target kickoff verification remains separate.\n    \"\"\"\n    missing = pending = postponed = 0\n    for row in fixtures:\n        if row[\"date\"] >= str(forecast_date):\n            continue\n        if row.get(\"quality_flag\") == \"postponed\":\n            postponed += 1\n        elif not row[\"ft_home\"]:\n            if row[\"date\"] < str(today):\n                missing += 1\n            else:\n                pending += 1\n    return missing, pending, postponed\n\n\ndef main() -> None:\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument(\"--league\", required=True)\n    parser.add_argument(\"--home\", required=True)\n    parser.add_argument(\"--away\", required=True)\n    parser.add_argument(\"--date\", required=True, type=date.fromisoformat)\n    parser.add_argument(\"--mode\", choices=(\"basic\", \"comprehensive\"), default=\"basic\",\n                        help=\"comprehensive adds score-derived distributions and historical test evidence\")\n    parser.add_argument(\"--format\", choices=(\"json\", \"text\", \"markdown\"), default=\"json\",\n                        help=\"text or markdown renders a readable comprehensive report\")\n    parser.add_argument(\"--allow-stale\", action=\"store_true\",\n                        help=\"Research only: show a forecast even when current-season results are missing\")\n    parser.add_argument(\"--team-news\", type=Path,\n                        help=\"Timestamped, sourced lineup/injury/suspension JSON for a separate scenario\")\n    parser.add_argument(\"--environment-file\", type=Path,\n                        help=\"Timestamped weather forecast and pitch metadata JSON\")\n    parser.add_argument(\"--odds-file\", type=Path,\n                        help=\"Fresh fixture-bound iddaa.com decimal odds snapshot JSON\")\n    parser.add_argument(\"--include-distribution\", action=\"store_true\",\n                        help=\"Include exact score probabilities and provenance for archiving\")\n    args = parser.parse_args()\n    try:\n        data_generation = generation_token(ROOT)\n    except ValueError as error:\n        parser.error(str(error))\n    full = (args.mode == \"comprehensive\" or args.format in (\"text\", \"markdown\")\n            or args.team_news is not None or args.environment_file is not None\n            or args.odds_file is not None)\n    is_tff = args.league in (\"Türkiye 1. Lig\", \"Süper Lig\")\n    if is_tff:\n        tff_slug = \"tff_1lig\" if args.league == \"Türkiye 1. Lig\" else \"tff_superlig\"\n        model_path = ROOT / \"data/model\" / f\"{tff_slug}_model.json\"\n        model_bytes = model_path.read_bytes()\n        artifact = json.loads(model_bytes)\n        source = ROOT / \"data\" / tff_slug / \"matches_verified.csv\"\n        state = artifact[\"state\"]\n        metrics_path = ROOT / \"data/model\" / f\"{tff_slug}_metrics.json\"\n    else:\n        model_path = ROOT / \"data/model/goal_model.json\"\n        model_bytes = model_path.read_bytes()\n        artifact = json.loads(model_bytes)\n        source = ROOT / \"data/matches_curated.csv\"\n        if args.league not in artifact[\"leagues\"]:\n            parser.error(\"This league has no tested model in the current artifact\")\n        state = artifact[\"leagues\"][args.league]\n        metrics_path = ROOT / \"data/model/metrics.json\"\n    if hashlib.sha256(source.read_bytes()).hexdigest() != artifact[\"data_sha256\"]:\n        parser.error(\"Model and source data versions differ; rebuild the model first\")\n    with source.open(encoding=\"utf-8\", newline=\"\") as file:\n        league_fixtures = [row for row in csv.DictReader(file)\n                           if row[\"competition\"] == args.league and row[\"season\"] == \"2026-27\"]\n    fixture = [row for row in league_fixtures\n               if row[\"date\"] == str(args.date) and row[\"home\"] == args.home\n               and row[\"away\"] == args.away]\n    if is_tff and not fixture:\n        parser.error(\"TFF fixture is not in the pinned 2026/27 source; a stable club ID is required\")\n    if not fixture and not args.allow_stale:\n        parser.error(\"Fixture is not in the pinned 2026/27 source; verify date and team names\")\n    if fixture and fixture[0][\"ft_home\"]:\n        parser.error(\"Fixture already has a recorded result\")\n    kickoff_passed = False\n    scheduled = None\n    kickoff_evidence = None\n    if fixture and not is_tff and args.date <= datetime.now(ZoneInfo(\"Europe/Istanbul\")).date():\n        try:\n            kickoff_evidence = verified_kickoff(fixture[0])\n        except ValueError as error:\n            parser.error(str(error))\n        if kickoff_evidence:\n            scheduled = datetime.fromisoformat(kickoff_evidence[\"kickoff_utc\"])\n            kickoff_passed = scheduled <= datetime.now(ZoneInfo(\"UTC\"))\n        elif (args.league == \"Ligue 1\" and fixture[0][\"fixture_date_origin\"] == \"Ligue 1 official\"\n                and fixture[0][\"time\"]):\n            scheduled = datetime.fromisoformat(f\"{fixture[0]['date']}T{fixture[0]['time']}\").replace(\n                tzinfo=ZoneInfo(\"Europe/Paris\"))\n            kickoff_passed = scheduled <= datetime.now(ZoneInfo(\"Europe/Paris\"))\n        else:\n            # OpenFootball's time field has no verified timezone.\n            kickoff_passed = True\n        if kickoff_passed and not args.allow_stale:\n            parser.error(\"Fixture kickoff has passed or its timezone is unverified\")\n    if is_tff and fixture:\n        kickoff = fixture[0].get(\"time\", \"\")\n        if not kickoff and not args.allow_stale:\n            parser.error(\"TFF fixture has no verified kickoff time\")\n        if kickoff:\n            scheduled = datetime.fromisoformat(f\"{fixture[0]['date']}T{kickoff}\").replace(\n                tzinfo=ZoneInfo(\"Europe/Istanbul\"))\n            kickoff_passed = scheduled <= datetime.now(ZoneInfo(\"Europe/Istanbul\"))\n            if kickoff_passed and not args.allow_stale:\n                parser.error(\"TFF kickoff time has passed; wait for the official result\")\n    if is_tff and fixture and not fixture[0][\"home_id\"]:\n        parser.error(\"TFF fixture lacks a stable club ID\")\n    latest = date.fromisoformat(state[\"last_date\"])\n    if args.date <= latest:\n        parser.error(f\"Forecast date must follow the model's latest result date ({latest}); \"\n                     \"same-day kickoff order is not verified\")\n    age = (args.date - latest).days\n    generated_at = datetime.now(ZoneInfo(\"Europe/Istanbul\"))\n    missing_prior, pending_prior, postponed_prior = prior_fixture_gaps(\n        league_fixtures, args.date, generated_at.date())\n    if missing_prior and not args.allow_stale:\n        parser.error(f\"{missing_prior} earlier 2026/27 fixtures have no scores in the source; update data first. \"\n                     \"Use --allow-stale only for a research demonstration\")\n    if age > 14 and not args.allow_stale:\n        parser.error(f\"Latest result is {age} days old ({latest}); update current-season data first. \"\n                     \"Use --allow-stale only for a research demonstration\")\n    model = restore_state(state)\n    model_home = fixture[0][\"home_id\"] if is_tff and fixture else args.home\n    model_away = fixture[0][\"away_id\"] if is_tff and fixture else args.away\n    unknown = [name for name, key in ((args.home, model_home), (args.away, model_away))\n               if key not in model.teams]\n    if unknown and not args.allow_stale:\n        parser.error(f\"No historical team state for {unknown}; research mode is required\")\n    row = {\"match_date\": args.date, \"home\": model_home, \"away\": model_away}\n    probabilities, _, expected_home, expected_away = model.predict(row)\n    probabilities, scores = calibrated_score_probabilities(expected_home, expected_away,\n                                                            artifact[\"temperature\"])\n    def chance(predicate) -> float:\n        return round(sum(prob for home, away, prob in scores if predicate(home, away)), 4)\n    totals = {f\"over_{line}_5\": chance(lambda home, away, threshold=line: home + away >= threshold + 1)\n              for line in (0, 1, 2, 3)}\n    output = {\"league\": args.league, \"date\": str(args.date), \"home\": args.home, \"away\": args.away,\n              \"model\": artifact[\"model\"], \"latest_result\": str(latest),\n              \"fixture_date_origin\": (\"TFF official\" if is_tff else fixture[0][\"fixture_date_origin\"])\n                                     if fixture else \"unverified\",\n              \"staleness_days\": age, \"unknown_teams\": unknown,\n              \"earlier_fixtures_without_scores\": missing_prior,\n              \"forecast_generated_at\": generated_at.isoformat(),\n              \"pending_prior_fixtures\": pending_prior,\n              \"earlier_officially_postponed_fixtures\": postponed_prior,\n              \"expected_goals\": {\"home\": round(expected_home, 3), \"away\": round(expected_away, 3)},\n              \"probabilities\": {\"home_win\": round(probabilities[0], 4),\n                                \"draw\": round(probabilities[1], 4),\n                                \"away_win\": round(probabilities[2], 4)},\n              \"double_chance\": {\"home_or_draw\": round(probabilities[0] + probabilities[1], 4),\n                                \"away_or_draw\": round(probabilities[1] + probabilities[2], 4),\n                                \"either_team_wins\": round(probabilities[0] + probabilities[2], 4)},\n              \"total_goals\": totals,\n              \"both_teams_score\": chance(lambda home, away: home > 0 and away > 0),\n              \"clean_sheet\": {\"home\": chance(lambda home, away: away == 0),\n                              \"away\": chance(lambda home, away: home == 0)},\n              \"win_by_two_or_more\": {\"home\": chance(lambda home, away: home - away >= 2),\n                                     \"away\": chance(lambda home, away: away - home >= 2)},\n              \"top_scores\": [{\"home\": home, \"away\": away, \"probability\": round(prob, 4)}\n                             for home, away, prob in sorted(scores, key=lambda item: item[2], reverse=True)\n                             [:10 if full else 5]],\n              \"warning\": (\"Current-season data are incomplete, stale or kickoff has passed; research demonstration only\"\n                          if age > 14 or missing_prior or not fixture or kickoff_passed or unknown\n                          or (is_tff and fixture and not fixture[0].get(\"time\"))\n                          else \"Research baseline; team news, injuries and corners are absent\")}\n    if kickoff_evidence:\n        output[\"kickoff_verification\"] = kickoff_evidence\n    if is_tff:\n        output[\"source_terms\"] = \"TFF attributed non-commercial research\"\n        output[\"historical_test\"] = {\"matches\": artifact[\"test_matches\"],\n                                     \"log_loss\": artifact[\"test_log_loss\"],\n                                     \"baseline_log_loss\": artifact[\"test_baseline_log_loss\"]}\n    if full:\n        report = json.loads(metrics_path.read_text(encoding=\"utf-8\"))\n        selected = report[\"selected_on_validation\"]\n        if (report[\"model\"] != artifact[\"model\"]\n                or selected[\"prior_goals\"] != state[\"prior_goals\"]\n                or selected[\"half_life_days\"] != state[\"half_life_days\"]\n                or selected[\"temperature\"] != artifact[\"temperature\"]):\n            parser.error(\"Historical test report and model versions differ; rebuild the model first\")\n        metrics = report[\"test\"][\"leagues\"][args.league]\n        output[\"mode\"] = \"comprehensive\"\n        try:\n            output[\"event_data\"] = event_model_context(args.league)\n        except ValueError as error:\n            parser.error(str(error))\n        output[\"comprehensive\"] = comprehensive_details(\n            scores, {\"test_season\": report[\"test_season\"], **metrics})\n        output[\"comprehensive\"][\"provenance\"] = {\n            \"model_data_sha256\": artifact[\"data_sha256\"],\n            \"calibration_temperature\": artifact[\"temperature\"]}\n        output[\"comprehensive\"][\"market_backtest\"] = market_test_evidence(\n            args.league, model_path)\n        try:\n            output[\"scorer_candidates\"] = scorer_candidates(\n                args.league, args.home, args.away, args.date)\n        except ValueError as error:\n            parser.error(str(error))\n        try:\n            output[\"yellow_cards\"] = card_forecast(\n                args.league, model_home, model_away, args.date)\n        except ValueError as error:\n            parser.error(str(error))\n        try:\n            output[\"match_context\"] = match_context(\n                source, args.league, model_home, model_away, args.date, is_tff,\n                artifact[\"data_sha256\"])\n        except ValueError as error:\n            parser.error(str(error))\n        output[\"environment\"] = {\"status\": \"unavailable\",\n                                 \"reason\": \"No source-bound pre-match weather file was supplied\"}\n        environment_path = args.environment_file\n        if environment_path is None and is_tff and fixture:\n            automatic = ROOT / \"data/environment\" / f\"{fixture[0]['tff_match_id']}.json\"\n            if automatic.exists():\n                environment_path = automatic\n        if environment_path:\n            try:\n                output[\"environment\"] = load_environment(\n                    environment_path, args.league, args.home, args.away, args.date, scheduled)\n            except (ValueError, KeyError, OSError) as error:\n                parser.error(f\"Invalid environment file: {error}\")\n        output[\"team_news\"] = {\"status\": \"unavailable\",\n                               \"reason\": \"No sourced pre-match team-news file was supplied\"}\n        news_path = args.team_news\n        if news_path is None and is_tff and fixture:\n            official = ROOT / \"data/team_news\" / f\"{fixture[0]['tff_match_id']}_confirmed.json\"\n            if official.exists():\n                news_path = official\n        if news_path:\n            try:\n                news = load_team_news(news_path, args.league, args.home, args.away,\n                                      args.date, scheduled)\n            except (ValueError, KeyError, OSError) as error:\n                parser.error(f\"Invalid team-news file: {error}\")\n            output[\"team_news\"] = {\"status\": \"provided\", **news}\n            if is_tff:\n                try:\n                    player_experiment = load_experiment(tff_slug, artifact[\"data_sha256\"])\n                    player_scenario = player_lineup_scenario(\n                        news, player_experiment, args.home, args.away,\n                        model_home, model_away, expected_home, expected_away,\n                        artifact[\"temperature\"])\n                except (ValueError, KeyError, OSError) as error:\n                    parser.error(f\"Invalid player context: {error}\")\n                output[\"team_news\"][\"player_model\"] = player_scenario\n                if player_scenario.get(\"apply_to_main_forecast\"):\n                    rates = player_scenario[\"expected_goals\"]\n                    apply_validated_player_forecast(\n                        output, rates[\"home\"], rates[\"away\"], artifact[\"temperature\"],\n                        {\"test_season\": report[\"test_season\"], **metrics})\n                    _, scores = calibrated_score_probabilities(\n                        rates[\"home\"], rates[\"away\"], artifact[\"temperature\"])\n            if any(value for side in news[\"impacts\"].values() for value in side.values()):\n                output[\"team_news\"][\"scenario\"] = availability_scenario(\n                    output[\"expected_goals\"][\"home\"], output[\"expected_goals\"][\"away\"],\n                    artifact[\"temperature\"], news[\"impacts\"])\n            absentees = {(entry[\"team\"], entry[\"player\"].casefold())\n                        for entry in news[\"entries\"]\n                        if entry[\"status\"] in (\"injured\", \"suspended\")}\n            confirmed = {\n                team: {entry[\"player\"].casefold() for entry in news[\"entries\"]\n                       if entry[\"team\"] == team and entry[\"status\"] == \"confirmed_starter\"}\n                for team in (args.home, args.away)}\n            candidates = output.get(\"scorer_candidates\", {})\n            if candidates.get(\"status\") == \"candidate_ranking\":\n                for side, side_team in ((\"home\", args.home), (\"away\", args.away)):\n                    candidates[side] = [item for item in candidates[side]\n                                        if (side_team, item[\"player\"].casefold()) not in absentees]\n                    for item in candidates[side]:\n                        if confirmed[side_team]:\n                            item[\"confirmed_starter\"] = item[\"player\"].casefold() in confirmed[side_team]\n            cards = output.get(\"yellow_cards\", {})\n            if cards.get(\"status\") == \"research_model\":\n                for side, side_team in ((\"home\", args.home), (\"away\", args.away)):\n                    cards[\"player_candidates\"][side] = [\n                        item for item in cards[\"player_candidates\"][side]\n                        if (side_team, item[\"player\"].casefold()) not in absentees]\n                    for item in cards[\"player_candidates\"][side]:\n                        if confirmed[side_team]:\n                            item[\"confirmed_starter\"] = item[\"player\"].casefold() in confirmed[side_team]\n    if args.odds_file:\n        try:\n            odds = load_odds(args.odds_file, args.league, args.home, args.away,\n                             args.date, scheduled)\n            output[\"market_comparison\"] = compare_odds(scores, odds)\n        except (ValueError, KeyError, OSError) as error:\n            parser.error(f\"Invalid odds file: {error}\")\n    output[\"corners\"] = calculate_corner_expectation(\n        args.league, args.home, args.away,\n        output[\"expected_goals\"][\"home\"], output[\"expected_goals\"][\"away\"])\n    if args.include_distribution:\n        output[\"score_distribution\"] = scores\n        output[\"fixture\"] = fixture[0] if len(fixture) == 1 else None\n        output[\"scheduled_kickoff\"] = scheduled.isoformat() if scheduled else None\n        code = {name: (ROOT / \"scripts\" / name).read_text(encoding=\"utf-8\")\n                for name in (\"train_goal_model.py\", \"predict_goal.py\")}\n        output[\"model_provenance\"] = {\n            \"model_sha256\": hashlib.sha256(model_bytes).hexdigest(),\n            \"model_path\": model_path.relative_to(ROOT).as_posix(),\n            \"model_snapshot\": artifact,\n            \"source\": {\"path\": source.relative_to(ROOT).as_posix(), \"sha256\": artifact[\"data_sha256\"]},\n            \"model_source_code\": code,\n            \"model_code_sha256\": {name: hashlib.sha256((ROOT / \"scripts\" / name).read_bytes()).hexdigest()\n                                  for name in code},\n        }\n    try:\n        verify_generation(ROOT, data_generation)\n    except ValueError as error:\n        parser.error(str(error))\n    sys.stdout.reconfigure(encoding=\"utf-8\")\n    if args.format == \"text\":\n        print(format_forecast_text(output))\n    elif args.format == \"markdown\":\n        print(format_forecast_markdown(output))\n    else:\n        print(json.dumps(output, ensure_ascii=False, indent=2))\n\n\nif __name__ == \"__main__\":\n    main()\n"
+      },
+      "model_code_sha256": {
+        "train_goal_model.py": "1a8624137d62138e710ac8c27d4901feb034808eff4743fdd8ae26da7b1984d7",
+        "predict_goal.py": "350863f3febbaaeb75b99965d93f63d8af262a15551e7e19501510a80188b2d4"
+      }
+    }
+  }
+}

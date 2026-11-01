@@ -320,10 +320,81 @@ def run_joint(league: str, home: str, away: str, match_date: date, baseline: dic
     }
 
 
+def run_ensemble(league: str, home: str, away: str, match_date: date, baseline: dict,
+                 adaptive: dict | None = None, joint: dict | None = None,
+                 weight_adaptive: float = 0.5) -> dict | None:
+    """Compute blended ensemble forecast from adaptive mixture and regularized joint model."""
+    if adaptive is None:
+        adaptive = run_adaptive(league, home, away, match_date, baseline)
+    if joint is None:
+        joint = run_joint(league, home, away, match_date, baseline, apply_selection=True)
+
+    if not adaptive or adaptive.get("status") != "ready":
+        reason = (adaptive or {}).get("reason", "Uyarlamalı model kullanılamıyor")
+        return {"status": "unavailable", "reason": f"Topluluk oluşturulamadı: {reason}"}
+    if not joint or joint.get("status") != "ready":
+        reason = (joint or {}).get("reason", "Ortak model kullanılamıyor")
+        return {"status": "unavailable", "reason": f"Topluluk oluşturulamadı: {reason}"}
+
+    ad_scores = {(int(h), int(a)): float(p) for h, a, p in adaptive["raw_scores"]}
+    jt_scores = {(int(h), int(a)): float(p) for h, a, p in joint["raw_scores"]}
+
+    limit = 12
+    w_ad = float(weight_adaptive)
+    w_jt = 1.0 - w_ad
+    blended = {}
+    for r in range(limit + 1):
+        for c in range(limit + 1):
+            blended[(r, c)] = w_ad * ad_scores.get((r, c), 0.0) + w_jt * jt_scores.get((r, c), 0.0)
+
+    total_mass = sum(blended.values())
+    if total_mass > 0:
+        blended = {k: v / total_mass for k, v in blended.items()}
+
+    clean_hw = sum(p for (h, a), p in blended.items() if h > a)
+    clean_dr = sum(p for (h, a), p in blended.items() if h == a)
+    clean_aw = sum(p for (h, a), p in blended.items() if h < a)
+    clean_over = sum(p for (h, a), p in blended.items() if h + a >= 3)
+    clean_btts = sum(p for (h, a), p in blended.items() if h > 0 and a > 0)
+    eg_home = sum(h * p for (h, a), p in blended.items())
+    eg_away = sum(a * p for (h, a), p in blended.items())
+
+    scores_list = [[h, a, p] for (h, a), p in sorted(blended.items())]
+    top_scores = [{"home": h, "away": a, "probability": round(p, 4)}
+                  for h, a, p in sorted(scores_list, key=lambda cell: cell[2], reverse=True)[:5]]
+
+    model_name = "blended_ensemble_score_mixture_joint_v1"
+    note = (f"Doğrulanmış uyarlamalı skor karışımı (%{w_ad*100:.0f}) ve ortak Poisson-Laplace "
+            f"(%{w_jt*100:.0f}) modellerinin harmanlanmış topluluk tahminidir.")
+
+    return {
+        "status": "ready",
+        "model": model_name,
+        "model_path": adaptive["model_path"],
+        "model_sha256": adaptive["model_sha256"],
+        "selection_applied": True,
+        "scope_note": note,
+        "latest_result": adaptive.get("latest_result") or baseline.get("latest_result"),
+        "expected_goals": {"home": round(eg_home, 3), "away": round(eg_away, 3)},
+        "probabilities": {"home_win": round(clean_hw, 4), "draw": round(clean_dr, 4), "away_win": round(clean_aw, 4)},
+        "over_2_5": round(clean_over, 4),
+        "btts": round(clean_btts, 4),
+        "top_scores": top_scores,
+        "raw_scores": scores_list,
+        "exact_probabilities": {"home_win": clean_hw, "draw": clean_dr, "away_win": clean_aw},
+        "exact_over_2_5": clean_over,
+        "exact_btts": clean_btts,
+        "artifact": adaptive["artifact"],
+        "joint_artifact": joint["artifact"],
+        "fixture": adaptive["fixture"],
+        "ensemble_weights": {"adaptive": w_ad, "joint": w_jt},
+    }
+
+
 def archive_forecast(baseline: dict, adaptive: dict | None, selected: str,
                      corners: dict, generation: str, archive_directory: Path) -> Path:
     """Validate pinned inputs and the exact score distribution before saving."""
-    if selected not in ("baseline", "adaptive", "joint"):
+    if selected not in ("baseline", "adaptive", "joint", "ensemble"):
         raise ValueError(f"Unknown archive model {selected}")
     candidate = None if selected == "baseline" else adaptive
     if selected != "baseline" and (not candidate or candidate.get("status") != "ready"):
@@ -388,6 +459,9 @@ def archive_forecast(baseline: dict, adaptive: dict | None, selected: str,
                         "refit_policy": "monthly_refit_scheduled_protocol",
                         "selected_hyperparameters": candidate.get("selected_hyperparameters"),
                         "scope_note": candidate.get("scope_note", "")})
+    elif selected == "ensemble":
+        payload.update({"ensemble_weights": candidate.get("ensemble_weights"),
+                        "scope_note": candidate.get("scope_note", "")})
     verify_generation(ROOT, generation)
     now = datetime.now(ISTANBUL)
     validate_prematch_kickoff(fixture, now, kickoff)
@@ -440,6 +514,18 @@ def format_text_output(output: dict) -> str:
         lines.append(f"  2,5 Üst / KG : 2,5 Üst %{ad['over_2_5']*100:.1f} | KG Var %{ad['btts']*100:.1f}")
     elif ad:
         lines.append(f"  Uyarlamalı model kullanılamıyor: {ad.get('reason', 'Veri yok')}")
+
+    ens = output.get("ensemble")
+    if ens and ens.get("status") == "ready":
+        lines.append("")
+        lines.append("  Topluluk Modeli (Ensemble: %50 Uyarlamalı + %50 Ortak):")
+        lines.append(f"  Beklenen Gol : {output['home']} {ens['expected_goals']['home']:.2f} - "
+                     f"{output['away']} {ens['expected_goals']['away']:.2f}")
+        lines.append(f"  1-X-2        : 1 %{ens['probabilities']['home_win']*100:.1f} | "
+                     f"X %{ens['probabilities']['draw']*100:.1f} | 2 %{ens['probabilities']['away_win']*100:.1f}")
+        lines.append(f"  2,5 Üst / KG : 2,5 Üst %{ens['over_2_5']*100:.1f} | KG Var %{ens['btts']*100:.1f}")
+        top3 = ", ".join(f"{s['home']}-{s['away']} (%{s['probability']*100:.1f})" for s in ens["top_scores"][:3])
+        lines.append(f"  Olası Skorlar: {top3}")
 
     corners = output.get("corners", {})
     if corners:
@@ -518,6 +604,19 @@ def format_markdown_output(output: dict) -> str:
     elif ad:
         lines.append(f"Uyarlamalı model kullanılamıyor: {ad.get('reason', 'Veri yok')}")
 
+    ens = output.get("ensemble")
+    if ens and ens.get("status") == "ready":
+        lines.append("")
+        lines.append("### Harmanlanmış Topluluk Modeli (Ensemble: %50 Uyarlamalı + %50 Ortak)")
+        lines.append(f"- Beklenen Gol: Ev {ens['expected_goals']['home']:.2f} — Dep {ens['expected_goals']['away']:.2f}")
+        lines.append(f"- 1-X-2: Ev %{ens['probabilities']['home_win']*100:.1f} | "
+                     f"X %{ens['probabilities']['draw']*100:.1f} | Dep %{ens['probabilities']['away_win']*100:.1f}")
+        lines.append(f"- 2,5 Üst: %{ens['over_2_5']*100:.1f} | KG Var: %{ens['btts']*100:.1f}")
+        top3 = ", ".join(f"{s['home']}-{s['away']} (%{s['probability']*100:.1f})" for s in ens["top_scores"][:3])
+        lines.append(f"- En olası skorlar: {top3}")
+    elif ens:
+        lines.append(f"Topluluk modeli kullanılamıyor: {ens.get('reason', 'Veri yok')}")
+
     corners = output.get("corners", {})
     if corners:
         exp = corners["expected_corners"]
@@ -560,11 +659,11 @@ def main() -> None:
     parser.add_argument("--home", required=True)
     parser.add_argument("--away", required=True)
     parser.add_argument("--date", type=date.fromisoformat, required=True)
-    parser.add_argument("--model", choices=("baseline", "adaptive", "joint", "all"), default="all")
+    parser.add_argument("--model", choices=("baseline", "adaptive", "joint", "ensemble", "all"), default="all")
     parser.add_argument("--format", choices=("text", "json", "markdown"), default="text")
     parser.add_argument("--team-news", type=Path, default=None, help="Verified pre-match HTTPS team news JSON file")
     parser.add_argument("--archive", action="store_true", help="Archive pre-match forecast")
-    parser.add_argument("--archive-model", choices=("baseline", "adaptive", "joint"), default=None)
+    parser.add_argument("--archive-model", choices=("baseline", "adaptive", "joint", "ensemble"), default=None)
     args = parser.parse_args()
 
     if args.archive and args.archive_model and args.model != "all" and args.archive_model != args.model:
@@ -576,10 +675,11 @@ def main() -> None:
         parser.error(str(error))
     adaptive = None
     joint = None
+    ensemble = None
 
     candidates = {}
     for selected, runner in (("adaptive", run_adaptive), ("joint", run_joint)):
-        if args.model in (selected, "all"):
+        if args.model in (selected, "ensemble", "all"):
             try:
                 candidates[selected] = runner(args.league, args.home, args.away, args.date, baseline)
             except (ValueError, OSError, KeyError, TypeError) as error:
@@ -588,6 +688,14 @@ def main() -> None:
             if args.model == selected and (not candidate or candidate.get("status") != "ready"):
                 parser.error(f"Requested {selected} model is unavailable: " + (candidate or {}).get("reason", "No artifact"))
     adaptive, joint = candidates.get("adaptive"), candidates.get("joint")
+
+    if args.model in ("ensemble", "all"):
+        try:
+            ensemble = run_ensemble(args.league, args.home, args.away, args.date, baseline, adaptive=adaptive, joint=joint)
+        except (ValueError, OSError, KeyError, TypeError) as error:
+            ensemble = {"status": "unavailable", "reason": str(error)}
+        if args.model == "ensemble" and (not ensemble or ensemble.get("status") != "ready"):
+            parser.error("Requested ensemble model is unavailable: " + (ensemble or {}).get("reason", "No artifact"))
 
     if "corners" in baseline and baseline["corners"]:
         corners = baseline["corners"]
@@ -607,6 +715,7 @@ def main() -> None:
         "baseline": baseline,
         "adaptive": adaptive,
         "joint": joint,
+        "ensemble": ensemble,
         "corners": corners,
         "archived_path": None,
         "archived_model": None,
@@ -614,20 +723,27 @@ def main() -> None:
 
     if args.archive:
         # Select archive model: if explicitly requested use it; else if model is baseline use baseline;
-        # otherwise prefer adaptive if ready, fallback to baseline.
+        # otherwise prefer ensemble or adaptive if ready, fallback to baseline.
         target_model = args.archive_model
         if target_model is None:
             if args.model == "baseline":
                 target_model = "baseline"
             elif args.model == "joint":
                 target_model = "joint"
+            elif args.model == "adaptive":
+                target_model = "adaptive"
+            elif args.model == "ensemble":
+                target_model = "ensemble"
+            elif ensemble and ensemble.get("status") == "ready":
+                target_model = "ensemble"
             elif adaptive and adaptive.get("status") == "ready":
                 target_model = "adaptive"
             else:
                 target_model = "baseline"
 
+        target_candidate = {"joint": joint, "adaptive": adaptive, "ensemble": ensemble}.get(target_model)
         try:
-            path = archive_forecast(baseline, joint if target_model == "joint" else adaptive,
+            path = archive_forecast(baseline, target_candidate,
                                     target_model, corners, generation, ROOT / "data/prematch_forecasts")
         except (ValueError, KeyError, OSError, TypeError) as error:
             parser.error(str(error))
@@ -642,8 +758,8 @@ def main() -> None:
     if args.format == "json":
         clean_out = {}
         for k, v in output.items():
-            if k in ("adaptive", "joint") and v and isinstance(v, dict):
-                clean_out[k] = {vk: vv for vk, vv in v.items() if vk not in ("raw_scores", "artifact", "fixture", "exact_probabilities")}
+            if k in ("adaptive", "joint", "ensemble") and v and isinstance(v, dict):
+                clean_out[k] = {vk: vv for vk, vv in v.items() if vk not in ("raw_scores", "artifact", "joint_artifact", "fixture", "exact_probabilities")}
             elif k == "baseline" and v and isinstance(v, dict):
                 clean_out[k] = {vk: vv for vk, vv in v.items() if vk not in ("score_distribution", "model_provenance")}
             else:

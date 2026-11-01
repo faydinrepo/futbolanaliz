@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "dashboard_id": "c67d48fe349a4165931407bdce9def18",
-  "generated_at": "2026-10-30T15:39:06.450609+03:00",
-  "as_of": "2026-10-30T15:39:01.705987+03:00",
+  "dashboard_id": "f8a23aa2de6744e5b08b11a3b5c7c680",
+  "generated_at": "2026-11-01T15:50:32.583593+03:00",
+  "as_of": "2026-11-01T15:50:27.703791+03:00",
   "performance": {
     "summary": {
       "total_records": 259,
       "counts": {
-        "scored": 0,
-        "pending": 257,
+        "scored": 41,
+        "pending": 216,
         "postponed": 0,
         "excluded": 2,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": null,
-        "result_brier": null,
-        "score_log_loss": null,
-        "over_2_5_brier": null,
-        "btts_brier": null,
-        "accuracy": null
+        "result_log_loss": 0.9599126035890748,
+        "result_brier": 0.569180707951648,
+        "score_log_loss": 3.00223269482211,
+        "over_2_5_brier": 0.18250714200025644,
+        "btts_brier": 0.2064803159679972,
+        "accuracy": 0.6341463414634146
       },
-      "status_text": "257 prospektif tahmin sonuçlanmayı bekliyor (0 hata, 0 ertelenen)."
+      "status_text": "41 maç sonuçlandı ve ölçüldü."
     },
     "model_families": {
       "baseline": {
@@ -35,8 +35,8 @@
         ],
         "counts": {
           "total": 79,
-          "pending": 79,
-          "scored": 0,
+          "pending": 69,
+          "scored": 10,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -47,7 +47,14 @@
           "brier": 0.5966065678944629,
           "accuracy": 0.5085808241701778
         },
-        "live_prospective_metrics": null,
+        "live_prospective_metrics": {
+          "result_log_loss": 0.9705052545364294,
+          "result_brier": 0.578120466796259,
+          "score_log_loss": 2.9960776717790454,
+          "over_2_5_brier": 0.1810320925418915,
+          "btts_brier": 0.20562868461527958,
+          "accuracy": 0.6
+        },
         "leagues_covered": [
           "Bundesliga",
           "Championship",
@@ -68,8 +75,8 @@
         ],
         "counts": {
           "total": 82,
-          "pending": 80,
-          "scored": 0,
+          "pending": 69,
+          "scored": 11,
           "excluded": 2,
           "postponed": 0,
           "data_error": 0
@@ -80,7 +87,14 @@
           "brier": 0.5964586039854056,
           "accuracy": 0.5085808241701778
         },
-        "live_prospective_metrics": null,
+        "live_prospective_metrics": {
+          "result_log_loss": 0.9305544818230703,
+          "result_brier": 0.5483148092251556,
+          "score_log_loss": 3.0312333289822164,
+          "over_2_5_brier": 0.18507917921694297,
+          "btts_brier": 0.20973586245379672,
+          "accuracy": 0.7272727272727273
+        },
         "leagues_covered": [
           "Bundesliga",
           "Championship",
@@ -101,8 +115,8 @@
         ],
         "counts": {
           "total": 79,
-          "pending": 79,
-          "scored": 0,
+          "pending": 69,
+          "scored": 10,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -113,7 +127,14 @@
           "brier": 0.59677006981879,
           "accuracy": 0.5095057034220533
         },
-        "live_prospective_metrics": null,
+        "live_prospective_metrics": {
+          "result_log_loss": 0.9704857732242763,
+          "result_brier": 0.578115667885543,
+          "score_log_loss": 2.9958646896664054,
+          "over_2_5_brier": 0.1809997000575974,
+          "btts_brier": 0.20555431485297193,
+          "accuracy": 0.6
+        },
         "leagues_covered": [
           "Bundesliga",
           "Championship",
@@ -134,8 +155,8 @@
         ],
         "counts": {
           "total": 19,
-          "pending": 19,
-          "scored": 0,
+          "pending": 9,
+          "scored": 10,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -146,7 +167,14 @@
           "brier": 0.5966065678944629,
           "accuracy": 0.5085808241701778
         },
-        "live_prospective_metrics": null,
+        "live_prospective_metrics": {
+          "result_log_loss": 0.9710407169491235,
+          "result_brier": 0.5742584777722833,
+          "score_log_loss": 2.98285502544476,
+          "over_2_5_brier": 0.18266039246292523,
+          "btts_brier": 0.20467684730136065,
+          "accuracy": 0.6
+        },
         "leagues_covered": [
           "Süper Lig",
           "Türkiye 1. Lig"
@@ -9225,8 +9253,8 @@
         "slug": "tff_superlig",
         "counts": {
           "total": 39,
-          "pending": 37,
-          "scored": 0,
+          "pending": 16,
+          "scored": 21,
           "excluded": 2,
           "postponed": 0,
           "data_error": 0
@@ -10730,15 +10758,22 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 1.0054102699138714,
+          "result_brier": 0.5973252619907047,
+          "score_log_loss": 3.284863863234573,
+          "over_2_5_brier": 0.17214948811064432,
+          "btts_brier": 0.2202432631829318,
+          "accuracy": 0.47619047619047616
+        }
       },
       "Türkiye 1. Lig": {
         "league": "Türkiye 1. Lig",
         "slug": "tff_1lig",
         "counts": {
           "total": 40,
-          "pending": 40,
-          "scored": 0,
+          "pending": 20,
+          "scored": 20,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -12242,26 +12277,33 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 0.9121400539480382,
+          "result_brier": 0.5396289262106384,
+          "score_log_loss": 2.705469967989023,
+          "over_2_5_brier": 0.19338267858434915,
+          "btts_brier": 0.1920292213923159,
+          "accuracy": 0.8
+        }
       }
     },
     "horizons": {
       "future_date_only": {
         "count": 181,
-        "pending": 181,
-        "scored": 0,
+        "pending": 180,
+        "scored": 1,
         "excluded": 0
       },
       "48h_plus": {
         "count": 47,
-        "pending": 47,
-        "scored": 0,
+        "pending": 36,
+        "scored": 11,
         "excluded": 0
       },
       "24_to_48h": {
         "count": 29,
-        "pending": 29,
-        "scored": 0,
+        "pending": 0,
+        "scored": 29,
         "excluded": 0
       },
       "unknown": {
@@ -12274,13 +12316,13 @@
   },
   "data_quality": {
     "summary": {
-      "total_fixtures": 79,
+      "total_fixtures": 69,
       "lineups_confirmed_count": 0,
-      "lineups_unannounced_count": 79,
+      "lineups_unannounced_count": 69,
       "xg_provider_count": 0,
       "corner_calibrated_count": 0,
       "corner_prior_count": 0,
-      "corner_heuristic_count": 79,
+      "corner_heuristic_count": 69,
       "freshness_all_verified": true
     },
     "league_matrix": [
@@ -12383,14 +12425,14 @@
       {
         "league": "Süper Lig",
         "slug": "tff_superlig",
-        "fixture_count": 9,
+        "fixture_count": 4,
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-10-26",
+        "latest_match_date": "2026-11-01",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 1e601127...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 0dd9704d...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12399,14 +12441,14 @@
       {
         "league": "Türkiye 1. Lig",
         "slug": "tff_1lig",
-        "fixture_count": 10,
+        "fixture_count": 5,
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-10-26",
+        "latest_match_date": "2026-10-31",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 56248a37...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 19c63004...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12445,9 +12487,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12487,9 +12529,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12529,94 +12571,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Süper_Lig_2026-10-30_TÜMOSAN_KONYASPOR_GALATASARAY_A.Ş.",
-        "league": "Süper Lig",
-        "date": "2026-10-30",
-        "time": "20:00",
-        "kickoff": "2026-10-30T20:00:00+03:00",
-        "home": "TÜMOSAN KONYASPOR",
-        "away": "GALATASARAY A.Ş.",
-        "tff_match_id": "317870",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.78,
-          "expected_away": 4.8,
-          "expected_total": 9.58,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.4886,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Türkiye_1._Lig_2026-10-30_TURKA_ESENLER_EROKSPOR_KEÇTAŞ_ANKARA_KEÇİÖRENGÜCÜ",
-        "league": "Türkiye 1. Lig",
-        "date": "2026-10-30",
-        "time": "20:00",
-        "kickoff": "2026-10-30T20:00:00+03:00",
-        "home": "TURKA ESENLER EROKSPOR",
-        "away": "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ",
-        "tff_match_id": "318215",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.65,
-          "expected_away": 4.44,
-          "expected_total": 10.09,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5533,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12655,9 +12613,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12697,9 +12655,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12739,9 +12697,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12781,9 +12739,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12823,9 +12781,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12865,9 +12823,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12907,9 +12865,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12949,9 +12907,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -12991,9 +12949,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13033,94 +12991,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Süper_Lig_2026-10-31_ERZURUMSPOR_FK_ARCA_ÇORUM_FK",
-        "league": "Süper Lig",
-        "date": "2026-10-31",
-        "time": "13:30",
-        "kickoff": "2026-10-31T13:30:00+03:00",
-        "home": "ERZURUMSPOR FK",
-        "away": "ARCA ÇORUM FK",
-        "tff_match_id": "317873",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.51,
-          "expected_away": 4.49,
-          "expected_total": 10.0,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5421,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Türkiye_1._Lig_2026-10-31_ARTI_DEĞER_VAN_SPOR_FUTBOL_KULÜBÜ_SMS_GRUP_SARIYER",
-        "league": "Türkiye 1. Lig",
-        "date": "2026-10-31",
-        "time": "13:30",
-        "kickoff": "2026-10-31T13:30:00+03:00",
-        "home": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
-        "away": "SMS GRUP SARIYER",
-        "tff_match_id": "318217",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.21,
-          "expected_away": 4.11,
-          "expected_total": 9.32,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.4547,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13159,9 +13033,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13201,9 +13075,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13243,9 +13117,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13285,9 +13159,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13327,9 +13201,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13369,9 +13243,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13411,9 +13285,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13453,9 +13327,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
+          "badge": "8 gün önce güncellendi",
           "latest_completed_date": "2026-10-24",
-          "lag_days": 6,
+          "lag_days": 8,
           "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13495,9 +13369,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13537,9 +13411,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13579,9 +13453,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13621,9 +13495,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13663,9 +13537,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13705,9 +13579,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13747,9 +13621,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13789,9 +13663,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13831,9 +13705,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13873,9 +13747,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -13915,136 +13789,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Süper_Lig_2026-10-31_KOCAELİSPOR_ÇAYKUR_RİZESPOR_A.Ş.",
-        "league": "Süper Lig",
-        "date": "2026-10-31",
-        "time": "16:00",
-        "kickoff": "2026-10-31T16:00:00+03:00",
-        "home": "KOCAELİSPOR",
-        "away": "ÇAYKUR RİZESPOR A.Ş.",
-        "tff_match_id": "317872",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.39,
-          "expected_away": 3.87,
-          "expected_total": 9.26,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.4468,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Türkiye_1._Lig_2026-10-31_BURSASPOR_BANDIRMA_SPOR",
-        "league": "Türkiye 1. Lig",
-        "date": "2026-10-31",
-        "time": "16:00",
-        "kickoff": "2026-10-31T16:00:00+03:00",
-        "home": "BURSASPOR",
-        "away": "BANDIRMA SPOR",
-        "tff_match_id": "318212",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.67,
-          "expected_away": 3.62,
-          "expected_total": 9.29,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.4507,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Türkiye_1._Lig_2026-10-31_MISIRLICOMTR_FATİH_KARAGÜMRÜK_A.Ş._ORFA_YAPI_PENDİKSPOR_FUTBOL_A.Ş.",
-        "league": "Türkiye 1. Lig",
-        "date": "2026-10-31",
-        "time": "16:00",
-        "kickoff": "2026-10-31T16:00:00+03:00",
-        "home": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
-        "away": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
-        "tff_match_id": "318211",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.56,
-          "expected_away": 3.92,
-          "expected_total": 9.48,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.4756,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14083,9 +13831,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14125,9 +13873,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14167,9 +13915,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14209,94 +13957,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Süper_Lig_2026-10-31_FENERBAHÇE_A.Ş._GÖZTEPE_A.Ş.",
-        "league": "Süper Lig",
-        "date": "2026-10-31",
-        "time": "19:00",
-        "kickoff": "2026-10-31T19:00:00+03:00",
-        "home": "FENERBAHÇE A.Ş.",
-        "away": "GÖZTEPE A.Ş.",
-        "tff_match_id": "317871",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.95,
-          "expected_away": 4.02,
-          "expected_total": 10.97,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6562,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Türkiye_1._Lig_2026-10-31_MANİSA_FUTBOL_KULÜBÜ_BATMAN_PETROL_SPOR_A.Ş.",
-        "league": "Türkiye 1. Lig",
-        "date": "2026-10-31",
-        "time": "19:00",
-        "kickoff": "2026-10-31T19:00:00+03:00",
-        "home": "MANİSA FUTBOL KULÜBÜ",
-        "away": "BATMAN PETROL SPOR A.Ş.",
-        "tff_match_id": "318216",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.37,
-          "expected_away": 5.16,
-          "expected_total": 11.53,
-          "rounded_estimate": 12,
-          "over_9_5_prob": 0.7141,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14335,9 +13999,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14377,9 +14041,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14419,9 +14083,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14461,9 +14125,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14503,9 +14167,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14545,9 +14209,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14587,9 +14251,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14629,9 +14293,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14671,9 +14335,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14713,52 +14377,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Süper_Lig_2026-11-01_AMED_SPORTİF_FAALİYETLER_EYÜPSPOR",
-        "league": "Süper Lig",
-        "date": "2026-11-01",
-        "time": "13:30",
-        "kickoff": "2026-11-01T13:30:00+03:00",
-        "home": "AMED SPORTİF FAALİYETLER",
-        "away": "EYÜPSPOR",
-        "tff_match_id": "317868",
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 7.11,
-          "expected_away": 3.41,
-          "expected_total": 10.52,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6052,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
           "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-10-28",
           "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
+          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14797,10 +14419,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
+          "badge": "1 gün önce güncellendi",
+          "latest_completed_date": "2026-10-31",
+          "lag_days": 1,
+          "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14839,9 +14461,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14881,9 +14503,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14923,9 +14545,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -14965,9 +14587,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15007,10 +14629,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
+          "badge": "0 gün önce güncellendi",
+          "latest_completed_date": "2026-11-01",
+          "lag_days": 0,
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15049,10 +14671,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
+          "badge": "0 gün önce güncellendi",
+          "latest_completed_date": "2026-11-01",
+          "lag_days": 0,
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15091,10 +14713,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
+          "badge": "1 gün önce güncellendi",
+          "latest_completed_date": "2026-10-31",
+          "lag_days": 1,
+          "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15133,10 +14755,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
+          "badge": "1 gün önce güncellendi",
+          "latest_completed_date": "2026-10-31",
+          "lag_days": 1,
+          "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15175,9 +14797,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15217,9 +14839,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15259,9 +14881,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15301,9 +14923,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15343,10 +14965,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
+          "badge": "0 gün önce güncellendi",
+          "latest_completed_date": "2026-11-01",
+          "lag_days": 0,
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15385,10 +15007,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
+          "badge": "1 gün önce güncellendi",
+          "latest_completed_date": "2026-10-31",
+          "lag_days": 1,
+          "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15427,9 +15049,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15469,9 +15091,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15511,9 +15133,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15553,9 +15175,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15595,9 +15217,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "5 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-25",
-          "lag_days": 5,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
@@ -15637,10 +15259,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (1e601127...)."
+          "badge": "0 gün önce güncellendi",
+          "latest_completed_date": "2026-11-01",
+          "lag_days": 0,
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15679,10 +15301,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (56248a37...)."
+          "badge": "1 gün önce güncellendi",
+          "latest_completed_date": "2026-10-31",
+          "lag_days": 1,
+          "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15721,9 +15343,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "2 gün önce güncellendi",
+          "badge": "4 gün önce güncellendi",
           "latest_completed_date": "2026-10-28",
-          "lag_days": 2,
+          "lag_days": 4,
           "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [

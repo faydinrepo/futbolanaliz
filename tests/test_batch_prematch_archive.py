@@ -91,7 +91,8 @@ class BatchPrematchArchiveTest(unittest.TestCase):
             self.assertEqual(result["planned_baseline"], 1)
             self.assertEqual(result["archived_baseline"], 0)
             self.assertEqual(result["research_errors_count"], 2)
-            self.assertEqual(len(result["research_outcomes"]), 4)
+            self.assertEqual(len(result["research_outcomes"]), 6)
+            self.assertEqual(result["planned_ensemble"], 0)
             self.assertFalse((root / "archive").exists())
             result["research_errors_count"] = 0
             with patch.object(sys, "argv", ["batch_prematch_archive.py", "--dry-run"]), \
@@ -113,11 +114,11 @@ class BatchPrematchArchiveTest(unittest.TestCase):
         self.assertIn("kickoff passed", result["skipped_fixtures"][0]["reason"])
 
     def test_load_fixtures_filters_by_date_and_league(self):
-        fixtures = load_fixtures(date(2026, 10, 30), date(2026, 11, 2), league_filter="Süper Lig")
+        fixtures = load_fixtures(date(2026, 11, 6), date(2026, 11, 8), league_filter="Süper Lig")
         self.assertEqual(len(fixtures), 9)
         for f in fixtures:
             self.assertEqual(f["competition"], "Süper Lig")
-            self.assertTrue(date(2026, 10, 30) <= date.fromisoformat(f["date"]) <= date(2026, 11, 2))
+            self.assertTrue(date(2026, 11, 6) <= date.fromisoformat(f["date"]) <= date(2026, 11, 8))
 
     def test_is_already_archived_by_tff_and_names(self):
         existing = {
@@ -131,6 +132,28 @@ class BatchPrematchArchiveTest(unittest.TestCase):
         # Not matches
         self.assertFalse(is_already_archived({"competition": "Süper Lig", "date": "2026-10-30", "home": "Team C", "away": "Team D"}, "test_model", existing))
         self.assertFalse(is_already_archived({"tff_match_id": "999999", "competition": "Süper Lig", "date": "2026-10-30", "home": "Team C", "away": "Team D"}, "test_model", existing))
+
+    def test_batch_archives_ensemble_when_research_models_ready(self):
+        with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as temporary:
+            root = Path(temporary)
+            fixture = self.snapshot()["fixture"]
+            day = date.fromisoformat(fixture["date"])
+            ad_cand = {"status": "ready", "model": "ad_model", "raw_scores": [[1, 0, 0.5], [0, 1, 0.5]]}
+            jt_cand = {"status": "ready", "model": "jt_model", "raw_scores": [[1, 0, 0.4], [0, 1, 0.6]]}
+            ens_cand = {"status": "ready", "model": "blended_ensemble_score_mixture_joint_v1", "raw_scores": [[1, 0, 0.45], [0, 1, 0.55]]}
+
+            with patch.object(batch, "ROOT", root), patch.object(batch, "load_fixtures", return_value=[fixture]), \
+                 patch.object(batch, "run_baseline", return_value={"model": "base_model", "corners": {}}), \
+                 patch.object(batch, "run_adaptive", return_value=ad_cand), \
+                 patch.object(batch, "run_joint", return_value=jt_cand), \
+                 patch.object(batch, "run_ensemble", return_value=ens_cand), \
+                 patch.object(batch, "archive_forecast", return_value=root / "fc.json"):
+                result = batch.batch_archive(day, day, archive_dir=root / "archive")
+            self.assertEqual(result["archived_baseline"], 1)
+            self.assertEqual(result["archived_adaptive"], 1)
+            self.assertEqual(result["archived_joint"], 1)
+            self.assertEqual(result["archived_ensemble"], 1)
+            self.assertEqual(result["research_errors_count"], 0)
 
 
 if __name__ == "__main__":

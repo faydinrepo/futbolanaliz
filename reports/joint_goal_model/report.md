@@ -8,21 +8,21 @@ Her test sezonunda ayarlar yalnız önceki doğrulama sezonunda seçildi. Sıfı
 
 | Lig | Sezon | Maç | Yeni model ağırlığı | Belirsizlik | Mevcut sonuç kaybı | Yeni sonuç kaybı | Mevcut tam skor | Yeni tam skor |
 |---|---|---:|---:|---|---:|---:|---:|---:|
-| Ligue 1 | 2023-24 | 306 | 0.00 | hayır | 1.04295 | 1.04295 | 2.92719 | 2.92719 |
-| Ligue 1 | 2024-25 | 306 | 0.25 | hayır | 0.96538 | 0.96557 | 3.00176 | 3.00157 |
-| Ligue 1 | 2025-26 | 305 | 0.00 | hayır | 1.00148 | 1.00148 | 3.06029 | 3.06029 |
-| Ligue 1 | 2026-27 (ara) | 72 | 0.75 | hayır | 0.99964 | 0.99882 | 2.98489 | 2.98401 |
+| Süper Lig | 2023-24 | 380 | 0.75 | hayır | 0.98348 | 0.98512 | 2.95371 | 2.94909 |
+| Süper Lig | 2024-25 | 342 | 0.00 | hayır | 0.95213 | 0.95213 | 2.98648 | 2.98648 |
+| Süper Lig | 2025-26 | 306 | 0.00 | hayır | 1.00104 | 1.00104 | 2.83876 | 2.83876 |
+| Süper Lig | 2026-27 (ara) | 86 | 0.00 | hayır | 0.98324 | 0.98324 | 3.08080 | 3.08080 |
 
-## Ligue 1
+## Süper Lig
 
 | Sezon | Maç sonucu farkı [%95 aralık] | Tam skor farkı [%95 aralık] |
 |---|---|---|
-| 2023-24 | +0.00000 [+0.00000, +0.00000] | +0.00000 [+0.00000, +0.00000] |
-| 2024-25 | +0.00019 [-0.00082, +0.00176] | -0.00018 [-0.00263, +0.00261] |
+| 2023-24 | +0.00164 [-0.00560, +0.01030] | -0.00463 [-0.01666, +0.00900] |
+| 2024-25 | +0.00000 [+0.00000, +0.00000] | +0.00000 [+0.00000, +0.00000] |
 | 2025-26 | +0.00000 [+0.00000, +0.00000] | +0.00000 [+0.00000, +0.00000] |
-| 2026-27 | -0.00082 [-0.01334, +0.00784] | -0.00088 [-0.01025, +0.00329] |
+| 2026-27 | +0.00000 [+0.00000, +0.00000] | +0.00000 [+0.00000, +0.00000] |
 
-![Kalibrasyon](ligue_1_current_calibration.png)
+![Kalibrasyon](tff_superlig_current_calibration.png)
 
 Negatif fark daha iyidir. Aralıklar dört haftalık bloklarla yaklaşık hesaplanır. Sezonlar daha önce incelendiği için sonuçlar geriye dönük araştırmadır; 2026/27 bir ara değerlendirmedir. Ölçülmemiş yeni maçlar için önceden kaydedilmiş tahminler ayrıca gerekir. Ana tahmin modeli otomatik değiştirilmez.
 

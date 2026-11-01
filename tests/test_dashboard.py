@@ -195,8 +195,8 @@ class DashboardTest(unittest.TestCase):
             output_dir=self.output_dir,
             generate_plots=False,
         )
-        self.assertEqual(out["pending"], 257)
-        self.assertEqual(out["quality_fixtures"], 79)
+        self.assertEqual(out["pending"] + out["scored"], 257)
+        self.assertEqual(out["quality_fixtures"], 69)
 
         # Check generated files
         self.assertTrue((self.output_dir / "dashboard.json").exists())
@@ -205,14 +205,14 @@ class DashboardTest(unittest.TestCase):
 
         # Validate JSON content
         parsed = json.loads((self.output_dir / "dashboard.json").read_text(encoding="utf-8"))
-        self.assertEqual(parsed["performance"]["summary"]["counts"]["pending"], 257)
-        self.assertEqual(len(parsed["data_quality"]["fixtures"]), 79)
+        counts = parsed["performance"]["summary"]["counts"]
+        self.assertEqual(counts["pending"] + counts["scored"], 257)
+        self.assertEqual(len(parsed["data_quality"]["fixtures"]), 69)
         self.assertEqual(len(parsed["data_quality"]["league_matrix"]), 8)
 
         # Validate Markdown content
         md_text = (self.output_dir / "dashboard.md").read_text(encoding="utf-8")
         self.assertIn("# Tahmin Performansı ve Veri Kalitesi Paneli", md_text)
-        self.assertIn("257", md_text)
         self.assertIn("Süper Lig", md_text)
         self.assertIn("Premier League", md_text)
 

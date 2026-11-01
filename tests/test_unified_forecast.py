@@ -105,7 +105,7 @@ class UnifiedForecastTest(unittest.TestCase):
                     unified_forecast.run_adaptive("Süper Lig", "Home", "Away", date(2026, 10, 30), {})
 
     def test_all_archive_models_are_accepted_by_real_evaluator(self):
-        for selected in ("baseline", "adaptive", "joint"):
+        for selected in ("baseline", "adaptive", "joint", "ensemble"):
             with self.subTest(model=selected), tempfile.TemporaryDirectory(dir=Path(__file__).parent) as temporary:
                 root = Path(temporary)
                 baseline = self.archive_inputs(root)
@@ -119,7 +119,7 @@ class UnifiedForecastTest(unittest.TestCase):
                             "model_sha256": hashlib.sha256(model_path.read_bytes()).hexdigest(),
                             "latest_result": baseline["latest_result"], "mixture_observed_through": baseline["latest_result"],
                             "goal_rate_inputs": {"home": 1.05321, "away": 1.64213}, "weights": [], "effective_games": 1,
-                            "scope_note": "Raw research projection",
+                            "scope_note": "Raw research projection", "ensemble_weights": {"adaptive": 0.5, "joint": 0.5},
                             "probabilities": {"home_win": 0.1234}, "over_2_5": 0.5, "btts": 0.5}
                 with patch.object(unified_forecast, "ROOT", root):
                     path = archive_forecast(baseline, adaptive, selected, {}, "unmanaged", root / "archive")
@@ -134,6 +134,8 @@ class UnifiedForecastTest(unittest.TestCase):
                     self.assertEqual(snapshot["model_sha256"], adaptive["model_sha256"])
                 if selected == "adaptive":
                     self.assertEqual(snapshot["goal_rate_inputs"]["home"], 1.05321)
+                if selected == "ensemble":
+                    self.assertEqual(snapshot["ensemble_weights"]["adaptive"], 0.5)
 
     def test_archive_rejects_changed_source_or_generation_without_writing(self):
         for changed in ("source", "generation", "kickoff", "model"):

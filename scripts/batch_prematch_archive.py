@@ -22,6 +22,7 @@ from unified_forecast import (
     run_adaptive,
     run_baseline,
     run_joint,
+    run_ensemble,
 )
 from update_guard import generation_token, verify_generation
 from evaluate_prematch_forecasts import read_archive, validate_forecast
@@ -108,10 +109,10 @@ def batch_archive(start_date: date, end_date: date, league_filter: str | None = 
         "generated_at": datetime.now(ISTANBUL).isoformat(), "dry_run": dry_run,
         "date_range": {"start": str(start_date), "end": str(end_date)},
         "total_fixtures_scanned": len(fixtures),
-        "archived_baseline": 0, "archived_adaptive": 0, "archived_joint": 0,
-        "planned_baseline": 0, "planned_adaptive": 0, "planned_joint": 0,
+        "archived_baseline": 0, "archived_adaptive": 0, "archived_joint": 0, "archived_ensemble": 0,
+        "planned_baseline": 0, "planned_adaptive": 0, "planned_joint": 0, "planned_ensemble": 0,
         "already_archived_count": 0, "skipped_fixtures_count": 0, "research_errors_count": 0,
-        "by_league": defaultdict(lambda: {"scanned": 0, "baseline": 0, "adaptive": 0, "joint": 0, "skipped": 0}),
+        "by_league": defaultdict(lambda: {"scanned": 0, "baseline": 0, "adaptive": 0, "joint": 0, "ensemble": 0, "skipped": 0}),
         "archived_records": [], "skipped_fixtures": [], "research_outcomes": [],
     }
 
@@ -149,6 +150,7 @@ def batch_archive(start_date: date, end_date: date, league_filter: str | None = 
             continue
         if not include_research:
             continue
+        cached_candidates = {}
         for selected, runner in (("adaptive", run_adaptive), ("joint", run_joint)):
             outcome = {"league": comp, "date": fix["date"], "home": home, "away": away, "model": selected}
             try:
@@ -156,6 +158,7 @@ def batch_archive(start_date: date, end_date: date, league_filter: str | None = 
                 if not candidate or candidate.get("status") != "ready":
                     outcome.update({"status": "unavailable", "reason": (candidate or {}).get("reason", "No research artifact")})
                 else:
+                    cached_candidates[selected] = candidate
                     outcome = save(fix, baseline, candidate, selected)
                     if candidate.get("scope_note"):
                         outcome["scope_note"] = candidate["scope_note"]
@@ -163,6 +166,24 @@ def batch_archive(start_date: date, end_date: date, league_filter: str | None = 
                 outcome.update({"status": "error", "reason": str(error)})
                 results["research_errors_count"] += 1
             results["research_outcomes"].append(outcome)
+
+        outcome = {"league": comp, "date": fix["date"], "home": home, "away": away, "model": "ensemble"}
+        try:
+            candidate = run_ensemble(
+                comp, home, away, day, baseline,
+                adaptive=cached_candidates.get("adaptive"),
+                joint=cached_candidates.get("joint"),
+            )
+            if not candidate or candidate.get("status") != "ready":
+                outcome.update({"status": "unavailable", "reason": (candidate or {}).get("reason", "No research artifact")})
+            else:
+                outcome = save(fix, baseline, candidate, "ensemble")
+                if candidate.get("scope_note"):
+                    outcome["scope_note"] = candidate["scope_note"]
+        except (ValueError, KeyError, TypeError, OSError) as error:
+            outcome.update({"status": "error", "reason": str(error)})
+            results["research_errors_count"] += 1
+        results["research_outcomes"].append(outcome)
     verify_generation(ROOT, generation)
     return results
 
@@ -182,17 +203,18 @@ def write_reports(summary: dict, output_dir: Path = ROOT / "reports/prematch_eva
         f"- **Arşivlenen Referans (Baseline) Tahmin:** {summary['archived_baseline']}",
         f"- **Arşivlenen Araştırma — Uyarlamalı Model:** {summary['archived_adaptive']}",
         f"- **Arşivlenen Araştırma — Ortak Model (Joint):** {summary['archived_joint']}",
+        f"- **Arşivlenen Araştırma — Harmanlanmış Topluluk (Ensemble):** {summary.get('archived_ensemble', 0)}",
         f"- **Önceden Kayıtlı Olduğu İçin Atlanan:** {summary['already_archived_count']}",
         f"- **Kural Denetiminden Geçemeyen / Atlanan:** {summary['skipped_fixtures_count']}",
         f"- **Araştırma Modeli Hataları:** {summary['research_errors_count']}",
         "",
         "## Lig Bazında Dağılım",
-        "| Lig | Taranan | Referans Arşiv | Uyarlamalı Arşiv | Ortak Model Arşiv | Atlanan |",
-        "|---|---:|---:|---:|---:|---:|",
+        "| Lig | Taranan | Referans Arşiv | Uyarlamalı Arşiv | Ortak Model Arşiv | Topluluk Arşiv | Atlanan |",
+        "|---|---:|---:|---:|---:|---:|---:|",
     ]
     for league, stats in sorted(summary["by_league"].items()):
-        md_lines.append(f"| {league} | {stats['scanned']} | {stats['baseline']} | {stats['adaptive']} | {stats['joint']} | {stats['skipped']} |")
-    md_lines.extend(["", "Ortak model kayıtlarında doğrulama sezonunda seçilen karışım (blend), sıcaklık ve aylık yeniden eğitim takvimi protokolü uygulanmıştır."])
+        md_lines.append(f"| {league} | {stats['scanned']} | {stats['baseline']} | {stats['adaptive']} | {stats['joint']} | {stats.get('ensemble', 0)} | {stats['skipped']} |")
+    md_lines.extend(["", "Ortak model kayıtlarında doğrulama sezonunda seçilen karışım (blend), sıcaklık ve aylık yeniden eğitim takvimi protokolü; topluluk modelinde ise uyarlamalı skor karışımı ve Laplace kestirim belirsizliğini harmanlayan ensemble v1 uygulanmıştır."])
 
     if summary["skipped_fixtures"]:
         md_lines.extend([
@@ -239,16 +261,17 @@ def main() -> None:
     print("\n" + "=" * 60)
     print("TOPLU ARŞİVLEME ÖZETİ" + (" — DENEME, DOSYA YAZILMADI" if args.dry_run else ""))
     if args.dry_run:
-        print(f"Planlanan kayıtlar: referans {summary['planned_baseline']}, uyarlamalı {summary['planned_adaptive']}, ortak {summary['planned_joint']}")
+        print(f"Planlanan kayıtlar: referans {summary['planned_baseline']}, uyarlamalı {summary['planned_adaptive']}, ortak {summary['planned_joint']}, topluluk {summary.get('planned_ensemble', 0)}")
     print(f"Taranan Fikstür       : {summary['total_fixtures_scanned']}")
     print(f"Referans Arşivlendi   : {summary['archived_baseline']}")
     print(f"Uyarlamalı Arşivlendi : {summary['archived_adaptive']}")
     print(f"Ortak Model Arşivlendi: {summary['archived_joint']}")
+    print(f"Topluluk Arşivlendi   : {summary.get('archived_ensemble', 0)}")
     print(f"Önceden Kayıtlı       : {summary['already_archived_count']}")
     print(f"Atlanan/Reddedilen    : {summary['skipped_fixtures_count']}")
     print("=" * 60)
     for league, stats in sorted(summary["by_league"].items()):
-        print(f"{league:18}: {stats['scanned']} taranan | {stats['baseline']} ref | {stats['adaptive']} adap | {stats['joint']} joint | {stats['skipped']} atlanan")
+        print(f"{league:18}: {stats['scanned']} taranan | {stats['baseline']} ref | {stats['adaptive']} adap | {stats['joint']} joint | {stats.get('ensemble', 0)} ens | {stats['skipped']} atlanan")
     print("=" * 60)
     if summary["skipped_fixtures_count"] or summary["research_errors_count"]:
         raise SystemExit(1)

@@ -415,13 +415,13 @@
       "backtest_file": "data/model/tff_superlig_backtest.csv",
       "backtest_sha256": "91dbc4dacecc0c85c64f972a8f6a63c256f0341b5c596cdbf222b6b5a8d72f12",
       "model_file": "data/model/tff_superlig_model.json",
-      "model_sha256": "cf6a8193be40868012a28dcd6401908da39a0323e0d072b3f45281ac36c63867"
+      "model_sha256": "55a2321098053fa477222d7737ded8bfb0013730bf7dd349b9eb421c82c66749"
     },
     {
       "backtest_file": "data/model/tff_1lig_backtest.csv",
       "backtest_sha256": "5f2863a9329cb8c52e8807afc1d15071a47809b53f09077cd61e3a6a63347dc3",
       "model_file": "data/model/tff_1lig_model.json",
-      "model_sha256": "407512cad86c7774ac6c7496c7c334d254ccbaa18e3d789d553caa9dfe0e572e"
+      "model_sha256": "c3cb95d3d73fb375b1b4a40557b8107d67ad78ef7cc0e50d4834663776bcc9e3"
     }
   ]
 }

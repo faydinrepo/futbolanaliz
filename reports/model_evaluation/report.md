@@ -1,7 +1,7 @@
 # Dönemsel test, hata analizi ve kalibrasyon
 
-1 lig, 4 dönem ve 989 ayrı test maçı değerlendirildi.
-Değerlendirme tarihi: 2026-10-28 (Europe/Istanbul). 2026/27 ara değerlendirmesi: 72 maç.
+1 lig, 4 dönem ve 1,114 ayrı test maçı değerlendirildi.
+Değerlendirme tarihi: 2026-11-01 (Europe/Istanbul). 2026/27 ara değerlendirmesi: 86 maç.
 
 Her ligde parametreler her test sezonundan önce yeniden seçildi. Eğitim, doğrulama ve test tarih sırası korunur.
 Avrupa liglerinde mevcut üretimin ortak parametreleri yerine lig bazında seçim yapılır; bu rapor yeniden eğitim yöntemini ölçer.
@@ -13,61 +13,61 @@ Kalibrasyon farkı = kalibre edilmiş model kaybı − ham model kaybı; pozitif
 
 | Lig | Test sezonu | Maç | Model kaybı | Referans kaybı | Tam skor kaybı | Kalibrasyon farkı |
 |---|---|---:|---:|---:|---:|---:|
-| Ligue 1 | 2023-24 | 306 | 1.0429 | 1.0887 | 2.9272 | +0.0000 |
-| Ligue 1 | 2024-25 | 306 | 0.9654 | 1.0530 | 3.0018 | +0.0000 |
-| Ligue 1 | 2025-26 | 305 | 1.0015 | 1.0642 | 3.0603 | +0.0025 |
-| Ligue 1 | 2026-27 (ara) | 72 | 0.9996 | 1.0757 | 2.9849 | -0.0017 |
+| Süper Lig | 2023-24 | 380 | 0.9835 | 1.0707 | 2.9537 | +0.0000 |
+| Süper Lig | 2024-25 | 342 | 0.9521 | 1.0514 | 2.9865 | -0.0012 |
+| Süper Lig | 2025-26 | 306 | 1.0010 | 1.0877 | 2.8388 | -0.0003 |
+| Süper Lig | 2026-27 (ara) | 86 | 0.9832 | 1.0561 | 3.0808 | +0.0000 |
 
-## Ligue 1
+## Süper Lig
 
-2026-27 döneminde ortalama beraberlik olasılığı %23.4; gerçekleşen beraberlik oranı %26.4. Bu fark tanı amaçlıdır; tek başına yeni bir katsayı seçmek için kullanılmaz.
+2026-27 döneminde ortalama beraberlik olasılığı %23.7; gerçekleşen beraberlik oranı %17.4. Bu fark tanı amaçlıdır; tek başına yeni bir katsayı seçmek için kullanılmaz.
 
 Tamamlanmış test sezonları (2023/24–2025/26):
 
-![Geçmiş kalibrasyon](ligue_1_calibration.png)
+![Geçmiş kalibrasyon](tff_superlig_calibration.png)
 
 2026/27 ara değerlendirmesi:
 
-![2026/27 kalibrasyon](ligue_1_2026_27_calibration.png)
+![2026/27 kalibrasyon](tff_superlig_2026_27_calibration.png)
 
 | Test sezonu | Model − referans %95 aralığı | Kalibre − ham %95 aralığı |
 |---|---:|---:|
-| 2023-24 | [-0.0730, -0.0118] | [+0.0000, +0.0000] |
-| 2024-25 | [-0.1134, -0.0575] | [+0.0000, +0.0000] |
-| 2025-26 | [-0.0929, -0.0338] | [-0.0048, +0.0098] |
-| 2026-27 | [-0.1438, -0.0138] | [-0.0087, +0.0022] |
+| 2023-24 | [-0.1282, -0.0569] | [+0.0000, +0.0000] |
+| 2024-25 | [-0.1515, -0.0535] | [-0.0038, +0.0005] |
+| 2025-26 | [-0.1243, -0.0623] | [-0.0051, +0.0029] |
+| 2026-27 | [-0.2295, +0.0128] | [+0.0000, +0.0000] |
 
 Beraberlik olasılıklarının dönemlere göre kontrolü:
 
 | Test sezonu | Ortalama model olasılığı | Gerçek beraberlik oranı |
 |---|---:|---:|
-| 2023-24 | %25.8 | %26.5 |
-| 2024-25 | %23.5 | %20.3 |
-| 2025-26 | %21.1 | %24.3 |
-| 2026-27 | %23.4 | %26.4 |
+| 2023-24 | %23.2 | %26.3 |
+| 2024-25 | %22.3 | %23.4 |
+| 2025-26 | %23.1 | %29.1 |
+| 2026-27 | %23.7 | %17.4 |
 
 Son test sezonundaki hata grupları (30'dan az maç küçük örneklem olarak işaretlenir):
 
 | Grup | Değer | Maç | Model kaybı | Referans kaybı | Küçük örneklem |
 |---|---|---:|---:|---:|---|
-| Favori olasılığı | %45–60 | 34 | 0.9339 | 1.0772 | hayır |
-| Favori olasılığı | %60 ve üzeri | 8 | 0.8940 | 1.0156 | evet |
-| Favori olasılığı | %45 altı | 30 | 1.1023 | 1.0900 | hayır |
-| En az takım geçmişi (maç) | 0-4 | 10 | 1.0860 | 1.1282 | evet |
-| En az takım geçmişi (maç) | 20+ | 56 | 0.9883 | 1.0545 | hayır |
-| En az takım geçmişi (maç) | 5-19 | 6 | 0.9615 | 1.1858 | evet |
-| Sezon aşaması | İlk 5 takım maçı | 45 | 1.0613 | 1.0965 | hayır |
-| Sezon aşaması | Sonraki maçlar | 27 | 0.8968 | 1.0409 | evet |
-| Önceki sezon kaydı eksik takım | Hayır | 56 | 0.9883 | 1.0545 | hayır |
-| Önceki sezon kaydı eksik takım | Evet | 16 | 1.0393 | 1.1498 | evet |
-| Gerçekleşen sonuç | Deplasman | 21 | 0.9678 | 1.1397 | evet |
-| Gerçekleşen sonuç | Beraberlik | 19 | 1.4423 | 1.4137 | evet |
-| Gerçekleşen sonuç | Ev sahibi | 32 | 0.7577 | 0.8329 | hayır |
-| Gerçekleşen toplam gol | 0-1 | 15 | 1.1218 | 1.1487 | evet |
-| Gerçekleşen toplam gol | 2-3 | 32 | 0.9822 | 1.0386 | hayır |
-| Gerçekleşen toplam gol | 4+ | 25 | 0.9486 | 1.0792 | evet |
-| Gerçek sonuca %20 altı olasılık | Hayır | 70 | 0.9793 | 1.0739 | hayır |
-| Gerçek sonuca %20 altı olasılık | Evet | 2 | 1.7103 | 1.1379 | evet |
+| Favori olasılığı | %45–60 | 35 | 1.0695 | 1.0815 | hayır |
+| Favori olasılığı | %60 ve üzeri | 20 | 0.7065 | 0.9812 | evet |
+| Favori olasılığı | %45 altı | 31 | 1.0644 | 1.0759 | hayır |
+| En az takım geçmişi (maç) | 0-4 | 14 | 1.0806 | 1.0231 | evet |
+| En az takım geçmişi (maç) | 20+ | 58 | 0.9706 | 1.0695 | hayır |
+| En az takım geçmişi (maç) | 5-19 | 14 | 0.9384 | 1.0339 | evet |
+| Sezon aşaması | İlk 5 takım maçı | 45 | 1.0787 | 1.0711 | hayır |
+| Sezon aşaması | Sonraki maçlar | 41 | 0.8785 | 1.0397 | hayır |
+| Önceki sezon kaydı eksik takım | Hayır | 58 | 0.9706 | 1.0695 | hayır |
+| Önceki sezon kaydı eksik takım | Evet | 28 | 1.0095 | 1.0285 | evet |
+| Gerçekleşen sonuç | Deplasman | 31 | 1.0632 | 1.2282 | hayır |
+| Gerçekleşen sonuç | Beraberlik | 15 | 1.4383 | 1.3147 | evet |
+| Gerçekleşen sonuç | Ev sahibi | 40 | 0.7507 | 0.8258 | hayır |
+| Gerçekleşen toplam gol | 0-1 | 20 | 1.1093 | 1.1029 | evet |
+| Gerçekleşen toplam gol | 2-3 | 39 | 0.9870 | 1.0266 | hayır |
+| Gerçekleşen toplam gol | 4+ | 27 | 0.8844 | 1.0642 | evet |
+| Gerçek sonuca %20 altı olasılık | Hayır | 84 | 0.9627 | 1.0520 | hayır |
+| Gerçek sonuca %20 altı olasılık | Evet | 2 | 1.8461 | 1.2301 | evet |
 
 ## Yorumlama ve yeniden üretim
 
