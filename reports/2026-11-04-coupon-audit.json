@@ -1,0 +1,41 @@
+{
+  "model": "ucl_group_league_phase_poisson_v1",
+  "last_training_date": "2026-01-28",
+  "source_sha256_matches": true,
+  "research_only": true,
+  "rows": [
+    {
+      "home": "RB Leipzig (GER)",
+      "away": "Manchester City FC (ENG)",
+      "market": "total_goals_3_5",
+      "selection": "under",
+      "odds": 1.93,
+      "probability": 0.49129122496132754,
+      "fair_odds": 2.0354525975478515,
+      "ev": -0.05180793582463783,
+      "home_rate": 1.7662261272942195,
+      "away_rate": 1.9455567297746046,
+      "status": "stale_research_only_not_current_forecast"
+    },
+    {
+      "home": "SK Slavia Praha (CZE)",
+      "away": "Arsenal FC (ENG)",
+      "market": "total_goals_2_5",
+      "selection": "over",
+      "odds": 1.55,
+      "probability": 0.6293558163257964,
+      "fair_odds": 1.5889262863065898,
+      "ev": -0.024498484695015588,
+      "home_rate": 0.7207157551965563,
+      "away_rate": 2.443955453275878,
+      "status": "stale_research_only_not_current_forecast"
+    }
+  ],
+  "coupon_odds": 33.59373932922,
+  "limitations": [
+    "Daily bulletin uses identical hard-coded rates and labels for every fixture.",
+    "AEK, Fenerbahce, Betis and Como have no team state in this UCL artifact.",
+    "UCL corner baseline is generic and unvalidated.",
+    "No reliable complete coupon probability is available."
+  ]
+}
