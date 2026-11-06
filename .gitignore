@@ -24,3 +24,9 @@ data/validation/sportscore/*-*.json
 data/uefa_curated.csv
 data/uefa_curated_report.json
 scratch/
+
+# Kullanici canli kupon takipleri (yalnizca sahsidir; test/benchmark kuponlari harictir)
+reports/*kullanici*
+reports/*kupon-takip*
+
+
