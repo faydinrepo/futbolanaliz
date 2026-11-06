@@ -64,6 +64,25 @@ class CornerStatsTest(unittest.TestCase):
         self.assertEqual(res["status"], "statistical_context")
         self.assertGreater(res["expected_corners"]["total"], 5.0)
 
+    def test_scandinavian_safety_brake_auto_detection(self):
+        bodo_res = calculate_corner_expectation("Champions League", "Bodø/Glimt", "Lille", 1.25, 1.02)
+        self.assertTrue(bodo_res["environmental_context"]["scandinavian_safety_brake"])
+        self.assertEqual(bodo_res["environmental_context"]["pitch_type"], "artificial_turf")
+        self.assertIn("İskandinavya/Zemin Güvenlik Freni Devrede", bodo_res["summary_text"])
+
+        # Compare with natural grass normal venue with identical xG
+        normal_res = calculate_corner_expectation("Champions League", "Real Madrid", "Lille", 1.25, 1.02, pitch_type="natural_grass")
+        self.assertFalse(normal_res["environmental_context"]["scandinavian_safety_brake"])
+        self.assertGreater(normal_res["expected_corners"]["total"], bodo_res["expected_corners"]["total"])
+
+    def test_weather_modifiers_impact(self):
+        base = calculate_corner_expectation("Premier League", "Arsenal", "Chelsea", 1.6, 1.2, weather="normal")
+        wet = calculate_corner_expectation("Premier League", "Arsenal", "Chelsea", 1.6, 1.2, weather="wet_pitch")
+        cold = calculate_corner_expectation("Premier League", "Arsenal", "Chelsea", 1.6, 1.2, weather="extreme_cold")
+
+        self.assertGreater(wet["expected_corners"]["total"], base["expected_corners"]["total"])
+        self.assertLess(cold["expected_corners"]["total"], base["expected_corners"]["total"])
+
 
 if __name__ == "__main__":
     unittest.main()
