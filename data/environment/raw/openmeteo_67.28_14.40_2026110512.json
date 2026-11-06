@@ -1,0 +1,10 @@
+{
+  "status": "live_api_fetched",
+  "temperature_c": 7.0,
+  "precipitation_mm": 0.0,
+  "wind_kmh": 37.8,
+  "relative_humidity_pct": 63.0,
+  "weather_key": "high_wind",
+  "source_url": "https://api.open-meteo.com/v1/forecast?latitude=67.2828&longitude=14.4047&current=temperature_2m,precipitation,wind_speed_10m,relative_humidity_2m&timezone=auto",
+  "as_of": "2026-11-05T09:33:58.209531+00:00"
+}

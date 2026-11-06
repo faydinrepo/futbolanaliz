@@ -1,0 +1,31 @@
+{
+  "updated_at": "2026-11-06T01:58:58.490580+03:00",
+  "total_news_count": 1,
+  "critical_news_count": 1,
+  "sources": [
+    "TRT Haber Spor",
+    "AA Spor",
+    "Habertürk Spor",
+    "BBC Sport Football",
+    "The Guardian Football",
+    "Sky Sports Football"
+  ],
+  "articles": [
+    {
+      "source": "AA Spor",
+      "region": "turkey",
+      "language": "tr",
+      "title": "Fenerbahçe'de Emre Belözoğlu ilk antrenmana çıktı",
+      "link": "https://example.com/test",
+      "description": "Yeni teknik direktör takımla buluştu.",
+      "published_at": "2026-11-04 12:00:00",
+      "tagged_clubs": [
+        "Fenerbahçe"
+      ],
+      "event_categories": [
+        "manager_change"
+      ],
+      "is_critical": true
+    }
+  ]
+}
