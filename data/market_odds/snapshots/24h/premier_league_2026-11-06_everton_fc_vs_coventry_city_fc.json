@@ -1,0 +1,23 @@
+{
+  "league": "Premier League",
+  "home": "Everton FC",
+  "away": "Coventry City FC",
+  "date": "2026-11-06",
+  "kickoff": "2026-11-06T23:00:00+03:00",
+  "source_url": "https://vd.mackolik.com/livedata",
+  "captured_at": "2026-11-06T10:22:00.879730+03:00",
+  "lead_time_bucket": "24h",
+  "event_id": 3378639,
+  "markets": {
+    "result": {
+      "1": 1.49,
+      "X": 3.57,
+      "2": 4.26
+    },
+    "total_goals_2_5": {
+      "under": 1.87,
+      "over": 1.53
+    }
+  },
+  "corners": {}
+}

@@ -1,0 +1,64 @@
+{
+  "league": "Champions League",
+  "home": "Borussia Dortmund",
+  "away": "Real Betis",
+  "date": "2026-11-04",
+  "kickoff": "2026-11-04T23:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-04T19:15:00+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3266888,
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 2.68,
+      "1_no": 3.26,
+      "X_yes": 4.57,
+      "X_no": 20.25,
+      "2_yes": 6.73,
+      "2_no": 10.25
+    },
+    "result": {
+      "1": 1.52,
+      "X": 3.9,
+      "2": 4.21
+    },
+    "total_goals_3_5": {
+      "under": 1.52,
+      "over": 2.02
+    },
+    "both_teams_score": {
+      "yes": 1.41,
+      "no": 2.27
+    },
+    "total_goals_4_5": {
+      "under": 1.15,
+      "over": 3.47
+    },
+    "total_goals_2_5": {
+      "under": 2.41,
+      "over": 1.36
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 1.85,
+      "over": 1.55
+    },
+    "7.5": {
+      "under": 3.37,
+      "over": 1.13
+    },
+    "8.5": {
+      "under": 2.43,
+      "over": 1.3
+    },
+    "10.5": {
+      "under": 1.5,
+      "over": 1.92
+    },
+    "11.5": {
+      "under": 1.28,
+      "over": 2.48
+    }
+  }
+}

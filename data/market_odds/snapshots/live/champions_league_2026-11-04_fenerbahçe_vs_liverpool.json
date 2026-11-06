@@ -1,0 +1,64 @@
+{
+  "league": "Champions League",
+  "home": "Fenerbahçe",
+  "away": "Liverpool",
+  "date": "2026-11-04",
+  "kickoff": "2026-11-04T20:45:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-04T19:15:00+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3266645,
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 7.13,
+      "1_no": 14.65,
+      "X_yes": 5.22,
+      "X_no": 32.0,
+      "2_yes": 2.19,
+      "2_no": 3.26
+    },
+    "result": {
+      "1": 4.95,
+      "X": 4.69,
+      "2": 1.36
+    },
+    "total_goals_3_5": {
+      "under": 1.83,
+      "over": 1.66
+    },
+    "both_teams_score": {
+      "yes": 1.32,
+      "no": 2.53
+    },
+    "total_goals_4_5": {
+      "under": 1.31,
+      "over": 2.59
+    },
+    "total_goals_2_5": {
+      "under": 3.11,
+      "over": 1.21
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 1.74,
+      "over": 1.65
+    },
+    "7.5": {
+      "under": 3.07,
+      "over": 1.16
+    },
+    "8.5": {
+      "under": 2.24,
+      "over": 1.36
+    },
+    "10.5": {
+      "under": 1.42,
+      "over": 2.08
+    },
+    "11.5": {
+      "under": 1.23,
+      "over": 2.7
+    }
+  }
+}

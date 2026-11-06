@@ -1,0 +1,64 @@
+{
+  "league": "Champions League",
+  "home": "Leipzig",
+  "away": "Manchester City",
+  "date": "2026-11-04",
+  "kickoff": "2026-11-04T23:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-04T19:15:00+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3266629,
+  "markets": {
+    "result": {
+      "1": 4.82,
+      "X": 4.65,
+      "2": 1.38
+    },
+    "result_and_btts": {
+      "1_yes": 6.7,
+      "1_no": 15.2,
+      "X_yes": 5.08,
+      "X_no": 35.0,
+      "2_yes": 2.13,
+      "2_no": 3.49
+    },
+    "total_goals_3_5": {
+      "under": 1.93,
+      "over": 1.58
+    },
+    "both_teams_score": {
+      "yes": 1.28,
+      "no": 2.7
+    },
+    "total_goals_4_5": {
+      "under": 1.36,
+      "over": 2.41
+    },
+    "total_goals_2_5": {
+      "under": 3.35,
+      "over": 1.17
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 1.8,
+      "over": 1.59
+    },
+    "7.5": {
+      "under": 3.24,
+      "over": 1.15
+    },
+    "8.5": {
+      "under": 2.34,
+      "over": 1.32
+    },
+    "10.5": {
+      "under": 1.47,
+      "over": 1.99
+    },
+    "11.5": {
+      "under": 1.25,
+      "over": 2.57
+    }
+  }
+}

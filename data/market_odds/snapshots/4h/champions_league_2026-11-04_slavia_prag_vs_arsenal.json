@@ -1,0 +1,68 @@
+{
+  "league": "Champions League",
+  "home": "Slavia Prag",
+  "away": "Arsenal",
+  "date": "2026-11-04",
+  "kickoff": "2026-11-04T23:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-04T19:15:00+03:00",
+  "lead_time_bucket": "4h",
+  "event_id": 3266632,
+  "markets": {
+    "result": {
+      "1": 12.3,
+      "X": 5.87,
+      "2": 1.11
+    },
+    "result_and_btts": {
+      "1_yes": 28.5,
+      "1_no": 20.8,
+      "X_yes": 8.95,
+      "X_no": 15.15,
+      "2_yes": 3.2,
+      "2_no": 1.61
+    },
+    "total_goals_3_5": {
+      "under": 1.32,
+      "over": 2.53
+    },
+    "both_teams_score": {
+      "yes": 2.27,
+      "no": 1.41
+    },
+    "total_goals_4_5": {
+      "under": 1.07,
+      "over": 4.72
+    },
+    "total_goals_1_5": {
+      "under": 3.96,
+      "over": 1.11
+    },
+    "total_goals_2_5": {
+      "under": 1.98,
+      "over": 1.55
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 1.64,
+      "over": 1.74
+    },
+    "7.5": {
+      "under": 2.85,
+      "over": 1.2
+    },
+    "8.5": {
+      "under": 2.09,
+      "over": 1.41
+    },
+    "11.5": {
+      "under": 1.19,
+      "over": 2.93
+    },
+    "10.5": {
+      "under": 1.36,
+      "over": 2.22
+    }
+  }
+}

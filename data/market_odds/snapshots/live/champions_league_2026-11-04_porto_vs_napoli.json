@@ -1,0 +1,64 @@
+{
+  "league": "Champions League",
+  "home": "Porto",
+  "away": "Napoli",
+  "date": "2026-11-04",
+  "kickoff": "2026-11-04T23:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-04T19:15:00+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3266848,
+  "markets": {
+    "result": {
+      "1": 1.73,
+      "X": 3.37,
+      "2": 3.66
+    },
+    "result_and_btts": {
+      "1_yes": 3.53,
+      "1_no": 3.15,
+      "X_yes": 4.36,
+      "X_no": 12.25,
+      "2_yes": 6.97,
+      "2_no": 7.15
+    },
+    "total_goals_3_5": {
+      "under": 1.27,
+      "over": 2.76
+    },
+    "both_teams_score": {
+      "yes": 1.58,
+      "no": 1.92
+    },
+    "total_goals_1_5": {
+      "under": 3.62,
+      "over": 1.15
+    },
+    "total_goals_2_5": {
+      "under": 1.83,
+      "over": 1.66
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 1.55,
+      "over": 1.85
+    },
+    "7.5": {
+      "under": 2.61,
+      "over": 1.24
+    },
+    "8.5": {
+      "under": 1.95,
+      "over": 1.49
+    },
+    "10.5": {
+      "under": 1.31,
+      "over": 2.4
+    },
+    "11.5": {
+      "under": 1.15,
+      "over": 3.2
+    }
+  }
+}

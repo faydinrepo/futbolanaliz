@@ -1,0 +1,64 @@
+{
+  "league": "Champions League",
+  "home": "PSV Eindhoven",
+  "away": "Club Brugge",
+  "date": "2026-11-04",
+  "kickoff": "2026-11-04T23:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-04T19:15:00+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3266906,
+  "markets": {
+    "result": {
+      "1": 1.78,
+      "X": 3.88,
+      "2": 3.03
+    },
+    "result_and_btts": {
+      "1_yes": 2.65,
+      "1_no": 4.86,
+      "X_yes": 4.23,
+      "X_no": 29.5,
+      "2_yes": 4.31,
+      "2_no": 9.08
+    },
+    "total_goals_3_5": {
+      "under": 1.8,
+      "over": 1.68
+    },
+    "both_teams_score": {
+      "yes": 1.24,
+      "no": 2.93
+    },
+    "total_goals_4_5": {
+      "under": 1.29,
+      "over": 2.65
+    },
+    "total_goals_2_5": {
+      "under": 3.03,
+      "over": 1.22
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 2.05,
+      "over": 1.44
+    },
+    "8.5": {
+      "under": 2.72,
+      "over": 1.23
+    },
+    "10.5": {
+      "under": 1.63,
+      "over": 1.75
+    },
+    "12.5": {
+      "under": 1.2,
+      "over": 2.86
+    },
+    "11.5": {
+      "under": 1.37,
+      "over": 2.21
+    }
+  }
+}

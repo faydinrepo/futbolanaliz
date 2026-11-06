@@ -1,0 +1,64 @@
+{
+  "league": "Champions League",
+  "home": "AEK Athens",
+  "away": "Real Madrid",
+  "date": "2026-11-04",
+  "kickoff": "2026-11-04T20:45:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-04T19:15:00+03:00",
+  "lead_time_bucket": "1h",
+  "event_id": 3266570,
+  "markets": {
+    "result": {
+      "1": 10.35,
+      "X": 6.72,
+      "2": 1.1
+    },
+    "result_and_btts": {
+      "1_yes": 16.1,
+      "1_no": 27.5,
+      "X_yes": 7.96,
+      "X_no": 35.0,
+      "2_yes": 2.09,
+      "2_no": 2.16
+    },
+    "total_goals_3_5": {
+      "under": 1.89,
+      "over": 1.61
+    },
+    "both_teams_score": {
+      "yes": 1.57,
+      "no": 1.95
+    },
+    "total_goals_4_5": {
+      "under": 1.34,
+      "over": 2.47
+    },
+    "total_goals_2_5": {
+      "under": 3.28,
+      "over": 1.18
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 1.71,
+      "over": 1.66
+    },
+    "7.5": {
+      "under": 3.03,
+      "over": 1.17
+    },
+    "8.5": {
+      "under": 2.2,
+      "over": 1.37
+    },
+    "10.5": {
+      "under": 1.41,
+      "over": 2.1
+    },
+    "11.5": {
+      "under": 1.22,
+      "over": 2.76
+    }
+  }
+}

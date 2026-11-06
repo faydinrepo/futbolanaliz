@@ -1,0 +1,23 @@
+{
+  "league": "Süper Lig",
+  "home": "Gaziantep FK",
+  "away": "Kasımpaşa",
+  "date": "2026-11-06",
+  "kickoff": "2026-11-06T20:00:00+03:00",
+  "source_url": "https://vd.mackolik.com/livedata",
+  "captured_at": "2026-11-06T10:22:00.879730+03:00",
+  "lead_time_bucket": "24h",
+  "event_id": 3368932,
+  "markets": {
+    "result": {
+      "1": 2.22,
+      "X": 3.07,
+      "2": 2.43
+    },
+    "total_goals_2_5": {
+      "under": 1.76,
+      "over": 1.61
+    }
+  },
+  "corners": {}
+}

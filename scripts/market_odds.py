@@ -80,8 +80,13 @@ def load_odds(path: Path, league: str, home: str, away: str, match_date: date,
             league, home, away, str(match_date)):
         raise ValueError("Odds do not match the selected fixture")
     source = urlparse(data.get("source_url", ""))
-    if source.scheme != "https" or source.hostname not in ("iddaa.com", "www.iddaa.com"):
-        raise ValueError("Odds snapshot needs a direct iddaa.com HTTPS source URL")
+    allowed_hosts = (
+        "iddaa.com", "www.iddaa.com",
+        "vd.mackolik.com", "mackolik.com", "www.mackolik.com",
+        "misli.com", "www.misli.com",
+    )
+    if source.scheme != "https" or source.hostname not in allowed_hosts:
+        raise ValueError("Odds snapshot needs a direct iddaa.com, mackolik.com, or misli.com HTTPS source URL")
     captured = datetime.fromisoformat(data["captured_at"])
     if captured.tzinfo is None:
         raise ValueError("Odds captured_at must include a timezone")
@@ -112,24 +117,37 @@ def load_odds(path: Path, league: str, home: str, away: str, match_date: date,
 
 def compare_odds(scores: list[tuple[int, int, float]], snapshot: dict) -> dict:
     """Show break-even math and bookmaker margin; leave sparse markets partial."""
+    from compound_bet_filter import evaluate_compound_bet
+
     output = {}
     for market, offered in snapshot["markets"].items():
         model = market_probabilities(scores, market)
         complete = set(offered) == set(model)
         booksum = sum(1.0 / decimal for decimal in offered.values())
+        selections = {}
+        for selection, decimal in offered.items():
+            sel_dict = {
+                "decimal_odds": decimal,
+                "model_probability": round(model[selection], 4),
+                "break_even_probability": round(1.0 / decimal, 4),
+                "model_minus_break_even": round(model[selection] - 1.0 / decimal, 4),
+                "model_expected_return_per_unit": round(model[selection] * decimal - 1.0, 4),
+                "no_vig_market_probability": round((1.0 / decimal) / booksum, 4)
+                if complete else None,
+            }
+            comp_eval = evaluate_compound_bet(scores, market, selection, decimal)
+            if comp_eval.get("is_compound"):
+                sel_dict["compound_veto"] = not comp_eval["approved"]
+                sel_dict["compound_verdict"] = comp_eval["verdict"]
+                sel_dict["risk_inflation"] = comp_eval.get("risk_inflation")
+                sel_dict["p_secondary_given_primary"] = comp_eval.get("p_secondary_given_primary")
+            selections[selection] = sel_dict
+
         output[market] = {
             "complete_market": complete,
             "bookmaker_overround": round(booksum - 1.0, 4) if complete else None,
-            "selections": {
-                selection: {
-                    "decimal_odds": decimal,
-                    "model_probability": round(model[selection], 4),
-                    "break_even_probability": round(1.0 / decimal, 4),
-                    "model_minus_break_even": round(model[selection] - 1.0 / decimal, 4),
-                    "model_expected_return_per_unit": round(model[selection] * decimal - 1.0, 4),
-                    "no_vig_market_probability": round((1.0 / decimal) / booksum, 4)
-                    if complete else None,
-                } for selection, decimal in offered.items()}}
+            "selections": selections,
+        }
     return {"source_url": snapshot["source_url"], "captured_at": snapshot["captured_at"],
             "markets": output,
             "scope_note": "Research comparison only. Model edge is unverified against odds; "
