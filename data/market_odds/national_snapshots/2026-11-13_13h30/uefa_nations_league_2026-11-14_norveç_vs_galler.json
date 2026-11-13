@@ -1,0 +1,67 @@
+{
+  "event_id": 3293527,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Norveç",
+  "away": "Galler",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T20:00:00+03:00",
+  "captured_at": "2026-11-13T13:22:15.132093+03:00",
+  "lead_time_hours": 30.63,
+  "bucket": "2026-11-13_13h30",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 2.43,
+      "1_no": 1.89,
+      "X_yes": 8.4,
+      "X_no": 24.6,
+      "2_yes": 19.15,
+      "2_no": 22.8
+    },
+    "result": {
+      "1": 1.11,
+      "X": 6.52,
+      "2": 10.6
+    },
+    "total_goals_3_5": {
+      "under": 1.58,
+      "over": 1.92
+    },
+    "both_teams_score": {
+      "yes": 1.8,
+      "no": 1.68
+    },
+    "total_goals_4_5": {
+      "under": 1.19,
+      "over": 3.2
+    },
+    "total_goals_2_5": {
+      "under": 2.59,
+      "over": 1.31
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "probabilities": {
+        "1": 0.7843368680999419,
+        "X": 0.13352974288204533,
+        "2": 0.0821333890180128
+      },
+      "overround_pct": 14.86
+    },
+    "total_goals_2_5": {
+      "probabilities": {
+        "under": 0.33589743589743587,
+        "over": 0.664102564102564
+      },
+      "overround_pct": 14.95
+    },
+    "both_teams_score": {
+      "probabilities": {
+        "yes": 0.48275862068965525,
+        "no": 0.5172413793103449
+      },
+      "overround_pct": 15.08
+    }
+  }
+}

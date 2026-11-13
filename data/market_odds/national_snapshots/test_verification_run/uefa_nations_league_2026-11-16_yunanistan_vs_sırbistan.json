@@ -1,0 +1,42 @@
+{
+  "event_id": 3301034,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Yunanistan",
+  "away": "Sırbistan",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-13T14:27:58.725737+03:00",
+  "lead_time_hours": 80.28,
+  "bucket": "test_verification_run",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.27,
+      "X": 4.43,
+      "2": 6.78
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 16.06,
+      "proportional": {
+        "1": 0.6784272713514832,
+        "X": 0.19449269404433042,
+        "2": 0.12708003460418638
+      },
+      "power_method": {
+        "1": 0.7451196224789617,
+        "X": 0.1600770982834874,
+        "2": 0.09480327923755097
+      },
+      "shin_method": {
+        "1": 0.7189500095170672,
+        "X": 0.17724213285788362,
+        "2": 0.10380785762504913
+      },
+      "shin_insider_z": 0.08564
+    },
+    "total_goals_2_5": null,
+    "both_teams_score": null
+  }
+}

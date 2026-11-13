@@ -1,0 +1,86 @@
+{
+  "event_id": 3304821,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Danimarka U21",
+  "away": "Hollanda U21",
+  "date": "2026-11-13",
+  "kickoff": "2026-11-13T20:30:00+03:00",
+  "captured_at": "2026-11-13T14:28:03.608057+03:00",
+  "lead_time_hours": 6.03,
+  "bucket": "test_verification_run",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 2.5,
+      "X": 3.02,
+      "2": 2.13
+    },
+    "result_and_btts": {
+      "1_yes": 4.7,
+      "1_no": 4.86,
+      "X_yes": 3.84,
+      "X_no": 11.55,
+      "2_yes": 4.06,
+      "2_no": 4.07
+    },
+    "total_goals_3_5": {
+      "under": 1.24,
+      "over": 2.57
+    },
+    "both_teams_score": {
+      "yes": 1.47,
+      "no": 1.92
+    },
+    "total_goals_1_5": {
+      "under": 3.32,
+      "over": 1.12
+    },
+    "total_goals_2_5": {
+      "under": 1.75,
+      "over": 1.6
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 20.06,
+      "proportional": {
+        "1": 0.33316414261741495,
+        "X": 0.27579813130580705,
+        "2": 0.39103772607677806
+      },
+      "power_method": {
+        "1": 0.33232214268767096,
+        "X": 0.264783385383251,
+        "2": 0.40289447192907796
+      },
+      "shin_method": {
+        "1": 0.3330593245678067,
+        "X": 0.26760980611420526,
+        "2": 0.39933086931798817
+      },
+      "shin_insider_z": 0.10056
+    },
+    "total_goals_2_5": {
+      "overround_pct": 19.64,
+      "proportional": {
+        "under": 0.47761194029850745,
+        "over": 0.5223880597014926
+      },
+      "power_method": {
+        "under": 0.4697934968817984,
+        "over": 0.5302065031182253
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 20.11,
+      "proportional": {
+        "yes": 0.5663716814159292,
+        "no": 0.4336283185840708
+      },
+      "power_method": {
+        "yes": 0.5903368067019971,
+        "no": 0.40966319329805395
+      }
+    }
+  }
+}

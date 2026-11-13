@@ -1,0 +1,90 @@
+{
+  "event_id": 3299045,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Hırvatistan",
+  "away": "Çekya",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-13T14:28:00.798329+03:00",
+  "lead_time_hours": 56.28,
+  "bucket": "test_verification_run",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.38,
+      "X": 4.05,
+      "2": 5.53
+    },
+    "result_and_btts": {
+      "1_yes": 2.98,
+      "1_no": 2.41,
+      "X_yes": 5.32,
+      "X_no": 14.4,
+      "2_yes": 10.5,
+      "2_no": 10.9
+    },
+    "total_goals_3_5": {
+      "under": 1.32,
+      "over": 2.52
+    },
+    "both_teams_score": {
+      "yes": 1.68,
+      "no": 1.8
+    },
+    "total_goals_4_5": {
+      "under": 1.07,
+      "over": 4.72
+    },
+    "total_goals_1_5": {
+      "under": 3.96,
+      "over": 1.11
+    },
+    "total_goals_2_5": {
+      "under": 1.97,
+      "over": 1.56
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.24,
+      "proportional": {
+        "1": 0.6288166572610194,
+        "X": 0.21426345358523624,
+        "2": 0.15691988915374444
+      },
+      "power_method": {
+        "1": 0.6811327754970355,
+        "X": 0.18870053171648282,
+        "2": 0.13016669278648166
+      },
+      "shin_method": {
+        "1": 0.6617641227561389,
+        "X": 0.2005113803236344,
+        "2": 0.13772449692022673
+      },
+      "shin_insider_z": 0.07922
+    },
+    "total_goals_2_5": {
+      "overround_pct": 14.86,
+      "proportional": {
+        "under": 0.4419263456090652,
+        "over": 0.5580736543909348
+      },
+      "power_method": {
+        "under": 0.427376963905934,
+        "over": 0.5726230360941283
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.08,
+      "proportional": {
+        "yes": 0.5172413793103449,
+        "no": 0.48275862068965525
+      },
+      "power_method": {
+        "yes": 0.5216237892785576,
+        "no": 0.4783762107214781
+      }
+    }
+  }
+}

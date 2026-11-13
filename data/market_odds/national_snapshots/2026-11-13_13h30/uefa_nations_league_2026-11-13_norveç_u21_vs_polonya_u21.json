@@ -1,0 +1,67 @@
+{
+  "event_id": 3388925,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Norveç U21",
+  "away": "Polonya U21",
+  "date": "2026-11-13",
+  "kickoff": "2026-11-13T19:30:00+03:00",
+  "captured_at": "2026-11-13T13:22:19.277881+03:00",
+  "lead_time_hours": 6.13,
+  "bucket": "2026-11-13_13h30",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 4.47,
+      "1_no": 5.04,
+      "X_yes": 4.12,
+      "X_no": 13.65,
+      "2_yes": 3.75,
+      "2_no": 4.06
+    },
+    "result": {
+      "1": 2.47,
+      "X": 3.31,
+      "2": 2.04
+    },
+    "total_goals_3_5": {
+      "under": 1.28,
+      "over": 2.42
+    },
+    "both_teams_score": {
+      "yes": 1.44,
+      "no": 2.0
+    },
+    "total_goals_1_5": {
+      "under": 3.57,
+      "over": 1.09
+    },
+    "total_goals_2_5": {
+      "under": 1.87,
+      "over": 1.51
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "probabilities": {
+        "1": 0.3381796873826182,
+        "X": 0.2523576519139175,
+        "2": 0.4094626607034642
+      },
+      "overround_pct": 19.72
+    },
+    "total_goals_2_5": {
+      "probabilities": {
+        "under": 0.44674556213017746,
+        "over": 0.5532544378698225
+      },
+      "overround_pct": 19.7
+    },
+    "both_teams_score": {
+      "probabilities": {
+        "yes": 0.5813953488372093,
+        "no": 0.4186046511627907
+      },
+      "overround_pct": 19.44
+    }
+  }
+}

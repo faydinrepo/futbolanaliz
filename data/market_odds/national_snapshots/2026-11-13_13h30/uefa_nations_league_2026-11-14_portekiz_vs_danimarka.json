@@ -1,0 +1,71 @@
+{
+  "event_id": 3294235,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Portekiz",
+  "away": "Danimarka",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-13T13:22:13.279839+03:00",
+  "lead_time_hours": 33.38,
+  "bucket": "2026-11-13_13h30",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.39,
+      "X": 4.25,
+      "2": 5.18
+    },
+    "result_and_btts": {
+      "1_yes": 2.6,
+      "1_no": 2.73,
+      "X_yes": 5.15,
+      "X_no": 19.45,
+      "2_yes": 8.67,
+      "2_no": 11.9
+    },
+    "total_goals_3_5": {
+      "under": 1.49,
+      "over": 2.09
+    },
+    "both_teams_score": {
+      "yes": 1.5,
+      "no": 2.06
+    },
+    "total_goals_4_5": {
+      "under": 1.15,
+      "over": 3.64
+    },
+    "total_goals_1_5": {
+      "under": 4.98,
+      "over": 1.06
+    },
+    "total_goals_2_5": {
+      "under": 2.33,
+      "over": 1.39
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "probabilities": {
+        "1": 0.6268026091388191,
+        "X": 0.20500132393010786,
+        "2": 0.16819606693107306
+      },
+      "overround_pct": 14.78
+    },
+    "total_goals_2_5": {
+      "probabilities": {
+        "under": 0.37365591397849457,
+        "over": 0.6263440860215054
+      },
+      "overround_pct": 14.86
+    },
+    "both_teams_score": {
+      "probabilities": {
+        "yes": 0.5786516853932584,
+        "no": 0.42134831460674155
+      },
+      "overround_pct": 15.21
+    }
+  }
+}

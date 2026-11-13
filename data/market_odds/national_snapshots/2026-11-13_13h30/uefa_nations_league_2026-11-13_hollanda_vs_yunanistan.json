@@ -1,0 +1,71 @@
+{
+  "event_id": 3291215,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Hollanda",
+  "away": "Yunanistan",
+  "date": "2026-11-13",
+  "kickoff": "2026-11-13T22:45:00+03:00",
+  "captured_at": "2026-11-13T13:22:16.956761+03:00",
+  "lead_time_hours": 9.38,
+  "bucket": "2026-11-13_13h30",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 2.86,
+      "1_no": 2.76,
+      "X_yes": 4.94,
+      "X_no": 16.3,
+      "2_yes": 8.3,
+      "2_no": 10.0
+    },
+    "result": {
+      "1": 1.46,
+      "X": 3.96,
+      "2": 4.69
+    },
+    "total_goals_3_5": {
+      "under": 1.39,
+      "over": 2.33
+    },
+    "both_teams_score": {
+      "yes": 1.55,
+      "no": 1.98
+    },
+    "total_goals_4_5": {
+      "under": 1.09,
+      "over": 4.23
+    },
+    "total_goals_1_5": {
+      "under": 4.35,
+      "over": 1.08
+    },
+    "total_goals_2_5": {
+      "under": 2.1,
+      "over": 1.48
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "probabilities": {
+        "1": 0.5952425211689218,
+        "X": 0.219458101239047,
+        "2": 0.18529937759203113
+      },
+      "overround_pct": 15.07
+    },
+    "total_goals_2_5": {
+      "probabilities": {
+        "under": 0.4134078212290503,
+        "over": 0.5865921787709498
+      },
+      "overround_pct": 15.19
+    },
+    "both_teams_score": {
+      "probabilities": {
+        "yes": 0.5609065155807366,
+        "no": 0.4390934844192635
+      },
+      "overround_pct": 15.02
+    }
+  }
+}
