@@ -59,27 +59,35 @@ Pozitif CLV seçimlerinin uzun şanslara (underdogs/draws) kayması durumunda ma
 
 ## 3. Canlı Keskin Referans Kaynağı Durumu ve Veri İncelemesi
 
-Kâğıt üzerinde takip (paper trading) veya canlı sinyal motoru kurabilmek için karar anında eşzamanlı keskin bir piyasa referansı gereklidir. Yapılan web doğrulamaları ve teknik inceleme:
+Kâğıt üzerinde takip (paper trading) veya bir piyasa değer radarı kurabilmek için karar anında eşzamanlı keskin bir referans gereklidir. Yapılan web doğrulamaları ve teknik inceleme:
 
-1. **Pinnacle ve Doğrudan Bahis Büroları:**
-   - 7258 sayılı Kanun uyarınca Türkiye'de yalnızca Spor Toto teşkilatına bağlı yasal bayiler (İddaa vb.) lisanslıdır. Yabancı büro ve borsa siteleri BTK tarafından idari/yargı kararlarıyla erişime engellenmektedir. Doğrudan bir bahis sitesi API'si üzerinden veri akışı kurmak ortam sınırları ve regülasyon açısından uygun değildir.
-2. **Ticari Oran Toplayıcılar (The Odds API vb. - Doğrulandı):**
-   - Yapılan resmi sayfa kontrolünde, The Odds API'nin Pinnacle oranlarını `region=eu` altında sunduğu doğrulanmıştır.
-   - Ücretsiz katmanda aylık 500 istek hakkı verilmekte (günde ~16 çağrı; sürekli tarama için yetersiz), ücretli katmanlar aylık $30 (20k istek) ile başlamaktadır.
-   - *Gecikme (Latency) Değerlendirmesi:* Toplayıcıların birkaç dakikalık önbellek gecikmesi maçtan saatler önceki oran karşılaştırmaları için bir engel teşkil etmez; bu gecikme yalnızca başlama vuruşuna dakikalar kala veya canlı (in-play) haber arbitrajı için sorun yaratır.
-3. **Temel Kısıt ve Durma Gerekçesi:**
-   - Bir toplayıcı aboneliği alınsa dahi, İddaa'nın ölçülen %11.5'lik yüksek marjı ve kulüp modelinde 615 maçta ölçülen piyasa geriliği dikkate alındığında, perakende pazarda sürdürülebilir bir pozitif beklenen değer (+EV) olasılığı son derece düşüktür.
-   - Prospektif bir paper trading sistemi kurabilmek için önce bu ek veri kaynağının entegre edilmesi ve birkaç yüz maçlık kilitli bir gözlem protokolü işletilmesi gerekir.
+1. **Ticari Oran Toplayıcılar (The Odds API - 14 Kasım 2026 Doğrulaması):**
+   - URL: `https://the-odds-api.com/` (ve `https://the-odds-api.com/#pricing`)
+   - The Odds API, `region=eu` altında Pinnacle oranlarını sağlamaktadır.
+   - Ücretsiz Starter katmanı aylık 500 istek ile sınırlıdır (günde ~16 istek; sürekli tarama için yetersizdir).
+   - Düzenli tarama için gereken 20K istek planı aylık $30 seviyesindedir.
+   - *Gecikme (Latency) Analizi:* Toplayıcıların birkaç dakikalık önbellek gecikmesi maçtan saatler önceki oran karşılaştırmaları için bir engel teşkil etmez; bu gecikme yalnızca başlama vuruşuna dakikalar kala veya canlı haber arbitrajı için sorun yaratır.
+2. **Yasal Çerçeve ve Yabancı Bürolar (7258 & 5651 Sayılı Kanunlar):**
+   - 7258 sayılı *Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun* (md. 5) uyarınca Türkiye'de yalnızca Spor Toto teşkilatına bağlı yasal bayiler (İddaa vb.) yetkilidir.
+   - Yabancı bahis siteleri ve bahis borsaları (Betfair vb.) yerel lisansa sahip değildir ve 5651 sayılı Kanun (md. 8/1-a-4) kapsamında BTK tarafından idari/yargı kararlarıyla erişim engeline tabidir.
 
 ---
 
-## 4. Resmi Proje Durma Kriteri (Stopping Criterion)
-
-Sürekli yeni alt-hipotezler türeterek döngüye girmeyi engellemek amacıyla aşağıdaki durma kuralı kesin olarak belirlenmiştir:
+## 4. Durma Kararının Dürüst Gerekçesi (Stopping Criterion)
 
 > [!IMPORTANT]
-> **Durma Protokolü:**
-> 1. **Hafta Sonu Kayıtları (14–16 Kasım):** Uluslar Ligi'nde kalan 10 maç için kurulan 16 adet Windows Task Scheduler görevi otomatik olarak çalışacak ve kapanış snapshot'larını kaydedecektir.
-> 2. **Final Betimleyici Rapor:** Maçlar tamamlandığında sonuçlar betimleyici olarak raporlanacaktır (kupon kârı/ROI iddiaları olmaksızın).
-> 3. **Canlı Sinyal Hedefinin Kapatılması:** Ek veri toplayıcı abonelikleri ve doğrulanmamış getiri varsayımları peşinde koşulmayacak; canlı sinyal üretme hedefi bu noktada resmen sonlandırılacaktır.
-> 4. **Nihai Çıktı:** Proje, yeni varsayımlar eklenmeksizin, zaman damgalı ve git'te kayıtlı ön protokollerle denetlenebilir bir **"Spor Bahisleri Değerlendirme ve Denetim Altyapısı" (Sports Betting Audit & Evaluation Pipeline)** olarak dondurulacak ve arşivlenecektir.
+> **Gerekçe Kaymasının Açıkça Belgelenmesi:**
+> Başlangıçta durma gerekçesi *"keskin referans kaynağının bulunamaması"* olarak tanımlanmıştı. Ancak The Odds API'de $30/aylık bir planla Pinnacle verisinin erişilebilir olduğu doğrulandığından, bu koşul artık teknik bir imkansızlık teşkil etmemektedir.
+> 
+> Ayrıca "değer radarı" hipotezi kendi zayıf Poisson modelimizi değil, doğrudan Pinnacle'ı referans aldığı için, kulüp modelimizin başarısızlığı radar hipotezini tek başına çürütmez.
+> 
+> **Gerçek Durma Gerekçesi:**
+> Durma kararı **teknik bir veri imkânsızlığı değil; rasyonel bir çaba, maliyet ve getiri beklentisi kararıdır**:
+> 1. İddaa'nın perakende marjı ortalama **%11.52** olarak ölçülmüştür. Tipik bir bahsin negatif getiri tabanı yaklaşık -%10.3'tür.
+> 2. Temiz 55 maçlık İddaa–Pinnacle örtüşmesinde ortalama CLV **-%10.34** çıkmış, gerçekleşen sonuçlar gürültü sınırında kalmış ve tek bir hafta sonu verisi perakende büroda sürdürülebilir bir pozitif beklenti (edge) göstermemiştir.
+> 3. Bu zayıf beklenti tabanına rağmen ücretli API aboneliği başlatıp yeni bir alt-hipotez kovalamak yerine, süreci sınırlandırmak rasyonel bir projedir.
+> 
+> **Kapanış Protokolü:**
+> 1. **Hafta Sonu Kayıtları (14–16 Kasım):** Uluslar Ligi'nde kalan maçlar için 16 otomatik Windows zamanlayıcı görevi kayıtları arşivleyecek ve maç bitimlerinde betimleyici rapor dosyaya eklenecektir.
+> 2. **Canlı Sinyal Hedefinin Kapatılması:** Ücretli veri toplayıcı abonelikleri ve doğrulanmamış getiri varsayımları peşinde koşulmayacak; canlı sinyal üretme hedefi bu noktada resmen sonlandırılacaktır.
+> 3. **Nihai Çıktı:** Proje, yeni varsayımlar eklenmeksizin, zaman damgalı ve git'te kayıtlı ön protokollerle denetlenebilir bir **"Spor Bahisleri Değerlendirme ve Denetim Altyapısı" (Sports Betting Audit & Evaluation Pipeline)** olarak dondurulacaktır.

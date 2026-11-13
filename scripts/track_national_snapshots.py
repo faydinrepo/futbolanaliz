@@ -78,6 +78,11 @@ def extract_shin_novig(outcomes: dict[str, float]) -> tuple[dict[str, float] | N
         return None, None
 
 
+def normalize_tr(text: str) -> str:
+    """Normalize Turkish characters for case-insensitive matching."""
+    return text.replace("İ", "i").replace("I", "ı").lower()
+
+
 def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
     """Scrape and record all current international matches from live Iddaa feed."""
     print(f"[{datetime.now(ISTANBUL).strftime('%Y-%m-%d %H:%M:%S')}] Canlı Iddaa akışından milli maçlar taranıyor (Bucket: {bucket})...")
@@ -101,8 +106,8 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
         if "(" in hn or "(" in an:
             continue
             
-        hn_low = hn.lower()
-        an_low = an.lower()
+        hn_low = normalize_tr(hn)
+        an_low = normalize_tr(an)
         
         is_uefa = any(t in hn_low for t in uefa_teams) and any(t in an_low for t in uefa_teams)
         if is_uefa:
