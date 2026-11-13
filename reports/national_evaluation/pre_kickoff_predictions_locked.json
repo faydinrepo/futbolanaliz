@@ -1,0 +1,1875 @@
+{
+  "version": "comprehensive_iddaa_engine_v1",
+  "script_path": "scripts/comprehensive_iddaa_engine.py",
+  "locked_at_utc": "2026-11-13T11:55:00Z",
+  "locked_at_local": "2026-11-13T14:55:00+03:00",
+  "total_fixtures": 12,
+  "fixtures": [
+    {
+      "match_id": "UNL_01",
+      "date": "2026-11-13",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-13T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Hollanda",
+      "away_team": "Yunanistan",
+      "tactical_profile_home": {
+        "base_att": 1.45,
+        "base_def": 0.85,
+        "def_absence_penalty": 1.05,
+        "motivation_factor": 1.15,
+        "style": "possession",
+        "home_pitch_boost": 1.18
+      },
+      "tactical_profile_away": {
+        "base_att": 0.85,
+        "base_def": 1.05,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.0,
+        "style": "counter"
+      },
+      "xg_home": 3.07,
+      "xg_away": 0.83,
+      "model_probabilities": {
+        "p_home": 0.8087,
+        "p_draw": 0.1239,
+        "p_away": 0.0673,
+        "p_over_15": 0.9028,
+        "p_over_25": 0.7438,
+        "p_over_35": 0.5411,
+        "p_btts": 0.5424,
+        "p_h1": 0.6261
+      },
+      "fair_odds": {
+        "1": 1.24,
+        "X": 8.07,
+        "2": 14.85,
+        "over15": 1.11,
+        "under15": 10.29,
+        "over25": 1.34,
+        "under25": 3.9,
+        "over35": 1.85,
+        "btts_yes": 1.84,
+        "btts_no": 2.19,
+        "h1": 1.6
+      },
+      "initial_ref_odds": {
+        "1": 1.38,
+        "X": 4.6,
+        "2": 7.8,
+        "over25": 1.72,
+        "under25": 2.1,
+        "btts_yes": 1.98,
+        "btts_no": 1.8,
+        "h1": 2.05
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.7438,
+          "ref_price": 1.72,
+          "fair_price": 1.34,
+          "ev": 0.2794,
+          "ev_pct": 27.9,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.8087,
+          "ref_price": 1.38,
+          "fair_price": 1.24,
+          "ev": 0.1161,
+          "ev_pct": 11.6,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "h1",
+          "market_label": "H1 (Handikap 1)",
+          "prob": 0.6261,
+          "ref_price": 2.05,
+          "fair_price": 1.6,
+          "ev": 0.2835,
+          "ev_pct": 28.3,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.5424,
+          "ref_price": 1.98,
+          "fair_price": 1.84,
+          "ev": 0.0739,
+          "ev_pct": 7.4,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.4576,
+          "ref_price": 1.8,
+          "fair_price": 2.19,
+          "ev": -0.1763,
+          "ev_pct": -17.6,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1239,
+          "ref_price": 4.6,
+          "fair_price": 8.07,
+          "ev": -0.43,
+          "ev_pct": -43.0,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.2562,
+          "ref_price": 2.1,
+          "fair_price": 3.9,
+          "ev": -0.462,
+          "ev_pct": -46.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.0673,
+          "ref_price": 7.8,
+          "fair_price": 14.85,
+          "ev": -0.4748,
+          "ev_pct": -47.5,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "3-0",
+          "prob": 0.0985
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0963
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0822
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0804
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_02",
+      "date": "2026-11-13",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-13T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Sırbistan",
+      "away_team": "Almanya",
+      "tactical_profile_home": {
+        "base_att": 1.1,
+        "base_def": 1.15,
+        "def_absence_penalty": 1.15,
+        "motivation_factor": 1.1,
+        "style": "direct",
+        "home_pitch_boost": 1.15
+      },
+      "tactical_profile_away": {
+        "base_att": 1.55,
+        "base_def": 0.9,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.2,
+        "style": "possession"
+      },
+      "xg_home": 1.86,
+      "xg_away": 2.71,
+      "model_probabilities": {
+        "p_home": 0.2579,
+        "p_draw": 0.1874,
+        "p_away": 0.5547,
+        "p_over_15": 0.9448,
+        "p_over_25": 0.8324,
+        "p_over_35": 0.6662,
+        "p_btts": 0.7906,
+        "p_h1": 0.129
+      },
+      "fair_odds": {
+        "1": 3.88,
+        "X": 5.34,
+        "2": 1.8,
+        "over15": 1.06,
+        "under15": 18.13,
+        "over25": 1.2,
+        "under25": 5.97,
+        "over35": 1.5,
+        "btts_yes": 1.26,
+        "btts_no": 4.77,
+        "h1": 7.75
+      },
+      "initial_ref_odds": {
+        "1": 4.8,
+        "X": 3.9,
+        "2": 1.68,
+        "over25": 1.65,
+        "under25": 2.2,
+        "btts_yes": 1.68,
+        "btts_no": 2.12,
+        "h1": 9.5
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.8324,
+          "ref_price": 1.65,
+          "fair_price": 1.2,
+          "ev": 0.3735,
+          "ev_pct": 37.4,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.7906,
+          "ref_price": 1.68,
+          "fair_price": 1.26,
+          "ev": 0.3281,
+          "ev_pct": 32.8,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.2579,
+          "ref_price": 4.8,
+          "fair_price": 3.88,
+          "ev": 0.238,
+          "ev_pct": 23.8,
+          "tag": "SÜRPRİZ"
+        },
+        {
+          "market_key": "h1",
+          "market_label": "H1 (Handikap 1)",
+          "prob": 0.129,
+          "ref_price": 9.5,
+          "fair_price": 7.75,
+          "ev": 0.2256,
+          "ev_pct": 22.6,
+          "tag": "SÜRPRİZ"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.5547,
+          "ref_price": 1.68,
+          "fair_price": 1.8,
+          "ev": -0.0681,
+          "ev_pct": -6.8,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1874,
+          "ref_price": 3.9,
+          "fair_price": 5.34,
+          "ev": -0.2692,
+          "ev_pct": -26.9,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.2094,
+          "ref_price": 2.12,
+          "fair_price": 4.77,
+          "ev": -0.556,
+          "ev_pct": -55.6,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.1676,
+          "ref_price": 2.2,
+          "fair_price": 5.97,
+          "ev": -0.6313,
+          "ev_pct": -63.1,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "1-2",
+          "prob": 0.0714
+        },
+        {
+          "score": "2-2",
+          "prob": 0.0664
+        },
+        {
+          "score": "1-3",
+          "prob": 0.0644
+        },
+        {
+          "score": "2-3",
+          "prob": 0.0598
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_03",
+      "date": "2026-11-13",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-13T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Slovenya",
+      "away_team": "İsviçre",
+      "tactical_profile_home": {
+        "base_att": 0.95,
+        "base_def": 0.9,
+        "def_absence_penalty": 1.0,
+        "motivation_factor": 1.05,
+        "style": "counter",
+        "home_pitch_boost": 1.12
+      },
+      "tactical_profile_away": {
+        "base_att": 1.1,
+        "base_def": 0.88,
+        "def_absence_penalty": 1.05,
+        "motivation_factor": 1.1,
+        "style": "balanced"
+      },
+      "xg_home": 1.39,
+      "xg_away": 1.2,
+      "model_probabilities": {
+        "p_home": 0.4068,
+        "p_draw": 0.278,
+        "p_away": 0.3152,
+        "p_over_15": 0.7384,
+        "p_over_25": 0.4794,
+        "p_over_35": 0.262,
+        "p_btts": 0.5324,
+        "p_h1": 0.1949
+      },
+      "fair_odds": {
+        "1": 2.46,
+        "X": 3.6,
+        "2": 3.17,
+        "over15": 1.35,
+        "under15": 3.82,
+        "over25": 2.09,
+        "under25": 1.92,
+        "over35": 3.82,
+        "btts_yes": 1.88,
+        "btts_no": 2.14,
+        "h1": 5.13
+      },
+      "initial_ref_odds": {
+        "1": 3.1,
+        "X": 3.2,
+        "2": 2.3,
+        "over25": 2.15,
+        "under25": 1.68,
+        "btts_yes": 1.88,
+        "btts_no": 1.9
+      },
+      "value_picks": [
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.4068,
+          "ref_price": 3.1,
+          "fair_price": 2.46,
+          "ev": 0.2612,
+          "ev_pct": 26.1,
+          "tag": "SÜRPRİZ"
+        },
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.4794,
+          "ref_price": 2.15,
+          "fair_price": 2.09,
+          "ev": 0.0306,
+          "ev_pct": 3.1,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.5324,
+          "ref_price": 1.88,
+          "fair_price": 1.88,
+          "ev": 0.0009,
+          "ev_pct": 0.1,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.278,
+          "ref_price": 3.2,
+          "fair_price": 3.6,
+          "ev": -0.1105,
+          "ev_pct": -11.1,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.4676,
+          "ref_price": 1.9,
+          "fair_price": 2.14,
+          "ev": -0.1115,
+          "ev_pct": -11.2,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.5206,
+          "ref_price": 1.68,
+          "fair_price": 1.92,
+          "ev": -0.1253,
+          "ev_pct": -12.5,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.3152,
+          "ref_price": 2.3,
+          "fair_price": 3.17,
+          "ev": -0.275,
+          "ev_pct": -27.5,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "1-1",
+          "prob": 0.1326
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0969
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0871
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0824
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_04",
+      "date": "2026-11-13",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-13T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar B Ligi",
+      "home_team": "İskoçya",
+      "away_team": "Kuzey Makedonya",
+      "tactical_profile_home": {
+        "base_att": 1.15,
+        "base_def": 0.95,
+        "def_absence_penalty": 1.05,
+        "motivation_factor": 1.2,
+        "style": "direct",
+        "home_pitch_boost": 1.2
+      },
+      "tactical_profile_away": {
+        "base_att": 0.8,
+        "base_def": 1.2,
+        "def_absence_penalty": 1.15,
+        "motivation_factor": 0.95,
+        "style": "counter"
+      },
+      "xg_home": 3.09,
+      "xg_away": 0.83,
+      "model_probabilities": {
+        "p_home": 0.8108,
+        "p_draw": 0.1227,
+        "p_away": 0.0665,
+        "p_over_15": 0.904,
+        "p_over_25": 0.7463,
+        "p_over_35": 0.5442,
+        "p_btts": 0.5425,
+        "p_h1": 0.6292
+      },
+      "fair_odds": {
+        "1": 1.23,
+        "X": 8.15,
+        "2": 15.04,
+        "over15": 1.11,
+        "under15": 10.42,
+        "over25": 1.34,
+        "under25": 3.94,
+        "over35": 1.84,
+        "btts_yes": 1.84,
+        "btts_no": 2.19,
+        "h1": 1.59
+      },
+      "initial_ref_odds": {
+        "1": 1.48,
+        "X": 4.1,
+        "2": 6.7,
+        "over25": 1.85,
+        "under25": 1.92,
+        "btts_yes": 2.05,
+        "btts_no": 1.72,
+        "h1": 2.3
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.7463,
+          "ref_price": 1.85,
+          "fair_price": 1.34,
+          "ev": 0.3806,
+          "ev_pct": 38.1,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.8108,
+          "ref_price": 1.48,
+          "fair_price": 1.23,
+          "ev": 0.2,
+          "ev_pct": 20.0,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "h1",
+          "market_label": "H1 (Handikap 1)",
+          "prob": 0.6292,
+          "ref_price": 2.3,
+          "fair_price": 1.59,
+          "ev": 0.4472,
+          "ev_pct": 44.7,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.5425,
+          "ref_price": 2.05,
+          "fair_price": 1.84,
+          "ev": 0.1122,
+          "ev_pct": 11.2,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.4575,
+          "ref_price": 1.72,
+          "fair_price": 2.19,
+          "ev": -0.2132,
+          "ev_pct": -21.3,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1227,
+          "ref_price": 4.1,
+          "fair_price": 8.15,
+          "ev": -0.4968,
+          "ev_pct": -49.7,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.2537,
+          "ref_price": 1.92,
+          "fair_price": 3.94,
+          "ev": -0.5129,
+          "ev_pct": -51.3,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.0665,
+          "ref_price": 6.7,
+          "fair_price": 15.04,
+          "ev": -0.5546,
+          "ev_pct": -55.5,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "3-0",
+          "prob": 0.0986
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0958
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0822
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0799
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_05",
+      "date": "2026-11-14",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-14T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Portekiz",
+      "away_team": "Danimarka",
+      "tactical_profile_home": {
+        "base_att": 1.5,
+        "base_def": 0.85,
+        "def_absence_penalty": 1.0,
+        "motivation_factor": 1.18,
+        "style": "possession",
+        "home_pitch_boost": 1.16
+      },
+      "tactical_profile_away": {
+        "base_att": 1.15,
+        "base_def": 0.95,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.1,
+        "style": "balanced"
+      },
+      "xg_home": 2.9,
+      "xg_away": 1.18,
+      "model_probabilities": {
+        "p_home": 0.7188,
+        "p_draw": 0.1566,
+        "p_away": 0.1246,
+        "p_over_15": 0.9167,
+        "p_over_25": 0.771,
+        "p_over_35": 0.5777,
+        "p_btts": 0.6584,
+        "p_h1": 0.5232
+      },
+      "fair_odds": {
+        "1": 1.39,
+        "X": 6.39,
+        "2": 8.03,
+        "over15": 1.09,
+        "under15": 12.01,
+        "over25": 1.3,
+        "under25": 4.37,
+        "over35": 1.73,
+        "btts_yes": 1.52,
+        "btts_no": 2.93,
+        "h1": 1.91
+      },
+      "initial_ref_odds": {
+        "1": 1.62,
+        "X": 3.85,
+        "2": 5.4,
+        "over25": 1.78,
+        "under25": 2.02,
+        "btts_yes": 1.8,
+        "btts_no": 1.98,
+        "h1": 2.65
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.771,
+          "ref_price": 1.78,
+          "fair_price": 1.3,
+          "ev": 0.3724,
+          "ev_pct": 37.2,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.7188,
+          "ref_price": 1.62,
+          "fair_price": 1.39,
+          "ev": 0.1645,
+          "ev_pct": 16.5,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "h1",
+          "market_label": "H1 (Handikap 1)",
+          "prob": 0.5232,
+          "ref_price": 2.65,
+          "fair_price": 1.91,
+          "ev": 0.3865,
+          "ev_pct": 38.6,
+          "tag": "SÜRPRİZ"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.6584,
+          "ref_price": 1.8,
+          "fair_price": 1.52,
+          "ev": 0.1851,
+          "ev_pct": 18.5,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.3416,
+          "ref_price": 1.98,
+          "fair_price": 2.93,
+          "ev": -0.3236,
+          "ev_pct": -32.4,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.1246,
+          "ref_price": 5.4,
+          "fair_price": 8.03,
+          "ev": -0.3273,
+          "ev_pct": -32.7,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1566,
+          "ref_price": 3.85,
+          "fair_price": 6.39,
+          "ev": -0.3972,
+          "ev_pct": -39.7,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.229,
+          "ref_price": 2.02,
+          "fair_price": 4.37,
+          "ev": -0.5375,
+          "ev_pct": -53.7,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.0848
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0819
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0717
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0692
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_06",
+      "date": "2026-11-14",
+      "time_tsi": "20:00",
+      "kickoff_iso": "2026-11-14T20:00:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar B Ligi",
+      "home_team": "Norveç",
+      "away_team": "Galler",
+      "tactical_profile_home": {
+        "base_att": 1.4,
+        "base_def": 1.1,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.22,
+        "style": "direct",
+        "home_pitch_boost": 1.18
+      },
+      "tactical_profile_away": {
+        "base_att": 0.9,
+        "base_def": 1.15,
+        "def_absence_penalty": 1.15,
+        "motivation_factor": 1.05,
+        "style": "counter"
+      },
+      "xg_home": 3.6,
+      "xg_away": 1.26,
+      "model_probabilities": {
+        "p_home": 0.793,
+        "p_draw": 0.1176,
+        "p_away": 0.0894,
+        "p_over_15": 0.9552,
+        "p_over_25": 0.8583,
+        "p_over_35": 0.7051,
+        "p_btts": 0.6977,
+        "p_h1": 0.6281
+      },
+      "fair_odds": {
+        "1": 1.26,
+        "X": 8.51,
+        "2": 11.18,
+        "over15": 1.05,
+        "under15": 22.31,
+        "over25": 1.17,
+        "under25": 7.06,
+        "over35": 1.42,
+        "btts_yes": 1.43,
+        "btts_no": 3.31,
+        "h1": 1.59
+      },
+      "initial_ref_odds": {
+        "1": 1.55,
+        "X": 3.9,
+        "2": 5.9,
+        "over25": 1.75,
+        "under25": 2.05,
+        "btts_yes": 1.85,
+        "btts_no": 1.92,
+        "h1": 2.45
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.8583,
+          "ref_price": 1.75,
+          "fair_price": 1.17,
+          "ev": 0.5021,
+          "ev_pct": 50.2,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.793,
+          "ref_price": 1.55,
+          "fair_price": 1.26,
+          "ev": 0.2292,
+          "ev_pct": 22.9,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "h1",
+          "market_label": "H1 (Handikap 1)",
+          "prob": 0.6281,
+          "ref_price": 2.45,
+          "fair_price": 1.59,
+          "ev": 0.5389,
+          "ev_pct": 53.9,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.6977,
+          "ref_price": 1.85,
+          "fair_price": 1.43,
+          "ev": 0.2907,
+          "ev_pct": 29.1,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.3023,
+          "ref_price": 1.92,
+          "fair_price": 3.31,
+          "ev": -0.4195,
+          "ev_pct": -42.0,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.0894,
+          "ref_price": 5.9,
+          "fair_price": 11.18,
+          "ev": -0.4723,
+          "ev_pct": -47.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1176,
+          "ref_price": 3.9,
+          "fair_price": 8.51,
+          "ev": -0.5415,
+          "ev_pct": -54.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.1417,
+          "ref_price": 2.05,
+          "fair_price": 7.06,
+          "ev": -0.7096,
+          "ev_pct": -71.0,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "3-1",
+          "prob": 0.0784
+        },
+        {
+          "score": "4-1",
+          "prob": 0.0705
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0654
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0623
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_07",
+      "date": "2026-11-14",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-14T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar B Ligi",
+      "home_team": "Avusturya",
+      "away_team": "İrlanda Cumhuriyeti",
+      "tactical_profile_home": {
+        "base_att": 1.25,
+        "base_def": 0.9,
+        "def_absence_penalty": 1.05,
+        "motivation_factor": 1.15,
+        "style": "possession",
+        "home_pitch_boost": 1.15
+      },
+      "tactical_profile_away": {
+        "base_att": 0.75,
+        "base_def": 1.1,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.0,
+        "style": "counter"
+      },
+      "xg_home": 2.7,
+      "xg_away": 0.78,
+      "model_probabilities": {
+        "p_home": 0.773,
+        "p_draw": 0.1477,
+        "p_away": 0.0793,
+        "p_over_15": 0.865,
+        "p_over_25": 0.6733,
+        "p_over_35": 0.4554,
+        "p_btts": 0.5087,
+        "p_h1": 0.568
+      },
+      "fair_odds": {
+        "1": 1.29,
+        "X": 6.77,
+        "2": 12.61,
+        "over15": 1.16,
+        "under15": 7.41,
+        "over25": 1.49,
+        "under25": 3.06,
+        "over35": 2.2,
+        "btts_yes": 1.97,
+        "btts_no": 2.04,
+        "h1": 1.76
+      },
+      "initial_ref_odds": {
+        "1": 1.44,
+        "X": 4.2,
+        "2": 7.2,
+        "over25": 1.8,
+        "under25": 2.0,
+        "btts_yes": 2.1,
+        "btts_no": 1.7,
+        "h1": 2.2
+      },
+      "value_picks": [
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.773,
+          "ref_price": 1.44,
+          "fair_price": 1.29,
+          "ev": 0.1131,
+          "ev_pct": 11.3,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "h1",
+          "market_label": "H1 (Handikap 1)",
+          "prob": 0.568,
+          "ref_price": 2.2,
+          "fair_price": 1.76,
+          "ev": 0.2497,
+          "ev_pct": 25.0,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.6733,
+          "ref_price": 1.8,
+          "fair_price": 1.49,
+          "ev": 0.2119,
+          "ev_pct": 21.2,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.5087,
+          "ref_price": 2.1,
+          "fair_price": 1.97,
+          "ev": 0.0683,
+          "ev_pct": 6.8,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.4913,
+          "ref_price": 1.7,
+          "fair_price": 2.04,
+          "ev": -0.1648,
+          "ev_pct": -16.5,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.3267,
+          "ref_price": 2.0,
+          "fair_price": 3.06,
+          "ev": -0.3465,
+          "ev_pct": -34.7,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1477,
+          "ref_price": 4.2,
+          "fair_price": 6.77,
+          "ev": -0.3797,
+          "ev_pct": -38.0,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.0793,
+          "ref_price": 7.2,
+          "fair_price": 12.61,
+          "ev": -0.429,
+          "ev_pct": -42.9,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "2-0",
+          "prob": 0.1131
+        },
+        {
+          "score": "3-0",
+          "prob": 0.1018
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0882
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0798
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_08",
+      "date": "2026-11-15",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-15T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Fransa",
+      "away_team": "Türkiye",
+      "tactical_profile_home": {
+        "base_att": 1.6,
+        "base_def": 0.95,
+        "def_absence_penalty": 1.15,
+        "motivation_factor": 1.28,
+        "style": "direct",
+        "home_pitch_boost": 1.18
+      },
+      "tactical_profile_away": {
+        "base_att": 0.95,
+        "base_def": 1.35,
+        "def_absence_penalty": 1.3,
+        "motivation_factor": 0.75,
+        "style": "counter"
+      },
+      "xg_home": 4.5,
+      "xg_away": 0.86,
+      "model_probabilities": {
+        "p_home": 0.916,
+        "p_draw": 0.0572,
+        "p_away": 0.0268,
+        "p_over_15": 0.9684,
+        "p_over_25": 0.8931,
+        "p_over_35": 0.7608,
+        "p_btts": 0.5694,
+        "p_h1": 0.8092
+      },
+      "fair_odds": {
+        "1": 1.09,
+        "X": 17.5,
+        "2": 37.3,
+        "over15": 1.03,
+        "under15": 31.6,
+        "over25": 1.12,
+        "under25": 9.35,
+        "over35": 1.31,
+        "btts_yes": 1.76,
+        "btts_no": 2.32,
+        "h1": 1.24
+      },
+      "initial_ref_odds": {
+        "1": 1.25,
+        "X": 5.8,
+        "2": 11.5,
+        "over25": 1.5,
+        "under25": 2.55,
+        "over35": 2.25,
+        "btts_yes": 1.85,
+        "btts_no": 1.92,
+        "h1": 1.68
+      },
+      "value_picks": [
+        {
+          "market_key": "h1",
+          "market_label": "H1 (Handikap 1)",
+          "prob": 0.8092,
+          "ref_price": 1.68,
+          "fair_price": 1.24,
+          "ev": 0.3594,
+          "ev_pct": 35.9,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.8931,
+          "ref_price": 1.5,
+          "fair_price": 1.12,
+          "ev": 0.3396,
+          "ev_pct": 34.0,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.916,
+          "ref_price": 1.25,
+          "fair_price": 1.09,
+          "ev": 0.145,
+          "ev_pct": 14.5,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.5694,
+          "ref_price": 1.85,
+          "fair_price": 1.76,
+          "ev": 0.0535,
+          "ev_pct": 5.3,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.4306,
+          "ref_price": 1.92,
+          "fair_price": 2.32,
+          "ev": -0.1733,
+          "ev_pct": -17.3,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.0572,
+          "ref_price": 5.8,
+          "fair_price": 17.5,
+          "ev": -0.6685,
+          "ev_pct": -66.8,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.0268,
+          "ref_price": 11.5,
+          "fair_price": 37.3,
+          "ev": -0.6917,
+          "ev_pct": -69.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.1069,
+          "ref_price": 2.55,
+          "fair_price": 9.35,
+          "ev": -0.7273,
+          "ev_pct": -72.7,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "4-0",
+          "prob": 0.0883
+        },
+        {
+          "score": "5-0",
+          "prob": 0.0794
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0785
+        },
+        {
+          "score": "4-1",
+          "prob": 0.0756
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_09",
+      "date": "2026-11-15",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-15T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Belçika",
+      "away_team": "İtalya",
+      "tactical_profile_home": {
+        "base_att": 1.35,
+        "base_def": 1.1,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.25,
+        "style": "counter",
+        "home_pitch_boost": 1.12
+      },
+      "tactical_profile_away": {
+        "base_att": 1.4,
+        "base_def": 0.95,
+        "def_absence_penalty": 1.05,
+        "motivation_factor": 1.22,
+        "style": "possession"
+      },
+      "xg_home": 2.55,
+      "xg_away": 2.27,
+      "model_probabilities": {
+        "p_home": 0.4507,
+        "p_draw": 0.1929,
+        "p_away": 0.3564,
+        "p_over_15": 0.9555,
+        "p_over_25": 0.8582,
+        "p_over_35": 0.7065,
+        "p_btts": 0.8289,
+        "p_h1": 0.2774
+      },
+      "fair_odds": {
+        "1": 2.22,
+        "X": 5.18,
+        "2": 2.81,
+        "over15": 1.05,
+        "under15": 22.46,
+        "over25": 1.17,
+        "under25": 7.05,
+        "over35": 1.42,
+        "btts_yes": 1.21,
+        "btts_no": 5.84,
+        "h1": 3.6
+      },
+      "initial_ref_odds": {
+        "1": 2.65,
+        "X": 3.35,
+        "2": 2.6,
+        "over25": 1.82,
+        "under25": 1.98,
+        "btts_yes": 1.68,
+        "btts_no": 2.15
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.8582,
+          "ref_price": 1.82,
+          "fair_price": 1.17,
+          "ev": 0.5619,
+          "ev_pct": 56.2,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.8289,
+          "ref_price": 1.68,
+          "fair_price": 1.21,
+          "ev": 0.3926,
+          "ev_pct": 39.3,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.4507,
+          "ref_price": 2.65,
+          "fair_price": 2.22,
+          "ev": 0.1943,
+          "ev_pct": 19.4,
+          "tag": "SÜRPRİZ"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.3564,
+          "ref_price": 2.6,
+          "fair_price": 2.81,
+          "ev": -0.0733,
+          "ev_pct": -7.3,
+          "tag": "NÖTR"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1929,
+          "ref_price": 3.35,
+          "fair_price": 5.18,
+          "ev": -0.3538,
+          "ev_pct": -35.4,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.1711,
+          "ref_price": 2.15,
+          "fair_price": 5.84,
+          "ev": -0.6322,
+          "ev_pct": -63.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.1418,
+          "ref_price": 1.98,
+          "fair_price": 7.05,
+          "ev": -0.7192,
+          "ev_pct": -71.9,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "2-2",
+          "prob": 0.0681
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0599
+        },
+        {
+          "score": "3-2",
+          "prob": 0.0578
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0535
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_10",
+      "date": "2026-11-15",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-15T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "İspanya",
+      "away_team": "İngiltere",
+      "tactical_profile_home": {
+        "base_att": 1.55,
+        "base_def": 0.85,
+        "def_absence_penalty": 1.05,
+        "motivation_factor": 1.18,
+        "style": "possession",
+        "home_pitch_boost": 1.15
+      },
+      "tactical_profile_away": {
+        "base_att": 1.45,
+        "base_def": 0.9,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.15,
+        "style": "balanced"
+      },
+      "xg_home": 2.81,
+      "xg_away": 1.64,
+      "model_probabilities": {
+        "p_home": 0.6157,
+        "p_draw": 0.1782,
+        "p_away": 0.2062,
+        "p_over_15": 0.939,
+        "p_over_25": 0.819,
+        "p_over_35": 0.6458,
+        "p_btts": 0.7598,
+        "p_h1": 0.4224
+      },
+      "fair_odds": {
+        "1": 1.62,
+        "X": 5.61,
+        "2": 4.85,
+        "over15": 1.07,
+        "under15": 16.38,
+        "over25": 1.22,
+        "under25": 5.52,
+        "over35": 1.55,
+        "btts_yes": 1.32,
+        "btts_no": 4.16,
+        "h1": 2.37
+      },
+      "initial_ref_odds": {
+        "1": 2.1,
+        "X": 3.3,
+        "2": 3.45,
+        "over25": 1.95,
+        "under25": 1.85,
+        "btts_yes": 1.75,
+        "btts_no": 2.05
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.819,
+          "ref_price": 1.95,
+          "fair_price": 1.22,
+          "ev": 0.597,
+          "ev_pct": 59.7,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.7598,
+          "ref_price": 1.75,
+          "fair_price": 1.32,
+          "ev": 0.3297,
+          "ev_pct": 33.0,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.6157,
+          "ref_price": 2.1,
+          "fair_price": 1.62,
+          "ev": 0.2929,
+          "ev_pct": 29.3,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.2062,
+          "ref_price": 3.45,
+          "fair_price": 4.85,
+          "ev": -0.2887,
+          "ev_pct": -28.9,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1782,
+          "ref_price": 3.3,
+          "fair_price": 5.61,
+          "ev": -0.412,
+          "ev_pct": -41.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.2402,
+          "ref_price": 2.05,
+          "fair_price": 4.16,
+          "ev": -0.5076,
+          "ev_pct": -50.8,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.181,
+          "ref_price": 1.85,
+          "fair_price": 5.52,
+          "ev": -0.6651,
+          "ev_pct": -66.5,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.0763
+        },
+        {
+          "score": "3-1",
+          "prob": 0.0715
+        },
+        {
+          "score": "2-2",
+          "prob": 0.0625
+        },
+        {
+          "score": "3-2",
+          "prob": 0.0585
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_11",
+      "date": "2026-11-15",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-15T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Hırvatistan",
+      "away_team": "Çekya",
+      "tactical_profile_home": {
+        "base_att": 1.15,
+        "base_def": 0.9,
+        "def_absence_penalty": 1.05,
+        "motivation_factor": 1.15,
+        "style": "possession",
+        "home_pitch_boost": 1.16
+      },
+      "tactical_profile_away": {
+        "base_att": 1.0,
+        "base_def": 1.1,
+        "def_absence_penalty": 1.15,
+        "motivation_factor": 1.1,
+        "style": "direct"
+      },
+      "xg_home": 2.62,
+      "xg_away": 1.14,
+      "model_probabilities": {
+        "p_home": 0.6838,
+        "p_draw": 0.1751,
+        "p_away": 0.1411,
+        "p_over_15": 0.893,
+        "p_over_25": 0.7236,
+        "p_over_35": 0.5163,
+        "p_btts": 0.6356,
+        "p_h1": 0.4762
+      },
+      "fair_odds": {
+        "1": 1.46,
+        "X": 5.71,
+        "2": 7.09,
+        "over15": 1.12,
+        "under15": 9.35,
+        "over25": 1.38,
+        "under25": 3.62,
+        "over35": 1.94,
+        "btts_yes": 1.57,
+        "btts_no": 2.74,
+        "h1": 2.1
+      },
+      "initial_ref_odds": {
+        "1": 1.78,
+        "X": 3.55,
+        "2": 4.6,
+        "over25": 2.0,
+        "under25": 1.8,
+        "btts_yes": 1.9,
+        "btts_no": 1.88
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.7236,
+          "ref_price": 2.0,
+          "fair_price": 1.38,
+          "ev": 0.4472,
+          "ev_pct": 44.7,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.6838,
+          "ref_price": 1.78,
+          "fair_price": 1.46,
+          "ev": 0.2171,
+          "ev_pct": 21.7,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.6356,
+          "ref_price": 1.9,
+          "fair_price": 1.57,
+          "ev": 0.2076,
+          "ev_pct": 20.8,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.3644,
+          "ref_price": 1.88,
+          "fair_price": 2.74,
+          "ev": -0.3149,
+          "ev_pct": -31.5,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.1411,
+          "ref_price": 4.6,
+          "fair_price": 7.09,
+          "ev": -0.3509,
+          "ev_pct": -35.1,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1751,
+          "ref_price": 3.55,
+          "fair_price": 5.71,
+          "ev": -0.3784,
+          "ev_pct": -37.8,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.2764,
+          "ref_price": 1.8,
+          "fair_price": 3.62,
+          "ev": -0.5024,
+          "ev_pct": -50.2,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "2-1",
+          "prob": 0.0916
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0801
+        },
+        {
+          "score": "3-1",
+          "prob": 0.08
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0741
+        }
+      ]
+    },
+    {
+      "match_id": "UNL_12",
+      "date": "2026-11-16",
+      "time_tsi": "22:45",
+      "kickoff_iso": "2026-11-16T22:45:00+03:00",
+      "status": "NOT_STARTED",
+      "league": "UEFA Uluslar A Ligi",
+      "home_team": "Almanya",
+      "away_team": "Hollanda",
+      "tactical_profile_home": {
+        "base_att": 1.55,
+        "base_def": 0.95,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.2,
+        "style": "possession",
+        "home_pitch_boost": 1.15
+      },
+      "tactical_profile_away": {
+        "base_att": 1.45,
+        "base_def": 1.0,
+        "def_absence_penalty": 1.1,
+        "motivation_factor": 1.18,
+        "style": "counter"
+      },
+      "xg_home": 3.18,
+      "xg_away": 1.97,
+      "model_probabilities": {
+        "p_home": 0.6123,
+        "p_draw": 0.1661,
+        "p_away": 0.2216,
+        "p_over_15": 0.9657,
+        "p_over_25": 0.8849,
+        "p_over_35": 0.7502,
+        "p_btts": 0.8257,
+        "p_h1": 0.431
+      },
+      "fair_odds": {
+        "1": 1.63,
+        "X": 6.02,
+        "2": 4.51,
+        "over15": 1.04,
+        "under15": 29.18,
+        "over25": 1.13,
+        "under25": 8.69,
+        "over35": 1.33,
+        "btts_yes": 1.21,
+        "btts_no": 5.74,
+        "h1": 2.32
+      },
+      "initial_ref_odds": {
+        "1": 1.95,
+        "X": 3.65,
+        "2": 3.6,
+        "over25": 1.62,
+        "under25": 2.28,
+        "btts_yes": 1.55,
+        "btts_no": 2.4
+      },
+      "value_picks": [
+        {
+          "market_key": "over25",
+          "market_label": "2.5 Üst",
+          "prob": 0.8849,
+          "ref_price": 1.62,
+          "fair_price": 1.13,
+          "ev": 0.4336,
+          "ev_pct": 43.4,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "btts_yes",
+          "market_label": "KG Var",
+          "prob": 0.8257,
+          "ref_price": 1.55,
+          "fair_price": 1.21,
+          "ev": 0.2798,
+          "ev_pct": 28.0,
+          "tag": "BANKO"
+        },
+        {
+          "market_key": "1",
+          "market_label": "MS 1",
+          "prob": 0.6123,
+          "ref_price": 1.95,
+          "fair_price": 1.63,
+          "ev": 0.194,
+          "ev_pct": 19.4,
+          "tag": "DEĞERLİ"
+        },
+        {
+          "market_key": "2",
+          "market_label": "MS 2",
+          "prob": 0.2216,
+          "ref_price": 3.6,
+          "fair_price": 4.51,
+          "ev": -0.2023,
+          "ev_pct": -20.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "X",
+          "market_label": "MS X",
+          "prob": 0.1661,
+          "ref_price": 3.65,
+          "fair_price": 6.02,
+          "ev": -0.3937,
+          "ev_pct": -39.4,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "btts_no",
+          "market_label": "KG Yok",
+          "prob": 0.1743,
+          "ref_price": 2.4,
+          "fair_price": 5.74,
+          "ev": -0.5817,
+          "ev_pct": -58.2,
+          "tag": "VETO"
+        },
+        {
+          "market_key": "under25",
+          "market_label": "2.5 Alt",
+          "prob": 0.1151,
+          "ref_price": 2.28,
+          "fair_price": 8.69,
+          "ev": -0.7376,
+          "ev_pct": -73.8,
+          "tag": "VETO"
+        }
+      ],
+      "top_scores": [
+        {
+          "score": "3-1",
+          "prob": 0.0624
+        },
+        {
+          "score": "3-2",
+          "prob": 0.0614
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0589
+        },
+        {
+          "score": "2-2",
+          "prob": 0.058
+        }
+      ]
+    }
+  ]
+}
