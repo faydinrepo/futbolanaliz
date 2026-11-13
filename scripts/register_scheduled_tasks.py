@@ -45,7 +45,7 @@ registered_count = 0
 for name, date_str, time_str, bucket in TASKS:
     # Build PowerShell command to set WakeToRun and StartWhenAvailable
     ps_cmd = f"""
-    $action = New-ScheduledTaskAction -Execute 'python.exe' -Argument '\"{str(SCRIPT_PATH)}\" \"{bucket}\"'
+    $action = New-ScheduledTaskAction -Execute '{sys.executable}' -Argument '\"{str(SCRIPT_PATH)}\" \"{bucket}\"' -WorkingDirectory '{str(ROOT)}'
     $dt = [datetime]::ParseExact('{date_str} {time_str}', 'dd/MM/yyyy HH:mm', $null)
     $trigger = New-ScheduledTaskTrigger -Once -At $dt
     $settings = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries

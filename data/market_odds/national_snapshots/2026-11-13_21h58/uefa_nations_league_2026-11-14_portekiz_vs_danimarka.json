@@ -1,0 +1,90 @@
+{
+  "event_id": 3294235,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Portekiz",
+  "away": "Danimarka",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-13T21:58:14.026333+03:00",
+  "lead_time_hours": 24.78,
+  "bucket": "2026-11-13_21h58",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.38,
+      "X": 4.23,
+      "2": 5.15
+    },
+    "result_and_btts": {
+      "1_yes": 2.59,
+      "1_no": 2.71,
+      "X_yes": 5.12,
+      "X_no": 19.35,
+      "2_yes": 8.62,
+      "2_no": 11.85
+    },
+    "total_goals_3_5": {
+      "under": 1.48,
+      "over": 2.08
+    },
+    "both_teams_score": {
+      "yes": 1.5,
+      "no": 2.05
+    },
+    "total_goals_4_5": {
+      "under": 1.14,
+      "over": 3.62
+    },
+    "total_goals_1_5": {
+      "under": 4.95,
+      "over": 1.05
+    },
+    "total_goals_2_5": {
+      "under": 2.31,
+      "over": 1.38
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.52,
+      "proportional": {
+        "1": 0.6272729628637821,
+        "X": 0.20464224320378702,
+        "2": 0.1680847939324309
+      },
+      "power_method": {
+        "1": 0.6805151072347351,
+        "X": 0.17844039118684732,
+        "2": 0.1410445015784177
+      },
+      "shin_method": {
+        "1": 0.6606669025378032,
+        "X": 0.1897151850776443,
+        "2": 0.14961791238455244
+      },
+      "shin_insider_z": 0.08058
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.75,
+      "proportional": {
+        "under": 0.37398373983739835,
+        "over": 0.6260162601626017
+      },
+      "power_method": {
+        "under": 0.3398093425497175,
+        "over": 0.6601906574502825
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.45,
+      "proportional": {
+        "yes": 0.5774647887323943,
+        "no": 0.4225352112676056
+      },
+      "power_method": {
+        "yes": 0.5978126323138465,
+        "no": 0.4021873676862499
+      }
+    }
+  }
+}
