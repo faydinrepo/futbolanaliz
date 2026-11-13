@@ -1,0 +1,19 @@
+[INFO] Loaded 8 fixtures from data\fixtures_2026-11-08.json
+[INFO] Fetched 2280 events from sportsbookv2.iddaa.com
+[INFO] Successfully pulled 0 markets for �AYKUR R�ZESPOR A.�. vs ERZURUMSPOR FK from iddaa.com (id=3368937)
+[WARNING] No live odds found for fixture: �AYKUR R�ZESPOR A.�. vs ERZURUMSPOR FK
+[INFO] Successfully pulled 0 markets for ARCA �ORUM FK vs FENERBAH�E A.�. from iddaa.com (id=3368938)
+[WARNING] No live odds found for fixture: ARCA �ORUM FK vs FENERBAH�E A.�.
+[INFO] Successfully pulled 0 markets for CORENDON ALANYASPOR vs TRABZONSPOR A.�. from iddaa.com (id=3368939)
+[WARNING] No live odds found for fixture: CORENDON ALANYASPOR vs TRABZONSPOR A.�.
+[INFO] Successfully pulled 0 markets for BE��KTA� A.�. vs GEN�LERB�RL��� from iddaa.com (id=3368940)
+[WARNING] No live odds found for fixture: BE��KTA� A.�. vs GEN�LERB�RL���
+[INFO] Successfully pulled 0 markets for BANDIRMA SPOR vs MISIRLICOMTR FAT�H KARAG�MR�K A.�. from iddaa.com (id=3378435)
+[WARNING] No live odds found for fixture: BANDIRMA SPOR vs MISIRLICOMTR FAT�H KARAG�MR�K A.�.
+[INFO] Successfully pulled 0 markets for EM�NEV�M �MRAN�YESPOR vs METRO HOLD�NG KAYSER�SPOR from iddaa.com (id=3378437)
+[WARNING] No live odds found for fixture: EM�NEV�M �MRAN�YESPOR vs METRO HOLD�NG KAYSER�SPOR
+[INFO] Successfully pulled 0 markets for BOLUSPOR vs BODRUM FK from iddaa.com (id=3378436)
+[WARNING] No live odds found for fixture: BOLUSPOR vs BODRUM FK
+[INFO] Successfully pulled 0 markets for MARD�N 1969 SPOR vs BATMAN PETROL SPOR A.�. from iddaa.com (id=3378438)
+[WARNING] No live odds found for fixture: MARD�N 1969 SPOR vs BATMAN PETROL SPOR A.�.
+[INFO] Successfully archived 0 validated live odds snapshots to C:\Users\Furkan\Documents\ChatGPT\idd\data\market_odds

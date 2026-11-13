@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-06",
+  "change": "Replaced hardcoded autopilot with guarded baseline archive and audited settlement",
+  "tests_passed": 35,
+  "november_4_summary": {
+    "forecasts": 0,
+    "counts": {
+      "scored": 0,
+      "pending": 0,
+      "postponed": 0,
+      "excluded": 0,
+      "data_error": 0
+    },
+    "metrics": {
+      "result_log_loss": null,
+      "result_brier": null,
+      "score_log_loss": null,
+      "over_2_5_brier": null,
+      "btts_brier": null,
+      "accuracy": null
+    }
+  },
+  "source_gaps_through": "2026-11-05",
+  "source_gaps": {
+    "data/matches_curated.csv": {
+      "sha256": "8477a3c091ca17905ff95a1125399358a4c2a6326a81b7058ded0fd24b62ac89",
+      "overdue_unscored": 11
+    },
+    "data/tff_superlig/matches_verified.csv": {
+      "sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
+      "overdue_unscored": 4
+    },
+    "data/tff_1lig/matches_verified.csv": {
+      "sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
+      "overdue_unscored": 5
+    }
+  },
+  "limitations": [
+    "UEFA and national tournament production predictions not enabled by this wrapper",
+    "Old otomatik_hata_ve_ogrenim reports contain unverified hardcoded claims and must not be treated as measured performance",
+    "Source downloads and retraining were not run in this repair",
+    "No automatic causal diagnosis or model adjustment",
+    "Remaining legacy dynamic ratings, corners and odds paths require separate provenance audit"
+  ]
+}

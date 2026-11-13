@@ -1,0 +1,86 @@
+{
+  "rows": 1939,
+  "scored": 1939,
+  "files": 13,
+  "independent_score_checks": 0,
+  "coverage": [
+    {
+      "competition": "UEFA Champions League",
+      "season": "2021-22",
+      "rows": 125,
+      "scored": 125
+    },
+    {
+      "competition": "UEFA Champions League",
+      "season": "2022-23",
+      "rows": 125,
+      "scored": 125
+    },
+    {
+      "competition": "UEFA Champions League",
+      "season": "2023-24",
+      "rows": 125,
+      "scored": 125
+    },
+    {
+      "competition": "UEFA Champions League",
+      "season": "2024-25",
+      "rows": 189,
+      "scored": 189
+    },
+    {
+      "competition": "UEFA Champions League",
+      "season": "2025-26",
+      "rows": 189,
+      "scored": 189
+    },
+    {
+      "competition": "UEFA Conference League",
+      "season": "2021-22",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "competition": "UEFA Conference League",
+      "season": "2022-23",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "competition": "UEFA Conference League",
+      "season": "2023-24",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "competition": "UEFA Conference League",
+      "season": "2024-25",
+      "rows": 153,
+      "scored": 153
+    },
+    {
+      "competition": "UEFA Europa League",
+      "season": "2021-22",
+      "rows": 139,
+      "scored": 139
+    },
+    {
+      "competition": "UEFA Europa League",
+      "season": "2022-23",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "competition": "UEFA Europa League",
+      "season": "2023-24",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "competition": "UEFA Europa League",
+      "season": "2024-25",
+      "rows": 189,
+      "scored": 189
+    }
+  ]
+}

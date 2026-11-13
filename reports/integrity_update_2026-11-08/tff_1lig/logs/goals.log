@@ -1,0 +1,32 @@
+{
+  "selected": {
+    "prior_goals": 5.0,
+    "half_life_days": 180.0,
+    "temperature": 0.85,
+    "log_loss": 0.989648464104216
+  },
+  "validation": {
+    "matches": 380,
+    "log_loss": 0.989648464104216,
+    "baseline_log_loss": 1.0667676342903647,
+    "brier": 0.5932814706691094,
+    "baseline_brier": 0.6447759331830802,
+    "score_log_loss": 2.9116045090197087,
+    "total_goals_mae": 1.3432555142198417,
+    "over_2_5_brier": 0.24892761216188572,
+    "both_teams_score_brier": 0.25153779980302055,
+    "pooled_calibration_error": 0.017427338411082353
+  },
+  "test": {
+    "matches": 380,
+    "log_loss": 0.9452553578364072,
+    "baseline_log_loss": 1.070048267539628,
+    "brier": 0.5613580279202938,
+    "baseline_brier": 0.6470605435498119,
+    "score_log_loss": 2.9733505526403317,
+    "total_goals_mae": 1.3651380048611244,
+    "over_2_5_brier": 0.23630707702132644,
+    "both_teams_score_brier": 0.2511358332601213,
+    "pooled_calibration_error": 0.0236493612786363
+  }
+}

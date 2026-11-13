@@ -1,0 +1,32 @@
+{
+  "competition": "La Liga",
+  "season": "2026-27",
+  "verified_utc_date": "2026-10-27",
+  "source": "La Liga official match pages",
+  "results": [
+    {
+      "date": "2026-10-25",
+      "home": "Athletic Club",
+      "away": "Getafe CF",
+      "ft_home": "4",
+      "ft_away": "0",
+      "url": "https://www.laliga.com/es-IN/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-getafe-cf-10"
+    },
+    {
+      "date": "2026-10-25",
+      "home": "RC Celta de Vigo",
+      "away": "Real Betis Balompié",
+      "ft_home": "0",
+      "ft_away": "0",
+      "url": "https://www.laliga.com/es-MA/partido/temporada-2026-2027-laliga-ea-sports-rc-celta-real-betis-10"
+    },
+    {
+      "date": "2026-10-25",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Levante UD",
+      "ft_home": "2",
+      "ft_away": "1",
+      "url": "https://www.laliga.com/es-IN/partido/temporada-2026-2027-laliga-ea-sports-real-sociedad-levante-ud-10"
+    }
+  ]
+}

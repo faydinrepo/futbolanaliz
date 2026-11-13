@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-04",
+  "competition": "Champions League",
+  "matchday": 4,
+  "fixtures": [
+    {"competition": "Champions League", "date": "2026-11-04", "time": "20:45", "home": "Fenerbahçe", "away": "Liverpool"},
+    {"competition": "Champions League", "date": "2026-11-04", "time": "20:45", "home": "AEK Athens", "away": "Real Madrid"},
+    {"competition": "Champions League", "date": "2026-11-04", "time": "23:00", "home": "Borussia Dortmund", "away": "Real Betis"},
+    {"competition": "Champions League", "date": "2026-11-04", "time": "23:00", "home": "Porto", "away": "Napoli"},
+    {"competition": "Champions League", "date": "2026-11-04", "time": "23:00", "home": "Leipzig", "away": "Manchester City"},
+    {"competition": "Champions League", "date": "2026-11-04", "time": "23:00", "home": "RC Lens", "away": "Como 1907"},
+    {"competition": "Champions League", "date": "2026-11-04", "time": "23:00", "home": "Slavia Prag", "away": "Arsenal"},
+    {"competition": "Champions League", "date": "2026-11-04", "time": "23:00", "home": "PSV Eindhoven", "away": "Club Brugge"}
+  ]
+}
+

@@ -1,0 +1,316 @@
+{
+  "season": "2026-27",
+  "competition": "Türkiye 1. Lig",
+  "source": "TFF official",
+  "source_terms": "https://www.tff.org/Default.aspx?pageID=179",
+  "use": "attributed personal/non-commercial research; no raw HTML redistribution",
+  "rounds": 38,
+  "fixtures": 380,
+  "scored": 135,
+  "sources": [
+    {
+      "round": 1,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=1",
+      "sha256": "42725ec6c38a05d61352ef144a7a4ca60c945a67e88791a746c74c8ed166509a",
+      "retrieved_utc": "2026-10-25T19:32:47.317489+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 2,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=2",
+      "sha256": "ec02ab8fe0f466d2c763ff98aaf9d95e654c0ff0bc5d0f0cdc8dcf85c3de9c1c",
+      "retrieved_utc": "2026-10-25T19:39:45.572239+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 3,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=3",
+      "sha256": "341b6f48914b29df6d680387fa64934fbcb2c562f995098be62bd175c90ae08c",
+      "retrieved_utc": "2026-10-25T19:39:47.106617+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 4,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=4",
+      "sha256": "dd8c185f5832788844a4c71eee7ef07b816a1b4982c0720863bce5f5287b3bd5",
+      "retrieved_utc": "2026-10-25T19:39:48.657785+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 5,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=5",
+      "sha256": "a19f66fafa048afd371798deef4f4a5cf01cc7f7f431104d53e1f8c065572874",
+      "retrieved_utc": "2026-10-25T19:39:50.166142+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 6,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=6",
+      "sha256": "500856c77edc269ae1038c9a3279b8259ea2ad3cc2d6f1ebe6a4e88244ae4cb9",
+      "retrieved_utc": "2026-10-25T19:39:51.679967+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 7,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=7",
+      "sha256": "63b361263bf18a3bb31a79fb6d71dd1bbd96b29de8a9dde64a83846b6dcc6d17",
+      "retrieved_utc": "2026-10-25T19:39:53.188375+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 8,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=8",
+      "sha256": "db264d0d47ce45e6caa7eb6b21257d2ca1e9ffcdb4e500482cc615111fdeb517",
+      "retrieved_utc": "2026-10-25T19:39:54.745675+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 9,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=9",
+      "sha256": "2590f6ef4e6d4d6ba043341cd1e827f0eefa17e6aaefe337ce56482b41e92e6e",
+      "retrieved_utc": "2026-10-25T19:39:56.239482+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 10,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=10",
+      "sha256": "b7a4882d087381830a80168a73a1b253a40e3468489cfbfd52917130c329b83d",
+      "retrieved_utc": "2026-10-26T05:02:07.704166+00:00",
+      "matches": 10,
+      "scored": 9
+    },
+    {
+      "round": 11,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=11",
+      "sha256": "63feb08af72669bc9933ea4678e485e73ac3a60e63b4b46b759275acf5eca337",
+      "retrieved_utc": "2026-10-25T19:39:59.353971+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 12,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=12",
+      "sha256": "1ba85e24bc01de07981afdd83d66d235483fb5700a1ca60acee037c416cf3ac7",
+      "retrieved_utc": "2026-10-27T18:40:00.636934+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 13,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=13",
+      "sha256": "f5d6c5f71f8ae5928a8804d1a4ca8e62305c0cd985b89680486ef4713383b218",
+      "retrieved_utc": "2026-11-08T09:36:04.285009+00:00",
+      "matches": 10,
+      "scored": 10
+    },
+    {
+      "round": 14,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=14",
+      "sha256": "770df9ad92f2f90d2c53b432b21eef67fd5f9b4e457c50e1289ddd64ab000ea8",
+      "retrieved_utc": "2026-11-08T09:36:14.749172+00:00",
+      "matches": 10,
+      "scored": 6
+    },
+    {
+      "round": 15,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=15",
+      "sha256": "5f3fe95bb9c5da662cce9007fa8178365ad1878fb585d0be760cbbee0605c235",
+      "retrieved_utc": "2026-10-25T19:40:05.517657+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 16,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=16",
+      "sha256": "ace48268eb391bfdd3f9ffe00de44271f062fdcf370bb9833f494751bde6ce50",
+      "retrieved_utc": "2026-10-25T19:40:07.068796+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 17,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=17",
+      "sha256": "6cf260af17ac8679d1e5bbaa3a9f0cde0b718f74d1895c766c8c004ccb83b96a",
+      "retrieved_utc": "2026-10-25T19:40:08.595161+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 18,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=18",
+      "sha256": "133749d3c135c49b0141b803e62be0f9e86b416fab7bf25073ce60d6a210308a",
+      "retrieved_utc": "2026-10-25T19:40:10.120534+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 19,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=19",
+      "sha256": "6a6d8785423341bb041c8f14faaf4f5999b39b1204b2272ab455fcfc131426c5",
+      "retrieved_utc": "2026-10-25T19:40:11.707198+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 20,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=20",
+      "sha256": "5e0b93b6215216ae5bcc0a974b1cef60fc511d1845ff6f2ca749d0af8165af21",
+      "retrieved_utc": "2026-10-25T19:40:12.909978+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 21,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=21",
+      "sha256": "c47577890d31a86f6d64edd7a63ab36662a43082945a37792d5f10b4f44af0af",
+      "retrieved_utc": "2026-10-25T19:40:14.058184+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 22,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=22",
+      "sha256": "93d12ce06677e565b8d6cbf2763fb1272be600a4b2075e11ce657b17e8d2ec80",
+      "retrieved_utc": "2026-10-25T19:40:15.184290+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 23,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=23",
+      "sha256": "ccc180d2fce47e803def30b7fc1eedd78f54110d1bf58d4d132a1d3f2d1fd652",
+      "retrieved_utc": "2026-10-25T19:40:16.320670+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 24,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=24",
+      "sha256": "760b560773c0d9c8d8e5bcd526d37365245544485740bef4d11bdf1ce1722cac",
+      "retrieved_utc": "2026-10-25T19:40:17.455672+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 25,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=25",
+      "sha256": "9c292adc4dceb35e25fbc3d11c9eb03f7a7e0e648a9595242746158717d3ef35",
+      "retrieved_utc": "2026-10-25T19:40:18.586379+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 26,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=26",
+      "sha256": "780793b94175a043d75cf43f15d5f568a6f9a3a9cdd182a28edf5a0644ccce76",
+      "retrieved_utc": "2026-10-25T19:40:19.703733+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 27,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=27",
+      "sha256": "1000bbd7354420f9927765e31512ccf76354c0f80b3d7873195d59f676822bd3",
+      "retrieved_utc": "2026-10-25T19:40:20.871548+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 28,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=28",
+      "sha256": "9a377d9ef59d93e194011ffd52e18938077c3e4b5bd5ab62229df7297cb0f265",
+      "retrieved_utc": "2026-10-25T19:40:22.048905+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 29,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=29",
+      "sha256": "05b93b88950d4014f1d1d040f73c05adce7376a4ed6e2b958e81ccc6c95e1368",
+      "retrieved_utc": "2026-10-25T19:40:23.206071+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 30,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=30",
+      "sha256": "f43b58650d41754dd36aeb3013532c2e43063dd6d078d8b371f44bd200335c32",
+      "retrieved_utc": "2026-10-25T19:40:24.407071+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 31,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=31",
+      "sha256": "9673d8c3d72241c504832e01017aff68248aa4eaf315832df9015d84dcc525e2",
+      "retrieved_utc": "2026-10-25T19:40:25.538603+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 32,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=32",
+      "sha256": "4cd7be1aac140179b760ecc78b31a2855cac2f820044b6f693db91b33b35153d",
+      "retrieved_utc": "2026-10-25T19:40:26.693821+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 33,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=33",
+      "sha256": "34aebde622dd9d18a6c1bf37da3f0d21300a2bb217ae190c864f7545302af9a9",
+      "retrieved_utc": "2026-10-25T19:40:27.844372+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 34,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=34",
+      "sha256": "bfd68d79425bd22530993087f984951dbb414b708b0a690c75775566ef7076cc",
+      "retrieved_utc": "2026-10-25T19:40:28.984648+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 35,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=35",
+      "sha256": "8033b260632beaf83c3e0535d3f49bc623410137cf1dc940bf98f41de7b3e9d4",
+      "retrieved_utc": "2026-10-25T19:40:30.163834+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 36,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=36",
+      "sha256": "dc8d6e9cfcec56089c9f1feefc5fc100542d713ada10fd500bc88ee9b56a3ee8",
+      "retrieved_utc": "2026-10-25T19:40:31.318887+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 37,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=37",
+      "sha256": "bb231f94a4361d7e848cc9d67cc82650b700f43c5ce034cffaad2bc9d1402601",
+      "retrieved_utc": "2026-10-25T19:40:32.452525+00:00",
+      "matches": 10,
+      "scored": 0
+    },
+    {
+      "round": 38,
+      "url": "https://www.tff.org/Default.aspx?pageID=142&hafta=38",
+      "sha256": "00c89648e5e75da84958b786f7fa3aaf810f1ce1ffd8c3cf87f11fa3222f1ed3",
+      "retrieved_utc": "2026-10-25T19:40:33.603637+00:00",
+      "matches": 10,
+      "scored": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "ae44d81485174263ab33f9b18bc19139",
+  "evaluator_sha256": "11798b0bbe9d32f847bd59a57830437d8d4c336509841d1ad81afe9216f7f5e2",
+  "evaluated_at": "2026-11-07T01:26:13.730970+03:00",
+  "as_of": "2026-11-07T01:26:09.982585+03:00",
+  "policy": "earliest_generated_at_per_model_family_fixture_lead_bucket_then_filename_v1",
+  "archive": {
+    "files": 261,
+    "forecast_records": 259,
+    "invalidation_records": [
+      {
+        "file": "515aceaab8ca4f47a4f2701ca1eef8d2.json",
+        "target": "7df04091c1c94cf4ad8178b015726b40.json",
+        "sha256": "7b62d442b307996f10e2879345d97f438a8f120ca1e9ec7b23edd52f2ff099e7"
+      },
+      {
+        "file": "a29c04f8749d4b01a8d2d3c08a518f56.json",
+        "target": "1bac476b48344577ab178f4b545a2f0c.json",
+        "sha256": "95a050b2c908543d816ee3168e3005222c4957ed24f62fab7a581376b3079db6"
+      }
+    ],
+    "ignored_invalidation_records": [],
+    "unknown_record_files": []
+  },
+  "summary": {
+    "forecasts": 0,
+    "counts": {
+      "scored": 0,
+      "pending": 0,
+      "postponed": 0,
+      "excluded": 0,
+      "data_error": 0
+    },
+    "metrics": {
+      "result_log_loss": null,
+      "result_brier": null,
+      "score_log_loss": null,
+      "over_2_5_brier": null,
+      "btts_brier": null,
+      "accuracy": null
+    }
+  },
+  "groups": [],
+  "records": [],
+  "scope": "Archived distributions only. Current audited result snapshots are read; historical result availability is not reconstructed.",
+  "limitations": [
+    "Metrics across models and lead times are pooled descriptive totals; use matching groups for comparisons.",
+    "One or few scored matches do not establish reliability or profitability.",
+    "Legacy forecasts without captured IDs require an exact unique league/season/date/team-name match.",
+    "Archive audit covers all dates; records and metrics are filtered to target_fixture_date. No automatic causal diagnosis or model adjustment."
+  ],
+  "target_fixture_date": "2026-11-06"
+}

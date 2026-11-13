@@ -1,0 +1,422 @@
+{
+  "fixtures": 15820,
+  "scored": 13629,
+  "openfootball_raw_files_verified": 47,
+  "statsbomb_raw_files_verified": 4,
+  "independently_score_verified": 181,
+  "independent_score_conflicts": 0,
+  "corner_rows": 0,
+  "prediction_eligible_rows": 11992,
+  "current_snapshot_as_of": "2026-10-25",
+  "current_snapshot": [
+    {
+      "competition": "Bundesliga",
+      "latest_scored_date": "2026-09-20",
+      "past_fixtures_without_scores": 27
+    },
+    {
+      "competition": "Championship",
+      "latest_scored_date": "2026-09-20",
+      "past_fixtures_without_scores": 49
+    },
+    {
+      "competition": "La Liga",
+      "latest_scored_date": "2026-09-20",
+      "past_fixtures_without_scores": 31
+    },
+    {
+      "competition": "Ligue 1",
+      "latest_scored_date": "2026-09-20",
+      "past_fixtures_without_scores": 27
+    },
+    {
+      "competition": "Premier League",
+      "latest_scored_date": "2026-09-20",
+      "past_fixtures_without_scores": 30
+    },
+    {
+      "competition": "Serie A",
+      "latest_scored_date": "2026-09-20",
+      "past_fixtures_without_scores": 30
+    }
+  ],
+  "coverage": [
+    {
+      "competition": "Bundesliga",
+      "season": "2021-22",
+      "fixtures": 306,
+      "scored": 306,
+      "cross_checked": 0,
+      "prediction_eligible": 306
+    },
+    {
+      "competition": "Bundesliga",
+      "season": "2022-23",
+      "fixtures": 306,
+      "scored": 306,
+      "cross_checked": 0,
+      "prediction_eligible": 306
+    },
+    {
+      "competition": "Bundesliga",
+      "season": "2023-24",
+      "fixtures": 306,
+      "scored": 306,
+      "cross_checked": 34,
+      "prediction_eligible": 306
+    },
+    {
+      "competition": "Bundesliga",
+      "season": "2024-25",
+      "fixtures": 306,
+      "scored": 306,
+      "cross_checked": 0,
+      "prediction_eligible": 306
+    },
+    {
+      "competition": "Bundesliga",
+      "season": "2025-26",
+      "fixtures": 306,
+      "scored": 306,
+      "cross_checked": 0,
+      "prediction_eligible": 306
+    },
+    {
+      "competition": "Bundesliga",
+      "season": "2026-27",
+      "fixtures": 306,
+      "scored": 36,
+      "cross_checked": 0,
+      "prediction_eligible": 36
+    },
+    {
+      "competition": "Championship",
+      "season": "2021-22",
+      "fixtures": 557,
+      "scored": 557,
+      "cross_checked": 0,
+      "prediction_eligible": 552
+    },
+    {
+      "competition": "Championship",
+      "season": "2022-23",
+      "fixtures": 557,
+      "scored": 557,
+      "cross_checked": 0,
+      "prediction_eligible": 552
+    },
+    {
+      "competition": "Championship",
+      "season": "2023-24",
+      "fixtures": 557,
+      "scored": 557,
+      "cross_checked": 0,
+      "prediction_eligible": 552
+    },
+    {
+      "competition": "Championship",
+      "season": "2024-25",
+      "fixtures": 557,
+      "scored": 557,
+      "cross_checked": 0,
+      "prediction_eligible": 552
+    },
+    {
+      "competition": "Championship",
+      "season": "2025-26",
+      "fixtures": 557,
+      "scored": 557,
+      "cross_checked": 0,
+      "prediction_eligible": 552
+    },
+    {
+      "competition": "Championship",
+      "season": "2026-27",
+      "fixtures": 552,
+      "scored": 95,
+      "cross_checked": 0,
+      "prediction_eligible": 95
+    },
+    {
+      "competition": "Copa América",
+      "season": "2024",
+      "fixtures": 32,
+      "scored": 32,
+      "cross_checked": 32,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "FIFA World Cup",
+      "season": "2022",
+      "fixtures": 64,
+      "scored": 64,
+      "cross_checked": 64,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "La Liga",
+      "season": "2021-22",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "La Liga",
+      "season": "2022-23",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "La Liga",
+      "season": "2023-24",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "La Liga",
+      "season": "2024-25",
+      "fixtures": 380,
+      "scored": 370,
+      "cross_checked": 0,
+      "prediction_eligible": 370
+    },
+    {
+      "competition": "La Liga",
+      "season": "2025-26",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "La Liga",
+      "season": "2026-27",
+      "fixtures": 380,
+      "scored": 69,
+      "cross_checked": 0,
+      "prediction_eligible": 69
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2021-22",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2022-23",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2023-24",
+      "fixtures": 306,
+      "scored": 306,
+      "cross_checked": 0,
+      "prediction_eligible": 306
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2024-25",
+      "fixtures": 306,
+      "scored": 306,
+      "cross_checked": 0,
+      "prediction_eligible": 306
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2025-26",
+      "fixtures": 306,
+      "scored": 305,
+      "cross_checked": 0,
+      "prediction_eligible": 305
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2026-27",
+      "fixtures": 306,
+      "scored": 45,
+      "cross_checked": 0,
+      "prediction_eligible": 45
+    },
+    {
+      "competition": "Premier League",
+      "season": "2021-22",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Premier League",
+      "season": "2022-23",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Premier League",
+      "season": "2023-24",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Premier League",
+      "season": "2024-25",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Premier League",
+      "season": "2025-26",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Premier League",
+      "season": "2026-27",
+      "fixtures": 380,
+      "scored": 50,
+      "cross_checked": 0,
+      "prediction_eligible": 50
+    },
+    {
+      "competition": "Serie A",
+      "season": "2021-22",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Serie A",
+      "season": "2022-23",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Serie A",
+      "season": "2023-24",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Serie A",
+      "season": "2024-25",
+      "fixtures": 380,
+      "scored": 370,
+      "cross_checked": 0,
+      "prediction_eligible": 370
+    },
+    {
+      "competition": "Serie A",
+      "season": "2025-26",
+      "fixtures": 380,
+      "scored": 380,
+      "cross_checked": 0,
+      "prediction_eligible": 380
+    },
+    {
+      "competition": "Serie A",
+      "season": "2026-27",
+      "fixtures": 380,
+      "scored": 50,
+      "cross_checked": 0,
+      "prediction_eligible": 50
+    },
+    {
+      "competition": "Süper Lig",
+      "season": "2024-25",
+      "fixtures": 342,
+      "scored": 338,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "Süper Lig",
+      "season": "2025-26",
+      "fixtures": 306,
+      "scored": 99,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "Türkiye 1. Lig",
+      "season": "2019-20",
+      "fixtures": 311,
+      "scored": 311,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "UEFA Champions League",
+      "season": "2024-25",
+      "fixtures": 189,
+      "scored": 189,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "UEFA Conference League",
+      "season": "2024-25",
+      "fixtures": 153,
+      "scored": 153,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "UEFA EURO",
+      "season": "2024",
+      "fixtures": 51,
+      "scored": 51,
+      "cross_checked": 51,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "UEFA Europa League",
+      "season": "2024-25",
+      "fixtures": 189,
+      "scored": 189,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "UEFA Nations League",
+      "season": "2024",
+      "fixtures": 158,
+      "scored": 158,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    },
+    {
+      "competition": "UEFA Nations League",
+      "season": "2025",
+      "fixtures": 28,
+      "scored": 28,
+      "cross_checked": 0,
+      "prediction_eligible": 0
+    }
+  ],
+  "interpretation": "Independent score checks cover selected matches only; other scores remain single-source."
+}

@@ -1,0 +1,59 @@
+{
+  "model": "tff_league_cup_uefa_schedule_experiment_v1",
+  "league": "Türkiye 1. Lig",
+  "source_data_sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
+  "selected_on_validation": {
+    "rest_weight": 0.0,
+    "congestion_weight": 0.0,
+    "one_x_two_log_loss": 0.989648464104216
+  },
+  "test_baseline": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9452553578364072,
+    "exact_score_log_loss": 2.9733505526403317
+  },
+  "test_schedule": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9452553578364072,
+    "exact_score_log_loss": 2.9733505526403317
+  },
+  "heldout_both_metrics_improve": false,
+  "active_in_score_forecast": false,
+  "coverage": {
+    "source_sha256": {
+      "cup_2021-22": "2f111c09d823c571c3580597d2338f444d008fb2412c21513579c2b52bc48ad1",
+      "cup_2022-23": "03a9ef3bcf1f89e975587daf527c9d35ecbdbb00c6a563304f463e9853085eec",
+      "cup_2023-24": "ca56380affc459102ab92d1cc9a59e32bf6226889f9e24e36eb4c72704dd3014",
+      "cup_2024-25": "f24ca78cf679ca147f56f87088f5e9bf260e72d1667139650ab12bdabf2d6359",
+      "cup_2025-26": "a2a7d99ad4712e5ecab14e888561a81a989a5e8d6cfb54c6f93d77b46d657746",
+      "uefa_history_csv_sha256": "072f62a84ce8df165df51612a3cbf0d1938ce3f1e09b0833477aacc3ca53dd0c"
+    },
+    "cup_completed_matches_by_season": {
+      "2021-22": 133,
+      "2022-23": 149,
+      "2023-24": 165,
+      "2024-25": 140,
+      "2025-26": 142
+    },
+    "turkish_club_uefa_appearances_by_season": {
+      "2021-22": 22,
+      "2022-23": 32,
+      "2023-24": 24,
+      "2024-25": 36,
+      "2025-26": 12
+    },
+    "uefa_history_report": {
+      "rows": 1939,
+      "scored": 1939,
+      "files": 13,
+      "independent_score_checks": 0
+    }
+  },
+  "limitations": [
+    "2025/26 UEFA Europa and Conference league phase absent from open archive",
+    "Date-only experiment excludes player minutes; separate Turkey-minute experiment available",
+    "Foreign national-team appearances/minutes and travel absent",
+    "Cup displayed results do not establish 90-minute goal scores",
+    "Workload dates are a lower bound, not a causal fatigue measurement"
+  ]
+}

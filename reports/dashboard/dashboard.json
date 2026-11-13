@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "dashboard_id": "f8a23aa2de6744e5b08b11a3b5c7c680",
-  "generated_at": "2026-11-01T15:50:32.583593+03:00",
-  "as_of": "2026-11-01T15:50:27.703791+03:00",
+  "dashboard_id": "dc011bc2fe8246fda6655e2f8babdf7b",
+  "generated_at": "2026-11-07T01:33:11.151930+03:00",
+  "as_of": "2026-11-07T01:33:05.072059+03:00",
   "performance": {
     "summary": {
       "total_records": 259,
       "counts": {
-        "scored": 41,
-        "pending": 216,
+        "scored": 188,
+        "pending": 69,
         "postponed": 0,
         "excluded": 2,
         "data_error": 0
       },
       "metrics": {
-        "result_log_loss": 0.9599126035890748,
-        "result_brier": 0.569180707951648,
-        "score_log_loss": 3.00223269482211,
-        "over_2_5_brier": 0.18250714200025644,
-        "btts_brier": 0.2064803159679972,
-        "accuracy": 0.6341463414634146
+        "result_log_loss": 0.9300102588929352,
+        "result_brier": 0.5472539471659406,
+        "score_log_loss": 3.089988652796008,
+        "over_2_5_brier": 0.22599482986207778,
+        "btts_brier": 0.23696997257657623,
+        "accuracy": 0.6595744680851063
       },
-      "status_text": "41 maç sonuçlandı ve ölçüldü."
+      "status_text": "188 maç sonuçlandı ve ölçüldü."
     },
     "model_families": {
       "baseline": {
@@ -35,25 +35,25 @@
         ],
         "counts": {
           "total": 79,
-          "pending": 69,
-          "scored": 10,
+          "pending": 20,
+          "scored": 59,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
         },
         "walk_forward_benchmark": {
-          "matches": 9731,
-          "log_loss": 0.9986422655074525,
-          "brier": 0.5966065678944629,
-          "accuracy": 0.5085808241701778
+          "matches": 9736,
+          "log_loss": 0.9986390176925433,
+          "brier": 0.5966029358500017,
+          "accuracy": 0.5086277732128184
         },
         "live_prospective_metrics": {
-          "result_log_loss": 0.9705052545364294,
-          "result_brier": 0.578120466796259,
-          "score_log_loss": 2.9960776717790454,
-          "over_2_5_brier": 0.1810320925418915,
-          "btts_brier": 0.20562868461527958,
-          "accuracy": 0.6
+          "result_log_loss": 0.9320620169036543,
+          "result_brier": 0.5494259708347896,
+          "score_log_loss": 3.087146412134636,
+          "over_2_5_brier": 0.22636108697461801,
+          "btts_brier": 0.23559618546969313,
+          "accuracy": 0.6779661016949152
         },
         "leagues_covered": [
           "Bundesliga",
@@ -75,25 +75,25 @@
         ],
         "counts": {
           "total": 82,
-          "pending": 69,
-          "scored": 11,
+          "pending": 20,
+          "scored": 60,
           "excluded": 2,
           "postponed": 0,
           "data_error": 0
         },
         "walk_forward_benchmark": {
-          "matches": 9731,
-          "log_loss": 0.9982800846238938,
-          "brier": 0.5964586039854056,
-          "accuracy": 0.5085808241701778
+          "matches": 9736,
+          "log_loss": 0.9982770607663422,
+          "brier": 0.5964550308932733,
+          "accuracy": 0.5086277732128184
         },
         "live_prospective_metrics": {
-          "result_log_loss": 0.9305544818230703,
-          "result_brier": 0.5483148092251556,
-          "score_log_loss": 3.0312333289822164,
-          "over_2_5_brier": 0.18507917921694297,
-          "btts_brier": 0.20973586245379672,
-          "accuracy": 0.7272727272727273
+          "result_log_loss": 0.9249533342455949,
+          "result_brier": 0.5426474348573296,
+          "score_log_loss": 3.1116678569300054,
+          "over_2_5_brier": 0.2303228739151174,
+          "btts_brier": 0.24246277926011076,
+          "accuracy": 0.6666666666666666
         },
         "leagues_covered": [
           "Bundesliga",
@@ -115,25 +115,25 @@
         ],
         "counts": {
           "total": 79,
-          "pending": 69,
-          "scored": 10,
+          "pending": 20,
+          "scored": 59,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
         },
         "walk_forward_benchmark": {
-          "matches": 9731,
-          "log_loss": 0.9989417632003128,
-          "brier": 0.59677006981879,
-          "accuracy": 0.5095057034220533
+          "matches": 9736,
+          "log_loss": 0.9989383615759886,
+          "brier": 0.5967663538066189,
+          "accuracy": 0.5095521774856204
         },
         "live_prospective_metrics": {
-          "result_log_loss": 0.9704857732242763,
-          "result_brier": 0.578115667885543,
-          "score_log_loss": 2.9958646896664054,
-          "over_2_5_brier": 0.1809997000575974,
-          "btts_brier": 0.20555431485297193,
-          "accuracy": 0.6
+          "result_log_loss": 0.9261468211920217,
+          "result_brier": 0.5451894731996887,
+          "score_log_loss": 3.0889424871094584,
+          "over_2_5_brier": 0.22857199191579433,
+          "btts_brier": 0.2382312656451557,
+          "accuracy": 0.6440677966101694
         },
         "leagues_covered": [
           "Bundesliga",
@@ -162,10 +162,10 @@
           "data_error": 0
         },
         "walk_forward_benchmark": {
-          "matches": 9731,
-          "log_loss": 0.9986422655074525,
-          "brier": 0.5966065678944629,
-          "accuracy": 0.5085808241701778
+          "matches": 9736,
+          "log_loss": 0.9986390176925433,
+          "brier": 0.5966029358500017,
+          "accuracy": 0.5086277732128184
         },
         "live_prospective_metrics": {
           "result_log_loss": 0.9710407169491235,
@@ -187,8 +187,8 @@
         "slug": "premier_league",
         "counts": {
           "total": 30,
-          "pending": 30,
-          "scored": 0,
+          "pending": 0,
+          "scored": 30,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -1691,15 +1691,22 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 1.0834044996439707,
+          "result_brier": 0.6598245788729464,
+          "score_log_loss": 2.6759006378635477,
+          "over_2_5_brier": 0.2672656030733574,
+          "btts_brier": 0.2820083625640856,
+          "accuracy": 0.5
+        }
       },
       "Championship": {
         "league": "Championship",
         "slug": "championship",
         "counts": {
           "total": 36,
-          "pending": 36,
-          "scored": 0,
+          "pending": 0,
+          "scored": 36,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -3202,15 +3209,22 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 0.8405420436823938,
+          "result_brier": 0.4807906279000608,
+          "score_log_loss": 3.2364985353679043,
+          "over_2_5_brier": 0.224718284822871,
+          "btts_brier": 0.241240090386457,
+          "accuracy": 0.7777777777777778
+        }
       },
       "La Liga": {
         "league": "La Liga",
         "slug": "la_liga",
         "counts": {
           "total": 30,
-          "pending": 30,
-          "scored": 0,
+          "pending": 24,
+          "scored": 6,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -4713,15 +4727,22 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 0.5469497796125005,
+          "result_brier": 0.2902455904271442,
+          "score_log_loss": 3.7548448800084078,
+          "over_2_5_brier": 0.23897537242471475,
+          "btts_brier": 0.2812030143872165,
+          "accuracy": 1.0
+        }
       },
       "Bundesliga": {
         "league": "Bundesliga",
         "slug": "bundesliga",
         "counts": {
           "total": 27,
-          "pending": 27,
-          "scored": 0,
+          "pending": 0,
+          "scored": 27,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -6224,15 +6245,22 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 1.0963447259902854,
+          "result_brier": 0.668514929647228,
+          "score_log_loss": 2.938202599922943,
+          "over_2_5_brier": 0.19735277778197538,
+          "btts_brier": 0.20346133597899096,
+          "accuracy": 0.4444444444444444
+        }
       },
       "Serie A": {
         "league": "Serie A",
         "slug": "serie_a",
         "counts": {
           "total": 30,
-          "pending": 30,
-          "scored": 0,
+          "pending": 0,
+          "scored": 30,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -7735,15 +7763,22 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 0.8801133178137239,
+          "result_brier": 0.5036927005653735,
+          "score_log_loss": 3.361617684300603,
+          "over_2_5_brier": 0.26269902935366646,
+          "btts_brier": 0.23894043863956024,
+          "accuracy": 0.8
+        }
       },
       "Ligue 1": {
         "league": "Ligue 1",
         "slug": "ligue_1",
         "counts": {
           "total": 27,
-          "pending": 27,
-          "scored": 0,
+          "pending": 9,
+          "scored": 18,
           "excluded": 0,
           "postponed": 0,
           "data_error": 0
@@ -9246,7 +9281,14 @@
             }
           }
         },
-        "live_prospective_metrics": null
+        "live_prospective_metrics": {
+          "result_log_loss": 0.7465254193894459,
+          "result_brier": 0.41899863392163617,
+          "score_log_loss": 3.2403494345446666,
+          "over_2_5_brier": 0.2362811517202454,
+          "btts_brier": 0.2550489134405869,
+          "accuracy": 0.7222222222222222
+        }
       },
       "Süper Lig": {
         "league": "Süper Lig",
@@ -9267,14 +9309,14 @@
         ],
         "walk_forward_benchmarks": {
           "baseline": {
-            "matches": 1109,
-            "log_loss": 0.9786006740195946,
-            "brier": 0.5815827866112133,
-            "accuracy": 0.5302073940486925,
-            "score_log_loss": 2.9409039194720923,
-            "over_2_5_brier": 0.246879070683549,
-            "btts_brier": 0.25332304938441563,
-            "ece": 0.04730618512143148,
+            "matches": 1114,
+            "log_loss": 0.9786622424500099,
+            "brier": 0.5816184754097239,
+            "accuracy": 0.5305206463195691,
+            "score_log_loss": 2.9420065003803897,
+            "over_2_5_brier": 0.24650231501095374,
+            "btts_brier": 0.25315444969339307,
+            "ece": 0.04658405442171851,
             "calibration": {
               "home": {
                 "bins": [
@@ -9299,28 +9341,28 @@
                   {
                     "lower": 0.2,
                     "upper": 0.3,
-                    "matches": 125,
-                    "mean_probability": 0.2593223955353652,
-                    "observed_rate": 0.208,
-                    "gap": -0.05132239553536519,
+                    "matches": 126,
+                    "mean_probability": 0.2590146321744093,
+                    "observed_rate": 0.20634920634920634,
+                    "gap": -0.05266542582520295,
                     "small_sample": false
                   },
                   {
                     "lower": 0.3,
                     "upper": 0.4,
-                    "matches": 221,
-                    "mean_probability": 0.3523046580747731,
-                    "observed_rate": 0.42081447963800905,
-                    "gap": 0.06850982156323593,
+                    "matches": 222,
+                    "mean_probability": 0.35230867707991614,
+                    "observed_rate": 0.4189189189189189,
+                    "gap": 0.06661024183900277,
                     "small_sample": false
                   },
                   {
                     "lower": 0.4,
                     "upper": 0.5,
-                    "matches": 277,
-                    "mean_probability": 0.45113264265957964,
-                    "observed_rate": 0.4007220216606498,
-                    "gap": -0.050410620998929845,
+                    "matches": 278,
+                    "mean_probability": 0.45110220372674015,
+                    "observed_rate": 0.39928057553956836,
+                    "gap": -0.05182162818717179,
                     "small_sample": false
                   },
                   {
@@ -9335,10 +9377,10 @@
                   {
                     "lower": 0.6,
                     "upper": 0.7,
-                    "matches": 105,
-                    "mean_probability": 0.6469968214420454,
-                    "observed_rate": 0.7428571428571429,
-                    "gap": 0.09586032141509748,
+                    "matches": 106,
+                    "mean_probability": 0.647329358301669,
+                    "observed_rate": 0.7358490566037735,
+                    "gap": 0.08851969830210449,
                     "small_sample": false
                   },
                   {
@@ -9353,10 +9395,10 @@
                   {
                     "lower": 0.8,
                     "upper": 0.9,
-                    "matches": 34,
-                    "mean_probability": 0.8317128809361837,
-                    "observed_rate": 0.7941176470588235,
-                    "gap": -0.03759523387736019,
+                    "matches": 35,
+                    "mean_probability": 0.830929801495735,
+                    "observed_rate": 0.8,
+                    "gap": -0.030929801495734988,
                     "small_sample": false
                   },
                   {
@@ -9369,9 +9411,9 @@
                     "small_sample": true
                   }
                 ],
-                "mean_probability": 0.4561054869538026,
-                "observed_rate": 0.4571686203787196,
-                "ece": 0.04730618512143148
+                "mean_probability": 0.4563051593980712,
+                "observed_rate": 0.45601436265709155,
+                "ece": 0.04658405442171851
               },
               "draw": {
                 "bins": [
@@ -9387,19 +9429,19 @@
                   {
                     "lower": 0.1,
                     "upper": 0.2,
-                    "matches": 204,
-                    "mean_probability": 0.1657032024229985,
-                    "observed_rate": 0.14215686274509803,
-                    "gap": -0.023546339677900457,
+                    "matches": 206,
+                    "mean_probability": 0.16554554466262802,
+                    "observed_rate": 0.1407766990291262,
+                    "gap": -0.024768845633501818,
                     "small_sample": false
                   },
                   {
                     "lower": 0.2,
                     "upper": 0.3,
-                    "matches": 875,
-                    "mean_probability": 0.24384950451812887,
-                    "observed_rate": 0.2857142857142857,
-                    "gap": 0.04186478119615683,
+                    "matches": 878,
+                    "mean_probability": 0.24389040755621003,
+                    "observed_rate": 0.285876993166287,
+                    "gap": 0.04198658561007698,
                     "small_sample": false
                   },
                   {
@@ -9466,46 +9508,46 @@
                     "small_sample": true
                   }
                 ],
-                "mean_probability": 0.22941528279621837,
-                "observed_rate": 0.2551848512173129,
-                "ece": 0.040715923329161796
+                "mean_probability": 0.22934285359803008,
+                "observed_rate": 0.25493716337522443,
+                "ece": 0.041010257178869365
               },
               "away": {
                 "bins": [
                   {
                     "lower": 0.0,
                     "upper": 0.1,
-                    "matches": 69,
-                    "mean_probability": 0.06968555660234103,
-                    "observed_rate": 0.014492753623188406,
-                    "gap": -0.055192802979152626,
+                    "matches": 70,
+                    "mean_probability": 0.06966428229959866,
+                    "observed_rate": 0.014285714285714285,
+                    "gap": -0.055378568013884376,
                     "small_sample": false
                   },
                   {
                     "lower": 0.1,
                     "upper": 0.2,
-                    "matches": 181,
-                    "mean_probability": 0.15518052002094543,
-                    "observed_rate": 0.13259668508287292,
-                    "gap": -0.022583834938072506,
+                    "matches": 182,
+                    "mean_probability": 0.15513185732466173,
+                    "observed_rate": 0.13736263736263737,
+                    "gap": -0.017769219962024352,
                     "small_sample": false
                   },
                   {
                     "lower": 0.2,
                     "upper": 0.3,
-                    "matches": 319,
-                    "mean_probability": 0.25211452854800187,
-                    "observed_rate": 0.23197492163009403,
-                    "gap": -0.020139606917907837,
+                    "matches": 320,
+                    "mean_probability": 0.2522007552918385,
+                    "observed_rate": 0.23125,
+                    "gap": -0.020950755291838485,
                     "small_sample": false
                   },
                   {
                     "lower": 0.3,
                     "upper": 0.4,
-                    "matches": 256,
-                    "mean_probability": 0.344951793766699,
-                    "observed_rate": 0.26953125,
-                    "gap": -0.07542054376669899,
+                    "matches": 257,
+                    "mean_probability": 0.3451583986417663,
+                    "observed_rate": 0.2723735408560311,
+                    "gap": -0.07278485778573518,
                     "small_sample": false
                   },
                   {
@@ -9520,10 +9562,10 @@
                   {
                     "lower": 0.5,
                     "upper": 0.6,
-                    "matches": 68,
-                    "mean_probability": 0.5410227582989727,
-                    "observed_rate": 0.6617647058823529,
-                    "gap": 0.1207419475833802,
+                    "matches": 69,
+                    "mean_probability": 0.5409843208913638,
+                    "observed_rate": 0.6666666666666666,
+                    "gap": 0.1256823457753028,
                     "small_sample": false
                   },
                   {
@@ -9563,9 +9605,9 @@
                     "small_sample": true
                   }
                 ],
-                "mean_probability": 0.3144792302499791,
-                "observed_rate": 0.28764652840396754,
-                "ece": 0.053354264761553825
+                "mean_probability": 0.3143519870038987,
+                "observed_rate": 0.289048473967684,
+                "ece": 0.052534816554157655
               },
               "over_2_5": {
                 "bins": [
@@ -9608,37 +9650,37 @@
                   {
                     "lower": 0.4,
                     "upper": 0.5,
-                    "matches": 333,
-                    "mean_probability": 0.4569530096177149,
-                    "observed_rate": 0.46846846846846846,
-                    "gap": 0.011515458850753557,
+                    "matches": 334,
+                    "mean_probability": 0.45680614704222355,
+                    "observed_rate": 0.46706586826347307,
+                    "gap": 0.010259721221249518,
                     "small_sample": false
                   },
                   {
                     "lower": 0.5,
                     "upper": 0.6,
-                    "matches": 437,
-                    "mean_probability": 0.5467878780694363,
-                    "observed_rate": 0.540045766590389,
-                    "gap": -0.006742111479047241,
+                    "matches": 439,
+                    "mean_probability": 0.5466868238916195,
+                    "observed_rate": 0.5421412300683371,
+                    "gap": -0.004545593823282346,
                     "small_sample": false
                   },
                   {
                     "lower": 0.6,
                     "upper": 0.7,
-                    "matches": 208,
-                    "mean_probability": 0.6403838123950939,
-                    "observed_rate": 0.5865384615384616,
-                    "gap": -0.053845350856632335,
+                    "matches": 209,
+                    "mean_probability": 0.6405511759253859,
+                    "observed_rate": 0.5885167464114832,
+                    "gap": -0.05203442951390269,
                     "small_sample": false
                   },
                   {
                     "lower": 0.7,
                     "upper": 0.8,
-                    "matches": 47,
-                    "mean_probability": 0.7298703682840246,
-                    "observed_rate": 0.7659574468085106,
-                    "gap": 0.036087078524486005,
+                    "matches": 48,
+                    "mean_probability": 0.729253216551899,
+                    "observed_rate": 0.7708333333333334,
+                    "gap": 0.04158011678143436,
                     "small_sample": false
                   },
                   {
@@ -9660,9 +9702,9 @@
                     "small_sample": true
                   }
                 ],
-                "mean_probability": 0.5317920757392025,
-                "observed_rate": 0.5347159603246168,
-                "ece": 0.029377702513363486
+                "mean_probability": 0.5319480572276702,
+                "observed_rate": 0.5359066427289049,
+                "ece": 0.028003859834001756
               },
               "btts": {
                 "bins": [
@@ -9705,28 +9747,28 @@
                   {
                     "lower": 0.4,
                     "upper": 0.5,
-                    "matches": 321,
-                    "mean_probability": 0.46374581778075347,
-                    "observed_rate": 0.5451713395638629,
-                    "gap": 0.08142552178310941,
+                    "matches": 323,
+                    "mean_probability": 0.4637685598149831,
+                    "observed_rate": 0.544891640866873,
+                    "gap": 0.08112308105188992,
                     "small_sample": false
                   },
                   {
                     "lower": 0.5,
                     "upper": 0.6,
-                    "matches": 606,
-                    "mean_probability": 0.5441077827107317,
-                    "observed_rate": 0.5594059405940595,
-                    "gap": 0.015298157883327779,
+                    "matches": 608,
+                    "mean_probability": 0.5441151970171593,
+                    "observed_rate": 0.5592105263157895,
+                    "gap": 0.015095329298630222,
                     "small_sample": false
                   },
                   {
                     "lower": 0.6,
                     "upper": 0.7,
-                    "matches": 142,
-                    "mean_probability": 0.633442974385574,
-                    "observed_rate": 0.528169014084507,
-                    "gap": -0.10527396030106695,
+                    "matches": 143,
+                    "mean_probability": 0.6332991619560963,
+                    "observed_rate": 0.5314685314685315,
+                    "gap": -0.1018306304875648,
                     "small_sample": false
                   },
                   {
@@ -9757,20 +9799,20 @@
                     "small_sample": true
                   }
                 ],
-                "mean_probability": 0.5274243928766359,
-                "observed_rate": 0.5464382326420198,
-                "ece": 0.05111965843303427
+                "mean_probability": 0.5274273700839377,
+                "observed_rate": 0.5466786355475763,
+                "ece": 0.050517969679405854
               }
             }
           },
           "adaptive": {
-            "matches": 1109,
-            "log_loss": 0.97765140138052,
-            "brier": 0.5812453929977741,
-            "accuracy": 0.5293056807935077,
-            "score_log_loss": 2.9393755263856898,
-            "over_2_5_brier": 0.2468939390830919,
-            "btts_brier": 0.25319545221496215,
+            "matches": 1114,
+            "log_loss": 0.9777175621876066,
+            "brier": 0.581282447243678,
+            "accuracy": 0.5296229802513465,
+            "score_log_loss": 2.9404826010110225,
+            "over_2_5_brier": 0.24651711667620785,
+            "btts_brier": 0.2530274061602442,
             "ece": 0.07681577931258342,
             "calibration": {
               "home": {
@@ -10261,13 +10303,13 @@
             }
           },
           "joint_selected": {
-            "matches": 1109,
-            "log_loss": 0.9791617503051347,
-            "brier": 0.5820212891394984,
-            "accuracy": 0.5256988277727682,
-            "score_log_loss": 2.9393187226879043,
-            "over_2_5_brier": 0.24621811484270756,
-            "btts_brier": 0.2530583616370184,
+            "matches": 1114,
+            "log_loss": 0.979220800439834,
+            "brier": 0.5820550097938066,
+            "accuracy": 0.526032315978456,
+            "score_log_loss": 2.9404284184830254,
+            "over_2_5_brier": 0.2458443257582668,
+            "btts_brier": 0.25289094995204336,
             "ece": 0.05835762860315441,
             "calibration": {
               "home": {
@@ -12290,8 +12332,8 @@
     "horizons": {
       "future_date_only": {
         "count": 181,
-        "pending": 180,
-        "scored": 1,
+        "pending": 33,
+        "scored": 148,
         "excluded": 0
       },
       "48h_plus": {
@@ -12316,27 +12358,27 @@
   },
   "data_quality": {
     "summary": {
-      "total_fixtures": 69,
+      "total_fixtures": 20,
       "lineups_confirmed_count": 0,
-      "lineups_unannounced_count": 69,
+      "lineups_unannounced_count": 20,
       "xg_provider_count": 0,
       "corner_calibrated_count": 0,
       "corner_prior_count": 0,
-      "corner_heuristic_count": 69,
+      "corner_heuristic_count": 20,
       "freshness_all_verified": true
     },
     "league_matrix": [
       {
         "league": "Premier League",
         "slug": "premier_league",
-        "fixture_count": 10,
-        "lineup_readiness_pct": 0.0,
-        "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
+        "fixture_count": 0,
+        "lineup_readiness_pct": 0,
+        "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-10-25",
+        "latest_match_date": "2026-11-02",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 8477a3c0...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12345,14 +12387,14 @@
       {
         "league": "Championship",
         "slug": "championship",
-        "fixture_count": 12,
-        "lineup_readiness_pct": 0.0,
-        "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
+        "fixture_count": 0,
+        "lineup_readiness_pct": 0,
+        "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-10-24",
+        "latest_match_date": "2026-11-04",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 8477a3c0...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12361,14 +12403,14 @@
       {
         "league": "La Liga",
         "slug": "la_liga",
-        "fixture_count": 10,
+        "fixture_count": 8,
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-10-26",
+        "latest_match_date": "2026-11-01",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 8477a3c0...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12377,14 +12419,14 @@
       {
         "league": "Bundesliga",
         "slug": "bundesliga",
-        "fixture_count": 9,
-        "lineup_readiness_pct": 0.0,
-        "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
+        "fixture_count": 0,
+        "lineup_readiness_pct": 0,
+        "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-10-25",
+        "latest_match_date": "2026-11-01",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 8477a3c0...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12393,14 +12435,14 @@
       {
         "league": "Serie A",
         "slug": "serie_a",
-        "fixture_count": 10,
-        "lineup_readiness_pct": 0.0,
-        "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
+        "fixture_count": 0,
+        "lineup_readiness_pct": 0,
+        "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-10-28",
+        "latest_match_date": "2026-11-02",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 8477a3c0...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12409,14 +12451,14 @@
       {
         "league": "Ligue 1",
         "slug": "ligue_1",
-        "fixture_count": 9,
+        "fixture_count": 3,
         "lineup_readiness_pct": 0.0,
         "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-10-26",
+        "latest_match_date": "2026-11-01",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4be8ef16...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 8477a3c0...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12488,219 +12530,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Ligue_1_2026-10-30_Le_Havre_AC_Paris_Saint-Germain_FC",
-        "league": "Ligue 1",
-        "date": "2026-10-30",
-        "time": "19:00",
-        "kickoff": "2026-10-30T19:00:00+03:00",
-        "home": "Le Havre AC",
-        "away": "Paris Saint-Germain FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.19,
-          "expected_away": 5.32,
-          "expected_total": 9.51,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.4795,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-30_Sheffield_United_FC_Wrexham_AFC",
-        "league": "Championship",
-        "date": "2026-10-30",
-        "time": "20:00",
-        "kickoff": "2026-10-30T20:00:00+03:00",
-        "home": "Sheffield United FC",
-        "away": "Wrexham AFC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.34,
-          "expected_away": 4.31,
-          "expected_total": 10.65,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6203,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-10-30_SV_07_Elversberg_1._FSV_Mainz_05",
-        "league": "Bundesliga",
-        "date": "2026-10-30",
-        "time": "20:30",
-        "kickoff": "2026-10-30T20:30:00+03:00",
-        "home": "SV 07 Elversberg",
-        "away": "1. FSV Mainz 05",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.92,
-          "expected_away": 4.59,
-          "expected_total": 10.51,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.604,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Ligue_1_2026-10-30_Lille_OSC_Racing_Club_de_Lens",
-        "league": "Ligue 1",
-        "date": "2026-10-30",
-        "time": "21:05",
-        "kickoff": "2026-10-30T21:05:00+03:00",
-        "home": "Lille OSC",
-        "away": "Racing Club de Lens",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.24,
-          "expected_away": 3.91,
-          "expected_total": 9.15,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.4323,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "La_Liga_2026-10-31_FC_Barcelona_Deportivo_Alavés",
-        "league": "La Liga",
-        "date": "2026-10-31",
-        "time": "",
-        "kickoff": null,
-        "home": "FC Barcelona",
-        "away": "Deportivo Alavés",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 7.66,
-          "expected_away": 3.34,
-          "expected_total": 11.0,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6595,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12740,9 +12572,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12782,9 +12614,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -12824,975 +12656,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Lincoln_City_FC_Birmingham_City_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "12:30",
-        "kickoff": "2026-10-31T12:30:00+03:00",
-        "home": "Lincoln City FC",
-        "away": "Birmingham City FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.31,
-          "expected_away": 4.65,
-          "expected_total": 9.96,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5371,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Norwich_City_FC_Watford_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "12:30",
-        "kickoff": "2026-10-31T12:30:00+03:00",
-        "home": "Norwich City FC",
-        "away": "Watford FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.47,
-          "expected_away": 4.1,
-          "expected_total": 10.57,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6111,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Stoke_City_FC_Preston_North_End_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "12:30",
-        "kickoff": "2026-10-31T12:30:00+03:00",
-        "home": "Stoke City FC",
-        "away": "Preston North End FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.88,
-          "expected_away": 3.97,
-          "expected_total": 9.85,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5232,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_Chelsea_FC_Manchester_United_FC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "12:30",
-        "kickoff": "2026-10-31T12:30:00+03:00",
-        "home": "Chelsea FC",
-        "away": "Manchester United FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.12,
-          "expected_away": 4.45,
-          "expected_total": 10.57,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6111,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Bolton_Wanderers_FC_Bristol_City_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Bolton Wanderers FC",
-        "away": "Bristol City FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.75,
-          "expected_away": 4.73,
-          "expected_total": 10.48,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.6005,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Burnley_FC_Portsmouth_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Burnley FC",
-        "away": "Portsmouth FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.4,
-          "expected_away": 3.87,
-          "expected_total": 10.27,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5754,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Middlesbrough_FC_Charlton_Athletic_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Middlesbrough FC",
-        "away": "Charlton Athletic FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.58,
-          "expected_away": 3.63,
-          "expected_total": 10.21,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5681,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Millwall_FC_Derby_County_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Millwall FC",
-        "away": "Derby County FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.92,
-          "expected_away": 3.98,
-          "expected_total": 9.9,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5295,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Southampton_FC_Queens_Park_Rangers_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Southampton FC",
-        "away": "Queens Park Rangers FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 7.01,
-          "expected_away": 4.1,
-          "expected_total": 11.11,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6713,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Swansea_City_AFC_Blackburn_Rovers_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Swansea City AFC",
-        "away": "Blackburn Rovers FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.62,
-          "expected_away": 4.02,
-          "expected_total": 9.64,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.4963,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_West_Ham_United_FC_West_Bromwich_Albion_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "West Ham United FC",
-        "away": "West Bromwich Albion FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 7.1,
-          "expected_away": 4.06,
-          "expected_total": 11.16,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6766,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Championship_2026-10-31_Wolverhampton_Wanderers_FC_Cardiff_City_FC",
-        "league": "Championship",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Wolverhampton Wanderers FC",
-        "away": "Cardiff City FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.61,
-          "expected_away": 4.18,
-          "expected_total": 10.79,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6363,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "8 gün önce güncellendi",
-          "latest_completed_date": "2026-10-24",
-          "lag_days": 8,
-          "detail": "Son lig maçı 2026-10-24; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_AFC_Bournemouth_Leeds_United_FC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "AFC Bournemouth",
-        "away": "Leeds United FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.81,
-          "expected_away": 4.13,
-          "expected_total": 9.94,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5345,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_Brentford_FC_Nottingham_Forest_FC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Brentford FC",
-        "away": "Nottingham Forest FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.89,
-          "expected_away": 4.06,
-          "expected_total": 9.95,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5358,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_Coventry_City_FC_Sunderland_AFC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Coventry City FC",
-        "away": "Sunderland AFC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.96,
-          "expected_away": 4.18,
-          "expected_total": 9.14,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.431,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_Hull_City_AFC_Ipswich_Town_FC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Hull City AFC",
-        "away": "Ipswich Town FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.32,
-          "expected_away": 3.66,
-          "expected_total": 9.98,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5396,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_Manchester_City_FC_Brighton_&_Hove_Albion_FC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Manchester City FC",
-        "away": "Brighton & Hove Albion FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.63,
-          "expected_away": 3.98,
-          "expected_total": 10.61,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6157,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-10-31_Bologna_FC_1909_AC_Monza",
-        "league": "Serie A",
-        "date": "2026-10-31",
-        "time": "15:00",
-        "kickoff": "2026-10-31T15:00:00+03:00",
-        "home": "Bologna FC 1909",
-        "away": "AC Monza",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.41,
-          "expected_away": 3.9,
-          "expected_total": 10.31,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5802,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-10-31_Bayer_04_Leverkusen_VfB_Stuttgart",
-        "league": "Bundesliga",
-        "date": "2026-10-31",
-        "time": "15:30",
-        "kickoff": "2026-10-31T15:30:00+03:00",
-        "home": "Bayer 04 Leverkusen",
-        "away": "VfB Stuttgart",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.55,
-          "expected_away": 4.3,
-          "expected_total": 10.85,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.643,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-10-31_Borussia_Mönchengladbach_SC_Paderborn_07",
-        "league": "Bundesliga",
-        "date": "2026-10-31",
-        "time": "15:30",
-        "kickoff": "2026-10-31T15:30:00+03:00",
-        "home": "Borussia Mönchengladbach",
-        "away": "SC Paderborn 07",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.35,
-          "expected_away": 3.82,
-          "expected_total": 9.17,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.435,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-10-31_FC_Augsburg_SC_Freiburg",
-        "league": "Bundesliga",
-        "date": "2026-10-31",
-        "time": "15:30",
-        "kickoff": "2026-10-31T15:30:00+03:00",
-        "home": "FC Augsburg",
-        "away": "SC Freiburg",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.64,
-          "expected_away": 4.41,
-          "expected_total": 10.05,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5483,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-10-31_FC_Schalke_04_RB_Leipzig",
-        "league": "Bundesliga",
-        "date": "2026-10-31",
-        "time": "15:30",
-        "kickoff": "2026-10-31T15:30:00+03:00",
-        "home": "FC Schalke 04",
-        "away": "RB Leipzig",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.41,
-          "expected_away": 4.39,
-          "expected_total": 8.8,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.3863,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-10-31_SV_Werder_Bremen_TSG_1899_Hoffenheim",
-        "league": "Bundesliga",
-        "date": "2026-10-31",
-        "time": "15:30",
-        "kickoff": "2026-10-31T15:30:00+03:00",
-        "home": "SV Werder Bremen",
-        "away": "TSG 1899 Hoffenheim",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.91,
-          "expected_away": 4.63,
-          "expected_total": 10.54,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6076,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -13832,219 +12698,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_Tottenham_Hotspur_FC_Crystal_Palace_FC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "17:30",
-        "kickoff": "2026-10-31T17:30:00+03:00",
-        "home": "Tottenham Hotspur FC",
-        "away": "Crystal Palace FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.95,
-          "expected_away": 4.18,
-          "expected_total": 10.13,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5582,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-10-31_Udinese_Calcio_AS_Roma",
-        "league": "Serie A",
-        "date": "2026-10-31",
-        "time": "18:00",
-        "kickoff": "2026-10-31T18:00:00+03:00",
-        "home": "Udinese Calcio",
-        "away": "AS Roma",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.41,
-          "expected_away": 4.92,
-          "expected_total": 9.33,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.456,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-10-31_FC_Bayern_München_Borussia_Dortmund",
-        "league": "Bundesliga",
-        "date": "2026-10-31",
-        "time": "18:30",
-        "kickoff": "2026-10-31T18:30:00+03:00",
-        "home": "FC Bayern München",
-        "away": "Borussia Dortmund",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.94,
-          "expected_away": 4.04,
-          "expected_total": 10.98,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6573,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-10-31_Aston_Villa_FC_Fulham_FC",
-        "league": "Premier League",
-        "date": "2026-10-31",
-        "time": "20:00",
-        "kickoff": "2026-10-31T20:00:00+03:00",
-        "home": "Aston Villa FC",
-        "away": "Fulham FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.81,
-          "expected_away": 4.05,
-          "expected_total": 9.86,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5244,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Ligue_1_2026-10-31_ES_Troyes_AC_Le_Mans_FC",
-        "league": "Ligue 1",
-        "date": "2026-10-31",
-        "time": "20:45",
-        "kickoff": "2026-10-31T20:45:00+03:00",
-        "home": "ES Troyes AC",
-        "away": "Le Mans FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.98,
-          "expected_away": 4.53,
-          "expected_total": 9.51,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.4795,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14084,9 +12740,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14126,51 +12782,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-10-31_AC_Milan_FC_Internazionale_Milano",
-        "league": "Serie A",
-        "date": "2026-10-31",
-        "time": "20:45",
-        "kickoff": "2026-10-31T20:45:00+03:00",
-        "home": "AC Milan",
-        "away": "FC Internazionale Milano",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.18,
-          "expected_away": 4.99,
-          "expected_total": 10.17,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5632,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14210,9 +12824,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14252,51 +12866,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "La_Liga_2026-11-01_Getafe_CF_Sevilla_FC",
-        "league": "La Liga",
-        "date": "2026-11-01",
-        "time": "",
-        "kickoff": null,
-        "home": "Getafe CF",
-        "away": "Sevilla FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.87,
-          "expected_away": 3.67,
-          "expected_total": 8.54,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.3522,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14336,51 +12908,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-11-01_Como_1907_Venezia_FC",
-        "league": "Serie A",
-        "date": "2026-11-01",
-        "time": "12:30",
-        "kickoff": "2026-11-01T12:30:00+03:00",
-        "home": "Como 1907",
-        "away": "Venezia FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.71,
-          "expected_away": 2.99,
-          "expected_total": 9.7,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.504,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14419,178 +12949,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "1 gün önce güncellendi",
-          "latest_completed_date": "2026-10-31",
-          "lag_days": 1,
-          "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Ligue_1_2026-11-01_RC_Strasbourg_Alsace_AJ_Auxerre",
-        "league": "Ligue 1",
-        "date": "2026-11-01",
-        "time": "15:00",
-        "kickoff": "2026-11-01T15:00:00+03:00",
-        "home": "RC Strasbourg Alsace",
-        "away": "AJ Auxerre",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.02,
-          "expected_away": 4.0,
-          "expected_total": 10.02,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5446,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-11-01_Frosinone_Calcio_Torino_FC",
-        "league": "Serie A",
-        "date": "2026-11-01",
-        "time": "15:00",
-        "kickoff": "2026-11-01T15:00:00+03:00",
-        "home": "Frosinone Calcio",
-        "away": "Torino FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.18,
-          "expected_away": 4.48,
-          "expected_total": 10.66,
-          "rounded_estimate": 11,
-          "over_9_5_prob": 0.6215,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-11-01_SS_Lazio_Cagliari_Calcio",
-        "league": "Serie A",
-        "date": "2026-11-01",
-        "time": "15:00",
-        "kickoff": "2026-11-01T15:00:00+03:00",
-        "home": "SS Lazio",
-        "away": "Cagliari Calcio",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.09,
-          "expected_away": 3.53,
-          "expected_total": 9.62,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.4937,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-11-01_1._FC_Union_Berlin_1._FC_Köln",
-        "league": "Bundesliga",
-        "date": "2026-11-01",
-        "time": "15:30",
-        "kickoff": "2026-11-01T15:30:00+03:00",
-        "home": "1. FC Union Berlin",
-        "away": "1. FC Köln",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.44,
-          "expected_away": 4.08,
-          "expected_total": 9.52,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.4808,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
           "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
+          "latest_completed_date": "2026-10-31",
           "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14629,9 +12991,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "0 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-11-01",
-          "lag_days": 0,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
@@ -14671,9 +13033,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "0 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-11-01",
-          "lag_days": 0,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
@@ -14713,9 +13075,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "1 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-31",
-          "lag_days": 1,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
         },
         "caveats": [
@@ -14755,178 +13117,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "1 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-31",
-          "lag_days": 1,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-11-01_Liverpool_FC_Arsenal_FC",
-        "league": "Premier League",
-        "date": "2026-11-01",
-        "time": "16:30",
-        "kickoff": "2026-11-01T16:30:00+03:00",
-        "home": "Liverpool FC",
-        "away": "Arsenal FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.08,
-          "expected_away": 4.57,
-          "expected_total": 9.65,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.4976,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Ligue_1_2026-11-01_Paris_FC_AS_Monaco_FC",
-        "league": "Ligue 1",
-        "date": "2026-11-01",
-        "time": "17:15",
-        "kickoff": "2026-11-01T17:15:00+03:00",
-        "home": "Paris FC",
-        "away": "AS Monaco FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.5,
-          "expected_away": 4.4,
-          "expected_total": 9.9,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5295,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Bundesliga_2026-11-01_Eintracht_Frankfurt_Hamburger_SV",
-        "league": "Bundesliga",
-        "date": "2026-11-01",
-        "time": "17:30",
-        "kickoff": "2026-11-01T17:30:00+03:00",
-        "home": "Eintracht Frankfurt",
-        "away": "Hamburger SV",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.33,
-          "expected_away": 3.9,
-          "expected_total": 10.23,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5705,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-11-01_US_Lecce_Genoa_CFC",
-        "league": "Serie A",
-        "date": "2026-11-01",
-        "time": "18:00",
-        "kickoff": "2026-11-01T18:00:00+03:00",
-        "home": "US Lecce",
-        "away": "Genoa CFC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 4.52,
-          "expected_away": 3.96,
-          "expected_total": 8.48,
-          "rounded_estimate": 8,
-          "over_9_5_prob": 0.3444,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -14965,9 +13159,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "0 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-11-01",
-          "lag_days": 0,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
@@ -15007,94 +13201,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "1 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-31",
-          "lag_days": 1,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Ligue_1_2026-11-01_Olympique_de_Marseille_Toulouse_FC",
-        "league": "Ligue 1",
-        "date": "2026-11-01",
-        "time": "20:45",
-        "kickoff": "2026-11-01T20:45:00+03:00",
-        "home": "Olympique de Marseille",
-        "away": "Toulouse FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.28,
-          "expected_away": 4.08,
-          "expected_total": 10.36,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5862,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
-          "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-11-01_Juventus_FC_SSC_Napoli",
-        "league": "Serie A",
-        "date": "2026-11-01",
-        "time": "20:45",
-        "kickoff": "2026-11-01T20:45:00+03:00",
-        "home": "Juventus FC",
-        "away": "SSC Napoli",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.06,
-          "expected_away": 4.01,
-          "expected_total": 9.07,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.4218,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15134,93 +13244,9 @@
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
           "badge": "6 gün önce güncellendi",
-          "latest_completed_date": "2026-10-26",
+          "latest_completed_date": "2026-11-01",
           "lag_days": 6,
-          "detail": "Son lig maçı 2026-10-26; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-11-02_US_Sassuolo_Calcio_ACF_Fiorentina",
-        "league": "Serie A",
-        "date": "2026-11-02",
-        "time": "18:30",
-        "kickoff": "2026-11-02T18:30:00+03:00",
-        "home": "US Sassuolo Calcio",
-        "away": "ACF Fiorentina",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.55,
-          "expected_away": 4.66,
-          "expected_total": 10.21,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5681,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Premier_League_2026-11-02_Newcastle_United_FC_Everton_FC",
-        "league": "Premier League",
-        "date": "2026-11-02",
-        "time": "20:00",
-        "kickoff": "2026-11-02T20:00:00+03:00",
-        "home": "Newcastle United FC",
-        "away": "Everton FC",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 5.87,
-          "expected_away": 3.97,
-          "expected_total": 9.84,
-          "rounded_estimate": 10,
-          "over_9_5_prob": 0.5219,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "7 gün önce güncellendi",
-          "latest_completed_date": "2026-10-25",
-          "lag_days": 7,
-          "detail": "Son lig maçı 2026-10-25; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
+          "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (8477a3c0...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15259,9 +13285,9 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "0 gün önce güncellendi",
+          "badge": "6 gün önce güncellendi",
           "latest_completed_date": "2026-11-01",
-          "lag_days": 0,
+          "lag_days": 6,
           "detail": "Son lig maçı 2026-11-01; kaynak ve denetim SHA-256 hash'leri doğrulandı (0dd9704d...)."
         },
         "caveats": [
@@ -15301,52 +13327,10 @@
         },
         "freshness": {
           "status": "VERIFIED_HASH_MATCH",
-          "badge": "1 gün önce güncellendi",
+          "badge": "7 gün önce güncellendi",
           "latest_completed_date": "2026-10-31",
-          "lag_days": 1,
+          "lag_days": 7,
           "detail": "Son lig maçı 2026-10-31; kaynak ve denetim SHA-256 hash'leri doğrulandı (19c63004...)."
-        },
-        "caveats": [
-          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
-          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
-          "Korner beklentileri maç içi gözlem değil, lig/takım tarihsel heuristiğidir."
-        ]
-      },
-      {
-        "fixture_id": "Serie_A_2026-11-02_Atalanta_BC_Parma_Calcio_1913",
-        "league": "Serie A",
-        "date": "2026-11-02",
-        "time": "20:45",
-        "kickoff": "2026-11-02T20:45:00+03:00",
-        "home": "Atalanta BC",
-        "away": "Parma Calcio 1913",
-        "tff_match_id": null,
-        "lineup": {
-          "status": "UNANNOUNCED",
-          "badge": "Resmî 11 Bekleniyor",
-          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
-        },
-        "xg": {
-          "status": "NOT_AVAILABLE",
-          "badge": "Cari Akışta Yok",
-          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
-        },
-        "corners": {
-          "status": "TEAM_LEAGUE_HEURISTIC",
-          "badge": "Heuristik İstatistik",
-          "expected_home": 6.15,
-          "expected_away": 3.26,
-          "expected_total": 9.41,
-          "rounded_estimate": 9,
-          "over_9_5_prob": 0.4664,
-          "detail": "Lig ortalamaları ve beklenen gol katsayılarına dayalı Poisson beklentisi; maç içi canlı olay akışı bağlı değildir."
-        },
-        "freshness": {
-          "status": "VERIFIED_HASH_MATCH",
-          "badge": "4 gün önce güncellendi",
-          "latest_completed_date": "2026-10-28",
-          "lag_days": 4,
-          "detail": "Son lig maçı 2026-10-28; kaynak ve denetim SHA-256 hash'leri doğrulandı (4be8ef16...)."
         },
         "caveats": [
           "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
@@ -15358,22 +13342,22 @@
   },
   "benchmarks": {
     "baseline": {
-      "matches": 9731,
-      "log_loss": 0.9986422655074525,
-      "brier": 0.5966065678944629,
-      "accuracy": 0.5085808241701778
+      "matches": 9736,
+      "log_loss": 0.9986390176925433,
+      "brier": 0.5966029358500017,
+      "accuracy": 0.5086277732128184
     },
     "adaptive": {
-      "matches": 9731,
-      "log_loss": 0.9982800846238938,
-      "brier": 0.5964586039854056,
-      "accuracy": 0.5085808241701778
+      "matches": 9736,
+      "log_loss": 0.9982770607663422,
+      "brier": 0.5964550308932733,
+      "accuracy": 0.5086277732128184
     },
     "joint_selected": {
-      "matches": 9731,
-      "log_loss": 0.9989417632003128,
-      "brier": 0.59677006981879,
-      "accuracy": 0.5095057034220533
+      "matches": 9736,
+      "log_loss": 0.9989383615759886,
+      "brier": 0.5967663538066189,
+      "accuracy": 0.5095521774856204
     }
   },
   "calibration_plots": [

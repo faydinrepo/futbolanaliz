@@ -1,0 +1,20 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\europe_completed\\workspace\\data\\model\\championship_schedule.json",
+  "selected": {
+    "rest_weight": -0.15,
+    "congestion_weight": 0.075,
+    "one_x_two_log_loss": 1.0233170506386222
+  },
+  "baseline": {
+    "matches": 552,
+    "one_x_two_log_loss": 1.0654589139919561,
+    "exact_score_log_loss": 2.8436476492257214
+  },
+  "schedule": {
+    "matches": 552,
+    "one_x_two_log_loss": 1.0657642984102145,
+    "exact_score_log_loss": 2.8432357017922962
+  },
+  "heldout_both_metrics_improve": false,
+  "active_in_score_forecast": false
+}

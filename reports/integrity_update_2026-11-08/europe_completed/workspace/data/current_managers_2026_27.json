@@ -1,0 +1,90 @@
+{
+  "season": "2026-27",
+  "as_of": "2026-11-04",
+  "managers": {
+    "Fenerbahçe": {
+      "name": "Emre Belözoğlu",
+      "appointed": "2026-11-03",
+      "note": "3 Kasım 2026'da 1.5 yıllık sözleşmeyle göreve geldi; Liverpool maçı ilk maçı."
+    },
+    "Real Madrid": {
+      "name": "José Mourinho",
+      "appointed": "2026-06",
+      "note": "Haziran 2026'da Real Madrid'e geri döndü; bu akşam AEK deplasmanında."
+    },
+    "Manchester City": {
+      "name": "Enzo Maresca",
+      "appointed": "2026-06",
+      "note": "Haziran 2026'da Pep Guardiola'nın ayrılığı sonrası göreve geldi."
+    },
+    "Liverpool": {
+      "name": "Arne Slot",
+      "appointed": "2024-06"
+    },
+    "Galatasaray": {
+      "name": "Okan Buruk",
+      "appointed": "2022-06"
+    },
+    "Beşiktaş": {
+      "name": "Vincenzo Italiano",
+      "appointed": "2026-06"
+    },
+    "Trabzonspor": {
+      "name": "Thomas Reis",
+      "appointed": "2026-09"
+    },
+    "Barcelona": {
+      "name": "Hansi Flick",
+      "appointed": "2024-05"
+    },
+    "Bayern München": {
+      "name": "Vincent Kompany",
+      "appointed": "2024-05"
+    },
+    "Paris Saint-Germain": {
+      "name": "Luis Enrique",
+      "appointed": "2023-07"
+    },
+    "Atletico Madrid": {
+      "name": "Diego Simeone",
+      "appointed": "2011-12"
+    },
+    "Inter": {
+      "name": "Simone Inzaghi",
+      "appointed": "2021-06"
+    },
+    "Napoli": {
+      "name": "Antonio Conte",
+      "appointed": "2024-06"
+    },
+    "Borussia Dortmund": {
+      "name": "Niko Kovac",
+      "appointed": "2025-01",
+      "note": "Nuri Şahin Ocak 2025'te ayrıldı; Niko Kovac göreve geldi ve sözleşmesi 2029'a uzatıldı."
+    },
+    "Leipzig": {
+      "name": "Marco Rose",
+      "appointed": "2022-09"
+    },
+    "Como 1907": {
+      "name": "Cesc Fàbregas",
+      "appointed": "2024-07"
+    },
+    "RC Lens": {
+      "name": "Will Still",
+      "appointed": "2024-06"
+    },
+    "Slavia Prag": {
+      "name": "Jindřich Trpišovský",
+      "appointed": "2018-01"
+    },
+    "Real Betis": {
+      "name": "Manuel Pellegrini",
+      "appointed": "2020-07"
+    },
+    "AEK Athens": {
+      "name": "Matías Almeyda",
+      "appointed": "2022-05"
+    }
+  }
+}

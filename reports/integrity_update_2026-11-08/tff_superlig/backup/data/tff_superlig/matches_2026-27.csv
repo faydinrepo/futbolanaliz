@@ -1,0 +1,307 @@
+competition,season,round,date,time,home_id,away_id,home,away,ft_home,ft_away,score_basis,tff_match_id,source_url
+Süper Lig,2026-27,1,2026-08-14,21:30,3604,3199,GALATASARAY A.Ş.,ARCA ÇORUM FK,2,2,tff_display_regular_league,317790,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-15,19:00,39,3596,KASIMPAŞA A.Ş.,TRABZONSPOR A.Ş.,1,1,tff_display_regular_league,317785,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-15,19:00,3600,3631,TÜMOSAN KONYASPOR,ÇAYKUR RİZESPOR A.Ş.,0,1,tff_display_regular_league,317789,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-15,21:30,3672,51,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,CORENDON ALANYASPOR,1,1,tff_display_regular_league,317784,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-15,21:30,3606,3592,GENÇLERBİRLİĞİ,FENERBAHÇE A.Ş.,2,1,tff_display_regular_league,317788,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-16,19:00,3665,132,İSTANBUL BAŞAKŞEHİR FK,KOCAELİSPOR,2,0,tff_display_regular_league,317786,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-16,21:30,3678,4123,AMED SPORTİF FAALİYETLER,ERZURUMSPOR FK,3,0,tff_display_regular_league,317787,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-16,21:30,3590,3610,BEŞİKTAŞ A.Ş.,EYÜPSPOR,1,0,tff_display_regular_league,317791,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,1,2026-08-17,21:30,3597,3688,SAMSUNSPOR A.Ş.,GÖZTEPE A.Ş.,3,3,tff_display_regular_league,317792,https://www.tff.org/Default.aspx?pageID=198&hafta=1
+Süper Lig,2026-27,2,2026-08-21,21:30,4123,3604,ERZURUMSPOR FK,GALATASARAY A.Ş.,0,4,tff_display_regular_league,317801,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-22,19:00,3631,3597,ÇAYKUR RİZESPOR A.Ş.,SAMSUNSPOR A.Ş.,0,2,tff_display_regular_league,317796,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-22,19:00,3199,39,ARCA ÇORUM FK,KASIMPAŞA A.Ş.,0,1,tff_display_regular_league,317798,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-22,21:30,3592,3600,FENERBAHÇE A.Ş.,TÜMOSAN KONYASPOR,4,2,tff_display_regular_league,317799,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-23,19:00,3596,3665,TRABZONSPOR A.Ş.,İSTANBUL BAŞAKŞEHİR FK,2,1,tff_display_regular_league,317793,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-23,19:00,3610,3672,EYÜPSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,1,tff_display_regular_league,317794,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-23,21:30,51,3590,CORENDON ALANYASPOR,BEŞİKTAŞ A.Ş.,1,0,tff_display_regular_league,317795,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-23,21:30,3688,3606,GÖZTEPE A.Ş.,GENÇLERBİRLİĞİ,0,1,tff_display_regular_league,317797,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,2,2026-08-24,21:30,132,3678,KOCAELİSPOR,AMED SPORTİF FAALİYETLER,2,0,tff_display_regular_league,317800,https://www.tff.org/Default.aspx?pageID=198&hafta=2
+Süper Lig,2026-27,3,2026-08-28,21:30,3606,4123,GENÇLERBİRLİĞİ,ERZURUMSPOR FK,1,1,tff_display_regular_league,317806,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-29,19:00,3600,132,TÜMOSAN KONYASPOR,KOCAELİSPOR,1,2,tff_display_regular_league,317807,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-29,21:30,3672,3631,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ÇAYKUR RİZESPOR A.Ş.,1,2,tff_display_regular_league,317802,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-29,21:33,3604,3688,GALATASARAY A.Ş.,GÖZTEPE A.Ş.,3,2,tff_display_regular_league,317808,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-30,19:00,3610,51,EYÜPSPOR,CORENDON ALANYASPOR,2,1,tff_display_regular_league,317803,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-30,21:30,3665,39,İSTANBUL BAŞAKŞEHİR FK,KASIMPAŞA A.Ş.,1,1,tff_display_regular_league,317804,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-30,21:30,3597,3592,SAMSUNSPOR A.Ş.,FENERBAHÇE A.Ş.,0,2,tff_display_regular_league,317810,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-31,21:30,3678,3596,AMED SPORTİF FAALİYETLER,TRABZONSPOR A.Ş.,2,1,tff_display_regular_league,317805,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,3,2026-08-31,21:30,3590,3199,BEŞİKTAŞ A.Ş.,ARCA ÇORUM FK,6,2,tff_display_regular_league,317809,https://www.tff.org/Default.aspx?pageID=198&hafta=3
+Süper Lig,2026-27,4,2026-09-04,20:00,3665,3604,İSTANBUL BAŞAKŞEHİR FK,GALATASARAY A.Ş.,2,3,tff_display_regular_league,317813,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-05,17:00,4123,3600,ERZURUMSPOR FK,TÜMOSAN KONYASPOR,1,0,tff_display_regular_league,317819,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-05,20:00,3592,3590,FENERBAHÇE A.Ş.,BEŞİKTAŞ A.Ş.,1,2,tff_display_regular_league,317817,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-06,17:00,39,3678,KASIMPAŞA A.Ş.,AMED SPORTİF FAALİYETLER,2,2,tff_display_regular_league,317812,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-06,17:00,3199,3610,ARCA ÇORUM FK,EYÜPSPOR,3,0,tff_display_regular_league,317816,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-06,20:00,3596,3606,TRABZONSPOR A.Ş.,GENÇLERBİRLİĞİ,5,0,tff_display_regular_league,317811,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-06,20:00,132,3597,KOCAELİSPOR,SAMSUNSPOR A.Ş.,1,0,tff_display_regular_league,317818,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-07,20:00,3631,51,ÇAYKUR RİZESPOR A.Ş.,CORENDON ALANYASPOR,0,1,tff_display_regular_league,317814,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,4,2026-09-07,20:00,3688,3672,GÖZTEPE A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,4,tff_display_regular_league,317815,https://www.tff.org/Default.aspx?pageID=198&hafta=4
+Süper Lig,2026-27,5,2026-09-11,20:00,3590,4123,BEŞİKTAŞ A.Ş.,ERZURUMSPOR FK,3,0,tff_display_regular_league,317827,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-12,17:00,3610,3631,EYÜPSPOR,ÇAYKUR RİZESPOR A.Ş.,0,2,tff_display_regular_league,317821,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-12,17:00,3597,3199,SAMSUNSPOR A.Ş.,ARCA ÇORUM FK,1,5,tff_display_regular_league,317828,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-12,20:00,51,3688,CORENDON ALANYASPOR,GÖZTEPE A.Ş.,2,2,tff_display_regular_league,317822,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-12,20:00,3600,3596,TÜMOSAN KONYASPOR,TRABZONSPOR A.Ş.,1,0,tff_display_regular_league,317825,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-13,17:00,3606,39,GENÇLERBİRLİĞİ,KASIMPAŞA A.Ş.,1,2,tff_display_regular_league,317824,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-13,20:00,3678,3665,AMED SPORTİF FAALİYETLER,İSTANBUL BAŞAKŞEHİR FK,5,0,tff_display_regular_league,317823,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-13,20:00,3604,132,GALATASARAY A.Ş.,KOCAELİSPOR,1,0,tff_display_regular_league,317826,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,5,2026-09-14,20:00,3672,3592,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,FENERBAHÇE A.Ş.,0,0,tff_display_regular_league,317820,https://www.tff.org/Default.aspx?pageID=198&hafta=5
+Süper Lig,2026-27,6,2026-09-18,20:00,39,3600,KASIMPAŞA A.Ş.,TÜMOSAN KONYASPOR,0,0,tff_display_regular_league,317830,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-19,17:00,3199,51,ARCA ÇORUM FK,CORENDON ALANYASPOR,1,2,tff_display_regular_league,317834,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-19,17:00,132,3672,KOCAELİSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,317836,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-19,20:00,3596,3604,TRABZONSPOR A.Ş.,GALATASARAY A.Ş.,4,0,tff_display_regular_league,317829,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-19,20:00,3665,3606,İSTANBUL BAŞAKŞEHİR FK,GENÇLERBİRLİĞİ,4,0,tff_display_regular_league,317831,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-20,17:00,3592,3610,FENERBAHÇE A.Ş.,EYÜPSPOR,8,0,tff_display_regular_league,317835,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-20,17:00,4123,3597,ERZURUMSPOR FK,SAMSUNSPOR A.Ş.,1,0,tff_display_regular_league,317837,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-20,20:00,3678,3590,AMED SPORTİF FAALİYETLER,BEŞİKTAŞ A.Ş.,3,2,tff_display_regular_league,317832,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,6,2026-09-20,20:00,3688,3631,GÖZTEPE A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,2,tff_display_regular_league,317833,https://www.tff.org/Default.aspx?pageID=198&hafta=6
+Süper Lig,2026-27,7,2026-10-09,20:00,3604,39,GALATASARAY A.Ş.,KASIMPAŞA A.Ş.,3,1,tff_display_regular_league,317844,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-10,13:30,3606,3678,GENÇLERBİRLİĞİ,AMED SPORTİF FAALİYETLER,2,2,tff_display_regular_league,317842,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-10,16:00,51,4123,CORENDON ALANYASPOR,ERZURUMSPOR FK,0,0,tff_display_regular_league,317840,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-10,16:00,3597,3596,SAMSUNSPOR A.Ş.,TRABZONSPOR A.Ş.,0,3,tff_display_regular_league,317846,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-10,19:00,3631,3592,ÇAYKUR RİZESPOR A.Ş.,FENERBAHÇE A.Ş.,0,3,tff_display_regular_league,317841,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-11,13:30,3600,3665,TÜMOSAN KONYASPOR,İSTANBUL BAŞAKŞEHİR FK,0,0,tff_display_regular_league,317843,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-11,16:00,3672,3199,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ARCA ÇORUM FK,0,3,tff_display_regular_league,317838,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-11,19:00,3590,132,BEŞİKTAŞ A.Ş.,KOCAELİSPOR,2,1,tff_display_regular_league,317845,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,7,2026-10-12,20:00,3610,3688,EYÜPSPOR,GÖZTEPE A.Ş.,0,4,tff_display_regular_league,317839,https://www.tff.org/Default.aspx?pageID=198&hafta=7
+Süper Lig,2026-27,8,2026-10-16,20:00,3199,3631,ARCA ÇORUM FK,ÇAYKUR RİZESPOR A.Ş.,2,1,tff_display_regular_league,317852,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-17,13:30,4123,3610,ERZURUMSPOR FK,EYÜPSPOR,2,0,tff_display_regular_league,317855,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-17,16:00,3678,3600,AMED SPORTİF FAALİYETLER,TÜMOSAN KONYASPOR,1,0,tff_display_regular_league,317850,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-17,16:00,3606,3604,GENÇLERBİRLİĞİ,GALATASARAY A.Ş.,0,1,tff_display_regular_league,317851,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-17,19:00,3592,51,FENERBAHÇE A.Ş.,CORENDON ALANYASPOR,3,0,tff_display_regular_league,317853,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-18,13:30,39,3597,KASIMPAŞA A.Ş.,SAMSUNSPOR A.Ş.,4,1,tff_display_regular_league,317848,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-18,16:00,132,3688,KOCAELİSPOR,GÖZTEPE A.Ş.,1,2,tff_display_regular_league,317854,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-18,19:00,3665,3672,İSTANBUL BAŞAKŞEHİR FK,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,1,tff_display_regular_league,317849,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,8,2026-10-19,20:00,3596,3590,TRABZONSPOR A.Ş.,BEŞİKTAŞ A.Ş.,2,0,tff_display_regular_league,317847,https://www.tff.org/Default.aspx?pageID=198&hafta=8
+Süper Lig,2026-27,9,2026-10-23,20:00,51,132,CORENDON ALANYASPOR,KOCAELİSPOR,1,2,tff_display_regular_league,317858,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-24,13:30,3610,39,EYÜPSPOR,KASIMPAŞA A.Ş.,0,1,tff_display_regular_league,317857,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-24,16:00,3672,4123,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ERZURUMSPOR FK,1,3,tff_display_regular_league,317856,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-24,19:00,3597,3678,SAMSUNSPOR A.Ş.,AMED SPORTİF FAALİYETLER,1,2,tff_display_regular_league,317864,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-25,16:00,3600,3606,TÜMOSAN KONYASPOR,GENÇLERBİRLİĞİ,2,0,tff_display_regular_league,317861,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-25,19:00,3688,3199,GÖZTEPE A.Ş.,ARCA ÇORUM FK,2,0,tff_display_regular_league,317860,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-26,19:00,3631,3596,ÇAYKUR RİZESPOR A.Ş.,TRABZONSPOR A.Ş.,3,4,tff_display_regular_league,317859,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-26,19:00,3590,3665,BEŞİKTAŞ A.Ş.,İSTANBUL BAŞAKŞEHİR FK,2,0,tff_display_regular_league,317863,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,9,2026-10-26,21:30,3604,3592,GALATASARAY A.Ş.,FENERBAHÇE A.Ş.,2,1,tff_display_regular_league,317862,https://www.tff.org/Default.aspx?pageID=198&hafta=9
+Süper Lig,2026-27,10,2026-10-30,20:00,3600,3604,TÜMOSAN KONYASPOR,GALATASARAY A.Ş.,0,4,tff_display_regular_league,317870,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-10-31,13:30,4123,3199,ERZURUMSPOR FK,ARCA ÇORUM FK,1,3,tff_display_regular_league,317873,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-10-31,16:00,132,3631,KOCAELİSPOR,ÇAYKUR RİZESPOR A.Ş.,0,0,tff_display_regular_league,317872,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-10-31,19:00,3592,3688,FENERBAHÇE A.Ş.,GÖZTEPE A.Ş.,1,2,tff_display_regular_league,317871,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-11-01,13:30,3678,3610,AMED SPORTİF FAALİYETLER,EYÜPSPOR,5,1,tff_display_regular_league,317868,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-11-01,16:00,3596,3672,TRABZONSPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317865,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-11-01,16:00,3665,3597,İSTANBUL BAŞAKŞEHİR FK,SAMSUNSPOR A.Ş.,,,,317867,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-11-01,19:00,39,3590,KASIMPAŞA A.Ş.,BEŞİKTAŞ A.Ş.,,,,317866,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,10,2026-11-02,20:00,3606,51,GENÇLERBİRLİĞİ,CORENDON ALANYASPOR,,,,317869,https://www.tff.org/Default.aspx?pageID=198&hafta=10
+Süper Lig,2026-27,11,2026-11-06,20:00,3672,39,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,KASIMPAŞA A.Ş.,,,,317874,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-07,13:30,3610,132,EYÜPSPOR,KOCAELİSPOR,,,,317875,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-07,16:00,3597,3600,SAMSUNSPOR A.Ş.,TÜMOSAN KONYASPOR,,,,317882,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-07,19:00,3688,3665,GÖZTEPE A.Ş.,İSTANBUL BAŞAKŞEHİR FK,,,,317878,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-07,19:00,3604,3678,GALATASARAY A.Ş.,AMED SPORTİF FAALİYETLER,,,,317880,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-08,13:30,3631,4123,ÇAYKUR RİZESPOR A.Ş.,ERZURUMSPOR FK,,,,317877,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-08,16:00,3199,3592,ARCA ÇORUM FK,FENERBAHÇE A.Ş.,,,,317879,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-08,18:30,51,3596,CORENDON ALANYASPOR,TRABZONSPOR A.Ş.,,,,317876,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,11,2026-11-08,21:00,3590,3606,BEŞİKTAŞ A.Ş.,GENÇLERBİRLİĞİ,,,,317881,https://www.tff.org/Default.aspx?pageID=198&hafta=11
+Süper Lig,2026-27,12,2026-11-21,13:30,3606,3672,GENÇLERBİRLİĞİ,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317887,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-21,16:00,3678,3631,AMED SPORTİF FAALİYETLER,ÇAYKUR RİZESPOR A.Ş.,,,,317886,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-21,16:00,3604,3597,GALATASARAY A.Ş.,SAMSUNSPOR A.Ş.,,,,317889,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-21,19:00,132,3592,KOCAELİSPOR,FENERBAHÇE A.Ş.,,,,317890,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-22,13:30,4123,3688,ERZURUMSPOR FK,GÖZTEPE A.Ş.,,,,317891,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-22,16:00,39,51,KASIMPAŞA A.Ş.,CORENDON ALANYASPOR,,,,317884,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-22,16:00,3600,3590,TÜMOSAN KONYASPOR,BEŞİKTAŞ A.Ş.,,,,317888,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-22,19:00,3596,3610,TRABZONSPOR A.Ş.,EYÜPSPOR,,,,317883,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,12,2026-11-23,20:00,3665,3199,İSTANBUL BAŞAKŞEHİR FK,ARCA ÇORUM FK,,,,317885,https://www.tff.org/Default.aspx?pageID=198&hafta=12
+Süper Lig,2026-27,13,2026-11-27,20:00,51,3600,CORENDON ALANYASPOR,TÜMOSAN KONYASPOR,,,,317894,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-27,20:00,3631,39,ÇAYKUR RİZESPOR A.Ş.,KASIMPAŞA A.Ş.,,,,317895,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-28,16:00,3597,3606,SAMSUNSPOR A.Ş.,GENÇLERBİRLİĞİ,,,,317900,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-28,19:00,3672,3678,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,AMED SPORTİF FAALİYETLER,,,,317892,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-29,13:30,3199,132,ARCA ÇORUM FK,KOCAELİSPOR,,,,317897,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-29,16:00,3610,3665,EYÜPSPOR,İSTANBUL BAŞAKŞEHİR FK,,,,317893,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-29,19:00,3592,4123,FENERBAHÇE A.Ş.,ERZURUMSPOR FK,,,,317898,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-30,19:00,3688,3596,GÖZTEPE A.Ş.,TRABZONSPOR A.Ş.,,,,317896,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,13,2026-11-30,21:00,3590,3604,BEŞİKTAŞ A.Ş.,GALATASARAY A.Ş.,,,,317899,https://www.tff.org/Default.aspx?pageID=198&hafta=13
+Süper Lig,2026-27,14,2026-12-04,20:00,3604,3631,GALATASARAY A.Ş.,ÇAYKUR RİZESPOR A.Ş.,,,,317907,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-05,13:30,3600,3672,TÜMOSAN KONYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317906,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-05,16:00,3678,51,AMED SPORTİF FAALİYETLER,CORENDON ALANYASPOR,,,,317904,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-05,19:00,3665,3592,İSTANBUL BAŞAKŞEHİR FK,FENERBAHÇE A.Ş.,,,,317903,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-06,13:30,4123,132,ERZURUMSPOR FK,KOCAELİSPOR,,,,317909,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-06,16:00,3606,3610,GENÇLERBİRLİĞİ,EYÜPSPOR,,,,317905,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-06,16:00,3590,3597,BEŞİKTAŞ A.Ş.,SAMSUNSPOR A.Ş.,,,,317908,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-06,19:00,3596,3199,TRABZONSPOR A.Ş.,ARCA ÇORUM FK,,,,317901,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,14,2026-12-07,20:00,39,3688,KASIMPAŞA A.Ş.,GÖZTEPE A.Ş.,,,,317902,https://www.tff.org/Default.aspx?pageID=198&hafta=14
+Süper Lig,2026-27,15,2026-12-11,20:00,3199,3678,ARCA ÇORUM FK,AMED SPORTİF FAALİYETLER,,,,317915,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-12,13:30,4123,39,ERZURUMSPOR FK,KASIMPAŞA A.Ş.,,,,317918,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-12,16:00,51,3597,CORENDON ALANYASPOR,SAMSUNSPOR A.Ş.,,,,317912,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-12,19:00,3610,3604,EYÜPSPOR,GALATASARAY A.Ş.,,,,317911,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-13,13:30,132,3606,KOCAELİSPOR,GENÇLERBİRLİĞİ,,,,317917,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-13,16:00,3631,3665,ÇAYKUR RİZESPOR A.Ş.,İSTANBUL BAŞAKŞEHİR FK,,,,317913,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-13,16:00,3688,3600,GÖZTEPE A.Ş.,TÜMOSAN KONYASPOR,,,,317914,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-13,19:00,3592,3596,FENERBAHÇE A.Ş.,TRABZONSPOR A.Ş.,,,,317916,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,15,2026-12-14,20:00,3672,3590,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,BEŞİKTAŞ A.Ş.,,,,317910,https://www.tff.org/Default.aspx?pageID=198&hafta=15
+Süper Lig,2026-27,16,2026-12-18,20:00,39,3592,KASIMPAŞA A.Ş.,FENERBAHÇE A.Ş.,,,,317920,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-18,20:00,3678,3688,AMED SPORTİF FAALİYETLER,GÖZTEPE A.Ş.,,,,317922,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-19,13:30,3600,3610,TÜMOSAN KONYASPOR,EYÜPSPOR,,,,317924,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-19,16:00,3665,4123,İSTANBUL BAŞAKŞEHİR FK,ERZURUMSPOR FK,,,,317921,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-19,19:00,3604,51,GALATASARAY A.Ş.,CORENDON ALANYASPOR,,,,317925,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-20,13:30,3606,3199,GENÇLERBİRLİĞİ,ARCA ÇORUM FK,,,,317923,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-20,16:00,3597,3672,SAMSUNSPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317927,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-20,19:00,3590,3631,BEŞİKTAŞ A.Ş.,ÇAYKUR RİZESPOR A.Ş.,,,,317926,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,16,2026-12-21,20:00,3596,132,TRABZONSPOR A.Ş.,KOCAELİSPOR,,,,317919,https://www.tff.org/Default.aspx?pageID=198&hafta=16
+Süper Lig,2026-27,17,2027-01-17,,3672,3604,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,GALATASARAY A.Ş.,,,,317928,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,3610,3597,EYÜPSPOR,SAMSUNSPOR A.Ş.,,,,317929,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,51,3665,CORENDON ALANYASPOR,İSTANBUL BAŞAKŞEHİR FK,,,,317930,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,3199,3600,ARCA ÇORUM FK,TÜMOSAN KONYASPOR,,,,317933,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,3592,3678,FENERBAHÇE A.Ş.,AMED SPORTİF FAALİYETLER,,,,317934,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,132,39,KOCAELİSPOR,KASIMPAŞA A.Ş.,,,,317935,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,3631,3606,ÇAYKUR RİZESPOR A.Ş.,GENÇLERBİRLİĞİ,,,,317931,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,3688,3590,GÖZTEPE A.Ş.,BEŞİKTAŞ A.Ş.,,,,317932,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,17,2027-01-17,,4123,3596,ERZURUMSPOR FK,TRABZONSPOR A.Ş.,,,,317936,https://www.tff.org/Default.aspx?pageID=198&hafta=17
+Süper Lig,2026-27,18,2027-01-24,,3596,39,TRABZONSPOR A.Ş.,KASIMPAŞA A.Ş.,,,,317938,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,132,3665,KOCAELİSPOR,İSTANBUL BAŞAKŞEHİR FK,,,,317939,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,3592,3606,FENERBAHÇE A.Ş.,GENÇLERBİRLİĞİ,,,,317941,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,3199,3604,ARCA ÇORUM FK,GALATASARAY A.Ş.,,,,317943,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,51,3672,CORENDON ALANYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317937,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,4123,3678,ERZURUMSPOR FK,AMED SPORTİF FAALİYETLER,,,,317940,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,3631,3600,ÇAYKUR RİZESPOR A.Ş.,TÜMOSAN KONYASPOR,,,,317942,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,3610,3590,EYÜPSPOR,BEŞİKTAŞ A.Ş.,,,,317944,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,18,2027-01-24,,3688,3597,GÖZTEPE A.Ş.,SAMSUNSPOR A.Ş.,,,,317945,https://www.tff.org/Default.aspx?pageID=198&hafta=18
+Süper Lig,2026-27,19,2027-01-31,,3665,3596,İSTANBUL BAŞAKŞEHİR FK,TRABZONSPOR A.Ş.,,,,317946,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,3672,3610,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,EYÜPSPOR,,,,317947,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,3590,51,BEŞİKTAŞ A.Ş.,CORENDON ALANYASPOR,,,,317948,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,3597,3631,SAMSUNSPOR A.Ş.,ÇAYKUR RİZESPOR A.Ş.,,,,317949,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,3606,3688,GENÇLERBİRLİĞİ,GÖZTEPE A.Ş.,,,,317950,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,3600,3592,TÜMOSAN KONYASPOR,FENERBAHÇE A.Ş.,,,,317952,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,3604,4123,GALATASARAY A.Ş.,ERZURUMSPOR FK,,,,317954,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,39,3199,KASIMPAŞA A.Ş.,ARCA ÇORUM FK,,,,317951,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,19,2027-01-31,,3678,132,AMED SPORTİF FAALİYETLER,KOCAELİSPOR,,,,317953,https://www.tff.org/Default.aspx?pageID=198&hafta=19
+Süper Lig,2026-27,20,2027-02-07,,51,3610,CORENDON ALANYASPOR,EYÜPSPOR,,,,317956,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,3596,3678,TRABZONSPOR A.Ş.,AMED SPORTİF FAALİYETLER,,,,317958,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,132,3600,KOCAELİSPOR,TÜMOSAN KONYASPOR,,,,317960,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,3199,3590,ARCA ÇORUM FK,BEŞİKTAŞ A.Ş.,,,,317962,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,3592,3597,FENERBAHÇE A.Ş.,SAMSUNSPOR A.Ş.,,,,317963,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,3631,3672,ÇAYKUR RİZESPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317955,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,39,3665,KASIMPAŞA A.Ş.,İSTANBUL BAŞAKŞEHİR FK,,,,317957,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,4123,3606,ERZURUMSPOR FK,GENÇLERBİRLİĞİ,,,,317959,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,20,2027-02-07,,3688,3604,GÖZTEPE A.Ş.,GALATASARAY A.Ş.,,,,317961,https://www.tff.org/Default.aspx?pageID=198&hafta=20
+Süper Lig,2026-27,21,2027-02-14,,3606,3596,GENÇLERBİRLİĞİ,TRABZONSPOR A.Ş.,,,,317964,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,3604,3665,GALATASARAY A.Ş.,İSTANBUL BAŞAKŞEHİR FK,,,,317966,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,51,3631,CORENDON ALANYASPOR,ÇAYKUR RİZESPOR A.Ş.,,,,317967,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,3672,3688,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,GÖZTEPE A.Ş.,,,,317968,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,3590,3592,BEŞİKTAŞ A.Ş.,FENERBAHÇE A.Ş.,,,,317970,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,3597,132,SAMSUNSPOR A.Ş.,KOCAELİSPOR,,,,317971,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,3600,4123,TÜMOSAN KONYASPOR,ERZURUMSPOR FK,,,,317972,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,3678,39,AMED SPORTİF FAALİYETLER,KASIMPAŞA A.Ş.,,,,317965,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,21,2027-02-14,,3610,3199,EYÜPSPOR,ARCA ÇORUM FK,,,,317969,https://www.tff.org/Default.aspx?pageID=198&hafta=21
+Süper Lig,2026-27,22,2027-02-21,,3592,3672,FENERBAHÇE A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317973,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,3665,3678,İSTANBUL BAŞAKŞEHİR FK,AMED SPORTİF FAALİYETLER,,,,317976,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,3596,3600,TRABZONSPOR A.Ş.,TÜMOSAN KONYASPOR,,,,317978,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,132,3604,KOCAELİSPOR,GALATASARAY A.Ş.,,,,317979,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,3199,3597,ARCA ÇORUM FK,SAMSUNSPOR A.Ş.,,,,317981,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,3631,3610,ÇAYKUR RİZESPOR A.Ş.,EYÜPSPOR,,,,317974,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,3688,51,GÖZTEPE A.Ş.,CORENDON ALANYASPOR,,,,317975,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,39,3606,KASIMPAŞA A.Ş.,GENÇLERBİRLİĞİ,,,,317977,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,22,2027-02-21,,4123,3590,ERZURUMSPOR FK,BEŞİKTAŞ A.Ş.,,,,317980,https://www.tff.org/Default.aspx?pageID=198&hafta=22
+Süper Lig,2026-27,23,2027-02-28,,3604,3596,GALATASARAY A.Ş.,TRABZONSPOR A.Ş.,,,,317982,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,3600,39,TÜMOSAN KONYASPOR,KASIMPAŞA A.Ş.,,,,317983,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,3606,3665,GENÇLERBİRLİĞİ,İSTANBUL BAŞAKŞEHİR FK,,,,317984,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,3590,3678,BEŞİKTAŞ A.Ş.,AMED SPORTİF FAALİYETLER,,,,317985,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,51,3199,CORENDON ALANYASPOR,ARCA ÇORUM FK,,,,317987,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,3672,132,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,KOCAELİSPOR,,,,317989,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,3597,4123,SAMSUNSPOR A.Ş.,ERZURUMSPOR FK,,,,317990,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,3631,3688,ÇAYKUR RİZESPOR A.Ş.,GÖZTEPE A.Ş.,,,,317986,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,23,2027-02-28,,3610,3592,EYÜPSPOR,FENERBAHÇE A.Ş.,,,,317988,https://www.tff.org/Default.aspx?pageID=198&hafta=23
+Süper Lig,2026-27,24,2027-03-07,,3199,3672,ARCA ÇORUM FK,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,317991,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,3592,3631,FENERBAHÇE A.Ş.,ÇAYKUR RİZESPOR A.Ş.,,,,317994,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,3665,3600,İSTANBUL BAŞAKŞEHİR FK,TÜMOSAN KONYASPOR,,,,317996,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,132,3590,KOCAELİSPOR,BEŞİKTAŞ A.Ş.,,,,317998,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,3596,3597,TRABZONSPOR A.Ş.,SAMSUNSPOR A.Ş.,,,,317999,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,3688,3610,GÖZTEPE A.Ş.,EYÜPSPOR,,,,317992,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,4123,51,ERZURUMSPOR FK,CORENDON ALANYASPOR,,,,317993,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,3678,3606,AMED SPORTİF FAALİYETLER,GENÇLERBİRLİĞİ,,,,317995,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,24,2027-03-07,,39,3604,KASIMPAŞA A.Ş.,GALATASARAY A.Ş.,,,,317997,https://www.tff.org/Default.aspx?pageID=198&hafta=24
+Süper Lig,2026-27,25,2027-03-14,,3590,3596,BEŞİKTAŞ A.Ş.,TRABZONSPOR A.Ş.,,,,318000,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,3597,39,SAMSUNSPOR A.Ş.,KASIMPAŞA A.Ş.,,,,318001,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,3672,3665,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,İSTANBUL BAŞAKŞEHİR FK,,,,318002,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,3600,3678,TÜMOSAN KONYASPOR,AMED SPORTİF FAALİYETLER,,,,318003,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,3604,3606,GALATASARAY A.Ş.,GENÇLERBİRLİĞİ,,,,318004,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,51,3592,CORENDON ALANYASPOR,FENERBAHÇE A.Ş.,,,,318006,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,3631,3199,ÇAYKUR RİZESPOR A.Ş.,ARCA ÇORUM FK,,,,318005,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,3688,132,GÖZTEPE A.Ş.,KOCAELİSPOR,,,,318007,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,25,2027-03-14,,3610,4123,EYÜPSPOR,ERZURUMSPOR FK,,,,318008,https://www.tff.org/Default.aspx?pageID=198&hafta=25
+Süper Lig,2026-27,26,2027-03-21,,132,51,KOCAELİSPOR,CORENDON ALANYASPOR,,,,318011,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,3596,3631,TRABZONSPOR A.Ş.,ÇAYKUR RİZESPOR A.Ş.,,,,318012,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,3199,3688,ARCA ÇORUM FK,GÖZTEPE A.Ş.,,,,318013,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,3606,3600,GENÇLERBİRLİĞİ,TÜMOSAN KONYASPOR,,,,318014,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,3592,3604,FENERBAHÇE A.Ş.,GALATASARAY A.Ş.,,,,318015,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,3665,3590,İSTANBUL BAŞAKŞEHİR FK,BEŞİKTAŞ A.Ş.,,,,318016,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,4123,3672,ERZURUMSPOR FK,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,318009,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,39,3610,KASIMPAŞA A.Ş.,EYÜPSPOR,,,,318010,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,26,2027-03-21,,3678,3597,AMED SPORTİF FAALİYETLER,SAMSUNSPOR A.Ş.,,,,318017,https://www.tff.org/Default.aspx?pageID=198&hafta=26
+Süper Lig,2026-27,27,2027-04-04,,3672,3596,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,TRABZONSPOR A.Ş.,,,,318018,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,3590,39,BEŞİKTAŞ A.Ş.,KASIMPAŞA A.Ş.,,,,318019,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,3597,3665,SAMSUNSPOR A.Ş.,İSTANBUL BAŞAKŞEHİR FK,,,,318020,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,51,3606,CORENDON ALANYASPOR,GENÇLERBİRLİĞİ,,,,318022,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,3604,3600,GALATASARAY A.Ş.,TÜMOSAN KONYASPOR,,,,318023,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,3199,4123,ARCA ÇORUM FK,ERZURUMSPOR FK,,,,318026,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,3610,3678,EYÜPSPOR,AMED SPORTİF FAALİYETLER,,,,318021,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,3688,3592,GÖZTEPE A.Ş.,FENERBAHÇE A.Ş.,,,,318024,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,27,2027-04-04,,3631,132,ÇAYKUR RİZESPOR A.Ş.,KOCAELİSPOR,,,,318025,https://www.tff.org/Default.aspx?pageID=198&hafta=27
+Süper Lig,2026-27,28,2027-04-11,,132,3610,KOCAELİSPOR,EYÜPSPOR,,,,318028,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,3596,51,TRABZONSPOR A.Ş.,CORENDON ALANYASPOR,,,,318029,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,3665,3688,İSTANBUL BAŞAKŞEHİR FK,GÖZTEPE A.Ş.,,,,318031,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,3592,3199,FENERBAHÇE A.Ş.,ARCA ÇORUM FK,,,,318032,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,3606,3590,GENÇLERBİRLİĞİ,BEŞİKTAŞ A.Ş.,,,,318034,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,3600,3597,TÜMOSAN KONYASPOR,SAMSUNSPOR A.Ş.,,,,318035,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,39,3672,KASIMPAŞA A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,318027,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,4123,3631,ERZURUMSPOR FK,ÇAYKUR RİZESPOR A.Ş.,,,,318030,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,28,2027-04-11,,3678,3604,AMED SPORTİF FAALİYETLER,GALATASARAY A.Ş.,,,,318033,https://www.tff.org/Default.aspx?pageID=198&hafta=28
+Süper Lig,2026-27,29,2027-04-18,,51,39,CORENDON ALANYASPOR,KASIMPAŞA A.Ş.,,,,318037,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3199,3665,ARCA ÇORUM FK,İSTANBUL BAŞAKŞEHİR FK,,,,318038,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3672,3606,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,GENÇLERBİRLİĞİ,,,,318040,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3590,3600,BEŞİKTAŞ A.Ş.,TÜMOSAN KONYASPOR,,,,318041,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3597,3604,SAMSUNSPOR A.Ş.,GALATASARAY A.Ş.,,,,318042,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3592,132,FENERBAHÇE A.Ş.,KOCAELİSPOR,,,,318043,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3610,3596,EYÜPSPOR,TRABZONSPOR A.Ş.,,,,318036,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3631,3678,ÇAYKUR RİZESPOR A.Ş.,AMED SPORTİF FAALİYETLER,,,,318039,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,29,2027-04-18,,3688,4123,GÖZTEPE A.Ş.,ERZURUMSPOR FK,,,,318044,https://www.tff.org/Default.aspx?pageID=198&hafta=29
+Süper Lig,2026-27,30,2027-04-25,,3665,3610,İSTANBUL BAŞAKŞEHİR FK,EYÜPSPOR,,,,318046,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,3600,51,TÜMOSAN KONYASPOR,CORENDON ALANYASPOR,,,,318047,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,3596,3688,TRABZONSPOR A.Ş.,GÖZTEPE A.Ş.,,,,318049,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,132,3199,KOCAELİSPOR,ARCA ÇORUM FK,,,,318050,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,3604,3590,GALATASARAY A.Ş.,BEŞİKTAŞ A.Ş.,,,,318052,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,3606,3597,GENÇLERBİRLİĞİ,SAMSUNSPOR A.Ş.,,,,318053,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,3678,3672,AMED SPORTİF FAALİYETLER,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,318045,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,39,3631,KASIMPAŞA A.Ş.,ÇAYKUR RİZESPOR A.Ş.,,,,318048,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,30,2027-04-25,,4123,3592,ERZURUMSPOR FK,FENERBAHÇE A.Ş.,,,,318051,https://www.tff.org/Default.aspx?pageID=198&hafta=30
+Süper Lig,2026-27,31,2027-05-02,,3199,3596,ARCA ÇORUM FK,TRABZONSPOR A.Ş.,,,,318054,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,3592,3665,FENERBAHÇE A.Ş.,İSTANBUL BAŞAKŞEHİR FK,,,,318056,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,51,3678,CORENDON ALANYASPOR,AMED SPORTİF FAALİYETLER,,,,318057,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,3672,3600,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,TÜMOSAN KONYASPOR,,,,318059,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,3597,3590,SAMSUNSPOR A.Ş.,BEŞİKTAŞ A.Ş.,,,,318061,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,132,4123,KOCAELİSPOR,ERZURUMSPOR FK,,,,318062,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,3688,39,GÖZTEPE A.Ş.,KASIMPAŞA A.Ş.,,,,318055,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,3610,3606,EYÜPSPOR,GENÇLERBİRLİĞİ,,,,318058,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,31,2027-05-02,,3631,3604,ÇAYKUR RİZESPOR A.Ş.,GALATASARAY A.Ş.,,,,318060,https://www.tff.org/Default.aspx?pageID=198&hafta=31
+Süper Lig,2026-27,32,2027-05-09,,3590,3672,BEŞİKTAŞ A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,318063,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,3604,3610,GALATASARAY A.Ş.,EYÜPSPOR,,,,318064,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,3597,51,SAMSUNSPOR A.Ş.,CORENDON ALANYASPOR,,,,318065,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,3665,3631,İSTANBUL BAŞAKŞEHİR FK,ÇAYKUR RİZESPOR A.Ş.,,,,318066,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,3600,3688,TÜMOSAN KONYASPOR,GÖZTEPE A.Ş.,,,,318067,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,3596,3592,TRABZONSPOR A.Ş.,FENERBAHÇE A.Ş.,,,,318069,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,3606,132,GENÇLERBİRLİĞİ,KOCAELİSPOR,,,,318070,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,3678,3199,AMED SPORTİF FAALİYETLER,ARCA ÇORUM FK,,,,318068,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,32,2027-05-09,,39,4123,KASIMPAŞA A.Ş.,ERZURUMSPOR FK,,,,318071,https://www.tff.org/Default.aspx?pageID=198&hafta=32
+Süper Lig,2026-27,33,2027-05-16,,132,3596,KOCAELİSPOR,TRABZONSPOR A.Ş.,,,,318072,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,3592,39,FENERBAHÇE A.Ş.,KASIMPAŞA A.Ş.,,,,318073,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,3199,3606,ARCA ÇORUM FK,GENÇLERBİRLİĞİ,,,,318076,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,51,3604,CORENDON ALANYASPOR,GALATASARAY A.Ş.,,,,318078,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,3672,3597,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,SAMSUNSPOR A.Ş.,,,,318080,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,4123,3665,ERZURUMSPOR FK,İSTANBUL BAŞAKŞEHİR FK,,,,318074,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,3688,3678,GÖZTEPE A.Ş.,AMED SPORTİF FAALİYETLER,,,,318075,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,3610,3600,EYÜPSPOR,TÜMOSAN KONYASPOR,,,,318077,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,33,2027-05-16,,3631,3590,ÇAYKUR RİZESPOR A.Ş.,BEŞİKTAŞ A.Ş.,,,,318079,https://www.tff.org/Default.aspx?pageID=198&hafta=33
+Süper Lig,2026-27,34,2027-05-23,,3604,3672,GALATASARAY A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,,,,318081,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,3597,3610,SAMSUNSPOR A.Ş.,EYÜPSPOR,,,,318082,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,3665,51,İSTANBUL BAŞAKŞEHİR FK,CORENDON ALANYASPOR,,,,318083,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,3606,3631,GENÇLERBİRLİĞİ,ÇAYKUR RİZESPOR A.Ş.,,,,318084,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,3590,3688,BEŞİKTAŞ A.Ş.,GÖZTEPE A.Ş.,,,,318085,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,3600,3199,TÜMOSAN KONYASPOR,ARCA ÇORUM FK,,,,318086,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,3596,4123,TRABZONSPOR A.Ş.,ERZURUMSPOR FK,,,,318089,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,3678,3592,AMED SPORTİF FAALİYETLER,FENERBAHÇE A.Ş.,,,,318087,https://www.tff.org/Default.aspx?pageID=198&hafta=34
+Süper Lig,2026-27,34,2027-05-23,,39,132,KASIMPAŞA A.Ş.,KOCAELİSPOR,,,,318088,https://www.tff.org/Default.aspx?pageID=198&hafta=34

@@ -1,0 +1,623 @@
+{
+  "verified_date": "2026-11-04",
+  "season": "2026-27",
+  "turkey": {
+    "superlig": {
+      "champions_history": {
+        "2024-25": "Galatasaray (25. Şampiyonluk - 5. Yıldız)",
+        "2025-26": "Galatasaray (26. Şampiyonluk - 4 yıl üst üste)"
+      },
+      "clubs": {
+        "Galatasaray": {
+          "manager": "Okan Buruk",
+          "goalkeeper": "Uğurcan Çakır (Fernando Muslera ayrıldı)",
+          "key_players": [
+            "Victor Osimhen",
+            "Mauro Icardi",
+            "Alexey Batrakov",
+            "Barış Alper Yılmaz",
+            "Lucas Torreira",
+            "Gabriel Sara",
+            "Davinson Sanchez"
+          ]
+        },
+        "Fenerbahçe": {
+          "manager": "Emre Belözoğlu (3 Kasım 2026'da 1.5 yıllık sözleşmeyle göreve başladı)",
+          "manager_history": "Jose Mourinho (Haziran 2024 - 29 Ağustos 2025 ayrıldı)",
+          "key_players": [
+            "Mason Greenwood",
+            "Anderson Talisca",
+            "Fred",
+            "Edin Dzeko",
+            "Youssef En-Nesyri",
+            "Sebastian Szymanski"
+          ],
+          "injuries_today": [
+            "Nathan Ake",
+            "Marco Asensio"
+          ]
+        },
+        "Beşiktaş": {
+          "manager": "Vincenzo Italiano (Haziran 2026'da 2 yıllık sözleşmeyle göreve geldi)",
+          "key_players": [
+            "Rafa Silva",
+            "Ciro Immobile",
+            "Gedson Fernandes",
+            "Semih Kılıçsoy"
+          ]
+        },
+        "Trabzonspor": {
+          "manager": "Thomas Reis (Eylül 2026'da göreve geldi)"
+        }
+      }
+    }
+  },
+  "europe": {
+    "clubs": {
+      "Real Madrid": {
+        "manager": "José Mourinho (Haziran 2026'da geri döndü)",
+        "key_transfers": [
+          "Trent Alexander-Arnold",
+          "Dean Huijsen",
+          "Ibrahima Konaté",
+          "Marc Cucurella",
+          "Denzel Dumfries",
+          "Bernardo Silva"
+        ],
+        "key_players": [
+          "Kylian Mbappé",
+          "Vinícius Jr.",
+          "Jude Bellingham",
+          "Rodrygo",
+          "Eduardo Camavinga",
+          "Federico Valverde",
+          "Arda Güler",
+          "Endrick"
+        ]
+      },
+      "Liverpool": {
+        "manager": "Andoni Iraola (2026-27)",
+        "key_transfers": [
+          "Florian Wirtz",
+          "Alexander Isak",
+          "Bradley Barcola",
+          "Ronald Araújo",
+          "Milos Kerkez",
+          "Giorgi Mamardashvili"
+        ],
+        "key_players": [
+          "Alisson Becker",
+          "Virgil van Dijk",
+          "Alexis Mac Allister",
+          "Dominik Szoboszlai",
+          "Cody Gakpo"
+        ],
+        "injuries_today": [
+          "Ryan Gravenberch",
+          "Jeremie Frimpong",
+          "Conor Bradley",
+          "Hugo Ekitike"
+        ]
+      },
+      "Manchester City": {
+        "manager": "Enzo Maresca (Haziran 2026'da Pep Guardiola'nın ayrılığı sonrası göreve geldi)",
+        "key_transfers": [
+          "Gianluigi Donnarumma",
+          "Marc Guéhi",
+          "Rayan Aït-Nouri",
+          "Enzo Fernández",
+          "Rayan Cherki",
+          "Elliot Anderson"
+        ],
+        "key_players": [
+          "Erling Haaland",
+          "Phil Foden",
+          "Rúben Dias",
+          "Josko Gvardiol",
+          "Jérémy Doku",
+          "Mateo Kovačić"
+        ]
+      },
+      "Chelsea": {
+        "manager": "Xabi Alonso (Ocak 2026'da Real Madrid sonrası göreve geldi)"
+      },
+      "RB Leipzig": {
+        "manager": "Martín Demichelis",
+        "key_players": [
+          "Christopher Nkunku",
+          "Antonio Nusa",
+          "David Raum",
+          "Castello Lukeba",
+          "Willi Orbán"
+        ]
+      },
+      "Barcelona": {
+        "manager": "Hansi Flick",
+        "key_players": [
+          "Lamine Yamal",
+          "Robert Lewandowski",
+          "Raphinha",
+          "Pedri",
+          "Dani Olmo",
+          "Gavi",
+          "Pau Cubarsí"
+        ]
+      },
+      "Bayern München": {
+        "manager": "Vincent Kompany",
+        "key_players": [
+          "Harry Kane",
+          "Jamal Musiala",
+          "Michael Olise",
+          "Leroy Sané",
+          "Joshua Kimmich"
+        ]
+      },
+      "Paris Saint-Germain": {
+        "manager": "Luis Enrique",
+        "key_players": [
+          "Ousmane Dembélé",
+          "Bradley Barcola",
+          "Vitinha",
+          "Achraf Hakimi",
+          "Warren Zaïre-Emery",
+          "João Neves"
+        ]
+      },
+      "Como 1907": {
+        "manager": "Cesc Fàbregas",
+        "status": "Serie A'dan Şampiyonlar Ligi'ne yükselen sansasyonel takım"
+      },
+      "RC Lens": {
+        "manager": "Will Still"
+      },
+      "Porto": {
+        "manager": "Vítor Bruno"
+      },
+      "Borussia Dortmund": {
+        "manager": "Niko Kovac (Nuri Şahin Ocak 2025'te ayrıldı; Kovac 2029'a kadar sözleşmeli)"
+      },
+      "Slavia Prag": {
+        "manager": "Jindřich Trpišovský"
+      },
+      "Real Betis": {
+        "manager": "Manuel Pellegrini"
+      },
+      "AEK Athens": {
+        "manager": "Matías Almeyda"
+      }
+    }
+  },
+  "champions_league_2026_11_04": {
+    "matchday": 4,
+    "matches": [
+      {
+        "home": "Fenerbahçe",
+        "away": "Liverpool",
+        "time": "20:45",
+        "venue": "Şükrü Saracoğlu Spor Kompleksi",
+        "broadcast": "TRT 1"
+      },
+      {
+        "home": "AEK Athens",
+        "away": "Real Madrid",
+        "time": "20:45",
+        "venue": "Allwyn Arena (Atina)"
+      },
+      {
+        "home": "Borussia Dortmund",
+        "away": "Real Betis",
+        "time": "23:00",
+        "venue": "Signal Iduna Park"
+      },
+      {
+        "home": "Porto",
+        "away": "Napoli",
+        "time": "23:00",
+        "venue": "Estádio do Dragão"
+      },
+      {
+        "home": "Leipzig",
+        "away": "Manchester City",
+        "time": "23:00",
+        "venue": "Red Bull Arena"
+      },
+      {
+        "home": "RC Lens",
+        "away": "Como 1907",
+        "time": "23:00",
+        "venue": "Stade Bollaert-Delelis"
+      },
+      {
+        "home": "Slavia Prag",
+        "away": "Arsenal",
+        "time": "23:00",
+        "venue": "Fortuna Arena"
+      },
+      {
+        "home": "PSV Eindhoven",
+        "away": "Club Brugge",
+        "time": "23:00",
+        "venue": "Philips Stadion"
+      }
+    ]
+  },
+  "latest_verified_results_2026_11": [
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "20:45",
+      "home": "Fenerbahçe",
+      "away": "Liverpool",
+      "ft_home": 3,
+      "ft_away": 2,
+      "ht_home": 1,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 4,
+      "away_corners": 3
+    },
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "20:45",
+      "home": "AEK Athens",
+      "away": "Real Madrid",
+      "ft_home": 2,
+      "ft_away": 3,
+      "ht_home": 1,
+      "ht_away": 2,
+      "stage": "League Phase",
+      "home_corners": 2,
+      "away_corners": 3
+    },
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "23:00",
+      "home": "Borussia Dortmund",
+      "away": "Real Betis",
+      "ft_home": 1,
+      "ft_away": 0,
+      "ht_home": 1,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 2,
+      "away_corners": 1
+    },
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "23:00",
+      "home": "Porto",
+      "away": "Napoli",
+      "ft_home": 3,
+      "ft_away": 1,
+      "ht_home": 2,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 3,
+      "away_corners": 2
+    },
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "23:00",
+      "home": "Leipzig",
+      "away": "Manchester City",
+      "ft_home": 2,
+      "ft_away": 3,
+      "ht_home": 1,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 4,
+      "away_corners": 4
+    },
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "23:00",
+      "home": "RC Lens",
+      "away": "Como 1907",
+      "ft_home": 1,
+      "ft_away": 9,
+      "ht_home": 0,
+      "ht_away": 4,
+      "stage": "League Phase",
+      "home_corners": 3,
+      "away_corners": 5
+    },
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "23:00",
+      "home": "Slavia Prag",
+      "away": "Arsenal",
+      "ft_home": 1,
+      "ft_away": 2,
+      "ht_home": 0,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 1,
+      "away_corners": 2
+    },
+    {
+      "competition": "Champions League",
+      "season": "2026-27",
+      "date": "2026-11-04",
+      "time": "23:00",
+      "home": "PSV Eindhoven",
+      "away": "Club Brugge",
+      "ft_home": 0,
+      "ft_away": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 4,
+      "away_corners": 3
+    },
+    {
+      "competition": "Europa League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Celtic",
+      "away": "Beşiktaş",
+      "ft_home": 3,
+      "ft_away": 2,
+      "ht_home": 2,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 5,
+      "away_corners": 4
+    },
+    {
+      "competition": "Europa League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "AC Milan",
+      "away": "Ferencváros",
+      "ft_home": 0,
+      "ft_away": 2,
+      "ht_home": 0,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 7,
+      "away_corners": 2
+    },
+    {
+      "competition": "Europa League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Crystal Palace",
+      "away": "TSG 1899 Hoffenheim",
+      "ft_home": 1,
+      "ft_away": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 4,
+      "away_corners": 3
+    },
+    {
+      "competition": "Europa League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "20:45",
+      "home": "Lillestrøm",
+      "away": "Viktoria Plzeň",
+      "ft_home": 0,
+      "ft_away": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 3,
+      "away_corners": 4
+    },
+    {
+      "competition": "Europa League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "20:45",
+      "home": "NEC Nijmegen",
+      "away": "Omonia Nicosia",
+      "ft_home": 3,
+      "ft_away": 1,
+      "ht_home": 1,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 6,
+      "away_corners": 2
+    },
+    {
+      "competition": "Europa League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Real Sociedad",
+      "away": "Lyon",
+      "ft_home": 1,
+      "ft_away": 1,
+      "ht_home": 1,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 5,
+      "away_corners": 3
+    },
+    {
+      "competition": "Europa League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Sunderland",
+      "away": "Dinamo Zagreb",
+      "ft_home": 0,
+      "ft_away": 2,
+      "ht_home": 0,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 4,
+      "away_corners": 3
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "20:45",
+      "home": "Trabzonspor",
+      "away": "Freiburg",
+      "ft_home": 0,
+      "ft_away": 1,
+      "ht_home": 0,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 3,
+      "away_corners": 4
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Atalanta",
+      "away": "Kairat Almaty",
+      "ft_home": 1,
+      "ft_away": 1,
+      "ht_home": 1,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 8,
+      "away_corners": 1
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "20:45",
+      "home": "Midtjylland",
+      "away": "Ajax",
+      "ft_home": 1,
+      "ft_away": 6,
+      "ht_home": 1,
+      "ht_away": 3,
+      "stage": "League Phase",
+      "home_corners": 4,
+      "away_corners": 6
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Lincoln Red Imps",
+      "away": "Hajduk Split",
+      "ft_home": 1,
+      "ft_away": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 2,
+      "away_corners": 6
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Monaco",
+      "away": "Nordsjælland",
+      "ft_home": 2,
+      "ft_away": 0,
+      "ht_home": 1,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 5,
+      "away_corners": 3
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "20:45",
+      "home": "Copenhagen",
+      "away": "Iberia Tbilisi",
+      "ft_home": 2,
+      "ft_away": 1,
+      "ht_home": 1,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 6,
+      "away_corners": 2
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Lugano",
+      "away": "Kauno Žalgiris",
+      "ft_home": 3,
+      "ft_away": 0,
+      "ht_home": 2,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 7,
+      "away_corners": 1
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "20:45",
+      "home": "Twente",
+      "away": "Pafos",
+      "ft_home": 3,
+      "ft_away": 1,
+      "ht_home": 2,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 5,
+      "away_corners": 3
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Panathinaikos",
+      "away": "CSKA Sofia",
+      "ft_home": 2,
+      "ft_away": 1,
+      "ht_home": 1,
+      "ht_away": 1,
+      "stage": "League Phase",
+      "home_corners": 6,
+      "away_corners": 2
+    },
+    {
+      "competition": "Conference League",
+      "season": "2026-27",
+      "date": "2026-11-05",
+      "time": "23:00",
+      "home": "Getafe",
+      "away": "Brighton",
+      "ft_home": 0,
+      "ft_away": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "stage": "League Phase",
+      "home_corners": 3,
+      "away_corners": 4
+    }
+  ],
+  "last_data_refresh_utc": "2026-11-05T22:39:45.683254"
+}

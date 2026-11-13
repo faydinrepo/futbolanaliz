@@ -1,0 +1,9 @@
+{
+  "retrieved_utc": "2026-10-25T18:38:55.870723+00:00",
+  "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+  "provider": "OpenLigaDB",
+  "licence": "ODbL",
+  "sha256": "b725c2f3e30a3320f75da9891a2cfd2b5b93aed231da16aab253cf81a6bd6b46",
+  "matches": 306,
+  "finished": 63
+}

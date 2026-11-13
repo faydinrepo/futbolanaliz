@@ -1,0 +1,456 @@
+{
+  "model": "wyscout_2017_18_xg_shots_corners_research_v1",
+  "source_metrics_sha256": "c6cb330ce7d19a7fb60cc836d2fa2989ebd7ddaadcb0ddd52f27df2d3d2ffef5",
+  "source_shots_sha256": "7c7c6631d7b9c37b897cfcd80a6caea6ccd5603cfbfed2497077bf42cd9bb82a",
+  "event_features_sha256": "021059e3787e4b9ab60585fcd10fe51a0833fadbfe4f9f848d34c3b0ccb6fd5d",
+  "train_before": "2018-01-01",
+  "validation_before": "2018-03-01",
+  "test_from": "2018-03-01",
+  "shot_model": {
+    "features": [
+      "intercept",
+      "distance_40m",
+      "goal_angle_pi",
+      "header",
+      "penalty",
+      "free_kick"
+    ],
+    "candidates": [
+      {
+        "ridge": 0.001,
+        "weights": [
+          -1.6706459911361409,
+          -2.315123304863103,
+          3.862698487901569,
+          -0.5296327010092625,
+          1.9780219249557165,
+          -0.27710154083390814
+        ],
+        "validation": {
+          "shots": 8467,
+          "log_loss": 0.30067593498872375,
+          "brier": 0.08633468084007205,
+          "calibration": [
+            {
+              "shots": 5072,
+              "mean_xg": 0.06216803925399893,
+              "goal_rate": 0.044952681388012616
+            },
+            {
+              "shots": 2693,
+              "mean_xg": 0.1336178347799326,
+              "goal_rate": 0.15558856294095805
+            },
+            {
+              "shots": 391,
+              "mean_xg": 0.23777493501245325,
+              "goal_rate": 0.329923273657289
+            },
+            {
+              "shots": 119,
+              "mean_xg": 0.33863486484056465,
+              "goal_rate": 0.5378151260504201
+            },
+            {
+              "shots": 49,
+              "mean_xg": 0.4423383125475009,
+              "goal_rate": 0.5306122448979592
+            },
+            {
+              "shots": 81,
+              "mean_xg": 0.5841707490295197,
+              "goal_rate": 0.7654320987654321
+            },
+            {
+              "shots": 56,
+              "mean_xg": 0.6361561584012303,
+              "goal_rate": 0.75
+            },
+            {
+              "shots": 1,
+              "mean_xg": 0.7555075370999079,
+              "goal_rate": 1.0
+            },
+            {
+              "shots": 5,
+              "mean_xg": 0.8410035245394049,
+              "goal_rate": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "ridge": 0.01,
+        "weights": [
+          -1.7518836698113074,
+          -1.186697670915603,
+          1.3133480614260213,
+          -0.13499531785354,
+          0.8509141764782766,
+          -0.11860674955404302
+        ],
+        "validation": {
+          "shots": 8467,
+          "log_loss": 0.32478685413774555,
+          "brier": 0.09424244887804682,
+          "calibration": [
+            {
+              "shots": 3722,
+              "mean_xg": 0.07999623153022242,
+              "goal_rate": 0.038420204191295
+            },
+            {
+              "shots": 4544,
+              "mean_xg": 0.1251601545146754,
+              "goal_rate": 0.152068661971831
+            },
+            {
+              "shots": 195,
+              "mean_xg": 0.2541818823058186,
+              "goal_rate": 0.6974358974358974
+            },
+            {
+              "shots": 6,
+              "mean_xg": 0.34369874065922884,
+              "goal_rate": 1.0
+            }
+          ]
+        }
+      }
+    ],
+    "selected_ridge": 0.001,
+    "weights": [
+      -1.6706459911361409,
+      -2.315123304863103,
+      3.862698487901569,
+      -0.5296327010092625,
+      1.9780219249557165,
+      -0.27710154083390814
+    ],
+    "train_shots": 21879,
+    "test": {
+      "shots": 12675,
+      "log_loss": 0.30058926681311066,
+      "brier": 0.08663257535041416,
+      "calibration": [
+        {
+          "shots": 7538,
+          "mean_xg": 0.06282312461264332,
+          "goal_rate": 0.044043512868134786
+        },
+        {
+          "shots": 4089,
+          "mean_xg": 0.13446712189912954,
+          "goal_rate": 0.15284910736121302
+        },
+        {
+          "shots": 553,
+          "mean_xg": 0.23458651798333446,
+          "goal_rate": 0.352622061482821
+        },
+        {
+          "shots": 220,
+          "mean_xg": 0.34049857579997206,
+          "goal_rate": 0.4863636363636364
+        },
+        {
+          "shots": 63,
+          "mean_xg": 0.4445957223366912,
+          "goal_rate": 0.6984126984126984
+        },
+        {
+          "shots": 119,
+          "mean_xg": 0.5768590740236468,
+          "goal_rate": 0.6638655462184874
+        },
+        {
+          "shots": 88,
+          "mean_xg": 0.6329223655677738,
+          "goal_rate": 0.6477272727272727
+        },
+        {
+          "shots": 5,
+          "mean_xg": 0.8039653549921344,
+          "goal_rate": 1.0
+        }
+      ]
+    },
+    "test_constant_reference": {
+      "shots": 12675,
+      "log_loss": 0.35480377754800896,
+      "brier": 0.10097751485132433,
+      "calibration": [
+        {
+          "shots": 12675,
+          "mean_xg": 0.10832304949954673,
+          "goal_rate": 0.1139250493096647
+        }
+      ]
+    }
+  },
+  "goal_model": {
+    "validation_candidates": [
+      {
+        "xg_weight": 0.0,
+        "matches": 372,
+        "one_x_two_log_loss": 0.9753784037266809,
+        "exact_score_log_loss": 2.8443642317069155,
+        "over_2_5_brier": 0.24318127697082373,
+        "btts_brier": 0.24930410081213514
+      },
+      {
+        "xg_weight": 0.25,
+        "matches": 372,
+        "one_x_two_log_loss": 0.9743194375021645,
+        "exact_score_log_loss": 2.837987187108437,
+        "over_2_5_brier": 0.24236678473979492,
+        "btts_brier": 0.24668860631622186
+      },
+      {
+        "xg_weight": 0.5,
+        "matches": 372,
+        "one_x_two_log_loss": 0.9773679896370494,
+        "exact_score_log_loss": 2.8419861501193293,
+        "over_2_5_brier": 0.24290640714377557,
+        "btts_brier": 0.24481575865239022
+      },
+      {
+        "xg_weight": 0.75,
+        "matches": 372,
+        "one_x_two_log_loss": 0.9847947752126703,
+        "exact_score_log_loss": 2.857031923450034,
+        "over_2_5_brier": 0.24502034267947895,
+        "btts_brier": 0.24365616389680508
+      },
+      {
+        "xg_weight": 1.0,
+        "matches": 372,
+        "one_x_two_log_loss": 0.9970992358963751,
+        "exact_score_log_loss": 2.8845051519709175,
+        "over_2_5_brier": 0.24892608863229648,
+        "btts_brier": 0.24328482525879266
+      }
+    ],
+    "selected_xg_weight": 0.25,
+    "test_poisson": {
+      "matches": 545,
+      "one_x_two_log_loss": 0.9798592029563362,
+      "exact_score_log_loss": 2.9148677713709876,
+      "over_2_5_brier": 0.2468427996497115,
+      "btts_brier": 0.2519014884182062
+    },
+    "test_xg": {
+      "matches": 545,
+      "one_x_two_log_loss": 0.9766119969495697,
+      "exact_score_log_loss": 2.901310718103739,
+      "over_2_5_brier": 0.24439826024251687,
+      "btts_brier": 0.24965547869443178
+    }
+  },
+  "count_models": {
+    "shots": {
+      "validation_candidates": [
+        {
+          "k": 1.0,
+          "matches": 372,
+          "joint_count_log_loss": 6.911171275122904,
+          "total_count_mae": 4.004758979619709
+        },
+        {
+          "k": 2.0,
+          "matches": 372,
+          "joint_count_log_loss": 6.345308669228806,
+          "total_count_mae": 4.004758979619709
+        },
+        {
+          "k": 4.0,
+          "matches": 372,
+          "joint_count_log_loss": 5.946181879843085,
+          "total_count_mae": 4.004758979619709
+        },
+        {
+          "k": 8.0,
+          "matches": 372,
+          "joint_count_log_loss": 5.7169931944291905,
+          "total_count_mae": 4.004758979619709
+        },
+        {
+          "k": 16.0,
+          "matches": 372,
+          "joint_count_log_loss": 5.628617251497755,
+          "total_count_mae": 4.004758979619709
+        },
+        {
+          "k": 32.0,
+          "matches": 372,
+          "joint_count_log_loss": 5.623050390507833,
+          "total_count_mae": 4.004758979619709
+        },
+        {
+          "k": 1000000.0,
+          "matches": 372,
+          "joint_count_log_loss": 5.704647657206717,
+          "total_count_mae": 4.004758979619709
+        }
+      ],
+      "selected_k": 32.0,
+      "test_poisson": {
+        "matches": 545,
+        "joint_count_log_loss": 5.837845949378287,
+        "total_count_mae": 4.1404672459313385
+      },
+      "test_selected": {
+        "matches": 545,
+        "joint_count_log_loss": 5.722426266961354,
+        "total_count_mae": 4.1404672459313385
+      }
+    },
+    "corners": {
+      "validation_candidates": [
+        {
+          "k": 1.0,
+          "matches": 372,
+          "joint_count_log_loss": 5.331830274161714,
+          "total_count_mae": 2.5944322045663673
+        },
+        {
+          "k": 2.0,
+          "matches": 372,
+          "joint_count_log_loss": 4.947286591913762,
+          "total_count_mae": 2.5944322045663673
+        },
+        {
+          "k": 4.0,
+          "matches": 372,
+          "joint_count_log_loss": 4.739523829788363,
+          "total_count_mae": 2.5944322045663673
+        },
+        {
+          "k": 8.0,
+          "matches": 372,
+          "joint_count_log_loss": 4.662953931252143,
+          "total_count_mae": 2.5944322045663673
+        },
+        {
+          "k": 16.0,
+          "matches": 372,
+          "joint_count_log_loss": 4.656960104760113,
+          "total_count_mae": 2.5944322045663673
+        },
+        {
+          "k": 32.0,
+          "matches": 372,
+          "joint_count_log_loss": 4.673878201098733,
+          "total_count_mae": 2.5944322045663673
+        },
+        {
+          "k": 1000000.0,
+          "matches": 372,
+          "joint_count_log_loss": 4.7163374538292056,
+          "total_count_mae": 2.5944322045663673
+        }
+      ],
+      "selected_k": 16.0,
+      "test_poisson": {
+        "matches": 545,
+        "joint_count_log_loss": 4.703866204662151,
+        "total_count_mae": 2.542142053072475
+      },
+      "test_selected": {
+        "matches": 545,
+        "joint_count_log_loss": 4.654259450442849,
+        "total_count_mae": 2.542142053072475
+      }
+    }
+  },
+  "test_by_league": {
+    "Bundesliga": {
+      "goals_baseline": {
+        "matches": 90,
+        "one_x_two_log_loss": 0.974962071334004,
+        "exact_score_log_loss": 3.0905724515046398,
+        "over_2_5_brier": 0.24542090997701319,
+        "btts_brier": 0.2533859795181631
+      },
+      "goals_xg": {
+        "matches": 90,
+        "one_x_two_log_loss": 0.9740737494223917,
+        "exact_score_log_loss": 3.0867980453540262,
+        "over_2_5_brier": 0.24318974686013012,
+        "btts_brier": 0.2501312762452805
+      }
+    },
+    "La Liga": {
+      "goals_baseline": {
+        "matches": 123,
+        "one_x_two_log_loss": 0.9946076869412562,
+        "exact_score_log_loss": 2.9027537115765334,
+        "over_2_5_brier": 0.24705012445097363,
+        "btts_brier": 0.24969635544108382
+      },
+      "goals_xg": {
+        "matches": 123,
+        "one_x_two_log_loss": 0.9922027968431476,
+        "exact_score_log_loss": 2.879219173577054,
+        "over_2_5_brier": 0.24345846873850666,
+        "btts_brier": 0.24570531664235642
+      }
+    },
+    "Ligue 1": {
+      "goals_baseline": {
+        "matches": 110,
+        "one_x_two_log_loss": 0.979118636821484,
+        "exact_score_log_loss": 2.8614124287054223,
+        "over_2_5_brier": 0.22897097694802457,
+        "btts_brier": 0.23683947642115946
+      },
+      "goals_xg": {
+        "matches": 110,
+        "one_x_two_log_loss": 0.9849919317910913,
+        "exact_score_log_loss": 2.8671629544298387,
+        "over_2_5_brier": 0.23223770187573722,
+        "btts_brier": 0.23927965712378582
+      }
+    },
+    "Premier League": {
+      "goals_baseline": {
+        "matches": 101,
+        "one_x_two_log_loss": 0.953087524616279,
+        "exact_score_log_loss": 2.845558807575031,
+        "over_2_5_brier": 0.25634018189191426,
+        "btts_brier": 0.2501281007250492
+      },
+      "goals_xg": {
+        "matches": 101,
+        "one_x_two_log_loss": 0.9504509300229899,
+        "exact_score_log_loss": 2.8260466324632154,
+        "over_2_5_brier": 0.25025188801922793,
+        "btts_brier": 0.24745093642152793
+      }
+    },
+    "Serie A": {
+      "goals_baseline": {
+        "matches": 121,
+        "one_x_two_log_loss": 0.9915292864525695,
+        "exact_score_log_loss": 2.902941334836219,
+        "over_2_5_brier": 0.25600919643244446,
+        "btts_brier": 0.26821190687997415
+      },
+      "goals_xg": {
+        "matches": 121,
+        "one_x_two_log_loss": 0.9768702516400909,
+        "exact_score_log_loss": 2.879668793955626,
+        "over_2_5_brier": 0.2524214468070294,
+        "btts_brier": 0.26458975386107014
+      }
+    }
+  },
+  "active_in_current_score_forecast": false,
+  "excluded_matches": 1,
+  "limitations": [
+    "Full 2017/18 season only; no current or 2021-26 league event coverage",
+    "Matches with event-score mismatch excluded, not treated as zero events",
+    "xG is an independently fitted research model, not Wyscout or StatsBomb provider xG",
+    "Single-season temporal test does not establish multi-season generalization"
+  ]
+}

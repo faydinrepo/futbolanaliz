@@ -1,0 +1,377 @@
+{
+  "source": "TFF Turkey senior national team official match details",
+  "terms_url": "https://www.tff.org/Default.aspx?pageID=179",
+  "use": "attributed personal non-commercial research",
+  "national_teams": [
+    "Turkey"
+  ],
+  "since": "2021-07-01",
+  "through": "2026-10-05",
+  "index_snapshot_utc": "2026-10-28T07:36:23.917041+00:00",
+  "fixtures": 63,
+  "verified_matches": 63,
+  "player_rows": 1488,
+  "distinct_players": 90,
+  "minute_basis": "nominal_90_excluding_added_time",
+  "failures": [],
+  "csv_sha256": "19454673f9bcf8da997ce2aacbbafb6f944f36c9ce7928f9e5bb200fdab16ef3",
+  "sources": [
+    {
+      "page": 1,
+      "url": "https://www.tff.org/default.aspx?pageID=493",
+      "sha256": "42d0d28c28fcf7b711a6e3bda2d32bbbedfaceb10e84ec20195bff5297a106b6"
+    },
+    {
+      "page": 2,
+      "url": "https://www.tff.org/default.aspx?pageID=493",
+      "sha256": "48af5b1a6bbbc2e0504498c35eaa53d13589bb13f98e86c1c492d82a87dffe50"
+    },
+    {
+      "page": 3,
+      "url": "https://www.tff.org/default.aspx?pageID=493",
+      "sha256": "58fc35b99b00dcea80afe80cd27cc92d8dd1260a4048fc088172f7f9a14e064c"
+    },
+    {
+      "page": 4,
+      "url": "https://www.tff.org/default.aspx?pageID=493",
+      "sha256": "95fdfa129461ad99a35302d6df9542e08047b98f8c79a8dbd5bed319452d7c02"
+    },
+    {
+      "page": 5,
+      "url": "https://www.tff.org/default.aspx?pageID=493",
+      "sha256": "c3ac07eee22d89c3a7f71c2bb5d28a24cbae8690f7b89b10998f029513679154"
+    },
+    {
+      "page": 6,
+      "url": "https://www.tff.org/default.aspx?pageID=493",
+      "sha256": "7fed231ceb93f65a1305ac158e21ad2974807e7b44c4edf8111529320c6c6e10"
+    },
+    {
+      "page": 7,
+      "url": "https://www.tff.org/default.aspx?pageID=493",
+      "sha256": "c21ace162f609f18ae696feb4fc664628207c53045b3410ad771ad4805290294"
+    }
+  ],
+  "detail_sources": [
+    {
+      "match_id": "317759",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=317759",
+      "sha256": "910450aefea6821e4dd217f85ffa04f1295f382b7caae628d651791e48298ca9"
+    },
+    {
+      "match_id": "317758",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=317758",
+      "sha256": "d4d8644fba1664df939af0f68a4eeb2a8bbcb19699db99c65ea51ffbcad1dd07"
+    },
+    {
+      "match_id": "317757",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=317757",
+      "sha256": "b2d5c53036af24864c1e931a255d98913c77c80cd5274ece1f160b457bfb4d3b"
+    },
+    {
+      "match_id": "317756",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=317756",
+      "sha256": "b12ab3c2716036d513d49128f3cb97684f883a5aab156e65d3c669f18fd76d5c"
+    },
+    {
+      "match_id": "316770",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=316770",
+      "sha256": "cbda1119582ed888c1f822817cc2cb0d648e18d5247d8d8a98a80b95ec5eeaaf"
+    },
+    {
+      "match_id": "316769",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=316769",
+      "sha256": "762148f55e79b367126afdafd22c52b84ee5b6481d8a84c52269a014775399af"
+    },
+    {
+      "match_id": "316768",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=316768",
+      "sha256": "9f3d374f1b75bb45d29d3091cf1db8af713e9b264becec0ad6f4679daadae23f"
+    },
+    {
+      "match_id": "317490",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=317490",
+      "sha256": "a0e996e362f6e71c4716668672e94588354ce945900ee0f579207981680d28ae"
+    },
+    {
+      "match_id": "317489",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=317489",
+      "sha256": "4957b36963619246e1e1840dbcd459399e60b3c910371b5d29cd6a0cb13e1264"
+    },
+    {
+      "match_id": "316725",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=316725",
+      "sha256": "cc3a28fa985de4d400f7a90c2b5a797efad1251f713484af319d30e9442bbe9d"
+    },
+    {
+      "match_id": "313955",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=313955",
+      "sha256": "2ab2caef30ad4b2bdb70bf1f0c6a242476f4f833d7c8b235569b378574933fc5"
+    },
+    {
+      "match_id": "313655",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=313655",
+      "sha256": "167b8ec6cc9d81636a41df031968e024adaf1a06eb47c2c0d8055cbba0fb4c34"
+    },
+    {
+      "match_id": "313654",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=313654",
+      "sha256": "1c2a5041ca4a0158a9cf88c13af4b9c8610e14c32b672b8e48b7e928f7d513cd"
+    },
+    {
+      "match_id": "311233",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=311233",
+      "sha256": "bba73064f9c82c5a836de431bfcdb22226a0d63d50b0b12d5ff9922cc9fba6f6"
+    },
+    {
+      "match_id": "311232",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=311232",
+      "sha256": "814cf438a5d9c3bb68463cac7f0639e4db30454a6925ba08713a8432e4984b4f"
+    },
+    {
+      "match_id": "283488",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=283488",
+      "sha256": "009456e5f2182eca94dc8178d49396ec2509c7cc947d289e341ea49e679fabb9"
+    },
+    {
+      "match_id": "283487",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=283487",
+      "sha256": "472a3aabfae0de53ddad8f2b493eb54f65cfe3bb56f9699bc9f07cdf0ea6a123"
+    },
+    {
+      "match_id": "282370",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=282370",
+      "sha256": "0d6b0b53cbe89ef18d65e754fa9a93da0bf79202be12cecc5acd3cfcfadd7ecf"
+    },
+    {
+      "match_id": "282369",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=282369",
+      "sha256": "243215efedc705e3a33dde41ef8f12d6a0612a4231d72fda5eaaaa45bff742a6"
+    },
+    {
+      "match_id": "281470",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=281470",
+      "sha256": "15907a81150ad83b4ce0f24bdfa87f03e938ee7ac55abbcbdfe25460c032bc8d"
+    },
+    {
+      "match_id": "281469",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=281469",
+      "sha256": "7a7fa7c61dfa3255f463e436cc6170ff6619e13fbf49cbedebcecc639072dcdf"
+    },
+    {
+      "match_id": "281114",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=281114",
+      "sha256": "93e452d822445abd7362efa796a4d6f349827caae0ab0f40167645cd5fd04c68"
+    },
+    {
+      "match_id": "281113",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=281113",
+      "sha256": "8b8fc5890df4d16d539b54a54a1b1af00b7c1bcf12cced91c8451e6bc5e93a58"
+    },
+    {
+      "match_id": "269593",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=269593",
+      "sha256": "7e69ffc9d875d6abf7fd000b8c4512db50e7b42d7ef973b0d4b89d4b1b38f9c4"
+    },
+    {
+      "match_id": "264348",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=264348",
+      "sha256": "6d5cc03d2417fc5251a240292c333b33658238f29b515d57a66aceffebb2a6d0"
+    },
+    {
+      "match_id": "264347",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=264347",
+      "sha256": "11acd25fcef723c9125d8969873cec2ce3c09d636bff2c126b629c6a1d69351d"
+    },
+    {
+      "match_id": "264346",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=264346",
+      "sha256": "3baacf613482fcad69b580c92658f0286bab23fc4dd43fe2ff6ccffe61cb503d"
+    },
+    {
+      "match_id": "263987",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=263987",
+      "sha256": "52561a5ebe7426a1445166e94828d021127e5aa28e4d530a6244c94c287a8f55"
+    },
+    {
+      "match_id": "263954",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=263954",
+      "sha256": "c10c2d1a9dc931bdd9d0dcb22f2ac0db0f577362ab05700a25d8e94e0042167d"
+    },
+    {
+      "match_id": "263908",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=263908",
+      "sha256": "a4808e1e15c690f814ac12806e55f4012c8702bba5b17d4d6f1c8ad035fa45a5"
+    },
+    {
+      "match_id": "263907",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=263907",
+      "sha256": "99d9050c477f8a3de1c77c8c5f853500aee1030dbeebd17fe47843f0903d192f"
+    },
+    {
+      "match_id": "263906",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=263906",
+      "sha256": "adf9216e2ade3bc15ba8f78b38061f7a0660cc339a81ba6d4f5d30c5027069de"
+    },
+    {
+      "match_id": "263116",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=263116",
+      "sha256": "70156debd54ee178b84a8d333b1df55bf285630d77400f1358c75c8c44b1660b"
+    },
+    {
+      "match_id": "263115",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=263115",
+      "sha256": "2cd342384accd0821fda8418d36150fb519c21fde9fdb735a99e55852d028b38"
+    },
+    {
+      "match_id": "261353",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=261353",
+      "sha256": "a0e36d6aad9b474abac091f67e06d5a83456151a6acacc4e7ec1f3db0e67617a"
+    },
+    {
+      "match_id": "261352",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=261352",
+      "sha256": "e498f6a518bfdbf33d6cedcf90433bad0b0dd7a543459fa70df3043944bd3e07"
+    },
+    {
+      "match_id": "260081",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=260081",
+      "sha256": "a23faf35e3209fd4b9467cb17c91dad80ff717da32e8ccb80194f802c7d6248f"
+    },
+    {
+      "match_id": "260080",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=260080",
+      "sha256": "db427793d9e9e6bf7fdc2eff6b46d14a64a245c5efeffdf0fd945f0b66dc8668"
+    },
+    {
+      "match_id": "253685",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=253685",
+      "sha256": "8feb239f0545e17e48a8a501b44a37d7b2738e969292e5a3cd81afdd121f4fbb"
+    },
+    {
+      "match_id": "253684",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=253684",
+      "sha256": "66b2475809cd625aa15e204da05eb20d3a7d591346c0decbe272b9aeb7c80fb9"
+    },
+    {
+      "match_id": "249153",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=249153",
+      "sha256": "996f4e97f9ac4a6ac68f0f9a4834138c7ef3dba18305371f3858be01b16a4b40"
+    },
+    {
+      "match_id": "249152",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=249152",
+      "sha256": "c4768fdf3bb95de54fc30c7d94f873e1c5c526ba0a6c164b01ae93df7c112078"
+    },
+    {
+      "match_id": "248748",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=248748",
+      "sha256": "8badd31c4288c3614c32cf57d006ca835723088c69a5e973505598a98cc883ee"
+    },
+    {
+      "match_id": "248747",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=248747",
+      "sha256": "ed8cd30af138728638b577f062173c96fefb314325c767753cd61e73e6b53a9f"
+    },
+    {
+      "match_id": "247936",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=247936",
+      "sha256": "8a11149175667a318386f13bb7e2d2f0ce184c78a791318e9ddc47aae1f9410d"
+    },
+    {
+      "match_id": "247935",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=247935",
+      "sha256": "87a806ad50968fb1e275732f31dc738b4da3ce8c7f7e47c4f0b2d3361db198af"
+    },
+    {
+      "match_id": "247138",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=247138",
+      "sha256": "2cbfec6e4af3a607eeaa563746793909de63443c8bebd5aadee4e68b09dce86b"
+    },
+    {
+      "match_id": "247137",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=247137",
+      "sha256": "6c9ce6891377b9da0056cb47754148bef54e7263b8219f6572499eebd0d1e267"
+    },
+    {
+      "match_id": "240644",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=240644",
+      "sha256": "b6c76d09c0a61c75c1ebeea6d974abda99004c9f4df6058dd6d9b8ff3af881e2"
+    },
+    {
+      "match_id": "240643",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=240643",
+      "sha256": "52fa775cda6a6c279d6d44a96cddd11176d5807608d7780788c7e1c71a773129"
+    },
+    {
+      "match_id": "234501",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=234501",
+      "sha256": "396243bccbc28faabe63d630370ca3e576be1804229588538d9c64dd57602849"
+    },
+    {
+      "match_id": "234500",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=234500",
+      "sha256": "5341130789bfe156746b64cba9a8d4569eb86cc6f8cfe88692faf74c5c90f327"
+    },
+    {
+      "match_id": "234499",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=234499",
+      "sha256": "d7f58cadc59fb54e67ddba03bb7f59e010b45105f5986c88db236884fe45d3c3"
+    },
+    {
+      "match_id": "234498",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=234498",
+      "sha256": "af5bf8c409d590e45f75fc8be19ce3c4354616de521ed9ca4e78bf41ed90ccc8"
+    },
+    {
+      "match_id": "233479",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=233479",
+      "sha256": "d4ea20eb8324c4bed908a36677f7447ea656a11e8a4a1840b006d8ea42bdeff6"
+    },
+    {
+      "match_id": "233478",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=233478",
+      "sha256": "7240fc31e089b45b66fd12d1ab67d14efa36a095b460d5265889044aed6aa89e"
+    },
+    {
+      "match_id": "229897",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=229897",
+      "sha256": "37ef86e11e687f192d923b8363e0d175267e7479e19fe51234de15a5a32a98d0"
+    },
+    {
+      "match_id": "229896",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=229896",
+      "sha256": "d9f8d468ac41761c1195797ee60b630f01e449e175d0344a14b1c3de928e7abe"
+    },
+    {
+      "match_id": "229895",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=229895",
+      "sha256": "e388746cc96b343a19d53de60690b5eb982ed2d38b6cb789a1c66bfb2d7c0277"
+    },
+    {
+      "match_id": "229894",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=229894",
+      "sha256": "20b0a3643eef9b1b795606562b972463646c2a4b3b6f80299aca1e9453dd68d6"
+    },
+    {
+      "match_id": "225359",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=225359",
+      "sha256": "624c32b1318509889467ecd750c073028f00ef9a5e42a3efbd2324efb403a5c6"
+    },
+    {
+      "match_id": "225330",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=225330",
+      "sha256": "e78d12fdf01fe33c7f8649822629eda77ac7d94f9c21a64590ce2b1b98658959"
+    },
+    {
+      "match_id": "225326",
+      "url": "https://www.tff.org/Default.aspx?pageID=528&macID=225326",
+      "sha256": "c3676a9b19ffd1fa8df39d9dd0523735c05707a48e9e6835e5614020323194c2"
+    }
+  ],
+  "limitations": [
+    "Turkey senior internationals only; foreign national teams absent",
+    "No added-time or travel measurement; match dates follow TFF venue dates",
+    "Partial workload must not be interpreted as total player fatigue"
+  ]
+}

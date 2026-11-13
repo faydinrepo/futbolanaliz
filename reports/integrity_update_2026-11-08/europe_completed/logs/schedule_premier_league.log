@@ -1,0 +1,20 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\europe_completed\\workspace\\data\\model\\premier_league_schedule.json",
+  "selected": {
+    "rest_weight": -0.075,
+    "congestion_weight": 0.0,
+    "one_x_two_log_loss": 0.9878721073026389
+  },
+  "baseline": {
+    "matches": 380,
+    "one_x_two_log_loss": 1.0271108125108468,
+    "exact_score_log_loss": 2.8913453000631524
+  },
+  "schedule": {
+    "matches": 380,
+    "one_x_two_log_loss": 1.0266660596852337,
+    "exact_score_log_loss": 2.890393251985439
+  },
+  "heldout_both_metrics_improve": true,
+  "active_in_score_forecast": false
+}

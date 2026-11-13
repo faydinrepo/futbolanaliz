@@ -1,0 +1,56 @@
+{
+  "status": "committed",
+  "group": "europe",
+  "files": [
+    {
+      "path": "data/matches_curated.csv",
+      "old_sha256": "1d005382004a68c2b5e7b3adadf27860ce5a9f92b0c5092b98430e105119db34",
+      "new_sha256": "b8278ad1bd6472d598a5969ce67b545fea0e4a230ee46987bf4137ebd6c448a4"
+    },
+    {
+      "path": "data/model/bivariate_negative_binomial_experiment.json",
+      "old_sha256": "e00804e995521dd15453e45497433811dae2a862a158d30975883fd0a485e180",
+      "new_sha256": "3185d225bf469128e1b1ce6e9011a5f92c91108d6f697f81ec45e696615fe90b"
+    },
+    {
+      "path": "data/model/bundesliga_schedule.json",
+      "old_sha256": "bef692a38783258e067b94245bf0437d45e04296a54df8f8cc27a64141c94871",
+      "new_sha256": "f722efb3d072484cc1e5ee6936ce00fc503de10f3d7745cf76f8fcf26c03e524"
+    },
+    {
+      "path": "data/model/championship_schedule.json",
+      "old_sha256": "c74e9f01d03b219711ef531d5798aa5307c54ea5acf5023654eddda75bcded93",
+      "new_sha256": "6846e637f94ff3f55a201b8c6bdf8e67cc3899eb982a4a51f8721d9aeac190be"
+    },
+    {
+      "path": "data/model/goal_model.json",
+      "old_sha256": "8c9c3d684ffe2ce4af2ac847f640a966e8f258db2ae223b06d94054358f86dc7",
+      "new_sha256": "4554d042aa7901e365dd3e34e8655de042809e45b6759c7702940e3dd3c4907c"
+    },
+    {
+      "path": "data/model/la_liga_schedule.json",
+      "old_sha256": "5615144f56de569d947a9627f8504d8075a3c57272ac682bdf617cfb7a1741cd",
+      "new_sha256": "84b89e600b6ee7f9b84696c5d3193558b90188aa4742d866b0ba12aa1bd08ea8"
+    },
+    {
+      "path": "data/model/ligue_1_schedule.json",
+      "old_sha256": "844e7f06bcf5f4afd7e7f29251f9915fbe1ee6d05511cde4bd21c6f70e5712e2",
+      "new_sha256": "5f51d4931c4c48296625d5b49b6d9435cd1d9d4171663f8f09303f84a7055ed0"
+    },
+    {
+      "path": "data/model/premier_league_schedule.json",
+      "old_sha256": "b151980abfa1b5ab9adaf7783f7bb9da4e7ed19556fdf5ff6bc3807422cfafff",
+      "new_sha256": "de6d9aa96553f947419c694f0768364bd8de74635b828cd0fef198a4116b508b"
+    },
+    {
+      "path": "data/model/serie_a_schedule.json",
+      "old_sha256": "b3f4edc946e6e251c4429a85e0284bfd24796396f4419f8b9af522890feb8794",
+      "new_sha256": "b6048c9a2fbb5653b0c09e462efa88aef294c73353ff9eeb9011babd84ebf14f"
+    },
+    {
+      "path": "data/validation/openligadb/enrichment_report.json",
+      "old_sha256": "6afdabc2996783f7f0b6e6fc7631a52ea769654a371fe6eb6b45b138672a3728",
+      "new_sha256": "3b1d5c88b01a5545d1a35abaa5e55d245fe6f3a92731387debd354a540559bc0"
+    }
+  ]
+}

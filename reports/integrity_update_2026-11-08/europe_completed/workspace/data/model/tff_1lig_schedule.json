@@ -1,0 +1,30 @@
+{
+  "model": "league_schedule_context_v1",
+  "league": "Türkiye 1. Lig",
+  "source_data_sha256": "25d3e2460174fbf58b6e66da6a614704a84ce8a7e57911435809ac9d6b522614",
+  "base_model": "tff_1lig_time_ordered_poisson_v1",
+  "selected_on_validation": {
+    "rest_weight": -0.075,
+    "congestion_weight": 0.0,
+    "one_x_two_log_loss": 0.9896428835434652
+  },
+  "test_baseline": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9452553578364072,
+    "exact_score_log_loss": 2.9733505526403317
+  },
+  "test_schedule": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9453708571734971,
+    "exact_score_log_loss": 2.972493415848688
+  },
+  "heldout_both_metrics_improve": false,
+  "active_in_score_forecast": false,
+  "coverage": "League matches only; actual rest may be shorter and workload higher",
+  "limitations": [
+    "Cup, continental, national-team and friendly matches not included",
+    "No player minutes or travel distance",
+    "No causal fatigue inference",
+    "Activation requires multi-competition schedule coverage"
+  ]
+}

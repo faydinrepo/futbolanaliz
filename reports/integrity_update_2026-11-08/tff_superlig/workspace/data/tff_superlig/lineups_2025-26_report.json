@@ -1,0 +1,12 @@
+{
+  "season": "2025-26",
+  "competition": "tff_superlig",
+  "matches": 306,
+  "coverage": {
+    "complete": 306
+  },
+  "starter_rows": 6732,
+  "event_csv_sha256": "3e91466d08c02f66981fc6664ba7799fc722a02c3c9f3487a70f9316693e02ea",
+  "lineup_csv_sha256": "66a46d3e79daded39bea35ab3db9d470623632f0761d2422bcb4625bfa307412",
+  "source": "TFF match details, attributed non-commercial research"
+}

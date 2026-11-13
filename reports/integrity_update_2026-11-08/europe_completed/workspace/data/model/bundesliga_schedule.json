@@ -1,0 +1,30 @@
+{
+  "model": "league_schedule_context_v1",
+  "league": "Bundesliga",
+  "source_data_sha256": "b8278ad1bd6472d598a5969ce67b545fea0e4a230ee46987bf4137ebd6c448a4",
+  "base_model": "time_ordered_shrunk_poisson_v1",
+  "selected_on_validation": {
+    "rest_weight": -0.15,
+    "congestion_weight": 0.075,
+    "one_x_two_log_loss": 1.020736161601152
+  },
+  "test_baseline": {
+    "matches": 306,
+    "one_x_two_log_loss": 0.9740862822777531,
+    "exact_score_log_loss": 3.069358441730571
+  },
+  "test_schedule": {
+    "matches": 306,
+    "one_x_two_log_loss": 0.9737565671493863,
+    "exact_score_log_loss": 3.0705057594350973
+  },
+  "heldout_both_metrics_improve": false,
+  "active_in_score_forecast": false,
+  "coverage": "League matches only; actual rest may be shorter and workload higher",
+  "limitations": [
+    "Cup, continental, national-team and friendly matches not included",
+    "No player minutes or travel distance",
+    "No causal fatigue inference",
+    "Activation requires multi-competition schedule coverage"
+  ]
+}

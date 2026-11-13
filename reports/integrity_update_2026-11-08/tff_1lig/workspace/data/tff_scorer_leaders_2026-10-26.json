@@ -1,0 +1,17 @@
+{
+  "snapshot_utc": "2026-10-26T05:50:00Z",
+  "season": "2026-27",
+  "csv": "tff_scorer_leaders_2026-10-26.csv",
+  "sha256": "637cd96eb13cd49aca8faea93b8ca6105cf3a2385d84fa9992fb00e1ac9d55fb",
+  "source_urls": {
+    "Süper Lig": "https://www.tff.org/default.aspx?pageID=821",
+    "Türkiye 1. Lig": "https://www.tff.org/default.aspx?pageID=822"
+  },
+  "rows_per_league": 76,
+  "limitations": [
+    "A leaderboard snapshot, not a complete player event or minutes dataset.",
+    "Player availability and starting lineups are not verified.",
+    "Candidates are ranked by current-season goals only; no scorer probabilities have been trained or backtested.",
+    "TFF attribution and non-commercial research terms apply."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "model": "tff_superlig_time_ordered_poisson_v1",
+  "train_seasons": [
+    "2021-22",
+    "2022-23",
+    "2023-24"
+  ],
+  "validation_season": "2024-25",
+  "test_season": "2025-26",
+  "selected_on_validation": {
+    "prior_goals": 10.0,
+    "half_life_days": 180.0,
+    "temperature": 0.85,
+    "log_loss": 0.951048480069655
+  },
+  "validation": {
+    "all": {
+      "matches": 342,
+      "log_loss": 0.951048480069655,
+      "baseline_log_loss": 1.0513561297011473,
+      "brier": 0.561132548124549,
+      "baseline_brier": 0.6336029449670861,
+      "score_log_loss": 2.9803243503150254,
+      "total_goals_mae": 1.443386890183555,
+      "over_2_5_brier": 0.24039131006031547,
+      "both_teams_score_brier": 0.24717270213329923,
+      "pooled_calibration_error": 0.037705877282070456
+    },
+    "leagues": {
+      "Süper Lig": {
+        "matches": 342,
+        "log_loss": 0.951048480069655,
+        "baseline_log_loss": 1.0513561297011473,
+        "brier": 0.561132548124549,
+        "baseline_brier": 0.6336029449670861,
+        "score_log_loss": 2.9803243503150254,
+        "total_goals_mae": 1.443386890183555,
+        "over_2_5_brier": 0.24039131006031547,
+        "both_teams_score_brier": 0.24717270213329923,
+        "pooled_calibration_error": 0.037705877282070456
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "matches": 306,
+      "log_loss": 1.0010381469493197,
+      "baseline_log_loss": 1.0877008055192101,
+      "brier": 0.5982337524790575,
+      "baseline_brier": 0.6589427640789876,
+      "score_log_loss": 2.8387587925047875,
+      "total_goals_mae": 1.244876857640166,
+      "over_2_5_brier": 0.2474802882956386,
+      "both_teams_score_brier": 0.2539346241804486,
+      "pooled_calibration_error": 0.031820415338736814
+    },
+    "leagues": {
+      "Süper Lig": {
+        "matches": 306,
+        "log_loss": 1.0010381469493197,
+        "baseline_log_loss": 1.0877008055192101,
+        "brier": 0.5982337524790575,
+        "baseline_brier": 0.6589427640789876,
+        "score_log_loss": 2.8387587925047875,
+        "total_goals_mae": 1.244876857640166,
+        "over_2_5_brier": 0.2474802882956386,
+        "both_teams_score_brier": 0.2539346241804486,
+        "pooled_calibration_error": 0.031820415338736814
+      }
+    }
+  },
+  "source_quality_report": "data\\tff_superlig\\quality_report.json",
+  "limitations": [
+    "Official TFF scores have no independent score cross-check in this corpus.",
+    "No-time and known post-earthquake withdrawal results are excluded.",
+    "Corners, injuries, lineups and xG are unavailable; no betting edge has been established."
+  ]
+}

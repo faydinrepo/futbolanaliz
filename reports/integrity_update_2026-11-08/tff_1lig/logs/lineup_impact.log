@@ -1,0 +1,19 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\tff_1lig\\workspace\\data\\model\\tff_1lig_lineup_impact.json",
+  "validation": {
+    "weight": 0.0,
+    "log_loss": 0.922554217588337,
+    "matches": 127
+  },
+  "baseline": {
+    "matches": 119,
+    "one_x_two_log_loss": 1.095157416031697,
+    "exact_score_log_loss": 2.9829309385407266
+  },
+  "lineup": {
+    "matches": 119,
+    "one_x_two_log_loss": 1.095157416031697,
+    "exact_score_log_loss": 2.9829309385407266
+  },
+  "active_in_score_forecast": false
+}

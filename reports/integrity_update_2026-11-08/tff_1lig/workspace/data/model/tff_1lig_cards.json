@@ -1,0 +1,146 @@
+{
+  "model": "tff_yellow_cards_poisson_v1",
+  "league": "Türkiye 1. Lig",
+  "target": "TFF official yellow-card event entries in regular time",
+  "train_period": "2025-08-08 through 2026-02-17",
+  "test_period": "2026-02-18 through 2026-05-02",
+  "test": {
+    "matches": 127,
+    "poisson_log_loss": 2.101097680931697,
+    "baseline_log_loss": 2.1205938040880747,
+    "total_cards_mae": 1.615738560819745,
+    "baseline_total_cards_mae": 1.6647997354692947,
+    "over_4_5_brier": 0.23536159936576748,
+    "baseline_over_4_5_brier": 0.2420040522848932
+  },
+  "historical_event_sha256": "d75ff321f57ff4bbf804afd3e76db33708d97b1090b06a241871e4c1bb9ee3b0",
+  "current_event_sha256": "09410a7fdd84b1f9050eb8713f05a36dbadd1a0bbf32da292bd7c697c0397047",
+  "current_player_event_sha256": "b73b00e01637a378a47818e5409cd83ef6751d69a550d14fe9a8edcd692bc4ba",
+  "historical_coverage": {
+    "complete": 379,
+    "missing_event_timeline": 1
+  },
+  "current_coverage": {
+    "complete": 119
+  },
+  "state": {
+    "last_date": "2026-10-26",
+    "yellow": 2154.0,
+    "team_games": 996.0,
+    "teams": {
+      "3661": {
+        "yellow": 90.0,
+        "games": 49.0
+      },
+      "2861": {
+        "yellow": 113.0,
+        "games": 50.0
+      },
+      "4123": {
+        "yellow": 66.0,
+        "games": 38.0
+      },
+      "74": {
+        "yellow": 104.0,
+        "games": 49.0
+      },
+      "121": {
+        "yellow": 105.0,
+        "games": 38.0
+      },
+      "6": {
+        "yellow": 120.0,
+        "games": 50.0
+      },
+      "3617": {
+        "yellow": 94.0,
+        "games": 50.0
+      },
+      "4167": {
+        "yellow": 92.0,
+        "games": 38.0
+      },
+      "9387": {
+        "yellow": 117.0,
+        "games": 50.0
+      },
+      "3602": {
+        "yellow": 113.0,
+        "games": 50.0
+      },
+      "3593": {
+        "yellow": 115.0,
+        "games": 49.0
+      },
+      "2020": {
+        "yellow": 111.0,
+        "games": 50.0
+      },
+      "130": {
+        "yellow": 104.0,
+        "games": 50.0
+      },
+      "3594": {
+        "yellow": 97.0,
+        "games": 37.0
+      },
+      "3199": {
+        "yellow": 86.0,
+        "games": 38.0
+      },
+      "3678": {
+        "yellow": 78.0,
+        "games": 38.0
+      },
+      "4824": {
+        "yellow": 88.0,
+        "games": 50.0
+      },
+      "3623": {
+        "yellow": 118.0,
+        "games": 50.0
+      },
+      "964": {
+        "yellow": 110.0,
+        "games": 50.0
+      },
+      "3603": {
+        "yellow": 46.0,
+        "games": 38.0
+      },
+      "52": {
+        "yellow": 22.0,
+        "games": 12.0
+      },
+      "8758": {
+        "yellow": 29.0,
+        "games": 12.0
+      },
+      "3611": {
+        "yellow": 20.0,
+        "games": 12.0
+      },
+      "82": {
+        "yellow": 34.0,
+        "games": 12.0
+      },
+      "72": {
+        "yellow": 27.0,
+        "games": 12.0
+      },
+      "3601": {
+        "yellow": 24.0,
+        "games": 12.0
+      },
+      "34": {
+        "yellow": 31.0,
+        "games": 12.0
+      }
+    }
+  },
+  "limitations": [
+    "No referee, lineup, derby, or player-card features",
+    "No market-odds edge established",
+    "Use only while current event source and score fixture are fresh"
+  ]
+}

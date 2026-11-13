@@ -1,0 +1,67 @@
+{
+  "model": "observed_turkey_national_minutes_association_v1",
+  "score_data_sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
+  "national_minutes_sha256": "19454673f9bcf8da997ce2aacbbafb6f944f36c9ce7928f9e5bb200fdab16ef3",
+  "lineup_hashes": {
+    "2025-26": "66a46d3e79daded39bea35ab3db9d470623632f0761d2422bcb4625bfa307412",
+    "2026-27": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1"
+  },
+  "validation_season": "2025-26",
+  "test_season": "2026-27",
+  "validation_candidates": [
+    {
+      "weight": 0.0,
+      "matches": 306,
+      "one_x_two_log_loss": 1.0010541802589625,
+      "exact_score_log_loss": 2.838804989093727,
+      "matches_with_observed_minutes": 27
+    },
+    {
+      "weight": 0.025,
+      "matches": 306,
+      "one_x_two_log_loss": 1.0011246840502657,
+      "exact_score_log_loss": 2.8388188125548797,
+      "matches_with_observed_minutes": 27
+    },
+    {
+      "weight": 0.05,
+      "matches": 306,
+      "one_x_two_log_loss": 1.0012023996897976,
+      "exact_score_log_loss": 2.8388435772443983,
+      "matches_with_observed_minutes": 27
+    },
+    {
+      "weight": 0.1,
+      "matches": 306,
+      "one_x_two_log_loss": 1.001379670273033,
+      "exact_score_log_loss": 2.8389259386731753,
+      "matches_with_observed_minutes": 27
+    },
+    {
+      "weight": 0.2,
+      "matches": 306,
+      "one_x_two_log_loss": 1.0018229641633745,
+      "exact_score_log_loss": 2.839222078623472,
+      "matches_with_observed_minutes": 27
+    }
+  ],
+  "selected_weight": 0.0,
+  "test_baseline": {
+    "matches": 81,
+    "one_x_two_log_loss": 0.9696373199148673,
+    "exact_score_log_loss": 3.0656297806702595,
+    "matches_with_observed_minutes": 7
+  },
+  "test_workload": {
+    "matches": 81,
+    "one_x_two_log_loss": 0.9696373199148673,
+    "exact_score_log_loss": 3.0656297806702595,
+    "matches_with_observed_minutes": 7
+  },
+  "active_in_score_forecast": false,
+  "limitations": [
+    "Only observed Turkey senior-team minutes; other countries absent",
+    "Actual match elevens represent a conditional confirmed-XI scenario",
+    "2026/27 test is an incomplete season; load is an observational lower bound"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\tff_1lig\\workspace\\data\\model\\tff_1lig_multi_comp_schedule.json",
+  "baseline": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9452553578364072,
+    "exact_score_log_loss": 2.9733505526403317
+  },
+  "schedule": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9452553578364072,
+    "exact_score_log_loss": 2.9733505526403317
+  },
+  "heldout_both_metrics_improve": false,
+  "active_in_score_forecast": false
+}

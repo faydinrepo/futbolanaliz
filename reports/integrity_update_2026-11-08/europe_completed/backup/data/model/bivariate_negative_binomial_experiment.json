@@ -1,0 +1,96 @@
+{
+  "model": "shared_gamma_bivariate_negative_binomial_experiment",
+  "data_sha256": "1d005382004a68c2b5e7b3adadf27860ce5a9f92b0c5092b98430e105119db34",
+  "selected_on": "2024-25",
+  "tested_on": "2025-26",
+  "dispersion_candidates": {
+    "0.5": {
+      "matches": 2284,
+      "exact_score_log_loss": 3.421193708587568,
+      "one_x_two_log_loss": 1.1002931353654082,
+      "over_2_5_brier": 0.27891510059835606,
+      "btts_brier": 0.2892132597699178
+    },
+    "1.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 3.1823916051764467,
+      "one_x_two_log_loss": 1.026075115545505,
+      "over_2_5_brier": 0.25744451898998205,
+      "btts_brier": 0.2659728017137433
+    },
+    "2.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 3.0278098134696747,
+      "one_x_two_log_loss": 0.9997206762134233,
+      "over_2_5_brier": 0.24740954160058143,
+      "btts_brier": 0.2549610533521063
+    },
+    "4.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 2.9425058501742676,
+      "one_x_two_log_loss": 0.993451258733537,
+      "over_2_5_brier": 0.24350395080541445,
+      "btts_brier": 0.2503491240447652
+    },
+    "8.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 2.9029373760756565,
+      "one_x_two_log_loss": 0.9928551948712441,
+      "over_2_5_brier": 0.2424267608356571,
+      "btts_brier": 0.24861702336560615
+    },
+    "16.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 2.8870578987191613,
+      "one_x_two_log_loss": 0.9932402304101507,
+      "over_2_5_brier": 0.24236912167937022,
+      "btts_brier": 0.24801134836469393
+    },
+    "32.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 2.88117872858249,
+      "one_x_two_log_loss": 0.9935951848852433,
+      "over_2_5_brier": 0.24253593217712147,
+      "btts_brier": 0.2478006011168049
+    },
+    "64.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 2.879011008366138,
+      "one_x_two_log_loss": 0.9938107011951898,
+      "over_2_5_brier": 0.2426838519454535,
+      "btts_brier": 0.24772303463819012
+    },
+    "128.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 2.8781669353481605,
+      "one_x_two_log_loss": 0.9939275352813963,
+      "over_2_5_brier": 0.24277653299975654,
+      "btts_brier": 0.24769192474108542
+    },
+    "1000000.0": {
+      "matches": 2284,
+      "exact_score_log_loss": 2.8775050940549414,
+      "one_x_two_log_loss": 0.9940502313091742,
+      "over_2_5_brier": 0.2428828577362046,
+      "btts_brier": 0.2476662355337022
+    }
+  },
+  "selected_k": 1000000.0,
+  "test_poisson": {
+    "matches": 2303,
+    "exact_score_log_loss": 2.88784259391775,
+    "one_x_two_log_loss": 1.0122863990699058,
+    "over_2_5_brier": 0.2492437554162118,
+    "btts_brier": 0.24824637330888932
+  },
+  "test_bivariate_negative_binomial": {
+    "matches": 2303,
+    "exact_score_log_loss": 2.88784259391775,
+    "one_x_two_log_loss": 1.0122863990699058,
+    "over_2_5_brier": 0.2492437554162118,
+    "btts_brier": 0.24824637330888932
+  },
+  "all_four_metrics_improve": false,
+  "active_in_score_forecast": false,
+  "note": "Score-only experiment; current xG/event coverage is insufficient for a live xG model."
+}

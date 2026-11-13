@@ -1,0 +1,23 @@
+............................................................................................................[INFO] Fetched 1 events from sportsbookv2.iddaa.com
+[WARNING] No live odds found for fixture: Manchester City vs Arsenal
+[INFO] Fetched 1 events from sportsbookv2.iddaa.com
+[WARNING] No live odds found for fixture: Manchester City vs Arsenal
+[INFO] Fetched 1 events from sportsbookv2.iddaa.com
+[WARNING] No live odds found for fixture: Manchester City vs Arsenal
+[INFO] Fetched 1 events from sportsbookv2.iddaa.com
+[WARNING] No live odds found for fixture: Manchester City vs Arsenal
+.[INFO] Fetched 1 events from sportsbookv2.iddaa.com
+[INFO] Successfully pulled 1 markets for Manchester City vs Arsenal from iddaa.com (id=123)
+[INFO] Fetched 1 events from sportsbookv2.iddaa.com
+[WARNING] Error fetching detail for event 123: Event detail does not match index identity
+[WARNING] No live odds found for fixture: Manchester City vs Arsenal
+..............................................................................................................................................................
+----------------------------------------------------------------------
+Ran 267 tests in 4.586s
+
+OK
+[BA�ARILI] Kurumsal De�er B�lteni olu�turuldu: C:\Users\Furkan\AppData\Local\Temp\tmp7lo1bx0f\reports\kurumsal_degerli_bahis_bulteni_2026-11-08.md
+
+[BA�ARILI] G�ncel haber ar�ivi kaydedildi:
+  JSON: C:\Users\Furkan\Documents\ChatGPT\idd\data\news\sports_news_latest.json
+  Rapor: C:\Users\Furkan\Documents\ChatGPT\idd\reports\spor-haberleri-ozeti_2026-11-04.md

@@ -1,0 +1,381 @@
+competition,season,round,date,time,home_id,away_id,home,away,ft_home,ft_away,score_basis,tff_match_id,source_url
+Süper Lig,2023-24,1,2023-08-11,21:00,3596,52,TRABZONSPOR A.Ş.,BITEXEN ANTALYASPOR,1,0,tff_display_regular_league,249162,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-12,19:15,39,3595,KASIMPAŞA A.Ş.,MKE ANKARAGÜCÜ,3,2,tff_display_regular_league,249158,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-12,19:15,3600,3617,TÜMOSAN KONYASPOR,İSTANBULSPOR A.Ş.,1,1,tff_display_regular_league,249165,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-12,21:45,72,3604,MONDİHOME KAYSERİSPOR,GALATASARAY A.Ş.,0,0,tff_display_regular_league,249156,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-12,21:45,3623,121,PENDİKSPOR FUTBOL A.Ş.,ATAKAŞ HATAYSPOR,1,5,tff_display_regular_league,249157,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-13,19:15,74,3597,EMS YAPI SİVASSPOR,YILPORT SAMSUNSPOR,1,1,tff_display_regular_league,249164,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-13,21:45,3603,3631,YUKATEL ADANA DEMİRSPOR A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,1,tff_display_regular_league,249160,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-13,21:45,3592,3672,FENERBAHÇE A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,1,tff_display_regular_league,249163,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-14,21:00,51,3665,CORENDON ALANYASPOR,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,2,0,tff_display_regular_league,249159,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,1,2023-08-14,21:00,3611,3590,VAVACARS FATİH KARAGÜMRÜK,BEŞİKTAŞ A.Ş.,0,1,tff_display_regular_league,249161,https://www.tff.org/Default.aspx?pageID=1648&hafta=1
+Süper Lig,2023-24,2,2023-08-18,21:00,3617,72,İSTANBULSPOR A.Ş.,MONDİHOME KAYSERİSPOR,1,1,tff_display_regular_league,249167,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-18,21:00,52,3600,BITEXEN ANTALYASPOR,TÜMOSAN KONYASPOR,1,1,tff_display_regular_league,249172,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-19,19:15,3631,51,ÇAYKUR RİZESPOR A.Ş.,CORENDON ALANYASPOR,0,0,tff_display_regular_league,249175,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-19,21:45,121,39,ATAKAŞ HATAYSPOR,KASIMPAŞA A.Ş.,0,0,tff_display_regular_league,249166,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-19,21:45,3604,3596,GALATASARAY A.Ş.,TRABZONSPOR A.Ş.,2,0,tff_display_regular_league,249168,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-20,19:15,3665,3611,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,VAVACARS FATİH KARAGÜMRÜK,0,2,tff_display_regular_league,249171,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-20,21:45,3672,74,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,EMS YAPI SİVASSPOR,1,3,tff_display_regular_league,249170,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-20,21:45,3590,3623,BEŞİKTAŞ A.Ş.,PENDİKSPOR FUTBOL A.Ş.,1,1,tff_display_regular_league,249173,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-21,21:00,3597,3592,YILPORT SAMSUNSPOR,FENERBAHÇE A.Ş.,0,2,tff_display_regular_league,249169,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,2,2023-08-21,21:00,3595,3603,MKE ANKARAGÜCÜ,YUKATEL ADANA DEMİRSPOR A.Ş.,1,1,tff_display_regular_league,249174,https://www.tff.org/Default.aspx?pageID=1648&hafta=2
+Süper Lig,2023-24,3,2023-08-25,21:00,3600,3672,TÜMOSAN KONYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,249185,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-08-26,19:15,39,3623,KASIMPAŞA A.Ş.,PENDİKSPOR FUTBOL A.Ş.,1,1,tff_display_regular_league,249178,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-08-26,19:15,3596,3631,TRABZONSPOR A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,3,tff_display_regular_league,249182,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-08-26,21:45,74,52,EMS YAPI SİVASSPOR,BITEXEN ANTALYASPOR,1,1,tff_display_regular_league,249184,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-08-27,19:15,72,3597,MONDİHOME KAYSERİSPOR,YILPORT SAMSUNSPOR,2,1,tff_display_regular_league,249176,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-08-27,19:15,3611,3595,VAVACARS FATİH KARAGÜMRÜK,MKE ANKARAGÜCÜ,1,1,tff_display_regular_league,249181,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-08-27,21:45,51,121,CORENDON ALANYASPOR,ATAKAŞ HATAYSPOR,0,0,tff_display_regular_league,249179,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-09-26,20:00,3617,3604,İSTANBULSPOR A.Ş.,GALATASARAY A.Ş.,0,1,tff_display_regular_league,249177,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-09-27,20:00,3603,3590,YUKATEL ADANA DEMİRSPOR A.Ş.,BEŞİKTAŞ A.Ş.,4,2,tff_display_regular_league,249180,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,3,2023-09-28,20:00,3592,3665,FENERBAHÇE A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,4,0,tff_display_regular_league,249183,https://www.tff.org/Default.aspx?pageID=1648&hafta=3
+Süper Lig,2023-24,4,2023-09-01,21:00,39,3596,KASIMPAŞA A.Ş.,TRABZONSPOR A.Ş.,1,5,tff_display_regular_league,249188,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-01,21:00,3631,3611,ÇAYKUR RİZESPOR A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,0,tff_display_regular_league,249195,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-02,19:15,3623,51,PENDİKSPOR FUTBOL A.Ş.,CORENDON ALANYASPOR,1,1,tff_display_regular_league,249187,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-02,19:15,3665,3600,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,TÜMOSAN KONYASPOR,0,1,tff_display_regular_league,249191,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-02,21:45,3672,3604,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,GALATASARAY A.Ş.,0,3,tff_display_regular_league,249190,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-02,21:45,52,72,BITEXEN ANTALYASPOR,MONDİHOME KAYSERİSPOR,1,1,tff_display_regular_league,249192,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-03,19:15,3590,74,BEŞİKTAŞ A.Ş.,EMS YAPI SİVASSPOR,2,0,tff_display_regular_league,249193,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-03,21:45,121,3603,ATAKAŞ HATAYSPOR,YUKATEL ADANA DEMİRSPOR A.Ş.,3,3,tff_display_regular_league,249186,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-09-03,21:45,3595,3592,MKE ANKARAGÜCÜ,FENERBAHÇE A.Ş.,0,1,tff_display_regular_league,249194,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,4,2023-11-08,20:00,3597,3617,YILPORT SAMSUNSPOR,İSTANBULSPOR A.Ş.,2,1,tff_display_regular_league,252523,https://www.tff.org/Default.aspx?pageID=1648&hafta=4
+Süper Lig,2023-24,5,2023-09-16,17:00,72,3672,MONDİHOME KAYSERİSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,249196,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-16,17:00,3600,3631,TÜMOSAN KONYASPOR,ÇAYKUR RİZESPOR A.Ş.,1,2,tff_display_regular_league,249205,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-16,20:00,3604,3597,GALATASARAY A.Ş.,YILPORT SAMSUNSPOR,4,2,tff_display_regular_league,249198,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-16,20:00,3603,3623,YUKATEL ADANA DEMİRSPOR A.Ş.,PENDİKSPOR FUTBOL A.Ş.,3,0,tff_display_regular_league,249200,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-17,17:00,3617,3665,İSTANBULSPOR A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,0,2,tff_display_regular_league,249197,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-17,17:00,3592,52,FENERBAHÇE A.Ş.,BITEXEN ANTALYASPOR,3,2,tff_display_regular_league,249203,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-17,20:00,51,39,CORENDON ALANYASPOR,KASIMPAŞA A.Ş.,3,3,tff_display_regular_league,249199,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-17,20:00,3596,3590,TRABZONSPOR A.Ş.,BEŞİKTAŞ A.Ş.,3,0,tff_display_regular_league,249202,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-18,20:00,3611,121,VAVACARS FATİH KARAGÜMRÜK,ATAKAŞ HATAYSPOR,0,0,tff_display_regular_league,249201,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,5,2023-09-18,20:00,74,3595,EMS YAPI SİVASSPOR,MKE ANKARAGÜCÜ,1,3,tff_display_regular_league,249204,https://www.tff.org/Default.aspx?pageID=1648&hafta=5
+Süper Lig,2023-24,6,2023-09-22,20:00,3672,3617,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,İSTANBULSPOR A.Ş.,2,0,tff_display_regular_league,249210,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-23,17:00,3623,3611,PENDİKSPOR FUTBOL A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,1,tff_display_regular_league,249207,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-23,17:00,3631,74,ÇAYKUR RİZESPOR A.Ş.,EMS YAPI SİVASSPOR,1,1,tff_display_regular_league,249215,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-23,20:00,3665,3604,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,GALATASARAY A.Ş.,1,2,tff_display_regular_league,249211,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-23,20:00,52,3597,BITEXEN ANTALYASPOR,YILPORT SAMSUNSPOR,2,0,tff_display_regular_league,249212,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-24,17:00,3590,72,BEŞİKTAŞ A.Ş.,MONDİHOME KAYSERİSPOR,2,1,tff_display_regular_league,249213,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-24,17:00,3595,3600,MKE ANKARAGÜCÜ,TÜMOSAN KONYASPOR,1,1,tff_display_regular_league,249214,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-24,20:00,39,3603,KASIMPAŞA A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,2,1,tff_display_regular_league,249208,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-24,20:00,51,3592,CORENDON ALANYASPOR,FENERBAHÇE A.Ş.,0,1,tff_display_regular_league,249209,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,6,2023-09-25,20:05,121,3596,ATAKAŞ HATAYSPOR,TRABZONSPOR A.Ş.,3,2,tff_display_regular_league,249206,https://www.tff.org/Default.aspx?pageID=1648&hafta=6
+Süper Lig,2023-24,7,2023-09-29,20:00,3597,3672,YILPORT SAMSUNSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,1,2,tff_display_regular_league,249219,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-09-30,13:30,74,121,EMS YAPI SİVASSPOR,ATAKAŞ HATAYSPOR,0,0,tff_display_regular_league,249224,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-09-30,16:00,3617,52,İSTANBULSPOR A.Ş.,BITEXEN ANTALYASPOR,1,2,tff_display_regular_league,249217,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-09-30,16:00,3596,3623,TRABZONSPOR A.Ş.,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,2,1,tff_display_regular_league,249222,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-09-30,19:00,3604,3595,GALATASARAY A.Ş.,MKE ANKARAGÜCÜ,2,1,tff_display_regular_league,249218,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-10-01,13:30,3611,39,VAVACARS FATİH KARAGÜMRÜK,KASIMPAŞA A.Ş.,2,3,tff_display_regular_league,249221,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-10-01,16:00,3592,3631,FENERBAHÇE A.Ş.,ÇAYKUR RİZESPOR A.Ş.,5,0,tff_display_regular_league,249223,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-10-01,19:00,3603,51,YUKATEL ADANA DEMİRSPOR A.Ş.,CORENDON ALANYASPOR,4,0,tff_display_regular_league,249220,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-10-01,19:00,3600,3590,TÜMOSAN KONYASPOR,BEŞİKTAŞ A.Ş.,0,2,tff_display_regular_league,249225,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,7,2023-10-02,20:00,72,3665,MONDİHOME KAYSERİSPOR,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,0,0,tff_display_regular_league,249216,https://www.tff.org/Default.aspx?pageID=1648&hafta=7
+Süper Lig,2023-24,8,2023-10-06,20:00,51,3611,CORENDON ALANYASPOR,VAVACARS FATİH KARAGÜMRÜK,2,1,tff_display_regular_league,249229,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-06,20:00,3603,3596,YUKATEL ADANA DEMİRSPOR A.Ş.,TRABZONSPOR A.Ş.,1,0,tff_display_regular_league,249230,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-07,13:30,3623,74,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,EMS YAPI SİVASSPOR,2,3,tff_display_regular_league,249227,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-07,16:00,3595,72,MKE ANKARAGÜCÜ,MONDİHOME KAYSERİSPOR,3,0,tff_display_regular_league,249234,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-07,19:00,3665,3672,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,249231,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-07,19:00,52,3604,BITEXEN ANTALYASPOR,GALATASARAY A.Ş.,0,2,tff_display_regular_league,249232,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-08,13:30,3631,3597,ÇAYKUR RİZESPOR A.Ş.,YILPORT SAMSUNSPOR,1,0,tff_display_regular_league,249235,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-08,16:00,3590,3617,BEŞİKTAŞ A.Ş.,İSTANBULSPOR A.Ş.,2,0,tff_display_regular_league,249233,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-08,19:00,121,3600,ATAKAŞ HATAYSPOR,TÜMOSAN KONYASPOR,3,1,tff_display_regular_league,249226,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,8,2023-10-08,19:00,39,3592,KASIMPAŞA A.Ş.,FENERBAHÇE A.Ş.,0,2,tff_display_regular_league,249228,https://www.tff.org/Default.aspx?pageID=1648&hafta=8
+Süper Lig,2023-24,9,2023-10-21,13:30,72,3631,MONDİHOME KAYSERİSPOR,ÇAYKUR RİZESPOR A.Ş.,3,1,tff_display_regular_league,249236,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-21,16:00,3672,52,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,BITEXEN ANTALYASPOR,1,0,tff_display_regular_league,249240,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-21,16:00,3600,3623,TÜMOSAN KONYASPOR,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,1,2,tff_display_regular_league,249245,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-21,19:00,3604,3590,GALATASARAY A.Ş.,BEŞİKTAŞ A.Ş.,2,1,tff_display_regular_league,249238,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-22,13:30,74,39,EMS YAPI SİVASSPOR,KASIMPAŞA A.Ş.,0,1,tff_display_regular_league,249244,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-22,16:00,3617,3595,İSTANBULSPOR A.Ş.,MKE ANKARAGÜCÜ,2,1,tff_display_regular_league,249237,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-22,19:00,3597,3665,YILPORT SAMSUNSPOR,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,0,0,tff_display_regular_league,249239,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-22,19:00,3592,121,FENERBAHÇE A.Ş.,ATAKAŞ HATAYSPOR,4,2,tff_display_regular_league,249243,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-23,20:00,3611,3603,VAVACARS FATİH KARAGÜMRÜK,YUKATEL ADANA DEMİRSPOR A.Ş.,2,0,tff_display_regular_league,249241,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,9,2023-10-23,20:00,3596,51,TRABZONSPOR A.Ş.,CORENDON ALANYASPOR,1,0,tff_display_regular_league,249242,https://www.tff.org/Default.aspx?pageID=1648&hafta=9
+Süper Lig,2023-24,10,2023-10-27,20:00,121,72,ATAKAŞ HATAYSPOR,MONDİHOME KAYSERİSPOR,1,2,tff_display_regular_league,249246,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-27,20:00,39,3617,KASIMPAŞA A.Ş.,İSTANBULSPOR A.Ş.,3,1,tff_display_regular_league,249248,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-28,16:00,51,74,CORENDON ALANYASPOR,EMS YAPI SİVASSPOR,1,2,tff_display_regular_league,249249,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-28,19:00,3603,3600,YUKATEL ADANA DEMİRSPOR A.Ş.,TÜMOSAN KONYASPOR,3,0,tff_display_regular_league,249250,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-28,19:00,3631,3604,ÇAYKUR RİZESPOR A.Ş.,GALATASARAY A.Ş.,0,1,tff_display_regular_league,249255,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-29,16:00,3611,3596,VAVACARS FATİH KARAGÜMRÜK,TRABZONSPOR A.Ş.,0,0,tff_display_regular_league,249251,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-29,19:00,3623,3592,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,FENERBAHÇE A.Ş.,0,5,tff_display_regular_league,249247,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-29,19:00,52,3665,BITEXEN ANTALYASPOR,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,1,0,tff_display_regular_league,249252,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-29,19:00,3595,3597,MKE ANKARAGÜCÜ,YILPORT SAMSUNSPOR,2,0,tff_display_regular_league,249254,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,10,2023-10-30,20:00,3590,3672,BEŞİKTAŞ A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,0,tff_display_regular_league,249253,https://www.tff.org/Default.aspx?pageID=1648&hafta=10
+Süper Lig,2023-24,11,2023-11-03,20:00,3604,39,GALATASARAY A.Ş.,KASIMPAŞA A.Ş.,2,1,tff_display_regular_league,249258,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-04,13:30,3617,3623,İSTANBULSPOR A.Ş.,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,2,4,tff_display_regular_league,249257,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-04,16:00,3597,121,YILPORT SAMSUNSPOR,ATAKAŞ HATAYSPOR,2,1,tff_display_regular_league,249259,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-04,19:00,3592,3596,FENERBAHÇE A.Ş.,TRABZONSPOR A.Ş.,2,3,tff_display_regular_league,249263,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-05,13:30,74,3603,EMS YAPI SİVASSPOR,YUKATEL ADANA DEMİRSPOR A.Ş.,1,1,tff_display_regular_league,249264,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-05,16:00,3665,3595,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,MKE ANKARAGÜCÜ,3,3,tff_display_regular_league,249261,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-05,16:00,3600,3611,TÜMOSAN KONYASPOR,VAVACARS FATİH KARAGÜMRÜK,1,1,tff_display_regular_league,249265,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-05,19:00,52,3590,BITEXEN ANTALYASPOR,BEŞİKTAŞ A.Ş.,3,2,tff_display_regular_league,249262,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-06,20:00,72,51,MONDİHOME KAYSERİSPOR,CORENDON ALANYASPOR,1,0,tff_display_regular_league,249256,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,11,2023-11-06,20:00,3672,3631,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,0,tff_display_regular_league,249260,https://www.tff.org/Default.aspx?pageID=1648&hafta=11
+Süper Lig,2023-24,12,2023-11-10,20:00,3596,3600,TRABZONSPOR A.Ş.,TÜMOSAN KONYASPOR,2,1,tff_display_regular_league,249272,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-10,20:00,3595,52,MKE ANKARAGÜCÜ,BITEXEN ANTALYASPOR,0,4,tff_display_regular_league,249274,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-11,13:30,39,72,KASIMPAŞA A.Ş.,MONDİHOME KAYSERİSPOR,3,4,tff_display_regular_league,249268,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-11,16:00,51,3672,CORENDON ALANYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,3,tff_display_regular_league,249269,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-11,16:00,3611,74,VAVACARS FATİH KARAGÜMRÜK,EMS YAPI SİVASSPOR,3,0,tff_display_regular_league,249271,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-11,19:00,121,3604,ATAKAŞ HATAYSPOR,GALATASARAY A.Ş.,2,1,tff_display_regular_league,249266,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-12,13:30,3623,3597,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,YILPORT SAMSUNSPOR,1,0,tff_display_regular_league,249267,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-12,16:00,3590,3665,BEŞİKTAŞ A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,1,0,tff_display_regular_league,249273,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-12,16:00,3631,3617,ÇAYKUR RİZESPOR A.Ş.,İSTANBULSPOR A.Ş.,1,0,tff_display_regular_league,249275,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,12,2023-11-12,19:00,3603,3592,YUKATEL ADANA DEMİRSPOR A.Ş.,FENERBAHÇE A.Ş.,0,0,tff_display_regular_league,249270,https://www.tff.org/Default.aspx?pageID=1648&hafta=12
+Süper Lig,2023-24,13,2023-11-25,13:30,3617,121,İSTANBULSPOR A.Ş.,ATAKAŞ HATAYSPOR,2,1,tff_display_regular_league,249277,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-25,16:00,3672,3595,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,MKE ANKARAGÜCÜ,0,1,tff_display_regular_league,249280,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-25,16:00,3600,39,TÜMOSAN KONYASPOR,KASIMPAŞA A.Ş.,2,0,tff_display_regular_league,249285,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-25,19:00,3604,51,GALATASARAY A.Ş.,CORENDON ALANYASPOR,4,0,tff_display_regular_league,249278,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-26,13:30,72,3603,MONDİHOME KAYSERİSPOR,YUKATEL ADANA DEMİRSPOR A.Ş.,1,1,tff_display_regular_league,249276,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-26,16:00,3597,3590,YILPORT SAMSUNSPOR,BEŞİKTAŞ A.Ş.,1,2,tff_display_regular_league,249279,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-26,16:00,52,3631,BITEXEN ANTALYASPOR,ÇAYKUR RİZESPOR A.Ş.,0,0,tff_display_regular_league,249282,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-26,19:00,3592,3611,FENERBAHÇE A.Ş.,VAVACARS FATİH KARAGÜMRÜK,2,1,tff_display_regular_league,249283,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-27,20:00,3665,3623,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,4,1,tff_display_regular_league,249281,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,13,2023-11-27,20:00,74,3596,EMS YAPI SİVASSPOR,TRABZONSPOR A.Ş.,3,3,tff_display_regular_league,249284,https://www.tff.org/Default.aspx?pageID=1648&hafta=13
+Süper Lig,2023-24,14,2023-12-01,20:00,121,52,ATAKAŞ HATAYSPOR,BITEXEN ANTALYASPOR,3,3,tff_display_regular_league,249286,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-01,20:03,3611,3617,VAVACARS FATİH KARAGÜMRÜK,İSTANBULSPOR A.Ş.,3,0,tff_display_regular_league,249291,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-02,13:30,51,3600,CORENDON ALANYASPOR,TÜMOSAN KONYASPOR,2,2,tff_display_regular_league,249289,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-02,16:00,3631,3665,ÇAYKUR RİZESPOR A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,3,2,tff_display_regular_league,249295,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-02,19:00,3623,3604,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,GALATASARAY A.Ş.,0,2,tff_display_regular_league,249287,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-02,19:00,3603,3597,YUKATEL ADANA DEMİRSPOR A.Ş.,YILPORT SAMSUNSPOR,2,3,tff_display_regular_league,249290,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-03,13:30,39,3672,KASIMPAŞA A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,4,2,tff_display_regular_league,249288,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-03,16:00,3596,72,TRABZONSPOR A.Ş.,MONDİHOME KAYSERİSPOR,0,1,tff_display_regular_league,249292,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-03,19:00,3595,3590,MKE ANKARAGÜCÜ,BEŞİKTAŞ A.Ş.,1,1,tff_display_regular_league,249294,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,14,2023-12-04,20:00,3592,74,FENERBAHÇE A.Ş.,EMS YAPI SİVASSPOR,4,1,tff_display_regular_league,249293,https://www.tff.org/Default.aspx?pageID=1648&hafta=14
+Süper Lig,2023-24,15,2023-12-08,20:00,3604,3603,GALATASARAY A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,3,1,tff_display_regular_league,249298,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-09,13:30,52,3611,BITEXEN ANTALYASPOR,VAVACARS FATİH KARAGÜMRÜK,2,1,tff_display_regular_league,249302,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-09,16:00,3597,39,YILPORT SAMSUNSPOR,KASIMPAŞA A.Ş.,4,2,tff_display_regular_league,249299,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-09,19:00,3590,3592,BEŞİKTAŞ A.Ş.,FENERBAHÇE A.Ş.,1,3,tff_display_regular_league,249303,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-10,13:30,3617,51,İSTANBULSPOR A.Ş.,CORENDON ALANYASPOR,0,1,tff_display_regular_league,249297,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-10,16:00,72,3623,MONDİHOME KAYSERİSPOR,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,2,0,tff_display_regular_league,249296,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-10,16:00,3665,121,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,ATAKAŞ HATAYSPOR,1,0,tff_display_regular_league,249301,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-10,19:00,3672,3596,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,TRABZONSPOR A.Ş.,1,3,tff_display_regular_league,249300,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-11,20:00,3595,3631,MKE ANKARAGÜCÜ,ÇAYKUR RİZESPOR A.Ş.,1,1,tff_display_regular_league,249304,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,15,2023-12-11,20:00,3600,74,TÜMOSAN KONYASPOR,EMS YAPI SİVASSPOR,0,1,tff_display_regular_league,249305,https://www.tff.org/Default.aspx?pageID=1648&hafta=15
+Süper Lig,2023-24,16,2024-01-09,17:00,3623,52,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,BITEXEN ANTALYASPOR,0,1,tff_display_regular_league,249307,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-09,17:00,51,3595,CORENDON ALANYASPOR,MKE ANKARAGÜCÜ,1,1,tff_display_regular_league,249309,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-09,20:00,39,3665,KASIMPAŞA A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,0,3,tff_display_regular_league,249308,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-09,20:00,3631,3590,ÇAYKUR RİZESPOR A.Ş.,BEŞİKTAŞ A.Ş.,0,4,tff_display_regular_league,249315,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-10,17:00,121,3672,ATAKAŞ HATAYSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,0,tff_display_regular_league,249306,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-10,17:00,3611,72,VAVACARS FATİH KARAGÜMRÜK,MONDİHOME KAYSERİSPOR,4,1,tff_display_regular_league,249311,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-10,20:00,3603,3617,YUKATEL ADANA DEMİRSPOR A.Ş.,İSTANBULSPOR A.Ş.,2,2,tff_display_regular_league,249310,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-10,20:00,3592,3600,FENERBAHÇE A.Ş.,TÜMOSAN KONYASPOR,7,1,tff_display_regular_league,249313,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-11,17:00,74,3604,EMS YAPI SİVASSPOR,GALATASARAY A.Ş.,1,1,tff_display_regular_league,249314,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,16,2024-01-11,20:00,3596,3597,TRABZONSPOR A.Ş.,YILPORT SAMSUNSPOR,2,1,tff_display_regular_league,249312,https://www.tff.org/Default.aspx?pageID=1648&hafta=16
+Süper Lig,2023-24,17,2023-12-19,17:00,3665,74,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,EMS YAPI SİVASSPOR,3,1,tff_display_regular_league,249321,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-19,20:00,3617,3596,İSTANBULSPOR A.Ş.,TRABZONSPOR A.Ş.,0,3,tff_display_regular_league,249317,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-19,20:00,3672,3603,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,2,2,tff_display_regular_league,249320,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-20,17:00,72,3592,MONDİHOME KAYSERİSPOR,FENERBAHÇE A.Ş.,3,4,tff_display_regular_league,249316,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-20,20:00,3604,3611,GALATASARAY A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,0,tff_display_regular_league,249318,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-20,20:00,52,39,BITEXEN ANTALYASPOR,KASIMPAŞA A.Ş.,0,0,tff_display_regular_league,249322,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-21,17:00,3597,3600,YILPORT SAMSUNSPOR,TÜMOSAN KONYASPOR,1,1,tff_display_regular_league,249319,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-21,17:00,3631,3623,ÇAYKUR RİZESPOR A.Ş.,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,5,1,tff_display_regular_league,249325,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-21,20:00,3590,51,BEŞİKTAŞ A.Ş.,CORENDON ALANYASPOR,1,3,tff_display_regular_league,249323,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,17,2023-12-21,20:00,3595,121,MKE ANKARAGÜCÜ,ATAKAŞ HATAYSPOR,0,0,tff_display_regular_league,249324,https://www.tff.org/Default.aspx?pageID=1648&hafta=17
+Süper Lig,2023-24,18,2023-12-23,13:30,74,3617,EMS YAPI SİVASSPOR,İSTANBULSPOR A.Ş.,1,0,tff_display_regular_league,249334,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-23,16:00,3611,3672,VAVACARS FATİH KARAGÜMRÜK,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,3,tff_display_regular_league,249331,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-23,19:00,3596,3665,TRABZONSPOR A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,1,1,tff_display_regular_league,249332,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-24,13:30,3600,72,TÜMOSAN KONYASPOR,MONDİHOME KAYSERİSPOR,2,0,tff_display_regular_league,249335,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-24,16:00,3603,52,YUKATEL ADANA DEMİRSPOR A.Ş.,BITEXEN ANTALYASPOR,2,1,tff_display_regular_league,249330,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-24,19:00,3592,3604,FENERBAHÇE A.Ş.,GALATASARAY A.Ş.,0,0,tff_display_regular_league,249333,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-25,17:00,39,3631,KASIMPAŞA A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,2,tff_display_regular_league,249328,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-25,17:00,51,3597,CORENDON ALANYASPOR,YILPORT SAMSUNSPOR,3,1,tff_display_regular_league,249329,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-25,20:00,121,3590,ATAKAŞ HATAYSPOR,BEŞİKTAŞ A.Ş.,1,2,tff_display_regular_league,249326,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,18,2023-12-25,20:00,3623,3595,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,MKE ANKARAGÜCÜ,1,1,tff_display_regular_league,249327,https://www.tff.org/Default.aspx?pageID=1648&hafta=18
+Süper Lig,2023-24,19,2024-01-05,17:00,3672,3623,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,2,2,tff_display_regular_league,249340,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-05,20:00,52,51,BITEXEN ANTALYASPOR,CORENDON ALANYASPOR,0,0,tff_display_regular_league,249342,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-05,20:00,3590,39,BEŞİKTAŞ A.Ş.,KASIMPAŞA A.Ş.,1,3,tff_display_regular_league,249343,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-06,13:30,3631,121,ÇAYKUR RİZESPOR A.Ş.,ATAKAŞ HATAYSPOR,2,0,tff_display_regular_league,249345,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-06,16:00,3665,3603,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,YUKATEL ADANA DEMİRSPOR A.Ş.,0,0,tff_display_regular_league,249341,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-06,19:00,3597,3611,YILPORT SAMSUNSPOR,VAVACARS FATİH KARAGÜMRÜK,1,0,tff_display_regular_league,249339,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-06,19:00,3595,3596,MKE ANKARAGÜCÜ,TRABZONSPOR A.Ş.,0,1,tff_display_regular_league,249344,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-07,13:30,72,74,MONDİHOME KAYSERİSPOR,EMS YAPI SİVASSPOR,1,3,tff_display_regular_league,249336,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-07,16:00,3617,3592,İSTANBULSPOR A.Ş.,FENERBAHÇE A.Ş.,1,5,tff_display_regular_league,249337,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,19,2024-01-07,19:00,3604,3600,GALATASARAY A.Ş.,TÜMOSAN KONYASPOR,3,0,tff_display_regular_league,249338,https://www.tff.org/Default.aspx?pageID=1648&hafta=19
+Süper Lig,2023-24,20,2024-01-13,13:30,121,3623,ATAKAŞ HATAYSPOR,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,1,1,tff_display_regular_league,249347,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-13,13:30,3595,39,MKE ANKARAGÜCÜ,KASIMPAŞA A.Ş.,3,1,tff_display_regular_league,249348,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-13,16:00,3665,51,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,CORENDON ALANYASPOR,3,2,tff_display_regular_league,249349,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-13,19:00,3631,3603,ÇAYKUR RİZESPOR A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,1,0,tff_display_regular_league,249350,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-13,19:00,3590,3611,BEŞİKTAŞ A.Ş.,VAVACARS FATİH KARAGÜMRÜK,3,0,tff_display_regular_league,249351,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-14,13:30,3617,3600,İSTANBULSPOR A.Ş.,TÜMOSAN KONYASPOR,0,0,tff_display_regular_league,249355,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-14,16:00,52,3596,BITEXEN ANTALYASPOR,TRABZONSPOR A.Ş.,1,1,tff_display_regular_league,249352,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-14,16:00,3597,74,YILPORT SAMSUNSPOR,EMS YAPI SİVASSPOR,2,0,tff_display_regular_league,249354,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-14,19:00,3672,3592,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,FENERBAHÇE A.Ş.,0,1,tff_display_regular_league,249353,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,20,2024-01-15,20:00,3604,72,GALATASARAY A.Ş.,MONDİHOME KAYSERİSPOR,2,1,tff_display_regular_league,249346,https://www.tff.org/Default.aspx?pageID=1648&hafta=20
+Süper Lig,2023-24,21,2024-01-20,13:30,39,121,KASIMPAŞA A.Ş.,ATAKAŞ HATAYSPOR,3,0,tff_display_regular_league,249356,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-20,16:00,3611,3665,VAVACARS FATİH KARAGÜMRÜK,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,1,1,tff_display_regular_league,249361,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-20,16:00,51,3631,CORENDON ALANYASPOR,ÇAYKUR RİZESPOR A.Ş.,2,1,tff_display_regular_league,249365,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-20,19:00,3623,3590,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,BEŞİKTAŞ A.Ş.,4,0,tff_display_regular_league,249363,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-20,19:00,3603,3595,YUKATEL ADANA DEMİRSPOR A.Ş.,MKE ANKARAGÜCÜ,1,1,tff_display_regular_league,249364,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-21,13:30,74,3672,EMS YAPI SİVASSPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,2,tff_display_regular_league,249360,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-21,16:00,3592,3597,FENERBAHÇE A.Ş.,YILPORT SAMSUNSPOR,1,1,tff_display_regular_league,249359,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-21,16:00,3600,52,TÜMOSAN KONYASPOR,BITEXEN ANTALYASPOR,1,1,tff_display_regular_league,249362,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-21,19:00,3596,3604,TRABZONSPOR A.Ş.,GALATASARAY A.Ş.,1,5,tff_display_regular_league,249358,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,21,2024-01-22,20:00,72,3617,MONDİHOME KAYSERİSPOR,İSTANBULSPOR A.Ş.,0,1,tff_display_regular_league,249357,https://www.tff.org/Default.aspx?pageID=1648&hafta=21
+Süper Lig,2023-24,22,2024-01-23,17:00,121,51,ATAKAŞ HATAYSPOR,CORENDON ALANYASPOR,1,1,tff_display_regular_league,249369,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-23,20:00,3623,39,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,KASIMPAŞA A.Ş.,3,2,tff_display_regular_league,249368,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-23,20:00,3590,3603,BEŞİKTAŞ A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,0,0,tff_display_regular_league,249370,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-24,17:00,3595,3611,MKE ANKARAGÜCÜ,VAVACARS FATİH KARAGÜMRÜK,2,0,tff_display_regular_league,249371,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-24,17:00,3672,3600,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,TÜMOSAN KONYASPOR,1,1,tff_display_regular_league,249375,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-24,20:00,3665,3592,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,FENERBAHÇE A.Ş.,0,1,tff_display_regular_league,249373,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-24,20:00,52,74,BITEXEN ANTALYASPOR,EMS YAPI SİVASSPOR,2,1,tff_display_regular_league,249374,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-25,17:00,3597,72,YILPORT SAMSUNSPOR,MONDİHOME KAYSERİSPOR,2,0,tff_display_regular_league,249366,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-25,20:00,3604,3617,GALATASARAY A.Ş.,İSTANBULSPOR A.Ş.,3,1,tff_display_regular_league,249367,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,22,2024-01-25,20:00,3631,3596,ÇAYKUR RİZESPOR A.Ş.,TRABZONSPOR A.Ş.,1,0,tff_display_regular_league,249372,https://www.tff.org/Default.aspx?pageID=1648&hafta=22
+Süper Lig,2023-24,23,2024-01-27,16:00,51,3623,CORENDON ALANYASPOR,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,1,1,tff_display_regular_league,249377,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-27,19:00,3603,121,YUKATEL ADANA DEMİRSPOR A.Ş.,ATAKAŞ HATAYSPOR,0,1,tff_display_regular_league,249376,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-28,13:30,3600,3665,TÜMOSAN KONYASPOR,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,2,3,tff_display_regular_league,249381,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-28,16:00,74,3590,EMS YAPI SİVASSPOR,BEŞİKTAŞ A.Ş.,1,0,tff_display_regular_league,249383,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-28,16:00,3611,3631,VAVACARS FATİH KARAGÜMRÜK,ÇAYKUR RİZESPOR A.Ş.,4,0,tff_display_regular_league,249385,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-28,19:00,3592,3595,FENERBAHÇE A.Ş.,MKE ANKARAGÜCÜ,2,1,tff_display_regular_league,249384,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-29,17:00,3617,3597,İSTANBULSPOR A.Ş.,YILPORT SAMSUNSPOR,1,1,tff_display_regular_league,249379,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-29,17:00,72,52,MONDİHOME KAYSERİSPOR,BITEXEN ANTALYASPOR,1,1,tff_display_regular_league,249382,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-29,20:00,3596,39,TRABZONSPOR A.Ş.,KASIMPAŞA A.Ş.,2,3,tff_display_regular_league,249378,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,23,2024-01-29,20:00,3604,3672,GALATASARAY A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,2,1,tff_display_regular_league,249380,https://www.tff.org/Default.aspx?pageID=1648&hafta=23
+Süper Lig,2023-24,24,2024-02-02,17:00,121,3611,ATAKAŞ HATAYSPOR,VAVACARS FATİH KARAGÜMRÜK,3,1,tff_display_regular_league,249391,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-02,17:00,3595,74,MKE ANKARAGÜCÜ,EMS YAPI SİVASSPOR,0,0,tff_display_regular_league,249394,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-02,20:00,3597,3604,YILPORT SAMSUNSPOR,GALATASARAY A.Ş.,0,2,tff_display_regular_league,249388,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-03,13:30,3631,3600,ÇAYKUR RİZESPOR A.Ş.,TÜMOSAN KONYASPOR,0,0,tff_display_regular_league,249395,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-03,16:00,3665,3617,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,İSTANBULSPOR A.Ş.,2,0,tff_display_regular_league,249387,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-03,19:00,3672,72,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,MONDİHOME KAYSERİSPOR,1,1,tff_display_regular_league,249386,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-03,19:00,52,3592,BITEXEN ANTALYASPOR,FENERBAHÇE A.Ş.,0,2,tff_display_regular_league,249393,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-04,13:30,3623,3603,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,2,1,tff_display_regular_league,249390,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-04,16:00,39,51,KASIMPAŞA A.Ş.,CORENDON ALANYASPOR,2,1,tff_display_regular_league,249389,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,24,2024-02-04,19:00,3590,3596,BEŞİKTAŞ A.Ş.,TRABZONSPOR A.Ş.,2,0,tff_display_regular_league,249392,https://www.tff.org/Default.aspx?pageID=1648&hafta=24
+Süper Lig,2023-24,25,2024-02-09,20:00,3603,39,YUKATEL ADANA DEMİRSPOR A.Ş.,KASIMPAŞA A.Ş.,1,3,tff_display_regular_league,249398,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-10,16:00,3611,3623,VAVACARS FATİH KARAGÜMRÜK,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,2,0,tff_display_regular_league,249397,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-10,19:00,3604,3665,GALATASARAY A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,2,0,tff_display_regular_league,249401,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-11,13:30,74,3631,EMS YAPI SİVASSPOR,ÇAYKUR RİZESPOR A.Ş.,1,0,tff_display_regular_league,249405,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-11,16:00,3617,3672,İSTANBULSPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,1,3,tff_display_regular_league,249400,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-11,16:00,3600,3595,TÜMOSAN KONYASPOR,MKE ANKARAGÜCÜ,1,0,tff_display_regular_league,249404,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-11,19:00,3592,51,FENERBAHÇE A.Ş.,CORENDON ALANYASPOR,2,2,tff_display_regular_league,249399,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-12,17:00,3596,121,TRABZONSPOR A.Ş.,ATAKAŞ HATAYSPOR,2,0,tff_display_regular_league,249396,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-12,20:00,3597,52,YILPORT SAMSUNSPOR,BITEXEN ANTALYASPOR,2,0,tff_display_regular_league,249402,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,25,2024-02-12,20:00,72,3590,MONDİHOME KAYSERİSPOR,BEŞİKTAŞ A.Ş.,0,0,tff_display_regular_league,249403,https://www.tff.org/Default.aspx?pageID=1648&hafta=25
+Süper Lig,2023-24,26,2024-02-16,20:00,39,3611,KASIMPAŞA A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,1,tff_display_regular_league,249411,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-17,13:30,52,3617,BITEXEN ANTALYASPOR,İSTANBULSPOR A.Ş.,2,2,tff_display_regular_league,249407,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-17,16:00,121,74,ATAKAŞ HATAYSPOR,EMS YAPI SİVASSPOR,1,1,tff_display_regular_league,249414,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-17,19:00,3631,3592,ÇAYKUR RİZESPOR A.Ş.,FENERBAHÇE A.Ş.,1,3,tff_display_regular_league,249413,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-18,13:30,51,3603,CORENDON ALANYASPOR,YUKATEL ADANA DEMİRSPOR A.Ş.,3,3,tff_display_regular_league,249410,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-18,16:00,3672,3597,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,YILPORT SAMSUNSPOR,1,1,tff_display_regular_league,249409,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-18,16:00,3623,3596,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,TRABZONSPOR A.Ş.,0,2,tff_display_regular_league,249412,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-18,19:00,3595,3604,MKE ANKARAGÜCÜ,GALATASARAY A.Ş.,0,3,tff_display_regular_league,249408,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-19,20:00,3665,72,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,MONDİHOME KAYSERİSPOR,2,3,tff_display_regular_league,249406,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,26,2024-02-19,20:00,3590,3600,BEŞİKTAŞ A.Ş.,TÜMOSAN KONYASPOR,2,0,tff_display_regular_league,249415,https://www.tff.org/Default.aspx?pageID=1648&hafta=26
+Süper Lig,2023-24,27,2024-02-23,20:00,3597,3631,YILPORT SAMSUNSPOR,ÇAYKUR RİZESPOR A.Ş.,3,0,tff_display_regular_league,249425,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-24,13:30,72,3595,MONDİHOME KAYSERİSPOR,MKE ANKARAGÜCÜ,3,2,tff_display_regular_league,249424,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-24,16:00,3672,3665,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,0,2,tff_display_regular_league,249421,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-24,19:00,3600,121,TÜMOSAN KONYASPOR,ATAKAŞ HATAYSPOR,2,0,tff_display_regular_league,249416,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-24,19:00,3592,39,FENERBAHÇE A.Ş.,KASIMPAŞA A.Ş.,2,1,tff_display_regular_league,249418,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-25,13:30,74,3623,EMS YAPI SİVASSPOR,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,4,1,tff_display_regular_league,249417,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-25,16:00,3611,51,VAVACARS FATİH KARAGÜMRÜK,CORENDON ALANYASPOR,1,1,tff_display_regular_league,249419,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-25,16:00,3596,3603,TRABZONSPOR A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,1,0,tff_display_regular_league,249420,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-25,19:00,3617,3590,İSTANBULSPOR A.Ş.,BEŞİKTAŞ A.Ş.,0,2,tff_display_regular_league,249423,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,27,2024-02-26,20:00,3604,52,GALATASARAY A.Ş.,BITEXEN ANTALYASPOR,2,1,tff_display_regular_league,249422,https://www.tff.org/Default.aspx?pageID=1648&hafta=27
+Süper Lig,2023-24,28,2024-03-01,20:00,39,74,KASIMPAŞA A.Ş.,EMS YAPI SİVASSPOR,0,0,tff_display_regular_league,249434,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-02,13:30,3595,3617,MKE ANKARAGÜCÜ,İSTANBULSPOR A.Ş.,1,1,tff_display_regular_league,249427,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-02,16:00,3631,72,ÇAYKUR RİZESPOR A.Ş.,MONDİHOME KAYSERİSPOR,3,0,tff_display_regular_league,249426,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-02,19:00,121,3592,ATAKAŞ HATAYSPOR,FENERBAHÇE A.Ş.,0,2,tff_display_regular_league,249433,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-03,13:30,3665,3597,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,YILPORT SAMSUNSPOR,1,0,tff_display_regular_league,249429,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-03,13:30,3623,3600,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,TÜMOSAN KONYASPOR,0,2,tff_display_regular_league,249435,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-03,19:00,3590,3604,BEŞİKTAŞ A.Ş.,GALATASARAY A.Ş.,0,1,tff_display_regular_league,249428,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-04,17:00,3603,3611,YUKATEL ADANA DEMİRSPOR A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,0,tff_display_regular_league,249431,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-04,20:00,52,3672,BITEXEN ANTALYASPOR,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,1,0,tff_display_regular_league,249430,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,28,2024-03-04,20:00,51,3596,CORENDON ALANYASPOR,TRABZONSPOR A.Ş.,3,1,tff_display_regular_league,249432,https://www.tff.org/Default.aspx?pageID=1648&hafta=28
+Süper Lig,2023-24,29,2024-03-08,20:00,3604,3631,GALATASARAY A.Ş.,ÇAYKUR RİZESPOR A.Ş.,6,2,tff_display_regular_league,249445,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-09,13:30,74,51,EMS YAPI SİVASSPOR,CORENDON ALANYASPOR,1,2,tff_display_regular_league,249439,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-09,16:00,3600,3603,TÜMOSAN KONYASPOR,YUKATEL ADANA DEMİRSPOR A.Ş.,2,2,tff_display_regular_league,249440,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-09,19:00,3596,3611,TRABZONSPOR A.Ş.,VAVACARS FATİH KARAGÜMRÜK,5,1,tff_display_regular_league,249441,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-09,19:00,3665,52,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,BITEXEN ANTALYASPOR,1,0,tff_display_regular_league,249442,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-10,13:30,72,121,MONDİHOME KAYSERİSPOR,ATAKAŞ HATAYSPOR,1,1,tff_display_regular_league,249436,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-10,16:00,3617,39,İSTANBULSPOR A.Ş.,KASIMPAŞA A.Ş.,1,2,tff_display_regular_league,249438,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-10,16:00,3597,3595,YILPORT SAMSUNSPOR,MKE ANKARAGÜCÜ,2,1,tff_display_regular_league,249444,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-10,19:00,3592,3623,FENERBAHÇE A.Ş.,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,4,1,tff_display_regular_league,249437,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,29,2024-03-11,20:30,3672,3590,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,BEŞİKTAŞ A.Ş.,2,0,tff_display_regular_league,249443,https://www.tff.org/Default.aspx?pageID=1648&hafta=29
+Süper Lig,2023-24,30,2024-03-15,20:30,3623,3617,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,İSTANBULSPOR A.Ş.,1,0,tff_display_regular_league,249447,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-15,20:30,3611,3600,VAVACARS FATİH KARAGÜMRÜK,TÜMOSAN KONYASPOR,1,1,tff_display_regular_league,249455,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-16,13:30,51,72,CORENDON ALANYASPOR,MONDİHOME KAYSERİSPOR,1,0,tff_display_regular_league,249446,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-16,16:00,3595,3665,MKE ANKARAGÜCÜ,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,2,1,tff_display_regular_league,249451,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-16,20:30,3590,52,BEŞİKTAŞ A.Ş.,BITEXEN ANTALYASPOR,1,2,tff_display_regular_league,249452,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-16,20:30,3603,74,YUKATEL ADANA DEMİRSPOR A.Ş.,EMS YAPI SİVASSPOR,4,1,tff_display_regular_league,249454,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-17,13:30,3631,3672,ÇAYKUR RİZESPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,3,1,tff_display_regular_league,249450,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-17,16:00,39,3604,KASIMPAŞA A.Ş.,GALATASARAY A.Ş.,3,4,tff_display_regular_league,249448,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-17,16:00,121,3597,ATAKAŞ HATAYSPOR,YILPORT SAMSUNSPOR,3,0,tff_display_regular_league,249449,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,30,2024-03-17,20:30,3596,3592,TRABZONSPOR A.Ş.,FENERBAHÇE A.Ş.,2,3,tff_display_regular_league,249453,https://www.tff.org/Default.aspx?pageID=1648&hafta=30
+Süper Lig,2023-24,31,2024-04-02,17:00,3617,3631,İSTANBULSPOR A.Ş.,ÇAYKUR RİZESPOR A.Ş.,0,4,tff_display_regular_league,249465,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-02,20:30,3604,121,GALATASARAY A.Ş.,ATAKAŞ HATAYSPOR,1,0,tff_display_regular_league,249456,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-02,20:30,3672,51,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,CORENDON ALANYASPOR,0,3,tff_display_regular_league,249459,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-02,20:30,52,3595,BITEXEN ANTALYASPOR,MKE ANKARAGÜCÜ,1,1,tff_display_regular_league,249464,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-03,17:00,74,3611,EMS YAPI SİVASSPOR,VAVACARS FATİH KARAGÜMRÜK,1,0,tff_display_regular_league,249461,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-03,20:30,72,39,MONDİHOME KAYSERİSPOR,KASIMPAŞA A.Ş.,0,2,tff_display_regular_league,249458,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-03,20:30,3592,3603,FENERBAHÇE A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,4,2,tff_display_regular_league,249460,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-03,20:30,3600,3596,TÜMOSAN KONYASPOR,TRABZONSPOR A.Ş.,1,3,tff_display_regular_league,249462,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-04,20:30,3597,3623,YILPORT SAMSUNSPOR,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,0,0,tff_display_regular_league,249457,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,31,2024-04-04,20:30,3665,3590,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,BEŞİKTAŞ A.Ş.,1,1,tff_display_regular_league,249463,https://www.tff.org/Default.aspx?pageID=1648&hafta=31
+Süper Lig,2023-24,32,2024-04-12,20:00,3596,74,TRABZONSPOR A.Ş.,EMS YAPI SİVASSPOR,0,1,tff_display_regular_league,249474,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-13,13:30,39,3600,KASIMPAŞA A.Ş.,TÜMOSAN KONYASPOR,0,2,tff_display_regular_league,249475,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-13,16:00,3595,3672,MKE ANKARAGÜCÜ,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,3,1,tff_display_regular_league,249470,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-13,19:00,3603,72,YUKATEL ADANA DEMİRSPOR A.Ş.,MONDİHOME KAYSERİSPOR,0,0,tff_display_regular_league,249466,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-13,19:00,3590,3597,BEŞİKTAŞ A.Ş.,YILPORT SAMSUNSPOR,1,1,tff_display_regular_league,249469,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-14,13:30,3623,3665,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,2,3,tff_display_regular_league,249471,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-14,16:00,121,3617,ATAKAŞ HATAYSPOR,İSTANBULSPOR A.Ş.,0,3,tff_display_regular_league,249467,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-14,16:00,3631,52,ÇAYKUR RİZESPOR A.Ş.,BITEXEN ANTALYASPOR,3,0,tff_display_regular_league,249472,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-14,19:00,3611,3592,VAVACARS FATİH KARAGÜMRÜK,FENERBAHÇE A.Ş.,1,2,tff_display_regular_league,249473,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,32,2024-04-15,20:00,51,3604,CORENDON ALANYASPOR,GALATASARAY A.Ş.,0,4,tff_display_regular_league,249468,https://www.tff.org/Default.aspx?pageID=1648&hafta=32
+Süper Lig,2023-24,33,2024-04-19,20:00,3590,3595,BEŞİKTAŞ A.Ş.,MKE ANKARAGÜCÜ,2,0,tff_display_regular_league,249484,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-20,13:30,3617,3611,İSTANBULSPOR A.Ş.,VAVACARS FATİH KARAGÜMRÜK,1,2,tff_display_regular_league,249481,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-20,16:00,3600,51,TÜMOSAN KONYASPOR,CORENDON ALANYASPOR,0,2,tff_display_regular_league,249479,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-20,19:00,3597,3603,YILPORT SAMSUNSPOR,YUKATEL ADANA DEMİRSPOR A.Ş.,1,1,tff_display_regular_league,249480,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-20,19:00,72,3596,MONDİHOME KAYSERİSPOR,TRABZONSPOR A.Ş.,1,2,tff_display_regular_league,249482,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-21,13:30,3665,3631,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,ÇAYKUR RİZESPOR A.Ş.,2,0,tff_display_regular_league,249485,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-21,19:00,52,121,BITEXEN ANTALYASPOR,ATAKAŞ HATAYSPOR,2,1,tff_display_regular_league,249476,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-21,19:00,3604,3623,GALATASARAY A.Ş.,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,4,1,tff_display_regular_league,249477,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-21,19:00,3672,39,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,KASIMPAŞA A.Ş.,2,0,tff_display_regular_league,249478,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,33,2024-04-22,20:00,74,3592,EMS YAPI SİVASSPOR,FENERBAHÇE A.Ş.,2,2,tff_display_regular_league,249483,https://www.tff.org/Default.aspx?pageID=1648&hafta=33
+Süper Lig,2023-24,34,2024-04-26,20:05,3603,3604,YUKATEL ADANA DEMİRSPOR A.Ş.,GALATASARAY A.Ş.,0,3,tff_display_regular_league,249488,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-27,16:00,39,3597,KASIMPAŞA A.Ş.,YILPORT SAMSUNSPOR,1,0,tff_display_regular_league,249489,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-27,16:00,74,3600,EMS YAPI SİVASSPOR,TÜMOSAN KONYASPOR,1,0,tff_display_regular_league,249495,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-27,19:00,121,3665,ATAKAŞ HATAYSPOR,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,1,2,tff_display_regular_league,249491,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-27,19:00,3592,3590,FENERBAHÇE A.Ş.,BEŞİKTAŞ A.Ş.,2,1,tff_display_regular_league,249493,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-28,16:00,3623,72,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,MONDİHOME KAYSERİSPOR,1,2,tff_display_regular_league,249486,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-28,16:00,51,3617,CORENDON ALANYASPOR,İSTANBULSPOR A.Ş.,6,0,tff_display_regular_league,249487,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-28,19:00,3596,3672,TRABZONSPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,4,2,tff_display_regular_league,249490,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-28,19:00,3631,3595,ÇAYKUR RİZESPOR A.Ş.,MKE ANKARAGÜCÜ,2,2,tff_display_regular_league,249494,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,34,2024-04-29,20:00,3611,52,VAVACARS FATİH KARAGÜMRÜK,BITEXEN ANTALYASPOR,4,1,tff_display_regular_league,249492,https://www.tff.org/Default.aspx?pageID=1648&hafta=34
+Süper Lig,2023-24,35,2024-05-03,20:00,3595,51,MKE ANKARAGÜCÜ,CORENDON ALANYASPOR,1,1,tff_display_regular_league,249499,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-03,20:00,3590,3631,BEŞİKTAŞ A.Ş.,ÇAYKUR RİZESPOR A.Ş.,3,2,tff_display_regular_league,249505,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-04,16:00,3617,3603,İSTANBULSPOR A.Ş.,YUKATEL ADANA DEMİRSPOR A.Ş.,0,1,tff_display_regular_league,249500,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-04,19:00,72,3611,MONDİHOME KAYSERİSPOR,VAVACARS FATİH KARAGÜMRÜK,2,2,tff_display_regular_league,249501,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-04,19:00,3597,3596,YILPORT SAMSUNSPOR,TRABZONSPOR A.Ş.,3,1,tff_display_regular_league,249502,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-05,16:00,3665,39,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,KASIMPAŞA A.Ş.,4,1,tff_display_regular_league,249498,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-05,19:00,3672,121,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,ATAKAŞ HATAYSPOR,1,1,tff_display_regular_league,249496,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-05,19:00,3604,74,GALATASARAY A.Ş.,EMS YAPI SİVASSPOR,6,1,tff_display_regular_league,249504,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-06,20:00,52,3623,BITEXEN ANTALYASPOR,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,1,2,tff_display_regular_league,249497,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,35,2024-05-06,20:00,3600,3592,TÜMOSAN KONYASPOR,FENERBAHÇE A.Ş.,0,0,tff_display_regular_league,249503,https://www.tff.org/Default.aspx?pageID=1648&hafta=35
+Süper Lig,2023-24,36,2024-05-12,19:00,3592,72,FENERBAHÇE A.Ş.,MONDİHOME KAYSERİSPOR,3,0,tff_display_regular_league,249506,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,3596,3617,TRABZONSPOR A.Ş.,İSTANBULSPOR A.Ş.,3,0,tff_display_regular_league,249507,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,3611,3604,VAVACARS FATİH KARAGÜMRÜK,GALATASARAY A.Ş.,2,3,tff_display_regular_league,249508,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,3600,3597,TÜMOSAN KONYASPOR,YILPORT SAMSUNSPOR,3,0,tff_display_regular_league,249509,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,3603,3672,YUKATEL ADANA DEMİRSPOR A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,1,6,tff_display_regular_league,249510,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,74,3665,EMS YAPI SİVASSPOR,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,0,1,tff_display_regular_league,249511,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,39,52,KASIMPAŞA A.Ş.,BITEXEN ANTALYASPOR,3,1,tff_display_regular_league,249512,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,51,3590,CORENDON ALANYASPOR,BEŞİKTAŞ A.Ş.,1,1,tff_display_regular_league,249513,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,121,3595,ATAKAŞ HATAYSPOR,MKE ANKARAGÜCÜ,2,1,tff_display_regular_league,249514,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,36,2024-05-12,19:00,3623,3631,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,ÇAYKUR RİZESPOR A.Ş.,2,1,tff_display_regular_league,249515,https://www.tff.org/Default.aspx?pageID=1648&hafta=36
+Süper Lig,2023-24,37,2024-05-17,17:00,3617,74,İSTANBULSPOR A.Ş.,EMS YAPI SİVASSPOR,1,3,tff_display_regular_league,249524,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-17,20:00,52,3603,BITEXEN ANTALYASPOR,YUKATEL ADANA DEMİRSPOR A.Ş.,2,1,tff_display_regular_league,249520,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-18,19:00,3590,121,BEŞİKTAŞ A.Ş.,ATAKAŞ HATAYSPOR,2,2,tff_display_regular_league,249516,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-18,19:00,3595,3623,MKE ANKARAGÜCÜ,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,0,0,tff_display_regular_league,249517,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-18,19:00,3631,39,ÇAYKUR RİZESPOR A.Ş.,KASIMPAŞA A.Ş.,0,0,tff_display_regular_league,249518,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-18,19:00,3597,51,YILPORT SAMSUNSPOR,CORENDON ALANYASPOR,1,1,tff_display_regular_league,249519,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-18,19:00,3672,3611,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,VAVACARS FATİH KARAGÜMRÜK,3,1,tff_display_regular_league,249521,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-18,19:00,3665,3596,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,TRABZONSPOR A.Ş.,0,1,tff_display_regular_league,249522,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-18,19:00,72,3600,MONDİHOME KAYSERİSPOR,TÜMOSAN KONYASPOR,2,2,tff_display_regular_league,249525,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,37,2024-05-19,19:00,3604,3592,GALATASARAY A.Ş.,FENERBAHÇE A.Ş.,0,1,tff_display_regular_league,249523,https://www.tff.org/Default.aspx?pageID=1648&hafta=37
+Süper Lig,2023-24,38,2024-05-24,20:00,51,52,CORENDON ALANYASPOR,BITEXEN ANTALYASPOR,1,1,tff_display_regular_league,249532,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-25,16:00,3611,3597,VAVACARS FATİH KARAGÜMRÜK,YILPORT SAMSUNSPOR,3,1,tff_display_regular_league,249529,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-25,19:00,74,72,EMS YAPI SİVASSPOR,MONDİHOME KAYSERİSPOR,2,1,tff_display_regular_league,249526,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-26,19:00,3592,3617,FENERBAHÇE A.Ş.,İSTANBULSPOR A.Ş.,6,0,tff_display_regular_league,249527,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-26,19:00,3600,3604,TÜMOSAN KONYASPOR,GALATASARAY A.Ş.,1,3,tff_display_regular_league,249528,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-26,19:00,3623,3672,SİLTAŞ YAPI PENDİKSPOR FUTBOL A.Ş.,GAZİANTEP FUTBOL KULÜBÜ A.Ş.,0,1,tff_display_regular_league,249530,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-26,19:00,3603,3665,YUKATEL ADANA DEMİRSPOR A.Ş.,RAMS BAŞAKŞEHİR FUTBOL KULÜBÜ,2,6,tff_display_regular_league,249531,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-26,19:00,39,3590,KASIMPAŞA A.Ş.,BEŞİKTAŞ A.Ş.,2,1,tff_display_regular_league,249533,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-26,19:00,3596,3595,TRABZONSPOR A.Ş.,MKE ANKARAGÜCÜ,4,2,tff_display_regular_league,249534,https://www.tff.org/Default.aspx?pageID=1648&hafta=38
+Süper Lig,2023-24,38,2024-05-26,19:00,121,3631,ATAKAŞ HATAYSPOR,ÇAYKUR RİZESPOR A.Ş.,2,0,tff_display_regular_league,249535,https://www.tff.org/Default.aspx?pageID=1648&hafta=38

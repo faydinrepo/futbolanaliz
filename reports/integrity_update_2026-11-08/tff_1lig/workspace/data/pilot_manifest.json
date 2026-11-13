@@ -1,0 +1,157 @@
+{
+  "created_utc": "2026-10-25T09:02:57Z",
+  "licence": "CC0-1.0, each OpenFootball repository's LICENSE.md",
+  "notes": [
+    "Pilot sample only; not complete multi-season coverage.",
+    "Time is source text without verified timezone.",
+    "For cups and Turkey 1. Lig playoffs, score_basis is unverified; do not treat as 90-minute result.",
+    "Scores absent in source remain empty, never zero.",
+    "No corners, shots, player events or odds are present."
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "competition": "Premier League",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2025-26/en.1.json",
+      "blob_sha": "41e223ee5954e6b634beb4bc70d7188b3183c665",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "S02",
+      "competition": "Championship",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2025-26/en.2.json",
+      "blob_sha": "769461768bdefc62c560c0f552d28d338cbdd842",
+      "rows": 557,
+      "scored": 557
+    },
+    {
+      "source_id": "S03",
+      "competition": "La Liga",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2025-26/es.1.json",
+      "blob_sha": "ca95ceb8861f8f1ae876eb066e71148ff773425b",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "S04",
+      "competition": "Bundesliga",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2025-26/de.1.json",
+      "blob_sha": "320994ff4b376c0aa7abe7929f9b9740cfc0eff5",
+      "rows": 306,
+      "scored": 306
+    },
+    {
+      "source_id": "S05",
+      "competition": "Serie A",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2025-26/it.1.json",
+      "blob_sha": "00c57db6aa94737d6f965a67d1b89de58fcf3746",
+      "rows": 380,
+      "scored": 380
+    },
+    {
+      "source_id": "S06",
+      "competition": "Ligue 1",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2025-26/fr.1.json",
+      "blob_sha": "b6eec1251b125725d32efe85c8a969b68765d26a",
+      "rows": 306,
+      "scored": 305
+    },
+    {
+      "source_id": "S07",
+      "competition": "Süper Lig",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/football.json/blob/master/2025-26/tr.1.json",
+      "blob_sha": "538e940373773c95d0808d23b00fb42e976f44b0",
+      "rows": 306,
+      "scored": 99
+    },
+    {
+      "source_id": "S08",
+      "competition": "Türkiye 1. Lig",
+      "season": "2019-20",
+      "source_url": "https://github.com/openfootball/europe/blob/master/turkey/2019-20_tr2.txt",
+      "blob_sha": "81604162eb87e9a248eb588ed757705fda876cdc",
+      "rows": 311,
+      "scored": 311
+    },
+    {
+      "source_id": "S09",
+      "competition": "UEFA Champions League",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2024-25/cl.txt",
+      "blob_sha": "f5f2516114bb4cc3de1b6fd8c58467cb0cd3362f",
+      "rows": 189,
+      "scored": 189
+    },
+    {
+      "source_id": "S10",
+      "competition": "UEFA Europa League",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2024-25/el.txt",
+      "blob_sha": "e607d44d6ec936be86894c76e367c259aba4b271",
+      "rows": 189,
+      "scored": 189
+    },
+    {
+      "source_id": "S11",
+      "competition": "UEFA Conference League",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2024-25/conf.txt",
+      "blob_sha": "91046c6d9f9b13401d40bfc756fd746a32a0a75f",
+      "rows": 153,
+      "scored": 153
+    },
+    {
+      "source_id": "S12",
+      "competition": "UEFA Nations League",
+      "season": "2024",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/uefa_nations_league/2024_uefa_nations_league.txt",
+      "blob_sha": "713793570231aacba04e113dbb9ccd8b0027f693",
+      "rows": 158,
+      "scored": 158
+    },
+    {
+      "source_id": "S13",
+      "competition": "UEFA Nations League",
+      "season": "2025",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/uefa_nations_league/2025_uefa_nations_league.txt",
+      "blob_sha": "71f9ab63cd6d40e2a5a91829f9651120e3555647",
+      "rows": 28,
+      "scored": 28
+    },
+    {
+      "source_id": "S14",
+      "competition": "FIFA World Cup",
+      "season": "2022",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/fifa_world_cup/2022_fifa_world_cup.txt",
+      "blob_sha": "fe62175a39c5ba5d01d4a824be0ee1b575fb6800",
+      "rows": 64,
+      "scored": 64
+    },
+    {
+      "source_id": "S15",
+      "competition": "Copa América",
+      "season": "2024",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/copa_america/2024_copa_america.txt",
+      "blob_sha": "4f97d7cfe041a0d0957e9a50fb5c2d4a9e9805ff",
+      "rows": 32,
+      "scored": 32
+    },
+    {
+      "source_id": "S16",
+      "competition": "UEFA EURO",
+      "season": "2024",
+      "source_url": "https://github.com/openfootball/internationals/blob/master/uefa_euro/2024_uefa_euro.txt",
+      "blob_sha": "66b27db260904e7f8b463e1c726893c684b2c484",
+      "rows": 51,
+      "scored": 51
+    }
+  ]
+}

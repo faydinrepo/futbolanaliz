@@ -1,0 +1,74 @@
+{
+  "status": "updated",
+  "components": {
+    "goals": {
+      "fingerprint": "976a5f67cd3a09ef9fbec8ceff9ab9a37afa1ffdd0d9bbf46b715d90fbf9558b",
+      "outputs": {
+        "data/model/goal_model.json": "8c9c3d684ffe2ce4af2ac847f640a966e8f258db2ae223b06d94054358f86dc7",
+        "data/model/metrics.json": "f8ddcbaa3cc4bfaa96a208ac0d04b694cec430b7ffdb9bbd4d2979589db6a44d",
+        "data/model/backtest_predictions.csv": "8bb2ac345716e77ed7cfde118e7fbeca13a4a37a604f52538bb3b6aa973b29a2"
+      }
+    },
+    "schedule_premier_league": {
+      "fingerprint": "581b3fc8c1863a39de6f5c51900e1e0b235ac4cebad6d2350472ff979edc4414",
+      "outputs": {
+        "data/model/premier_league_schedule.json": "b151980abfa1b5ab9adaf7783f7bb9da4e7ed19556fdf5ff6bc3807422cfafff"
+      }
+    },
+    "schedule_championship": {
+      "fingerprint": "9063c59b3c241f186ce2de1bd2940863bd56a379ac9ea2f88dd07dd6eb4ed98f",
+      "outputs": {
+        "data/model/championship_schedule.json": "c74e9f01d03b219711ef531d5798aa5307c54ea5acf5023654eddda75bcded93"
+      }
+    },
+    "schedule_la_liga": {
+      "fingerprint": "d4d8546779067adca1df92f8be027c0100390ee1775b85dc723df84fccf8e8c5",
+      "outputs": {
+        "data/model/la_liga_schedule.json": "5615144f56de569d947a9627f8504d8075a3c57272ac682bdf617cfb7a1741cd"
+      }
+    },
+    "schedule_bundesliga": {
+      "fingerprint": "d620e91d7e00b16c440c65846ec19e9d90849adcebd3b42bb7a87d5b6a306898",
+      "outputs": {
+        "data/model/bundesliga_schedule.json": "bef692a38783258e067b94245bf0437d45e04296a54df8f8cc27a64141c94871"
+      }
+    },
+    "schedule_serie_a": {
+      "fingerprint": "2e0aaec63b17617af2b3e67c963b9103af02d0c2807ab07f76e6b37321b3bc9d",
+      "outputs": {
+        "data/model/serie_a_schedule.json": "b3f4edc946e6e251c4429a85e0284bfd24796396f4419f8b9af522890feb8794"
+      }
+    },
+    "schedule_ligue_1": {
+      "fingerprint": "2b7089dcfa87e39634da343c407f662fb0d864ad4b31ba0f4ab923eed8c32ce4",
+      "outputs": {
+        "data/model/ligue_1_schedule.json": "844e7f06bcf5f4afd7e7f29251f9915fbe1ee6d05511cde4bd21c6f70e5712e2"
+      }
+    },
+    "bivariate": {
+      "fingerprint": "1d35e6d4776c1c2e8b4fa3eda7011aed889c0475aad526fd4a7ea36bba4d61a7",
+      "outputs": {
+        "data/model/bivariate_negative_binomial_experiment.json": "e00804e995521dd15453e45497433811dae2a862a158d30975883fd0a485e180"
+      }
+    }
+  },
+  "rebuilt": [
+    "goals",
+    "schedule_premier_league",
+    "schedule_championship",
+    "schedule_la_liga",
+    "schedule_bundesliga",
+    "schedule_serie_a",
+    "schedule_ligue_1",
+    "bivariate"
+  ],
+  "published_files": 10,
+  "refresh": {
+    "checked": 47,
+    "new_results": 0,
+    "errors": [],
+    "offline": true
+  },
+  "source_sha256": "1d005382004a68c2b5e7b3adadf27860ce5a9f92b0c5092b98430e105119db34",
+  "model_sha256": "8c9c3d684ffe2ce4af2ac847f640a966e8f258db2ae223b06d94054358f86dc7"
+}

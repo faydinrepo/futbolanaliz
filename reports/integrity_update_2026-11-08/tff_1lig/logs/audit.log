@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-11-08",
+  "competition": "Türkiye 1. Lig",
+  "source": "TFF official weekly fixture pages",
+  "source_terms": "https://www.tff.org/Default.aspx?pageID=179",
+  "license_note": "Attribution required; personal non-commercial use only; raw HTML not redistributed",
+  "independent_score_checks": 0,
+  "quality_policy": "Hashes, parser reconstruction, IDs, rounds, pairings, dates and score shape checked; verified postponed, no-time and known 2022-23 withdrawal fixtures excluded from modelling",
+  "fixtures": 2130,
+  "scored": 1884,
+  "prediction_eligible": 1856,
+  "officially_postponed": 1,
+  "excluded": {
+    "no_kickoff_time_possible_award": 28,
+    "postponed": 1,
+    "unscored": 245
+  },
+  "coverage": [
+    {
+      "season": "2021-22",
+      "rounds": 38,
+      "fixtures": 342,
+      "scored": 342,
+      "prediction_eligible": 342,
+      "no_kickoff_time": 0,
+      "unique_clubs": 19
+    },
+    {
+      "season": "2022-23",
+      "rounds": 38,
+      "fixtures": 342,
+      "scored": 341,
+      "prediction_eligible": 313,
+      "no_kickoff_time": 28,
+      "unique_clubs": 19
+    },
+    {
+      "season": "2023-24",
+      "rounds": 34,
+      "fixtures": 306,
+      "scored": 306,
+      "prediction_eligible": 306,
+      "no_kickoff_time": 0,
+      "unique_clubs": 18
+    },
+    {
+      "season": "2024-25",
+      "rounds": 38,
+      "fixtures": 380,
+      "scored": 380,
+      "prediction_eligible": 380,
+      "no_kickoff_time": 0,
+      "unique_clubs": 20
+    },
+    {
+      "season": "2025-26",
+      "rounds": 38,
+      "fixtures": 380,
+      "scored": 380,
+      "prediction_eligible": 380,
+      "no_kickoff_time": 0,
+      "unique_clubs": 20
+    },
+    {
+      "season": "2026-27",
+      "rounds": 38,
+      "fixtures": 380,
+      "scored": 135,
+      "prediction_eligible": 135,
+      "no_kickoff_time": 230,
+      "unique_clubs": 20
+    }
+  ],
+  "verified_csv_sha256": "25d3e2460174fbf58b6e66da6a614704a84ce8a7e57911435809ac9d6b522614"
+}

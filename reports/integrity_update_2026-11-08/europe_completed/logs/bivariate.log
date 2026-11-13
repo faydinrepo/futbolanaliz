@@ -1,0 +1,18 @@
+{
+  "selected_k": 1000000.0,
+  "test_poisson": {
+    "matches": 2303,
+    "exact_score_log_loss": 2.88784259391775,
+    "one_x_two_log_loss": 1.0122863990699058,
+    "over_2_5_brier": 0.2492437554162118,
+    "btts_brier": 0.24824637330888932
+  },
+  "test_bivariate_negative_binomial": {
+    "matches": 2303,
+    "exact_score_log_loss": 2.88784259391775,
+    "one_x_two_log_loss": 1.0122863990699058,
+    "over_2_5_brier": 0.2492437554162118,
+    "btts_brier": 0.24824637330888932
+  },
+  "all_four_metrics_improve": false
+}

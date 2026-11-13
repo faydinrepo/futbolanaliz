@@ -1,0 +1,27 @@
+{
+  "verified_utc_date": "2026-10-27",
+  "results": [
+    {
+      "competition": "La Liga",
+      "season": "2026-27",
+      "date": "2026-10-26",
+      "home": "Sevilla FC",
+      "away": "CA Osasuna",
+      "ft_home": "2",
+      "ft_away": "0",
+      "source": "La Liga official",
+      "url": "https://www.laliga.com/en-IN/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-ca-osasuna-10"
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2026-27",
+      "date": "2026-10-26",
+      "home": "Paris Saint-Germain FC",
+      "away": "Olympique Lyonnais",
+      "ft_home": "2",
+      "ft_away": "0",
+      "source": "Paris Saint-Germain official",
+      "url": "https://www.psg.fr/en/matches/mens-football/20262027/paris-vs-lyon-2026-10-25"
+    }
+  ]
+}

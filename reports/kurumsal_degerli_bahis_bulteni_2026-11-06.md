@@ -1,5 +1,5 @@
 # Kurumsal Değer Odaklı Bahis Bülteni & Tuzak Analizi (2026-11-06)
-*Üretilme Zamanı: 2026-11-06 10:29:35 (Europe/Istanbul)*
+*Üretilme Zamanı: 2026-11-06 16:48:27 (Europe/Istanbul)*
 
 > [!IMPORTANT]
 > **Sıfır Banko İlkesi:** Bu sistemde 'banko' diye bir kavram yoktur. İddaa oranlarının kâr marjı (overround) kazınmış, modelin kalibre olasılığı ile piyasa karşılaştırılarak sadece **+EV (Matematiksel Değer)** taşıyan seçimler filtrelenmiştir. Oranı 1.20 - 1.40 olup uzun vadede eksi getiri sağlayan tüm 'kör bankolar' doğrudan **TUZAK ORAN** olarak etiketlenmiştir.

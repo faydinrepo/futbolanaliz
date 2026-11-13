@@ -1,0 +1,307 @@
+competition,season,round,date,time,home_id,away_id,home,away,ft_home,ft_away,score_basis,tff_match_id,source_url
+Türkiye 1. Lig,2023-24,1,2023-08-11,21:00,3593,3605,BOLUSPOR,ADANASPOR A.Ş.,0,2,tff_display_regular_league,249538,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-12,17:00,6,3610,ANKARA KEÇİÖRENGÜCÜ,EYÜPSPOR,0,1,tff_display_regular_league,249539,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-12,19:15,3629,4824,BITEXEN GİRESUNSPOR,BODRUM FK,0,1,tff_display_regular_league,249544,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-12,21:45,132,2861,KOCAELİSPOR,MANİSA FUTBOL KULÜBÜ,0,2,tff_display_regular_league,249540,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-13,17:00,3606,3661,GENÇLERBİRLİĞİ,ÜMRANİYESPOR,2,1,tff_display_regular_league,249536,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-13,17:00,2744,3199,TUZLASPOR A.Ş.,AHLATCI ÇORUM FK,0,3,tff_display_regular_league,249541,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-13,19:15,4123,130,ERZURUMSPOR FK,TEKSÜT BANDIRMA SPOR,1,1,tff_display_regular_league,249542,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-13,21:45,3688,3594,GÖZTEPE A.Ş.,SAKARYASPOR A.Ş.,0,1,tff_display_regular_league,249543,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,1,2023-08-14,21:00,31,3591,ASTOR ENERJİ ŞANLIURFASPOR,ALTAY,2,1,tff_display_regular_league,249537,https://www.tff.org/Default.aspx?pageID=1649&hafta=1
+Türkiye 1. Lig,2023-24,2,2023-08-18,21:00,3199,3629,AHLATCI ÇORUM FK,BITEXEN GİRESUNSPOR,0,2,tff_display_regular_league,249549,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-19,17:00,4824,4123,BODRUM FK,ERZURUMSPOR FK,0,0,tff_display_regular_league,249548,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-19,19:15,3661,3688,ÜMRANİYESPOR,GÖZTEPE A.Ş.,0,0,tff_display_regular_league,249547,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-19,21:45,3605,31,ADANASPOR A.Ş.,ASTOR ENERJİ ŞANLIURFASPOR,1,2,tff_display_regular_league,249545,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-20,17:00,130,3593,TEKSÜT BANDIRMA SPOR,BOLUSPOR,0,0,tff_display_regular_league,249550,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-20,17:00,2861,6,MANİSA FUTBOL KULÜBÜ,ANKARA KEÇİÖRENGÜCÜ,0,0,tff_display_regular_league,249553,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-20,19:15,3594,3606,SAKARYASPOR A.Ş.,GENÇLERBİRLİĞİ,0,0,tff_display_regular_league,249546,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-20,21:45,3591,2744,ALTAY,TUZLASPOR A.Ş.,1,0,tff_display_regular_league,249552,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,2,2023-08-21,21:00,3610,132,EYÜPSPOR,KOCAELİSPOR,2,0,tff_display_regular_league,249551,https://www.tff.org/Default.aspx?pageID=1649&hafta=2
+Türkiye 1. Lig,2023-24,3,2023-08-25,21:00,4123,2861,ERZURUMSPOR FK,MANİSA FUTBOL KULÜBÜ,1,2,tff_display_regular_league,249560,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-26,17:00,3606,4824,GENÇLERBİRLİĞİ,BODRUM FK,1,0,tff_display_regular_league,249554,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-26,17:00,2744,3610,TUZLASPOR A.Ş.,EYÜPSPOR,0,5,tff_display_regular_league,249559,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-26,19:15,3594,3661,SAKARYASPOR A.Ş.,ÜMRANİYESPOR,1,1,tff_display_regular_league,249555,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-26,21:45,3688,3199,GÖZTEPE A.Ş.,AHLATCI ÇORUM FK,1,2,tff_display_regular_league,249561,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-27,17:00,6,3605,ANKARA KEÇİÖRENGÜCÜ,ADANASPOR A.Ş.,1,0,tff_display_regular_league,249557,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-27,19:15,3593,31,BOLUSPOR,ASTOR ENERJİ ŞANLIURFASPOR,1,1,tff_display_regular_league,249556,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-27,21:45,132,3591,KOCAELİSPOR,ALTAY,3,2,tff_display_regular_league,249558,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,3,2023-08-28,21:00,3629,130,BITEXEN GİRESUNSPOR,TEKSÜT BANDIRMA SPOR,0,1,tff_display_regular_league,249562,https://www.tff.org/Default.aspx?pageID=1649&hafta=3
+Türkiye 1. Lig,2023-24,4,2023-09-01,21:00,3605,132,ADANASPOR A.Ş.,KOCAELİSPOR,0,2,tff_display_regular_league,249563,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-02,17:00,130,3594,TEKSÜT BANDIRMA SPOR,SAKARYASPOR A.Ş.,3,1,tff_display_regular_league,249568,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-02,19:15,3593,6,BOLUSPOR,ANKARA KEÇİÖRENGÜCÜ,0,0,tff_display_regular_league,249565,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-02,19:15,2861,2744,MANİSA FUTBOL KULÜBÜ,TUZLASPOR A.Ş.,4,0,tff_display_regular_league,249571,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-02,21:45,3610,3629,EYÜPSPOR,BITEXEN GİRESUNSPOR,3,1,tff_display_regular_league,249569,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-03,17:00,4824,3661,BODRUM FK,ÜMRANİYESPOR,4,0,tff_display_regular_league,249566,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-03,19:15,3199,3606,AHLATCI ÇORUM FK,GENÇLERBİRLİĞİ,0,1,tff_display_regular_league,249567,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-03,21:45,31,4123,ASTOR ENERJİ ŞANLIURFASPOR,ERZURUMSPOR FK,0,0,tff_display_regular_league,249564,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,4,2023-09-03,21:45,3591,3688,ALTAY,GÖZTEPE A.Ş.,0,1,tff_display_regular_league,249570,https://www.tff.org/Default.aspx?pageID=1649&hafta=4
+Türkiye 1. Lig,2023-24,5,2023-09-16,16:00,6,31,ANKARA KEÇİÖRENGÜCÜ,ASTOR ENERJİ ŞANLIURFASPOR,2,0,tff_display_regular_league,249575,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-16,16:00,4123,3591,ERZURUMSPOR FK,ALTAY,4,0,tff_display_regular_league,249578,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-16,19:00,3661,3199,ÜMRANİYESPOR,AHLATCI ÇORUM FK,0,3,tff_display_regular_league,249574,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-16,19:00,132,3593,KOCAELİSPOR,BOLUSPOR,2,1,tff_display_regular_league,249576,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-17,16:00,2744,3605,TUZLASPOR A.Ş.,ADANASPOR A.Ş.,2,1,tff_display_regular_league,249577,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-17,16:00,3629,2861,BITEXEN GİRESUNSPOR,MANİSA FUTBOL KULÜBÜ,0,0,tff_display_regular_league,249580,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-17,19:00,3606,3610,GENÇLERBİRLİĞİ,EYÜPSPOR,1,3,tff_display_regular_league,249572,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-17,19:00,3688,130,GÖZTEPE A.Ş.,TEKSÜT BANDIRMA SPOR,1,1,tff_display_regular_league,249579,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,5,2023-09-18,20:00,3594,4824,SAKARYASPOR A.Ş.,BODRUM FK,0,2,tff_display_regular_league,249573,https://www.tff.org/Default.aspx?pageID=1649&hafta=5
+Türkiye 1. Lig,2023-24,6,2023-09-22,20:00,3593,2744,BOLUSPOR,TUZLASPOR A.Ş.,2,1,tff_display_regular_league,249583,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-22,20:00,3610,3661,EYÜPSPOR,ÜMRANİYESPOR,2,0,tff_display_regular_league,249587,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-23,16:00,6,3629,ANKARA KEÇİÖRENGÜCÜ,BITEXEN GİRESUNSPOR,3,1,tff_display_regular_league,249584,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-23,19:00,3199,3594,AHLATCI ÇORUM FK,SAKARYASPOR A.Ş.,1,0,tff_display_regular_league,249585,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-23,19:00,2861,3688,MANİSA FUTBOL KULÜBÜ,GÖZTEPE A.Ş.,0,1,tff_display_regular_league,249589,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-24,16:00,130,3606,TEKSÜT BANDIRMA SPOR,GENÇLERBİRLİĞİ,4,1,tff_display_regular_league,249586,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-24,19:00,3605,4123,ADANASPOR A.Ş.,ERZURUMSPOR FK,1,0,tff_display_regular_league,249581,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-24,19:00,31,132,ASTOR ENERJİ ŞANLIURFASPOR,KOCAELİSPOR,0,2,tff_display_regular_league,249582,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,6,2023-09-25,20:00,3591,4824,ALTAY,BODRUM FK,1,1,tff_display_regular_league,249588,https://www.tff.org/Default.aspx?pageID=1649&hafta=6
+Türkiye 1. Lig,2023-24,7,2023-09-29,20:00,3661,130,ÜMRANİYESPOR,TEKSÜT BANDIRMA SPOR,0,1,tff_display_regular_league,249592,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-09-30,13:30,2744,31,TUZLASPOR A.Ş.,ASTOR ENERJİ ŞANLIURFASPOR,1,1,tff_display_regular_league,249595,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-09-30,16:00,3629,3591,BITEXEN GİRESUNSPOR,ALTAY,0,0,tff_display_regular_league,249598,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-09-30,19:00,3606,2861,GENÇLERBİRLİĞİ,MANİSA FUTBOL KULÜBÜ,1,1,tff_display_regular_league,249590,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-10-01,13:30,4824,3199,BODRUM FK,AHLATCI ÇORUM FK,2,1,tff_display_regular_league,249593,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-10-01,13:30,4123,3593,ERZURUMSPOR FK,BOLUSPOR,1,0,tff_display_regular_league,249596,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-10-01,16:00,132,6,KOCAELİSPOR,ANKARA KEÇİÖRENGÜCÜ,3,0,tff_display_regular_league,249594,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-10-01,19:00,3594,3610,SAKARYASPOR A.Ş.,EYÜPSPOR,2,0,tff_display_regular_league,249591,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,7,2023-10-02,20:00,3688,3605,GÖZTEPE A.Ş.,ADANASPOR A.Ş.,1,0,tff_display_regular_league,249597,https://www.tff.org/Default.aspx?pageID=1649&hafta=7
+Türkiye 1. Lig,2023-24,8,2023-10-06,20:00,132,4123,KOCAELİSPOR,ERZURUMSPOR FK,1,1,tff_display_regular_league,249603,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-07,13:30,130,3199,TEKSÜT BANDIRMA SPOR,AHLATCI ÇORUM FK,0,0,tff_display_regular_league,249604,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-07,13:30,2861,3594,MANİSA FUTBOL KULÜBÜ,SAKARYASPOR A.Ş.,1,1,tff_display_regular_league,249607,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-07,16:00,31,3606,ASTOR ENERJİ ŞANLIURFASPOR,GENÇLERBİRLİĞİ,1,2,tff_display_regular_league,249600,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-07,19:00,3610,4824,EYÜPSPOR,BODRUM FK,3,0,tff_display_regular_league,249605,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-08,13:30,6,2744,ANKARA KEÇİÖRENGÜCÜ,TUZLASPOR A.Ş.,0,2,tff_display_regular_league,249602,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-08,16:00,3605,3629,ADANASPOR A.Ş.,BITEXEN GİRESUNSPOR,4,2,tff_display_regular_league,249599,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-08,16:00,3593,3688,BOLUSPOR,GÖZTEPE A.Ş.,0,2,tff_display_regular_league,249601,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,8,2023-10-08,19:00,3591,3661,ALTAY,ÜMRANİYESPOR,0,3,tff_display_regular_league,249606,https://www.tff.org/Default.aspx?pageID=1649&hafta=8
+Türkiye 1. Lig,2023-24,9,2023-10-21,13:30,2744,132,TUZLASPOR A.Ş.,KOCAELİSPOR,1,2,tff_display_regular_league,249613,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-21,13:30,4123,6,ERZURUMSPOR FK,ANKARA KEÇİÖRENGÜCÜ,0,1,tff_display_regular_league,249614,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-21,16:00,3594,3605,SAKARYASPOR A.Ş.,ADANASPOR A.Ş.,2,0,tff_display_regular_league,249609,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-21,19:00,3688,31,GÖZTEPE A.Ş.,ASTOR ENERJİ ŞANLIURFASPOR,3,0,tff_display_regular_league,249615,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-22,13:30,4824,130,BODRUM FK,TEKSÜT BANDIRMA SPOR,2,1,tff_display_regular_league,249611,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-22,16:00,3629,3593,BITEXEN GİRESUNSPOR,BOLUSPOR,0,1,tff_display_regular_league,249616,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-22,16:07,3661,2861,ÜMRANİYESPOR,MANİSA FUTBOL KULÜBÜ,3,2,tff_display_regular_league,249610,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-22,19:00,3199,3610,AHLATCI ÇORUM FK,EYÜPSPOR,2,3,tff_display_regular_league,249612,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,9,2023-10-23,20:00,3606,3591,GENÇLERBİRLİĞİ,ALTAY,3,0,tff_display_regular_league,249608,https://www.tff.org/Default.aspx?pageID=1649&hafta=9
+Türkiye 1. Lig,2023-24,10,2023-10-27,20:00,31,3629,ASTOR ENERJİ ŞANLIURFASPOR,BITEXEN GİRESUNSPOR,0,0,tff_display_regular_league,249618,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-28,13:30,6,3688,ANKARA KEÇİÖRENGÜCÜ,GÖZTEPE A.Ş.,0,1,tff_display_regular_league,249620,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-28,13:30,2744,4123,TUZLASPOR A.Ş.,ERZURUMSPOR FK,0,1,tff_display_regular_league,249622,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-28,16:00,3593,4824,BOLUSPOR,BODRUM FK,2,1,tff_display_regular_league,249619,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-28,19:00,132,3606,KOCAELİSPOR,GENÇLERBİRLİĞİ,2,2,tff_display_regular_league,249621,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-29,13:30,2861,3199,MANİSA FUTBOL KULÜBÜ,AHLATCI ÇORUM FK,2,2,tff_display_regular_league,249625,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-29,16:00,3605,3661,ADANASPOR A.Ş.,ÜMRANİYESPOR,1,0,tff_display_regular_league,249617,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-29,16:00,3591,3594,ALTAY,SAKARYASPOR A.Ş.,1,2,tff_display_regular_league,249624,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,10,2023-10-29,19:00,3610,130,EYÜPSPOR,TEKSÜT BANDIRMA SPOR,0,1,tff_display_regular_league,249623,https://www.tff.org/Default.aspx?pageID=1649&hafta=10
+Türkiye 1. Lig,2023-24,11,2023-11-03,20:00,3594,31,SAKARYASPOR A.Ş.,ASTOR ENERJİ ŞANLIURFASPOR,1,1,tff_display_regular_league,249627,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-04,13:30,3199,6,AHLATCI ÇORUM FK,ANKARA KEÇİÖRENGÜCÜ,2,3,tff_display_regular_league,249630,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-04,16:00,3606,3593,GENÇLERBİRLİĞİ,BOLUSPOR,0,0,tff_display_regular_league,249626,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-04,19:00,3688,132,GÖZTEPE A.Ş.,KOCAELİSPOR,0,1,tff_display_regular_league,249633,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-05,13:30,4824,2861,BODRUM FK,MANİSA FUTBOL KULÜBÜ,2,0,tff_display_regular_league,249629,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-05,13:30,130,3591,TEKSÜT BANDIRMA SPOR,ALTAY,2,0,tff_display_regular_league,249631,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-05,16:00,3629,4123,BITEXEN GİRESUNSPOR,ERZURUMSPOR FK,1,0,tff_display_regular_league,249634,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-05,19:00,3610,3605,EYÜPSPOR,ADANASPOR A.Ş.,4,1,tff_display_regular_league,249632,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,11,2023-11-06,20:00,3661,2744,ÜMRANİYESPOR,TUZLASPOR A.Ş.,1,1,tff_display_regular_league,249628,https://www.tff.org/Default.aspx?pageID=1649&hafta=11
+Türkiye 1. Lig,2023-24,12,2023-11-10,20:00,3605,3606,ADANASPOR A.Ş.,GENÇLERBİRLİĞİ,0,2,tff_display_regular_league,249635,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-11,13:30,6,4824,ANKARA KEÇİÖRENGÜCÜ,BODRUM FK,1,1,tff_display_regular_league,249638,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-11,13:30,2744,3629,TUZLASPOR A.Ş.,BITEXEN GİRESUNSPOR,3,1,tff_display_regular_league,249640,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-11,16:00,31,3661,ASTOR ENERJİ ŞANLIURFASPOR,ÜMRANİYESPOR,0,1,tff_display_regular_league,249636,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-11,19:00,3591,3610,ALTAY,EYÜPSPOR,1,7,tff_display_regular_league,249642,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-12,13:30,3593,3594,BOLUSPOR,SAKARYASPOR A.Ş.,2,3,tff_display_regular_league,249637,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-12,13:30,2861,130,MANİSA FUTBOL KULÜBÜ,TEKSÜT BANDIRMA SPOR,0,2,tff_display_regular_league,249643,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-12,16:00,4123,3688,ERZURUMSPOR FK,GÖZTEPE A.Ş.,3,2,tff_display_regular_league,249641,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,12,2023-11-12,19:00,132,3199,KOCAELİSPOR,AHLATCI ÇORUM FK,2,1,tff_display_regular_league,249639,https://www.tff.org/Default.aspx?pageID=1649&hafta=12
+Türkiye 1. Lig,2023-24,13,2023-11-24,20:00,3594,4123,SAKARYASPOR A.Ş.,ERZURUMSPOR FK,2,2,tff_display_regular_league,249645,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-25,13:30,4824,3605,BODRUM FK,ADANASPOR A.Ş.,0,1,tff_display_regular_league,249647,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-25,13:30,130,31,TEKSÜT BANDIRMA SPOR,ASTOR ENERJİ ŞANLIURFASPOR,0,1,tff_display_regular_league,249649,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-25,16:00,3661,3593,ÜMRANİYESPOR,BOLUSPOR,1,2,tff_display_regular_league,249646,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-25,19:00,3629,132,BITEXEN GİRESUNSPOR,KOCAELİSPOR,1,4,tff_display_regular_league,249652,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-26,13:30,3199,3591,AHLATCI ÇORUM FK,ALTAY,3,0,tff_display_regular_league,249648,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-26,16:00,3610,2861,EYÜPSPOR,MANİSA FUTBOL KULÜBÜ,2,1,tff_display_regular_league,249650,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-26,19:00,3688,2744,GÖZTEPE A.Ş.,TUZLASPOR A.Ş.,2,0,tff_display_regular_league,249651,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,13,2023-11-27,20:00,3606,6,GENÇLERBİRLİĞİ,ANKARA KEÇİÖRENGÜCÜ,1,1,tff_display_regular_league,249644,https://www.tff.org/Default.aspx?pageID=1649&hafta=13
+Türkiye 1. Lig,2023-24,14,2023-12-01,20:00,3605,3199,ADANASPOR A.Ş.,AHLATCI ÇORUM FK,0,3,tff_display_regular_league,249653,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-01,20:00,132,3661,KOCAELİSPOR,ÜMRANİYESPOR,0,3,tff_display_regular_league,249657,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-02,13:30,6,3594,ANKARA KEÇİÖRENGÜCÜ,SAKARYASPOR A.Ş.,1,3,tff_display_regular_league,249656,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-02,13:30,2744,130,TUZLASPOR A.Ş.,TEKSÜT BANDIRMA SPOR,1,1,tff_display_regular_league,249658,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-02,16:00,3593,3610,BOLUSPOR,EYÜPSPOR,0,3,tff_display_regular_league,249655,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-02,19:00,31,4824,ASTOR ENERJİ ŞANLIURFASPOR,BODRUM FK,0,2,tff_display_regular_league,249654,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-03,13:30,2861,3591,MANİSA FUTBOL KULÜBÜ,ALTAY,3,0,tff_display_regular_league,249661,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-03,16:00,4123,3606,ERZURUMSPOR FK,GENÇLERBİRLİĞİ,1,1,tff_display_regular_league,249659,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,14,2023-12-03,19:00,3688,3629,GÖZTEPE A.Ş.,BITEXEN GİRESUNSPOR,3,0,tff_display_regular_league,249660,https://www.tff.org/Default.aspx?pageID=1649&hafta=14
+Türkiye 1. Lig,2023-24,15,2023-12-09,13:30,4824,2744,BODRUM FK,TUZLASPOR A.Ş.,1,1,tff_display_regular_league,249665,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-09,13:30,130,132,TEKSÜT BANDIRMA SPOR,KOCAELİSPOR,0,3,tff_display_regular_league,249667,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-09,16:00,3661,6,ÜMRANİYESPOR,ANKARA KEÇİÖRENGÜCÜ,2,0,tff_display_regular_league,249664,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-09,19:00,3594,3629,SAKARYASPOR A.Ş.,BITEXEN GİRESUNSPOR,3,1,tff_display_regular_league,249663,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-10,13:30,3199,4123,AHLATCI ÇORUM FK,ERZURUMSPOR FK,4,1,tff_display_regular_league,249666,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-10,13:30,2861,3605,MANİSA FUTBOL KULÜBÜ,ADANASPOR A.Ş.,1,1,tff_display_regular_league,249670,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-10,16:00,3606,3688,GENÇLERBİRLİĞİ,GÖZTEPE A.Ş.,0,3,tff_display_regular_league,249662,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-10,19:00,3610,31,EYÜPSPOR,ASTOR ENERJİ ŞANLIURFASPOR,4,0,tff_display_regular_league,249668,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,15,2023-12-11,20:00,3591,3593,ALTAY,BOLUSPOR,0,1,tff_display_regular_league,249669,https://www.tff.org/Default.aspx?pageID=1649&hafta=15
+Türkiye 1. Lig,2023-24,16,2023-12-19,14:00,2744,3594,TUZLASPOR A.Ş.,SAKARYASPOR A.Ş.,1,3,tff_display_regular_league,249676,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-19,17:00,3629,3606,BITEXEN GİRESUNSPOR,GENÇLERBİRLİĞİ,0,1,tff_display_regular_league,249679,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-19,20:00,132,4824,KOCAELİSPOR,BODRUM FK,1,1,tff_display_regular_league,249675,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-20,14:00,6,130,ANKARA KEÇİÖRENGÜCÜ,TEKSÜT BANDIRMA SPOR,1,3,tff_display_regular_league,249674,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-20,14:00,4123,3661,ERZURUMSPOR FK,ÜMRANİYESPOR,1,1,tff_display_regular_league,249677,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-20,17:00,3605,3591,ADANASPOR A.Ş.,ALTAY,0,1,tff_display_regular_league,249671,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-20,20:00,3688,3610,GÖZTEPE A.Ş.,EYÜPSPOR,5,1,tff_display_regular_league,249678,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-21,14:00,3593,2861,BOLUSPOR,MANİSA FUTBOL KULÜBÜ,1,0,tff_display_regular_league,249673,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,16,2023-12-21,17:00,31,3199,ASTOR ENERJİ ŞANLIURFASPOR,AHLATCI ÇORUM FK,1,1,tff_display_regular_league,249672,https://www.tff.org/Default.aspx?pageID=1649&hafta=16
+Türkiye 1. Lig,2023-24,17,2023-12-23,13:30,3606,2744,GENÇLERBİRLİĞİ,TUZLASPOR A.Ş.,0,2,tff_display_regular_league,249680,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-23,19:00,3594,132,SAKARYASPOR A.Ş.,KOCAELİSPOR,3,1,tff_display_regular_league,249681,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-24,13:30,4824,3688,BODRUM FK,GÖZTEPE A.Ş.,3,0,tff_display_regular_league,249683,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-24,13:30,130,3605,TEKSÜT BANDIRMA SPOR,ADANASPOR A.Ş.,2,3,tff_display_regular_league,249685,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-24,16:00,3661,3629,ÜMRANİYESPOR,BITEXEN GİRESUNSPOR,2,1,tff_display_regular_league,249682,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-24,19:00,3591,6,ALTAY,ANKARA KEÇİÖRENGÜCÜ,2,1,tff_display_regular_league,249687,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-25,14:00,2861,31,MANİSA FUTBOL KULÜBÜ,ASTOR ENERJİ ŞANLIURFASPOR,1,1,tff_display_regular_league,249688,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-25,17:00,3199,3593,AHLATCI ÇORUM FK,BOLUSPOR,2,0,tff_display_regular_league,249684,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,17,2023-12-25,20:00,3610,4123,EYÜPSPOR,ERZURUMSPOR FK,3,0,tff_display_regular_league,249686,https://www.tff.org/Default.aspx?pageID=1649&hafta=17
+Türkiye 1. Lig,2023-24,18,2024-01-12,20:00,3594,3688,SAKARYASPOR A.Ş.,GÖZTEPE A.Ş.,1,2,tff_display_regular_league,249696,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-13,13:30,130,4123,TEKSÜT BANDIRMA SPOR,ERZURUMSPOR FK,0,0,tff_display_regular_league,249695,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-13,13:30,4824,3629,BODRUM FK,BITEXEN GİRESUNSPOR,4,0,tff_display_regular_league,249697,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-13,16:00,3605,3593,ADANASPOR A.Ş.,BOLUSPOR,1,1,tff_display_regular_league,249691,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-13,19:00,3610,6,EYÜPSPOR,ANKARA KEÇİÖRENGÜCÜ,2,0,tff_display_regular_league,249692,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-14,13:30,2861,132,MANİSA FUTBOL KULÜBÜ,KOCAELİSPOR,2,1,tff_display_regular_league,249693,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-14,16:00,3199,2744,AHLATCI ÇORUM FK,TUZLASPOR A.Ş.,2,1,tff_display_regular_league,249694,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-14,19:00,3661,3606,ÜMRANİYESPOR,GENÇLERBİRLİĞİ,1,1,tff_display_regular_league,249689,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,18,2024-01-15,20:00,3591,31,ALTAY,ASTOR ENERJİ ŞANLIURFASPOR,1,0,tff_display_regular_league,249690,https://www.tff.org/Default.aspx?pageID=1649&hafta=18
+Türkiye 1. Lig,2023-24,19,2024-01-19,20:00,3629,3199,BITEXEN GİRESUNSPOR,AHLATCI ÇORUM FK,0,3,tff_display_regular_league,249702,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-20,13:30,4123,4824,ERZURUMSPOR FK,BODRUM FK,1,0,tff_display_regular_league,249701,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-20,16:00,3593,130,BOLUSPOR,TEKSÜT BANDIRMA SPOR,2,1,tff_display_regular_league,249703,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-20,19:00,132,3610,KOCAELİSPOR,EYÜPSPOR,2,1,tff_display_regular_league,249704,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-21,13:30,2744,3591,TUZLASPOR A.Ş.,ALTAY,2,0,tff_display_regular_league,249705,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-21,13:30,6,2861,ANKARA KEÇİÖRENGÜCÜ,MANİSA FUTBOL KULÜBÜ,1,1,tff_display_regular_league,249706,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-21,16:00,31,3605,ASTOR ENERJİ ŞANLIURFASPOR,ADANASPOR A.Ş.,4,0,tff_display_regular_league,249698,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-21,19:00,3606,3594,GENÇLERBİRLİĞİ,SAKARYASPOR A.Ş.,3,1,tff_display_regular_league,249699,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,19,2024-01-22,20:00,3688,3661,GÖZTEPE A.Ş.,ÜMRANİYESPOR,4,1,tff_display_regular_league,249700,https://www.tff.org/Default.aspx?pageID=1649&hafta=19
+Türkiye 1. Lig,2023-24,20,2024-01-26,20:00,3605,6,ADANASPOR A.Ş.,ANKARA KEÇİÖRENGÜCÜ,1,2,tff_display_regular_league,249710,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-27,13:30,2861,4123,MANİSA FUTBOL KULÜBÜ,ERZURUMSPOR FK,0,2,tff_display_regular_league,249713,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-27,16:00,3199,3688,AHLATCI ÇORUM FK,GÖZTEPE A.Ş.,1,1,tff_display_regular_league,249714,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-27,19:00,3610,2744,EYÜPSPOR,TUZLASPOR A.Ş.,4,0,tff_display_regular_league,249712,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-28,13:30,4824,3606,BODRUM FK,GENÇLERBİRLİĞİ,1,0,tff_display_regular_league,249707,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-28,13:30,130,3629,TEKSÜT BANDIRMA SPOR,BITEXEN GİRESUNSPOR,6,0,tff_display_regular_league,249715,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-28,16:00,3661,3594,ÜMRANİYESPOR,SAKARYASPOR A.Ş.,1,1,tff_display_regular_league,249708,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-28,19:00,3591,132,ALTAY,KOCAELİSPOR,0,2,tff_display_regular_league,249711,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,20,2024-01-29,20:00,31,3593,ASTOR ENERJİ ŞANLIURFASPOR,BOLUSPOR,0,1,tff_display_regular_league,249709,https://www.tff.org/Default.aspx?pageID=1649&hafta=20
+Türkiye 1. Lig,2023-24,21,2024-02-02,20:00,3594,130,SAKARYASPOR A.Ş.,TEKSÜT BANDIRMA SPOR,1,0,tff_display_regular_league,249721,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-03,13:30,6,3593,ANKARA KEÇİÖRENGÜCÜ,BOLUSPOR,1,2,tff_display_regular_league,249718,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-03,13:30,3661,4824,ÜMRANİYESPOR,BODRUM FK,1,2,tff_display_regular_league,249719,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-03,16:00,132,3605,KOCAELİSPOR,ADANASPOR A.Ş.,1,0,tff_display_regular_league,249716,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-03,19:00,3688,3591,GÖZTEPE A.Ş.,ALTAY,4,0,tff_display_regular_league,249723,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-04,13:30,4123,31,ERZURUMSPOR FK,ASTOR ENERJİ ŞANLIURFASPOR,2,0,tff_display_regular_league,249717,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-04,13:30,2744,2861,TUZLASPOR A.Ş.,MANİSA FUTBOL KULÜBÜ,2,1,tff_display_regular_league,249724,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-04,16:00,3606,3199,GENÇLERBİRLİĞİ,AHLATCI ÇORUM FK,0,0,tff_display_regular_league,249720,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,21,2024-02-04,19:00,3629,3610,BITEXEN GİRESUNSPOR,EYÜPSPOR,0,0,tff_display_regular_league,249722,https://www.tff.org/Default.aspx?pageID=1649&hafta=21
+Türkiye 1. Lig,2023-24,22,2024-02-09,20:00,3199,3661,AHLATCI ÇORUM FK,ÜMRANİYESPOR,0,1,tff_display_regular_league,249727,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-10,13:30,4824,3594,BODRUM FK,SAKARYASPOR A.Ş.,0,0,tff_display_regular_league,249726,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-10,16:00,31,6,ASTOR ENERJİ ŞANLIURFASPOR,ANKARA KEÇİÖRENGÜCÜ,0,1,tff_display_regular_league,249728,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-10,19:00,3591,4123,ALTAY,ERZURUMSPOR FK,0,0,tff_display_regular_league,249731,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-11,13:30,3605,2744,ADANASPOR A.Ş.,TUZLASPOR A.Ş.,2,1,tff_display_regular_league,249730,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-11,13:30,130,3688,TEKSÜT BANDIRMA SPOR,GÖZTEPE A.Ş.,0,2,tff_display_regular_league,249732,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-11,16:00,3593,132,BOLUSPOR,KOCAELİSPOR,1,1,tff_display_regular_league,249729,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-11,19:00,2861,3629,MANİSA FUTBOL KULÜBÜ,BITEXEN GİRESUNSPOR,2,0,tff_display_regular_league,249733,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,22,2024-02-12,20:00,3610,3606,EYÜPSPOR,GENÇLERBİRLİĞİ,1,0,tff_display_regular_league,249725,https://www.tff.org/Default.aspx?pageID=1649&hafta=22
+Türkiye 1. Lig,2023-24,23,2024-02-16,20:00,3688,2861,GÖZTEPE A.Ş.,MANİSA FUTBOL KULÜBÜ,0,0,tff_display_regular_league,249742,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-17,13:30,2744,3593,TUZLASPOR A.Ş.,BOLUSPOR,1,2,tff_display_regular_league,249736,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-17,16:00,3629,6,BITEXEN GİRESUNSPOR,ANKARA KEÇİÖRENGÜCÜ,0,1,tff_display_regular_league,249737,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-17,19:00,132,31,KOCAELİSPOR,ASTOR ENERJİ ŞANLIURFASPOR,0,1,tff_display_regular_league,249735,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-18,13:30,4123,3605,ERZURUMSPOR FK,ADANASPOR A.Ş.,1,0,tff_display_regular_league,249734,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-18,13:30,4824,3591,BODRUM FK,ALTAY,3,0,tff_display_regular_league,249741,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-18,16:00,3594,3199,SAKARYASPOR A.Ş.,AHLATCI ÇORUM FK,3,1,tff_display_regular_league,249738,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-18,19:00,3661,3610,ÜMRANİYESPOR,EYÜPSPOR,1,3,tff_display_regular_league,249740,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,23,2024-02-19,14:00,3606,130,GENÇLERBİRLİĞİ,TEKSÜT BANDIRMA SPOR,0,1,tff_display_regular_league,249739,https://www.tff.org/Default.aspx?pageID=1649&hafta=23
+Türkiye 1. Lig,2023-24,24,2024-02-23,20:00,3591,3629,ALTAY,BITEXEN GİRESUNSPOR,1,0,tff_display_regular_league,249751,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-24,13:30,130,3661,TEKSÜT BANDIRMA SPOR,ÜMRANİYESPOR,4,1,tff_display_regular_league,249745,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-24,16:00,3199,4824,AHLATCI ÇORUM FK,BODRUM FK,2,1,tff_display_regular_league,249746,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-24,19:00,3605,3688,ADANASPOR A.Ş.,GÖZTEPE A.Ş.,0,3,tff_display_regular_league,249750,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-25,13:30,6,132,ANKARA KEÇİÖRENGÜCÜ,KOCAELİSPOR,2,2,tff_display_regular_league,249747,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-25,13:30,3593,4123,BOLUSPOR,ERZURUMSPOR FK,1,0,tff_display_regular_league,249749,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-25,16:00,2861,3606,MANİSA FUTBOL KULÜBÜ,GENÇLERBİRLİĞİ,1,1,tff_display_regular_league,249743,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-25,19:00,3610,3594,EYÜPSPOR,SAKARYASPOR A.Ş.,3,2,tff_display_regular_league,249744,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,24,2024-02-26,20:00,31,2744,ASTOR ENERJİ ŞANLIURFASPOR,TUZLASPOR A.Ş.,0,0,tff_display_regular_league,249748,https://www.tff.org/Default.aspx?pageID=1649&hafta=24
+Türkiye 1. Lig,2023-24,25,2024-03-01,20:00,3661,3591,ÜMRANİYESPOR,ALTAY,2,0,tff_display_regular_league,249759,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-02,13:30,2744,6,TUZLASPOR A.Ş.,ANKARA KEÇİÖRENGÜCÜ,1,1,tff_display_regular_league,249755,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-02,13:30,4824,3610,BODRUM FK,EYÜPSPOR,0,1,tff_display_regular_league,249758,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-02,16:00,4123,132,ERZURUMSPOR FK,KOCAELİSPOR,0,0,tff_display_regular_league,249756,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-02,19:00,3594,2861,SAKARYASPOR A.Ş.,MANİSA FUTBOL KULÜBÜ,2,0,tff_display_regular_league,249760,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-03,13:30,3629,3605,BITEXEN GİRESUNSPOR,ADANASPOR A.Ş.,0,1,tff_display_regular_league,249752,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-03,16:00,3688,3593,GÖZTEPE A.Ş.,BOLUSPOR,2,0,tff_display_regular_league,249754,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-03,19:00,3199,130,AHLATCI ÇORUM FK,TEKSÜT BANDIRMA SPOR,0,0,tff_display_regular_league,249757,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,25,2024-03-04,14:00,3606,31,GENÇLERBİRLİĞİ,ASTOR ENERJİ ŞANLIURFASPOR,1,1,tff_display_regular_league,249753,https://www.tff.org/Default.aspx?pageID=1649&hafta=25
+Türkiye 1. Lig,2023-24,26,2024-03-08,20:00,3593,3629,BOLUSPOR,BITEXEN GİRESUNSPOR,2,1,tff_display_regular_league,249769,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-09,13:30,130,4824,TEKSÜT BANDIRMA SPOR,BODRUM FK,0,0,tff_display_regular_league,249764,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-09,16:00,3605,3594,ADANASPOR A.Ş.,SAKARYASPOR A.Ş.,0,0,tff_display_regular_league,249762,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-09,19:00,3610,3199,EYÜPSPOR,AHLATCI ÇORUM FK,0,1,tff_display_regular_league,249765,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-10,13:30,3591,3606,ALTAY,GENÇLERBİRLİĞİ,0,4,tff_display_regular_league,249761,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-10,13:30,6,4123,ANKARA KEÇİÖRENGÜCÜ,ERZURUMSPOR FK,0,2,tff_display_regular_league,249767,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-10,16:00,31,3688,ASTOR ENERJİ ŞANLIURFASPOR,GÖZTEPE A.Ş.,0,1,tff_display_regular_league,249768,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-10,19:00,132,2744,KOCAELİSPOR,TUZLASPOR A.Ş.,1,2,tff_display_regular_league,249766,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,26,2024-03-11,20:30,2861,3661,MANİSA FUTBOL KULÜBÜ,ÜMRANİYESPOR,3,2,tff_display_regular_league,249763,https://www.tff.org/Default.aspx?pageID=1649&hafta=26
+Türkiye 1. Lig,2023-24,27,2024-03-15,20:30,3606,132,GENÇLERBİRLİĞİ,KOCAELİSPOR,2,0,tff_display_regular_league,249774,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-16,13:30,130,3610,TEKSÜT BANDIRMA SPOR,EYÜPSPOR,2,3,tff_display_regular_league,249776,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-16,16:00,3199,2861,AHLATCI ÇORUM FK,MANİSA FUTBOL KULÜBÜ,4,3,tff_display_regular_league,249778,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-16,20:30,3688,6,GÖZTEPE A.Ş.,ANKARA KEÇİÖRENGÜCÜ,0,0,tff_display_regular_league,249773,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-17,13:30,4824,3593,BODRUM FK,BOLUSPOR,1,1,tff_display_regular_league,249772,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-17,13:30,4123,2744,ERZURUMSPOR FK,TUZLASPOR A.Ş.,1,0,tff_display_regular_league,249775,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-17,16:00,3661,3605,ÜMRANİYESPOR,ADANASPOR A.Ş.,2,0,tff_display_regular_league,249770,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-17,16:00,3629,31,BITEXEN GİRESUNSPOR,ASTOR ENERJİ ŞANLIURFASPOR,0,6,tff_display_regular_league,249771,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,27,2024-03-17,20:30,3594,3591,SAKARYASPOR A.Ş.,ALTAY,2,0,tff_display_regular_league,249777,https://www.tff.org/Default.aspx?pageID=1649&hafta=27
+Türkiye 1. Lig,2023-24,28,2024-04-02,14:00,31,3594,ASTOR ENERJİ ŞANLIURFASPOR,SAKARYASPOR A.Ş.,2,0,tff_display_regular_league,249780,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-02,14:00,6,3199,ANKARA KEÇİÖRENGÜCÜ,AHLATCI ÇORUM FK,1,2,tff_display_regular_league,249783,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-02,17:00,3593,3606,BOLUSPOR,GENÇLERBİRLİĞİ,1,2,tff_display_regular_league,249779,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-02,20:30,2861,4824,MANİSA FUTBOL KULÜBÜ,BODRUM FK,0,1,tff_display_regular_league,249782,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-03,14:00,2744,3661,TUZLASPOR A.Ş.,ÜMRANİYESPOR,1,1,tff_display_regular_league,249781,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-03,17:00,3605,3610,ADANASPOR A.Ş.,EYÜPSPOR,1,0,tff_display_regular_league,249785,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-03,20:30,3591,130,ALTAY,TEKSÜT BANDIRMA SPOR,0,6,tff_display_regular_league,249784,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-03,20:30,132,3688,KOCAELİSPOR,GÖZTEPE A.Ş.,3,2,tff_display_regular_league,249786,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,28,2024-04-04,20:30,4123,3629,ERZURUMSPOR FK,BITEXEN GİRESUNSPOR,2,1,tff_display_regular_league,249787,https://www.tff.org/Default.aspx?pageID=1649&hafta=28
+Türkiye 1. Lig,2023-24,29,2024-04-06,13:30,4824,6,BODRUM FK,ANKARA KEÇİÖRENGÜCÜ,0,0,tff_display_regular_league,249791,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-06,16:00,3661,31,ÜMRANİYESPOR,ASTOR ENERJİ ŞANLIURFASPOR,0,1,tff_display_regular_league,249789,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-06,20:30,3594,3593,SAKARYASPOR A.Ş.,BOLUSPOR,2,0,tff_display_regular_league,249790,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-07,13:30,3199,132,AHLATCI ÇORUM FK,KOCAELİSPOR,1,1,tff_display_regular_league,249792,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-07,13:30,130,2861,TEKSÜT BANDIRMA SPOR,MANİSA FUTBOL KULÜBÜ,1,1,tff_display_regular_league,249796,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-07,16:00,3606,3605,GENÇLERBİRLİĞİ,ADANASPOR A.Ş.,1,1,tff_display_regular_league,249788,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-07,16:00,3610,3591,EYÜPSPOR,ALTAY,4,1,tff_display_regular_league,249795,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-08,17:00,3629,2744,BITEXEN GİRESUNSPOR,TUZLASPOR A.Ş.,0,3,tff_display_regular_league,249793,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,29,2024-04-08,20:30,3688,4123,GÖZTEPE A.Ş.,ERZURUMSPOR FK,3,0,tff_display_regular_league,249794,https://www.tff.org/Default.aspx?pageID=1649&hafta=29
+Türkiye 1. Lig,2023-24,30,2024-04-12,20:00,2861,3610,MANİSA FUTBOL KULÜBÜ,EYÜPSPOR,2,2,tff_display_regular_league,249803,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-13,13:30,6,3606,ANKARA KEÇİÖRENGÜCÜ,GENÇLERBİRLİĞİ,2,1,tff_display_regular_league,249797,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-13,16:00,3593,3661,BOLUSPOR,ÜMRANİYESPOR,1,0,tff_display_regular_league,249799,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-13,19:00,3591,3199,ALTAY,AHLATCI ÇORUM FK,1,3,tff_display_regular_league,249801,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-14,13:30,2744,3688,TUZLASPOR A.Ş.,GÖZTEPE A.Ş.,1,1,tff_display_regular_league,249804,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-14,16:00,31,130,ASTOR ENERJİ ŞANLIURFASPOR,TEKSÜT BANDIRMA SPOR,1,1,tff_display_regular_league,249802,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-14,19:00,132,3629,KOCAELİSPOR,BITEXEN GİRESUNSPOR,2,0,tff_display_regular_league,249805,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-15,17:00,4123,3594,ERZURUMSPOR FK,SAKARYASPOR A.Ş.,0,0,tff_display_regular_league,249798,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,30,2024-04-15,20:00,3605,4824,ADANASPOR A.Ş.,BODRUM FK,1,1,tff_display_regular_league,249800,https://www.tff.org/Default.aspx?pageID=1649&hafta=30
+Türkiye 1. Lig,2023-24,31,2024-04-19,20:00,3591,2861,ALTAY,MANİSA FUTBOL KULÜBÜ,0,2,tff_display_regular_league,249814,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-20,13:30,130,2744,TEKSÜT BANDIRMA SPOR,TUZLASPOR A.Ş.,1,1,tff_display_regular_league,249811,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-20,16:00,3629,3688,BITEXEN GİRESUNSPOR,GÖZTEPE A.Ş.,0,3,tff_display_regular_league,249813,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-20,19:00,3610,3593,EYÜPSPOR,BOLUSPOR,0,0,tff_display_regular_league,249808,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-21,13:30,4824,31,BODRUM FK,ASTOR ENERJİ ŞANLIURFASPOR,2,1,tff_display_regular_league,249807,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-21,16:00,3199,3605,AHLATCI ÇORUM FK,ADANASPOR A.Ş.,2,0,tff_display_regular_league,249806,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-21,16:00,3606,4123,GENÇLERBİRLİĞİ,ERZURUMSPOR FK,2,0,tff_display_regular_league,249812,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-21,19:00,3594,6,SAKARYASPOR A.Ş.,ANKARA KEÇİÖRENGÜCÜ,2,1,tff_display_regular_league,249809,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,31,2024-04-22,20:00,3661,132,ÜMRANİYESPOR,KOCAELİSPOR,1,0,tff_display_regular_league,249810,https://www.tff.org/Default.aspx?pageID=1649&hafta=31
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,3629,3594,BITEXEN GİRESUNSPOR,SAKARYASPOR A.Ş.,2,3,tff_display_regular_league,249816,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,6,3661,ANKARA KEÇİÖRENGÜCÜ,ÜMRANİYESPOR,4,2,tff_display_regular_league,249817,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,2744,4824,TUZLASPOR A.Ş.,BODRUM FK,0,0,tff_display_regular_league,249818,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,4123,3199,ERZURUMSPOR FK,AHLATCI ÇORUM FK,2,1,tff_display_regular_league,249819,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,132,130,KOCAELİSPOR,TEKSÜT BANDIRMA SPOR,3,1,tff_display_regular_league,249820,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,31,3610,ASTOR ENERJİ ŞANLIURFASPOR,EYÜPSPOR,1,3,tff_display_regular_league,249821,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,3593,3591,BOLUSPOR,ALTAY,3,1,tff_display_regular_league,249822,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:00,3605,2861,ADANASPOR A.Ş.,MANİSA FUTBOL KULÜBÜ,1,1,tff_display_regular_league,249823,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,32,2024-04-28,16:04,3688,3606,GÖZTEPE A.Ş.,GENÇLERBİRLİĞİ,2,0,tff_display_regular_league,249815,https://www.tff.org/Default.aspx?pageID=1649&hafta=32
+Türkiye 1. Lig,2023-24,33,2024-05-04,19:00,3610,3688,EYÜPSPOR,GÖZTEPE A.Ş.,0,3,tff_display_regular_league,249831,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,3591,3605,ALTAY,ADANASPOR A.Ş.,0,2,tff_display_regular_league,249824,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,3199,31,AHLATCI ÇORUM FK,ASTOR ENERJİ ŞANLIURFASPOR,1,1,tff_display_regular_league,249825,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,2861,3593,MANİSA FUTBOL KULÜBÜ,BOLUSPOR,1,0,tff_display_regular_league,249826,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,130,6,TEKSÜT BANDIRMA SPOR,ANKARA KEÇİÖRENGÜCÜ,2,1,tff_display_regular_league,249827,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,4824,132,BODRUM FK,KOCAELİSPOR,3,0,tff_display_regular_league,249828,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,3594,2744,SAKARYASPOR A.Ş.,TUZLASPOR A.Ş.,0,2,tff_display_regular_league,249829,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,3661,4123,ÜMRANİYESPOR,ERZURUMSPOR FK,2,0,tff_display_regular_league,249830,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,33,2024-05-05,16:00,3606,3629,GENÇLERBİRLİĞİ,BITEXEN GİRESUNSPOR,1,0,tff_display_regular_league,249832,https://www.tff.org/Default.aspx?pageID=1649&hafta=33
+Türkiye 1. Lig,2023-24,34,2024-05-10,14:00,6,3591,ANKARA KEÇİÖRENGÜCÜ,ALTAY,1,1,tff_display_regular_league,249840,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-10,17:00,3629,3661,BITEXEN GİRESUNSPOR,ÜMRANİYESPOR,1,2,tff_display_regular_league,249835,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-11,16:00,2744,3606,TUZLASPOR A.Ş.,GENÇLERBİRLİĞİ,1,1,tff_display_regular_league,249833,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-11,16:00,132,3594,KOCAELİSPOR,SAKARYASPOR A.Ş.,0,2,tff_display_regular_league,249834,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-11,16:00,3688,4824,GÖZTEPE A.Ş.,BODRUM FK,1,1,tff_display_regular_league,249836,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-11,16:00,3593,3199,BOLUSPOR,AHLATCI ÇORUM FK,2,1,tff_display_regular_league,249837,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-11,16:00,3605,130,ADANASPOR A.Ş.,TEKSÜT BANDIRMA SPOR,1,0,tff_display_regular_league,249838,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-11,16:00,4123,3610,ERZURUMSPOR FK,EYÜPSPOR,0,4,tff_display_regular_league,249839,https://www.tff.org/Default.aspx?pageID=1649&hafta=34
+Türkiye 1. Lig,2023-24,34,2024-05-11,16:00,31,2861,ASTOR ENERJİ ŞANLIURFASPOR,MANİSA FUTBOL KULÜBÜ,2,0,tff_display_regular_league,249841,https://www.tff.org/Default.aspx?pageID=1649&hafta=34

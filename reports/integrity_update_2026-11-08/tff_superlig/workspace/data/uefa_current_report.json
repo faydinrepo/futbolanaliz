@@ -1,0 +1,69 @@
+{
+  "as_of_utc_date": "2026-10-29",
+  "licence": "ODbL",
+  "source_files": {
+    "UEFA Champions League": {
+      "source_url": "https://api.openligadb.de/getmatchdata/ucl/2026",
+      "sha256": "4e902824241cf01f0e30cbfbc423a16ee3dd6ac8947406fca23df400ba29f784",
+      "retrieved_utc": "2026-10-29T09:50:00.099383+00:00"
+    },
+    "UEFA Europa League": {
+      "source_url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+      "sha256": "2c88669ac779d017c8fe5615a08921111304ab3de3d2f38f771c8f7cf6db1bb0",
+      "retrieved_utc": "2026-10-29T09:50:00.894953+00:00"
+    },
+    "UEFA Conference League": {
+      "source_url": "https://api.openligadb.de/getmatchdata/uecl2026/2026",
+      "sha256": "ce0bff2a2e639425866f24b8a0694b57723cfbc3d7bf73a4e6745d1fbe705706",
+      "retrieved_utc": "2026-10-29T09:50:01.630517+00:00"
+    }
+  },
+  "output_sha256": "03e23e30a6ee037f5eda508c540a51006d582114fbf663ea5ebd96bc81de1e47",
+  "fixtures": 396,
+  "finished": 126,
+  "anomalies": [
+    {
+      "competition": "UEFA Europa League",
+      "match_id": 87778,
+      "status": "score_conflict",
+      "reported_finals": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "competition": "UEFA Champions League",
+      "fixtures": 144,
+      "finished": 54,
+      "scheduled": 90,
+      "dated_on_or_before_as_of_without_score": 0
+    },
+    {
+      "competition": "UEFA Europa League",
+      "fixtures": 144,
+      "finished": 53,
+      "scheduled": 90,
+      "dated_on_or_before_as_of_without_score": 1
+    },
+    {
+      "competition": "UEFA Conference League",
+      "fixtures": 108,
+      "finished": 19,
+      "scheduled": 89,
+      "dated_on_or_before_as_of_without_score": 17
+    }
+  ],
+  "limitations": [
+    "Community-entered scores are not independently verified in this snapshot.",
+    "Only current league-phase fixture lists were returned; knockout rounds are absent.",
+    "Not used in the six-domestic-league goal model."
+  ]
+}

@@ -1,0 +1,1 @@
+evaluation_id,file,forecast_sha256,model,model_sha256,league,season,home,away,date,generated_at,horizon,status,reason,identity_basis,goals_home,goals_away,result_source,metrics

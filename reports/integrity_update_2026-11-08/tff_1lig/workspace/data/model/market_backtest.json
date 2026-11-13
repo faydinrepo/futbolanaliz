@@ -1,0 +1,427 @@
+{
+  "validation_season": "2024-25",
+  "test_season": "2025-26",
+  "baseline": "Validation-season league frequency with one pseudo-count per selection",
+  "markets": {
+    "Bundesliga": {
+      "result": {
+        "test_matches": 306,
+        "selections": 3,
+        "model_log_loss": 0.97409,
+        "baseline_log_loss": 1.07697,
+        "model_brier": 0.57577,
+        "baseline_brier": 0.65259
+      },
+      "total_goals_2_5": {
+        "test_matches": 306,
+        "selections": 2,
+        "model_log_loss": 0.65632,
+        "baseline_log_loss": 0.65832,
+        "model_brier": 0.46549,
+        "baseline_brier": 0.4655
+      },
+      "both_teams_score": {
+        "test_matches": 306,
+        "selections": 2,
+        "model_log_loss": 0.68182,
+        "baseline_log_loss": 0.67025,
+        "model_brier": 0.48861,
+        "baseline_brier": 0.47721
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 306,
+        "selections": 6,
+        "model_log_loss": 1.59516,
+        "baseline_log_loss": 1.69529,
+        "model_brier": 0.75227,
+        "baseline_brier": 0.79898
+      },
+      "result_and_btts": {
+        "test_matches": 306,
+        "selections": 6,
+        "model_log_loss": 1.61541,
+        "baseline_log_loss": 1.71774,
+        "model_brier": 0.78054,
+        "baseline_brier": 0.8136
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 306,
+        "selections": 4,
+        "model_log_loss": 1.20384,
+        "baseline_log_loss": 1.21352,
+        "model_brier": 0.66118,
+        "baseline_brier": 0.65629
+      }
+    },
+    "Championship": {
+      "result": {
+        "test_matches": 552,
+        "selections": 3,
+        "model_log_loss": 1.06546,
+        "baseline_log_loss": 1.08983,
+        "model_brier": 0.64363,
+        "baseline_brier": 0.66032
+      },
+      "total_goals_2_5": {
+        "test_matches": 552,
+        "selections": 2,
+        "model_log_loss": 0.70226,
+        "baseline_log_loss": 0.70108,
+        "model_brier": 0.50869,
+        "baseline_brier": 0.50788
+      },
+      "both_teams_score": {
+        "test_matches": 552,
+        "selections": 2,
+        "model_log_loss": 0.68806,
+        "baseline_log_loss": 0.69266,
+        "model_brier": 0.495,
+        "baseline_brier": 0.49951
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 552,
+        "selections": 6,
+        "model_log_loss": 1.69473,
+        "baseline_log_loss": 1.72762,
+        "model_brier": 0.80435,
+        "baseline_brier": 0.81435
+      },
+      "result_and_btts": {
+        "test_matches": 552,
+        "selections": 6,
+        "model_log_loss": 1.72497,
+        "baseline_log_loss": 1.75465,
+        "model_brier": 0.81319,
+        "baseline_brier": 0.82355
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 552,
+        "selections": 4,
+        "model_log_loss": 1.2457,
+        "baseline_log_loss": 1.24307,
+        "model_brier": 0.68506,
+        "baseline_brier": 0.68588
+      }
+    },
+    "La Liga": {
+      "result": {
+        "test_matches": 380,
+        "selections": 3,
+        "model_log_loss": 0.98051,
+        "baseline_log_loss": 1.05077,
+        "model_brier": 0.58179,
+        "baseline_brier": 0.63314
+      },
+      "total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.68295,
+        "baseline_log_loss": 0.69351,
+        "model_brier": 0.49026,
+        "baseline_brier": 0.50036
+      },
+      "both_teams_score": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.68586,
+        "baseline_log_loss": 0.68528,
+        "model_brier": 0.49259,
+        "baseline_brier": 0.49215
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.61507,
+        "baseline_log_loss": 1.69123,
+        "model_brier": 0.76833,
+        "baseline_brier": 0.80215
+      },
+      "result_and_btts": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.61991,
+        "baseline_log_loss": 1.68632,
+        "model_brier": 0.77677,
+        "baseline_brier": 0.80356
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 380,
+        "selections": 4,
+        "model_log_loss": 1.22002,
+        "baseline_log_loss": 1.23248,
+        "model_brier": 0.67457,
+        "baseline_brier": 0.67839
+      }
+    },
+    "Ligue 1": {
+      "result": {
+        "test_matches": 305,
+        "selections": 3,
+        "model_log_loss": 0.99975,
+        "baseline_log_loss": 1.06586,
+        "model_brier": 0.59856,
+        "baseline_brier": 0.64308
+      },
+      "total_goals_2_5": {
+        "test_matches": 305,
+        "selections": 2,
+        "model_log_loss": 0.69506,
+        "baseline_log_loss": 0.6931,
+        "model_brier": 0.50107,
+        "baseline_brier": 0.49994
+      },
+      "both_teams_score": {
+        "test_matches": 305,
+        "selections": 2,
+        "model_log_loss": 0.70228,
+        "baseline_log_loss": 0.70028,
+        "model_brier": 0.50833,
+        "baseline_brier": 0.50706
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 305,
+        "selections": 6,
+        "model_log_loss": 1.66049,
+        "baseline_log_loss": 1.72553,
+        "model_brier": 0.78825,
+        "baseline_brier": 0.81173
+      },
+      "result_and_btts": {
+        "test_matches": 305,
+        "selections": 6,
+        "model_log_loss": 1.68276,
+        "baseline_log_loss": 1.74835,
+        "model_brier": 0.79673,
+        "baseline_brier": 0.81912
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 305,
+        "selections": 4,
+        "model_log_loss": 1.20523,
+        "baseline_log_loss": 1.21249,
+        "model_brier": 0.6689,
+        "baseline_brier": 0.66925
+      }
+    },
+    "Premier League": {
+      "result": {
+        "test_matches": 380,
+        "selections": 3,
+        "model_log_loss": 1.02711,
+        "baseline_log_loss": 1.08467,
+        "model_brier": 0.61651,
+        "baseline_brier": 0.65674
+      },
+      "total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.69607,
+        "baseline_log_loss": 0.68862,
+        "model_brier": 0.50229,
+        "baseline_brier": 0.49548
+      },
+      "both_teams_score": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.68768,
+        "baseline_log_loss": 0.68613,
+        "model_brier": 0.49447,
+        "baseline_brier": 0.493
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.6744,
+        "baseline_log_loss": 1.71919,
+        "model_brier": 0.79257,
+        "baseline_brier": 0.80847
+      },
+      "result_and_btts": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.68847,
+        "baseline_log_loss": 1.75303,
+        "model_brier": 0.79769,
+        "baseline_brier": 0.82122
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 380,
+        "selections": 4,
+        "model_log_loss": 1.23691,
+        "baseline_log_loss": 1.23286,
+        "model_brier": 0.67912,
+        "baseline_brier": 0.67499
+      }
+    },
+    "Serie A": {
+      "result": {
+        "test_matches": 380,
+        "selections": 3,
+        "model_log_loss": 0.99282,
+        "baseline_log_loss": 1.09018,
+        "model_brier": 0.59283,
+        "baseline_brier": 0.66107
+      },
+      "total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.70724,
+        "baseline_log_loss": 0.69069,
+        "model_brier": 0.5126,
+        "baseline_brier": 0.49754
+      },
+      "both_teams_score": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.69495,
+        "baseline_log_loss": 0.69672,
+        "model_brier": 0.50142,
+        "baseline_brier": 0.50358
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.6787,
+        "baseline_log_loss": 1.75405,
+        "model_brier": 0.79575,
+        "baseline_brier": 0.82332
+      },
+      "result_and_btts": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.66241,
+        "baseline_log_loss": 1.76355,
+        "model_brier": 0.78498,
+        "baseline_brier": 0.82448
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 380,
+        "selections": 4,
+        "model_log_loss": 1.20047,
+        "baseline_log_loss": 1.20396,
+        "model_brier": 0.66535,
+        "baseline_brier": 0.66347
+      }
+    },
+    "Süper Lig": {
+      "result": {
+        "test_matches": 306,
+        "selections": 3,
+        "model_log_loss": 1.00104,
+        "baseline_log_loss": 1.09223,
+        "model_brier": 0.59823,
+        "baseline_brier": 0.66207
+      },
+      "total_goals_2_5": {
+        "test_matches": 306,
+        "selections": 2,
+        "model_log_loss": 0.68809,
+        "baseline_log_loss": 0.69247,
+        "model_brier": 0.49496,
+        "baseline_brier": 0.49932
+      },
+      "both_teams_score": {
+        "test_matches": 306,
+        "selections": 2,
+        "model_log_loss": 0.7012,
+        "baseline_log_loss": 0.68963,
+        "model_brier": 0.50787,
+        "baseline_brier": 0.49648
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 306,
+        "selections": 6,
+        "model_log_loss": 1.60644,
+        "baseline_log_loss": 1.6989,
+        "model_brier": 0.76222,
+        "baseline_brier": 0.80692
+      },
+      "result_and_btts": {
+        "test_matches": 306,
+        "selections": 6,
+        "model_log_loss": 1.68673,
+        "baseline_log_loss": 1.76845,
+        "model_brier": 0.80079,
+        "baseline_brier": 0.82732
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 306,
+        "selections": 4,
+        "model_log_loss": 1.2779,
+        "baseline_log_loss": 1.2766,
+        "model_brier": 0.69912,
+        "baseline_brier": 0.69571
+      }
+    },
+    "Türkiye 1. Lig": {
+      "result": {
+        "test_matches": 380,
+        "selections": 3,
+        "model_log_loss": 0.94526,
+        "baseline_log_loss": 1.06736,
+        "model_brier": 0.56136,
+        "baseline_brier": 0.64515
+      },
+      "total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.6626,
+        "baseline_log_loss": 0.69459,
+        "model_brier": 0.47261,
+        "baseline_brier": 0.50145
+      },
+      "both_teams_score": {
+        "test_matches": 380,
+        "selections": 2,
+        "model_log_loss": 0.69556,
+        "baseline_log_loss": 0.70165,
+        "model_brier": 0.50227,
+        "baseline_brier": 0.50845
+      },
+      "result_and_total_goals_2_5": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.52462,
+        "baseline_log_loss": 1.68015,
+        "model_brier": 0.72703,
+        "baseline_brier": 0.8001
+      },
+      "result_and_btts": {
+        "test_matches": 380,
+        "selections": 6,
+        "model_log_loss": 1.61579,
+        "baseline_log_loss": 1.74013,
+        "model_brier": 0.77274,
+        "baseline_brier": 0.81671
+      },
+      "total_goals_2_5_and_btts": {
+        "test_matches": 380,
+        "selections": 4,
+        "model_log_loss": 1.27273,
+        "baseline_log_loss": 1.32306,
+        "model_brier": 0.69874,
+        "baseline_brier": 0.72051
+      }
+    }
+  },
+  "sources": [
+    {
+      "backtest_file": "data/model/backtest_predictions.csv",
+      "backtest_sha256": "8bb2ac345716e77ed7cfde118e7fbeca13a4a37a604f52538bb3b6aa973b29a2",
+      "model_file": "data/model/goal_model.json",
+      "model_sha256": "25bda1cb75ee78a4c84618a57710fc9f2f160fca7efc064e76e739e389925296"
+    },
+    {
+      "backtest_file": "data/model/tff_superlig_backtest.csv",
+      "backtest_sha256": "91dbc4dacecc0c85c64f972a8f6a63c256f0341b5c596cdbf222b6b5a8d72f12",
+      "model_file": "data/model/tff_superlig_model.json",
+      "model_sha256": "55a2321098053fa477222d7737ded8bfb0013730bf7dd349b9eb421c82c66749"
+    },
+    {
+      "backtest_file": "data/model/tff_1lig_backtest.csv",
+      "backtest_sha256": "5f2863a9329cb8c52e8807afc1d15071a47809b53f09077cd61e3a6a63347dc3",
+      "model_file": "data/model/tff_1lig_model.json",
+      "model_sha256": "c3cb95d3d73fb375b1b4a40557b8107d67ad78ef7cc0e50d4834663776bcc9e3"
+    }
+  ]
+}

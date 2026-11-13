@@ -1,0 +1,125 @@
+{
+  "licence": "CC0-1.0, openfootball/champions-league",
+  "licence_url": "https://github.com/openfootball/champions-league/blob/master/LICENSE.md",
+  "scope": "main competition files only; qualifying files excluded",
+  "caveat": "2025-26 Europa League and Conference League main files absent from source",
+  "sources": [
+    {
+      "source_id": "U01",
+      "competition": "UEFA Champions League",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2021-22/cl.txt",
+      "blob_sha": "195d2d7e9a27756bb14230159ea033aa2868f935",
+      "rows": 125,
+      "scored": 125
+    },
+    {
+      "source_id": "U02",
+      "competition": "UEFA Europa League",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2021-22/el.txt",
+      "blob_sha": "4cf11eaf7eb1dac805f9ee22225286ef78db99e4",
+      "rows": 139,
+      "scored": 139
+    },
+    {
+      "source_id": "U03",
+      "competition": "UEFA Conference League",
+      "season": "2021-22",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2021-22/conf.txt",
+      "blob_sha": "cdff9be169e608730127f798fd8eb121d4053f16",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "source_id": "U04",
+      "competition": "UEFA Champions League",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2022-23/cl.txt",
+      "blob_sha": "54beca480faba79aefaa5802c73f759133cf78ec",
+      "rows": 125,
+      "scored": 125
+    },
+    {
+      "source_id": "U05",
+      "competition": "UEFA Europa League",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2022-23/el.txt",
+      "blob_sha": "9b8bdcec84b63a93ab0abb79ef03a89e0a27f57a",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "source_id": "U06",
+      "competition": "UEFA Conference League",
+      "season": "2022-23",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2022-23/conf.txt",
+      "blob_sha": "e80a1a467b9027905fd6aee967664ef99ea567ab",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "source_id": "U07",
+      "competition": "UEFA Champions League",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2023-24/cl.txt",
+      "blob_sha": "00457c1f46d9d9c4d7ebcd4c1a8f15fc3a1037fd",
+      "rows": 125,
+      "scored": 125
+    },
+    {
+      "source_id": "U08",
+      "competition": "UEFA Europa League",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2023-24/el.txt",
+      "blob_sha": "4348bb603d17623fc77a6949666360f4d34f3242",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "source_id": "U09",
+      "competition": "UEFA Conference League",
+      "season": "2023-24",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2023-24/conf.txt",
+      "blob_sha": "cdf8bf64ea8c730a53a5d68101401705466c7b96",
+      "rows": 141,
+      "scored": 141
+    },
+    {
+      "source_id": "U10",
+      "competition": "UEFA Champions League",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2024-25/cl.txt",
+      "blob_sha": "f5f2516114bb4cc3de1b6fd8c58467cb0cd3362f",
+      "rows": 189,
+      "scored": 189
+    },
+    {
+      "source_id": "U11",
+      "competition": "UEFA Europa League",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2024-25/el.txt",
+      "blob_sha": "e607d44d6ec936be86894c76e367c259aba4b271",
+      "rows": 189,
+      "scored": 189
+    },
+    {
+      "source_id": "U12",
+      "competition": "UEFA Conference League",
+      "season": "2024-25",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2024-25/conf.txt",
+      "blob_sha": "91046c6d9f9b13401d40bfc756fd746a32a0a75f",
+      "rows": 153,
+      "scored": 153
+    },
+    {
+      "source_id": "U13",
+      "competition": "UEFA Champions League",
+      "season": "2025-26",
+      "source_url": "https://github.com/openfootball/champions-league/blob/master/2025-26/cl.txt",
+      "blob_sha": "0b794b1f2f396c0fff29f910904fe27ff7b98c7a",
+      "rows": 189,
+      "scored": 189
+    }
+  ]
+}

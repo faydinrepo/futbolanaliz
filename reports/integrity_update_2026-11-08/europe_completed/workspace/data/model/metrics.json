@@ -1,0 +1,197 @@
+{
+  "model": "time_ordered_shrunk_poisson_v1",
+  "train_seasons": [
+    "2021-22",
+    "2022-23",
+    "2023-24"
+  ],
+  "validation_season": "2024-25",
+  "test_season": "2025-26",
+  "selected_on_validation": {
+    "prior_goals": 5.0,
+    "half_life_days": 365.0,
+    "temperature": 1.0,
+    "log_loss": 0.9940502313091742
+  },
+  "validation": {
+    "all": {
+      "matches": 2284,
+      "log_loss": 0.9940502313091742,
+      "baseline_log_loss": 1.0760165757369153,
+      "brier": 0.5942277355241827,
+      "baseline_brier": 0.651365948307773,
+      "score_log_loss": 2.8775050940549396,
+      "total_goals_mae": 1.2906219402963934,
+      "over_2_5_brier": 0.24288285773620452,
+      "both_teams_score_brier": 0.24766623553370234,
+      "pooled_calibration_error": 0.02291033043313117
+    },
+    "leagues": {
+      "Bundesliga": {
+        "matches": 306,
+        "log_loss": 1.0247337344127776,
+        "baseline_log_loss": 1.0898435618282276,
+        "brier": 0.6137356557871905,
+        "baseline_brier": 0.6614295257752556,
+        "score_log_loss": 3.1140214406805287,
+        "total_goals_mae": 1.4328718576972401,
+        "over_2_5_brier": 0.22889861390488359,
+        "both_teams_score_brier": 0.2377905205438805,
+        "pooled_calibration_error": 0.052862955598987856
+      },
+      "Championship": {
+        "matches": 552,
+        "log_loss": 1.0248180389361534,
+        "baseline_log_loss": 1.0707182086024385,
+        "brier": 0.6175727634336808,
+        "baseline_brier": 0.6466626921754616,
+        "score_log_loss": 2.7513125158470797,
+        "total_goals_mae": 1.2275142034821143,
+        "over_2_5_brier": 0.2454119879736926,
+        "both_teams_score_brier": 0.24935127889094175,
+        "pooled_calibration_error": 0.027878464233020275
+      },
+      "La Liga": {
+        "matches": 370,
+        "log_loss": 0.9758518623454027,
+        "baseline_log_loss": 1.0717027561007166,
+        "brier": 0.579121377753771,
+        "baseline_brier": 0.6480134062306723,
+        "score_log_loss": 2.7688310563507508,
+        "total_goals_mae": 1.2573191918341942,
+        "over_2_5_brier": 0.2417188512764805,
+        "both_teams_score_brier": 0.24841400607669858,
+        "pooled_calibration_error": 0.0333670499433551
+      },
+      "Ligue 1": {
+        "matches": 306,
+        "log_loss": 0.9640936864993956,
+        "baseline_log_loss": 1.052910577314856,
+        "brier": 0.5719939644870052,
+        "baseline_brier": 0.6367501563078278,
+        "score_log_loss": 3.0015732579625505,
+        "total_goals_mae": 1.3170537185667812,
+        "over_2_5_brier": 0.24224345674784173,
+        "both_teams_score_brier": 0.24827677341320095,
+        "pooled_calibration_error": 0.020139027003984143
+      },
+      "Premier League": {
+        "matches": 380,
+        "log_loss": 0.9879447745723436,
+        "baseline_log_loss": 1.0818569188729996,
+        "brier": 0.5904162234260849,
+        "baseline_brier": 0.6561098208732624,
+        "score_log_loss": 2.9856603393153023,
+        "total_goals_mae": 1.3452090068161695,
+        "over_2_5_brier": 0.24643881259396147,
+        "both_teams_score_brier": 0.2465122467453288,
+        "pooled_calibration_error": 0.02328572002889648
+      },
+      "Serie A": {
+        "matches": 370,
+        "log_loss": 0.9720156124675206,
+        "baseline_log_loss": 1.0899107900750806,
+        "brier": 0.5806747136408922,
+        "baseline_brier": 0.6606279591878016,
+        "score_log_loss": 2.7651533202689684,
+        "total_goals_mae": 1.2225078957006734,
+        "over_2_5_brier": 0.24871576305479914,
+        "both_teams_score_brier": 0.25325229202352983,
+        "pooled_calibration_error": 0.03178519832236332
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "matches": 2303,
+      "log_loss": 1.0122863990699051,
+      "baseline_log_loss": 1.0749645091078766,
+      "brier": 0.6055833447445683,
+      "baseline_brier": 0.650360085778695,
+      "score_log_loss": 2.8878425939177452,
+      "total_goals_mae": 1.2734550092159234,
+      "over_2_5_brier": 0.24924375541621185,
+      "both_teams_score_brier": 0.24824637330888918,
+      "pooled_calibration_error": 0.016083373209852894
+    },
+    "leagues": {
+      "Bundesliga": {
+        "matches": 306,
+        "log_loss": 0.9740862822777531,
+        "baseline_log_loss": 1.073652134667458,
+        "brier": 0.5757714133274641,
+        "baseline_brier": 0.6498846151640884,
+        "score_log_loss": 3.069358441730571,
+        "total_goals_mae": 1.3665739221158448,
+        "over_2_5_brier": 0.23274469641807158,
+        "both_teams_score_brier": 0.24430367919311297,
+        "pooled_calibration_error": 0.021085935340649502
+      },
+      "Championship": {
+        "matches": 552,
+        "log_loss": 1.0654589139919561,
+        "baseline_log_loss": 1.0832780636724282,
+        "brier": 0.6436328549673177,
+        "baseline_brier": 0.6563036795748316,
+        "score_log_loss": 2.8436476492257214,
+        "total_goals_mae": 1.1884270164487596,
+        "over_2_5_brier": 0.25434316513736926,
+        "both_teams_score_brier": 0.24750174222062452,
+        "pooled_calibration_error": 0.016254155859551027
+      },
+      "La Liga": {
+        "matches": 380,
+        "log_loss": 0.9805119864753239,
+        "baseline_log_loss": 1.0506654785305662,
+        "brier": 0.5817926363994375,
+        "baseline_brier": 0.6329300032091919,
+        "score_log_loss": 2.786252488970499,
+        "total_goals_mae": 1.1811934450676256,
+        "over_2_5_brier": 0.24513111140398985,
+        "both_teams_score_brier": 0.24629594477473835,
+        "pooled_calibration_error": 0.03126844228515371
+      },
+      "Ligue 1": {
+        "matches": 305,
+        "log_loss": 0.9997491208989241,
+        "baseline_log_loss": 1.0641728431387054,
+        "brier": 0.5985578174025848,
+        "baseline_brier": 0.6428736427278279,
+        "score_log_loss": 3.062696899898225,
+        "total_goals_mae": 1.4998011331838026,
+        "over_2_5_brier": 0.2505351240171043,
+        "both_teams_score_brier": 0.2541658853096144,
+        "pooled_calibration_error": 0.02137252731596885
+      },
+      "Premier League": {
+        "matches": 380,
+        "log_loss": 1.0271108125108468,
+        "baseline_log_loss": 1.0828603795026746,
+        "brier": 0.6165055019481256,
+        "baseline_brier": 0.6554784502811776,
+        "score_log_loss": 2.8913453000631524,
+        "total_goals_mae": 1.2518204299392293,
+        "over_2_5_brier": 0.2511429509871415,
+        "both_teams_score_brier": 0.247236642513106,
+        "pooled_calibration_error": 0.031436587862349624
+      },
+      "Serie A": {
+        "matches": 380,
+        "log_loss": 0.9928202859697964,
+        "baseline_log_loss": 1.089009676079159,
+        "brier": 0.5928253359124086,
+        "baseline_brier": 0.6604296863802326,
+        "score_log_loss": 2.7636173524964947,
+        "total_goals_mae": 1.2542077232985342,
+        "over_2_5_brier": 0.2562992313945563,
+        "both_teams_score_brier": 0.2507119263228454,
+        "pooled_calibration_error": 0.007473339767004659
+      }
+    }
+  },
+  "limitations": [
+    "Only six domestic leagues have sufficient multi-season open results in this corpus.",
+    "Club aliases across competitions and player/corner/event data are not included.",
+    "This is a research baseline, not a validated betting or financial edge."
+  ]
+}

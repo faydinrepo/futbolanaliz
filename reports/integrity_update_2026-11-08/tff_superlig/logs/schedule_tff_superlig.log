@@ -1,0 +1,20 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\tff_superlig\\workspace\\data\\model\\tff_superlig_schedule.json",
+  "selected": {
+    "rest_weight": 0.075,
+    "congestion_weight": 0.075,
+    "one_x_two_log_loss": 0.9455939820380205
+  },
+  "baseline": {
+    "matches": 306,
+    "one_x_two_log_loss": 1.0010381469493197,
+    "exact_score_log_loss": 2.8387587925047875
+  },
+  "schedule": {
+    "matches": 306,
+    "one_x_two_log_loss": 1.01436863253826,
+    "exact_score_log_loss": 2.851154056016724
+  },
+  "heldout_both_metrics_improve": false,
+  "active_in_score_forecast": false
+}

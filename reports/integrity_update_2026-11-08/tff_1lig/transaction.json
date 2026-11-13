@@ -1,0 +1,81 @@
+{
+  "status": "committed",
+  "group": "tff_1lig",
+  "files": [
+    {
+      "path": "data/model/tff_1lig_context.json",
+      "old_sha256": "46ad97e9c03f76edbdd0dbea59d916752d4712c7806806d702c1c69c874f6eb9",
+      "new_sha256": "d18741d8cb9491149ed16d16972829e214406398345f4497eaef4d994b01db2c"
+    },
+    {
+      "path": "data/model/tff_1lig_lineup_impact.json",
+      "old_sha256": "c7f2d27e238b8b39aff56d4903edf4db512d6b0cbb059ee9d5f588fced811730",
+      "new_sha256": "ebb0e8c5b44fd640ebdbb74401c8f56be318635d92010bd88c530f8680f943b2"
+    },
+    {
+      "path": "data/model/tff_1lig_model.json",
+      "old_sha256": "c3cb95d3d73fb375b1b4a40557b8107d67ad78ef7cc0e50d4834663776bcc9e3",
+      "new_sha256": "3bfc4538bb66ad5bd6adf4e5eada7b66917046ed930496314061d7ec9799b9e8"
+    },
+    {
+      "path": "data/model/tff_1lig_multi_comp_schedule.json",
+      "old_sha256": "990d6ac9e2ebc6cd79796e18c803e6ef0b6dec1d55f855cde67f68f74631035e",
+      "new_sha256": "608a037f19d8aadf954930ab37da439c5b644fba8bafad29270447c0ed2700b7"
+    },
+    {
+      "path": "data/model/tff_1lig_national_workload.json",
+      "old_sha256": "728626f4947f01ceb8ce3a27da9ffca7b2135dddeb0db908aa9f4e67b6c3e7df",
+      "new_sha256": "2d33d6430e9c4908272831ac09efefb891c42b5b6ca969eb0f752fe89c0eef88"
+    },
+    {
+      "path": "data/model/tff_1lig_player_context.json",
+      "old_sha256": "1fc72cb3ce92bf7c2258efc6a0d02047a0c2f19291e80dabbe8d274749de950d",
+      "new_sha256": "3d14e703a9f44caadef3495744734f2e50a0e85d83c245d6ffa17eddffcf624e"
+    },
+    {
+      "path": "data/model/tff_1lig_schedule.json",
+      "old_sha256": "fe501284f063342defc776775deb2e2125ad4f0e3f1688cb0f6afb6f2f67d385",
+      "new_sha256": "a2caf549505186d19267c49c9492fe808d431dac7cf2ec46717a695b184fe4fe"
+    },
+    {
+      "path": "data/tff_1lig/manifest_2026-27.json",
+      "old_sha256": "3beeaa650ac06c1b862428eef917119cd9b37eb2749ffcc9869e9383e277e9d8",
+      "new_sha256": "8c4fe8b1f1a1bd8b366ecff6cbe34ead9048fc302f8ae51c5c9e610107d3c9c0"
+    },
+    {
+      "path": "data/tff_1lig/matches_2026-27.csv",
+      "old_sha256": "a069bababdd3fcf068452135a8a22cb7cb6af8a9d2d496014ab14f8f88427356",
+      "new_sha256": "aa1b2880b714472f99b121092cefdf55e40e5af7a627ab4b0bdf7e0a0cf1568c"
+    },
+    {
+      "path": "data/tff_1lig/matches_verified.csv",
+      "old_sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
+      "new_sha256": "25d3e2460174fbf58b6e66da6a614704a84ce8a7e57911435809ac9d6b522614"
+    },
+    {
+      "path": "data/tff_1lig/quality_report.json",
+      "old_sha256": "c89856638581b614f928c7bcec4acf9470bd9be57bc2113118bb818b6c47bb61",
+      "new_sha256": "84aeb28d07df0246a35dcf81c29ee6ceb0c68c544ddf5c630b2e20f7a7c2bfb3"
+    },
+    {
+      "path": "data/tff_1lig/raw/2026-27/history/week13-8c3769be1fd2a4aa.html",
+      "old_sha256": null,
+      "new_sha256": "8c3769be1fd2a4aaebdedc78e49960e75f5a4c801209bcbc44092f4d1bee5c46"
+    },
+    {
+      "path": "data/tff_1lig/raw/2026-27/history/week14-731f874bf3808a55.html",
+      "old_sha256": null,
+      "new_sha256": "731f874bf3808a550ecf8b168b105492c245667cb386073a427fbbdaa7d08897"
+    },
+    {
+      "path": "data/tff_1lig/raw/2026-27/week13.html",
+      "old_sha256": "8c3769be1fd2a4aaebdedc78e49960e75f5a4c801209bcbc44092f4d1bee5c46",
+      "new_sha256": "f5d6c5f71f8ae5928a8804d1a4ca8e62305c0cd985b89680486ef4713383b218"
+    },
+    {
+      "path": "data/tff_1lig/raw/2026-27/week14.html",
+      "old_sha256": "731f874bf3808a550ecf8b168b105492c245667cb386073a427fbbdaa7d08897",
+      "new_sha256": "770df9ad92f2f90d2c53b432b21eef67fd5f9b4e457c50e1289ddd64ab000ea8"
+    }
+  ]
+}

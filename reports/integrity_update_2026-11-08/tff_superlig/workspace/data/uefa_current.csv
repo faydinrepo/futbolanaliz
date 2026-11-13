@@ -1,0 +1,397 @@
+competition,season,stage,date_utc,time_utc,home,away,ft_home,ft_away,score_basis,status,source_match_id,source_url,licence
+UEFA Champions League,2026-27,1.Spieltag,2026-09-08,16:45,FC Brügge,Aston Villa,2,3,after_90_minutes,finished,87388,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-08,16:45,AEK Athen,LASK,1,0,after_90_minutes,finished,87389,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-08,19:00,Real Madrid,Inter Mailand,2,1,after_90_minutes,finished,87390,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-08,19:00,FC Porto,Manchester City,0,2,after_90_minutes,finished,87391,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-08,19:00,Borussia Dortmund,Villarreal CF,3,2,after_90_minutes,finished,87392,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-08,19:00,Lille OSC,Real Betis,2,3,after_90_minutes,finished,87393,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-09,16:45,FC Barcelona,Feyenoord Rotterdam,5,1,after_90_minutes,finished,87394,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-09,16:45,VfB Stuttgart,Viking,3,1,after_90_minutes,finished,87395,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-09,19:00,FC Liverpool,Atletico Madrid,2,1,after_90_minutes,finished,87396,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-09,19:00,Paris St. Germain,Slovan Bratislava,6,1,after_90_minutes,finished,87397,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-09,19:00,SSC Napoli ,FC Arsenal,0,1,after_90_minutes,finished,87398,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-09,19:00,Sporting CP,Galatasaray Istanbul,3,1,after_90_minutes,finished,87399,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-10,16:45,PSV Eindhoven,Shakhtar Donetsk,1,1,after_90_minutes,finished,87400,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-10,16:45,Fenerbahçe SK,AS Rom,1,1,after_90_minutes,finished,87405,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-10,19:00,FC Bayern München,FK Bodö/Glimt,5,0,after_90_minutes,finished,87401,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-10,19:00,Manchester United FC,Sabah,4,0,after_90_minutes,finished,87402,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-10,19:00,Como 1907,RB Leipzig,4,1,after_90_minutes,finished,87403,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,1.Spieltag,2026-09-10,19:00,Slavia Prag,RC Lens,2,3,after_90_minutes,finished,87404,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,16:45,RC Lens,Sporting CP,0,2,after_90_minutes,finished,87406,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,16:45,Sabah,Slavia Prag,2,0,after_90_minutes,finished,87407,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,19:00,Inter Mailand,FC Brügge,3,4,after_90_minutes,finished,87408,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,19:00,Galatasaray Istanbul,FC Barcelona,1,4,after_90_minutes,finished,87409,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,19:00,Atletico Madrid,Manchester United FC,2,0,after_90_minutes,finished,87410,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,19:00,FC Arsenal,Lille OSC,3,0,after_90_minutes,finished,87411,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,19:00,Viking,FC Bayern München,3,3,after_90_minutes,finished,87412,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,19:00,RB Leipzig,PSV Eindhoven,1,0,after_90_minutes,finished,87413,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-13,19:00,Villarreal CF,SSC Napoli ,3,1,after_90_minutes,finished,87414,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,16:45,LASK,FC Liverpool,3,6,after_90_minutes,finished,87415,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,16:45,Feyenoord Rotterdam,Como 1907,3,2,after_90_minutes,finished,87416,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,19:00,AS Rom,Real Madrid,3,4,after_90_minutes,finished,87417,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,19:00,Manchester City,Paris St. Germain,2,4,after_90_minutes,finished,87418,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,19:00,FK Bodö/Glimt,Borussia Dortmund,1,0,after_90_minutes,finished,87419,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,19:00,Aston Villa,Fenerbahçe SK,6,0,after_90_minutes,finished,87420,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,19:00,Real Betis,FC Porto,3,2,after_90_minutes,finished,87421,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,19:00,Shakhtar Donetsk,AEK Athen,3,1,after_90_minutes,finished,87422,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,2.Spieltag,2026-10-14,19:00,Slovan Bratislava,VfB Stuttgart,0,3,after_90_minutes,finished,87423,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,16:45,Sabah,Borussia Dortmund,1,2,after_90_minutes,finished,87424,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,16:45,Fenerbahçe SK,Slavia Prag,2,2,after_90_minutes,finished,87425,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,19:00,Manchester City,AEK Athen,5,1,after_90_minutes,finished,87426,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,19:00,VfB Stuttgart,Atletico Madrid,1,1,after_90_minutes,finished,87427,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,19:00,FC Liverpool,Villarreal CF,4,3,after_90_minutes,finished,87428,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,19:00,AS Rom,Slovan Bratislava,4,0,after_90_minutes,finished,87429,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,19:00,FC Porto,PSV Eindhoven,0,1,after_90_minutes,finished,87430,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,19:00,SSC Napoli ,FK Bodö/Glimt,4,3,after_90_minutes,finished,87431,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-20,19:00,Paris St. Germain,FC Barcelona,4,2,after_90_minutes,finished,87432,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,16:45,Como 1907,Manchester United FC,4,1,after_90_minutes,finished,87433,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,16:45,Lille OSC,Galatasaray Istanbul,2,4,after_90_minutes,finished,87434,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,19:00,Real Madrid,RB Leipzig,4,1,after_90_minutes,finished,87435,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,19:00,Inter Mailand,Shakhtar Donetsk,1,0,after_90_minutes,finished,87436,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,19:00,FC Bayern München,FC Arsenal,2,2,after_90_minutes,finished,87437,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,19:00,FC Brügge,RC Lens,3,0,after_90_minutes,finished,87438,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,19:00,Aston Villa,Viking,3,1,after_90_minutes,finished,87439,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,19:00,Sporting CP,LASK,2,3,after_90_minutes,finished,87440,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,3.Spieltag,2026-10-21,19:00,Real Betis,Feyenoord Rotterdam,1,0,after_90_minutes,finished,87441,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,17:45,Shakhtar Donetsk,Sporting CP,,,,scheduled,87442,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,17:45,Galatasaray Istanbul,VfB Stuttgart,,,,scheduled,87443,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,20:00,Feyenoord Rotterdam,Inter Mailand,,,,scheduled,87444,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,20:00,FC Barcelona,Aston Villa,,,,scheduled,87445,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,20:00,Atletico Madrid,FC Bayern München,,,,scheduled,87446,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,20:00,Villarreal CF,Paris St. Germain,,,,scheduled,87447,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,20:00,Manchester United FC,AS Rom,,,,scheduled,87448,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,20:00,FK Bodö/Glimt,Lille OSC,,,,scheduled,87449,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-03,20:00,LASK,Slovan Bratislava,,,,scheduled,87450,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,17:45,AEK Athen,Real Madrid,,,,scheduled,87451,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,17:45,Fenerbahçe SK,FC Liverpool,,,,scheduled,87452,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,20:00,RB Leipzig,Manchester City,,,,scheduled,87453,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,20:00,Slavia Prag,FC Arsenal,,,,scheduled,87454,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,20:00,PSV Eindhoven,FC Brügge,,,,scheduled,87455,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,20:00,Borussia Dortmund,Real Betis,,,,scheduled,87456,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,20:00,FC Porto,SSC Napoli ,,,,scheduled,87457,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,20:00,RC Lens,Como 1907,,,,scheduled,87458,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,4.Spieltag,2026-11-04,20:00,Viking,Sabah,,,,scheduled,87459,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,17:45,Galatasaray Istanbul,Aston Villa,,,,scheduled,87460,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,17:45,FK Bodö/Glimt,LASK,,,,scheduled,87461,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,20:00,Real Madrid,PSV Eindhoven,,,,scheduled,87462,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,20:00,Manchester City,SSC Napoli ,,,,scheduled,87463,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,20:00,FC Arsenal,Borussia Dortmund,,,,scheduled,87464,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,20:00,Feyenoord Rotterdam,FC Porto,,,,scheduled,87465,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,20:00,Slovan Bratislava,Real Betis,,,,scheduled,87466,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,20:00,RB Leipzig,RC Lens,,,,scheduled,87467,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-24,20:00,Como 1907,AEK Athen,,,,scheduled,87468,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,17:45,Sabah,FC Barcelona,,,,scheduled,87469,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,17:45,Slavia Prag,Villarreal CF,,,,scheduled,87470,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,20:00,Inter Mailand,VfB Stuttgart,,,,scheduled,87471,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,20:00,Atletico Madrid,Viking,,,,scheduled,87472,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,20:00,Paris St. Germain,AS Rom,,,,scheduled,87473,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,20:00,FC Brügge,FC Liverpool,,,,scheduled,87474,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,20:00,Lille OSC,FC Bayern München,,,,scheduled,87475,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,20:00,Sporting CP,Manchester United FC,,,,scheduled,87476,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,5.Spieltag,2026-11-25,20:00,Shakhtar Donetsk,Fenerbahçe SK,,,,scheduled,87477,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,17:45,Villarreal CF,Sabah,,,,scheduled,87478,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,17:45,Viking,Feyenoord Rotterdam,,,,scheduled,87479,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,20:00,FC Barcelona,Manchester City,,,,scheduled,87480,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,20:00,Aston Villa,Paris St. Germain,,,,scheduled,87481,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,20:00,FC Bayern München,Slavia Prag,,,,scheduled,87482,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,20:00,SSC Napoli ,FC Brügge,,,,scheduled,87483,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,20:00,AS Rom,Sporting CP,,,,scheduled,87484,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,20:00,Manchester United FC,RB Leipzig,,,,scheduled,87485,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-08,20:00,AEK Athen,Galatasaray Istanbul,,,,scheduled,87486,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,17:45,Real Betis,Como 1907,,,,scheduled,87487,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,17:45,Slovan Bratislava,Shakhtar Donetsk,,,,scheduled,87488,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,20:00,FC Arsenal,Real Madrid,,,,scheduled,87489,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,20:00,Borussia Dortmund,Inter Mailand,,,,scheduled,87490,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,20:00,PSV Eindhoven,Atletico Madrid,,,,scheduled,87491,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,20:00,FC Liverpool,FC Porto,,,,scheduled,87492,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,20:00,RC Lens,FK Bodö/Glimt,,,,scheduled,87493,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,20:00,LASK,Fenerbahçe SK,,,,scheduled,87494,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,6.Spieltag,2026-12-09,20:00,VfB Stuttgart,Lille OSC,,,,scheduled,87495,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,17:45,FK Bodö/Glimt,Atletico Madrid,,,,scheduled,87496,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,17:45,Galatasaray Istanbul,Feyenoord Rotterdam,,,,scheduled,87497,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,20:00,Real Madrid,LASK,,,,scheduled,87498,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,20:00,Inter Mailand,FC Liverpool,,,,scheduled,87499,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,20:00,VfB Stuttgart,FC Brügge,,,,scheduled,87500,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,20:00,Aston Villa,Borussia Dortmund,,,,scheduled,87501,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,20:00,AEK Athen,AS Rom,,,,scheduled,87502,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,20:00,FC Porto,Slavia Prag,,,,scheduled,87503,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-19,20:00,Lille OSC,Slovan Bratislava,,,,scheduled,87504,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,17:45,Fenerbahçe SK,Villarreal CF,,,,scheduled,87505,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,17:45,Sabah,SSC Napoli ,,,,scheduled,87506,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,20:00,RC Lens,Manchester City,,,,scheduled,87507,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,20:00,Sporting CP,FC Barcelona,,,,scheduled,87508,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,20:00,Como 1907,Paris St. Germain,,,,scheduled,87509,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,20:00,Real Betis,FC Arsenal,,,,scheduled,87510,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,20:00,Manchester United FC,FC Bayern München,,,,scheduled,87511,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,20:00,Viking,PSV Eindhoven,,,,scheduled,87512,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,7. Spieltag,2027-01-20,20:00,RB Leipzig,Shakhtar Donetsk,,,,scheduled,87513,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Shakhtar Donetsk,Real Madrid,,,,scheduled,87514,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Manchester City,Sporting CP,,,,scheduled,87515,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Slovan Bratislava,Inter Mailand,,,,scheduled,87516,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,FC Barcelona,Como 1907,,,,scheduled,87517,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Atletico Madrid,Fenerbahçe SK,,,,scheduled,87518,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Paris St. Germain,Galatasaray Istanbul,,,,scheduled,87519,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,FC Liverpool,RC Lens,,,,scheduled,87520,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,FC Arsenal,Sabah,,,,scheduled,87521,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,FC Bayern München,Real Betis,,,,scheduled,87522,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,FC Brügge,FK Bodö/Glimt,,,,scheduled,87523,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Borussia Dortmund,AEK Athen,,,,scheduled,87524,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Slavia Prag,Aston Villa,,,,scheduled,87525,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,AS Rom,Lille OSC,,,,scheduled,87526,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,LASK,FC Porto,,,,scheduled,87527,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Villarreal CF,Manchester United FC,,,,scheduled,87528,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,PSV Eindhoven,VfB Stuttgart,,,,scheduled,87529,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,Feyenoord Rotterdam,RB Leipzig,,,,scheduled,87530,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Champions League,2026-27,8. Spieltag,2027-01-27,20:00,SSC Napoli ,Viking,,,,scheduled,87531,https://api.openligadb.de/getmatchdata/ucl/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,16:45,FC Ararat-Armenia,Sparta Prag,1,4,after_90_minutes,finished,87761,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,16:45,Omonia Nikosia,Celta Vigo,1,0,after_90_minutes,finished,87762,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,19:00,Bayer 04 Leverkusen,NK Celje,2,0,after_90_minutes,finished,87743,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,19:00,AC Mailand,Benfica Lissabon,0,2,after_90_minutes,finished,87763,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,19:00,Hapoel Beer Scheva,Dinamo Zagreb,0,0,after_90_minutes,finished,87764,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,19:00,Olympiakos Piräus,Jagiellonia Bialystok,2,1,after_90_minutes,finished,87765,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,19:00,RSC Anderlecht,Olympique Lyon,1,2,after_90_minutes,finished,87766,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,19:00,Sturm Graz,Stade Rennes,0,0,after_90_minutes,finished,87767,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-16,19:00,Sunderland AFC,AZ Alkmaar,1,0,after_90_minutes,finished,87768,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,16:45,OFI Kreta,TSG Hoffenheim,2,0,after_90_minutes,finished,87370,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,16:45,Levski Sofia,RB Salzburg,0,1,after_90_minutes,finished,87769,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,19:00,Besiktas Istanbul,Olympique Marseille,4,1,after_90_minutes,finished,87770,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,19:00,Celtic Glasgow,Ferencváros Budapest,1,3,after_90_minutes,finished,87771,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,19:00,Crystal Palace FC,Lech Poznan,4,0,after_90_minutes,finished,87772,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,19:00,Viktoria Pilsen,Union Saint-Gilloise,0,3,after_90_minutes,finished,87773,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,19:00,Juventus Turin,NEC Nijmegen,5,0,after_90_minutes,finished,87774,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,19:00,Lillestrøm SK,SC União Torreense,1,2,after_90_minutes,finished,87775,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,1. Spieltag,2026-09-17,19:00,Real Sociedad,AFC Bournemouth,1,2,after_90_minutes,finished,87776,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,Lech Poznan,Bayer 04 Leverkusen,0,4,after_90_minutes,finished,87744,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,Sparta Prag,Lillestrøm SK,1,1,after_90_minutes,finished,87777,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,AZ Alkmaar,Hapoel Beer Scheva,,,,score_conflict,87778,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,RB Salzburg,AC Mailand,0,4,after_90_minutes,finished,87779,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,NK Celje,Omonia Nikosia,0,3,after_90_minutes,finished,87780,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,Olympique Lyon,Crystal Palace FC,3,2,after_90_minutes,finished,87781,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,Union Saint-Gilloise,Real Sociedad,1,1,after_90_minutes,finished,87782,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,16:45,SC União Torreense,Sunderland AFC,1,2,after_90_minutes,finished,87783,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,TSG Hoffenheim,Besiktas Istanbul,2,3,after_90_minutes,finished,87745,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,AFC Bournemouth,Sturm Graz,3,0,after_90_minutes,finished,87784,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,Ferencváros Budapest,Viktoria Pilsen,2,1,after_90_minutes,finished,87785,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,Dinamo Zagreb,RSC Anderlecht,1,0,after_90_minutes,finished,87786,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,Jagiellonia Bialystok,FC Ararat-Armenia,3,1,after_90_minutes,finished,87787,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,NEC Nijmegen,Levski Sofia,1,1,after_90_minutes,finished,87788,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,Olympique Marseille,Olympiakos Piräus,0,1,after_90_minutes,finished,87789,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,Celta Vigo,Juventus Turin,1,2,after_90_minutes,finished,87790,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,Benfica Lissabon,Celtic Glasgow,4,1,after_90_minutes,finished,87791,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,2. Spieltag,2026-10-15,19:00,Stade Rennes,OFI Kreta,2,1,after_90_minutes,finished,87792,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,OFI Kreta,Bayer 04 Leverkusen,0,2,after_90_minutes,finished,87747,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,FC Ararat-Armenia,AZ Alkmaar,0,4,after_90_minutes,finished,87806,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,Ferencváros Budapest,SC União Torreense,4,1,after_90_minutes,finished,87807,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,Dinamo Zagreb,NEC Nijmegen,2,4,after_90_minutes,finished,87808,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,Juventus Turin,Stade Rennes,2,2,after_90_minutes,finished,87809,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,Lech Poznan,Sunderland AFC,1,1,after_90_minutes,finished,87810,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,Union Saint-Gilloise,Hapoel Beer Scheva,4,0,after_90_minutes,finished,87811,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,16:45,Sturm Graz,Olympique Marseille,1,0,after_90_minutes,finished,87812,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,TSG Hoffenheim,Olympique Lyon,3,0,after_90_minutes,finished,87746,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,AFC Bournemouth,AC Mailand,3,0,after_90_minutes,finished,87813,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,Besiktas Istanbul,Crystal Palace FC,2,2,after_90_minutes,finished,87814,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,Celtic Glasgow,Celta Vigo,1,2,after_90_minutes,finished,87815,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,Viktoria Pilsen,Levski Sofia,1,2,after_90_minutes,finished,87816,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,Jagiellonia Bialystok,RSC Anderlecht,0,3,after_90_minutes,finished,87817,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,Lillestrøm SK,Real Sociedad,0,6,after_90_minutes,finished,87818,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,NK Celje,RB Salzburg,2,2,after_90_minutes,finished,87819,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,Olympiakos Piräus,Sparta Prag,1,0,after_90_minutes,finished,87820,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,3. Spieltag,2026-10-22,19:00,Omonia Nikosia,Benfica Lissabon,1,4,after_90_minutes,finished,87821,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,Crystal Palace FC,TSG Hoffenheim,,,,scheduled,87753,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,AC Mailand,Ferencváros Budapest,,,,scheduled,87822,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,Sparta Prag,AFC Bournemouth,,,,scheduled,87823,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,Lillestrøm SK,Viktoria Pilsen,,,,scheduled,87824,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,NEC Nijmegen,Omonia Nikosia,,,,scheduled,87825,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,Levski Sofia,Jagiellonia Bialystok,,,,scheduled,87826,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,Real Sociedad,Olympique Lyon,,,,scheduled,87827,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,RSC Anderlecht,RB Salzburg,,,,scheduled,87828,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,17:45,Stade Rennes,Olympiakos Piräus,,,,scheduled,87829,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,Bayer 04 Leverkusen,Olympique Marseille,,,,scheduled,87749,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,AZ Alkmaar,Juventus Turin,,,,scheduled,87830,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,Celtic Glasgow,Besiktas Istanbul,,,,scheduled,87831,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,Hapoel Beer Scheva,OFI Kreta,,,,scheduled,87832,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,Celta Vigo,Union Saint-Gilloise,,,,scheduled,87833,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,SC União Torreense,FC Ararat-Armenia,,,,scheduled,87834,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,Sturm Graz,NK Celje,,,,scheduled,87835,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,Benfica Lissabon,Lech Poznan,,,,scheduled,87836,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,4. Spieltag,2026-11-05,20:00,Sunderland AFC,Dinamo Zagreb,,,,scheduled,87837,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,Dinamo Zagreb,Bayer 04 Leverkusen,,,,scheduled,87750,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,Besiktas Istanbul,Hapoel Beer Scheva,,,,scheduled,87838,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,RB Salzburg,FC Ararat-Armenia,,,,scheduled,87839,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,Viktoria Pilsen,Benfica Lissabon,,,,scheduled,87840,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,Olympiakos Piräus,AC Mailand,,,,scheduled,87841,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,Olympique Marseille,Levski Sofia,,,,scheduled,87842,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,Union Saint-Gilloise,Lech Poznan,,,,scheduled,87843,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,17:45,Celta Vigo,AFC Bournemouth,,,,scheduled,87844,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,TSG Hoffenheim,Sturm Graz,,,,scheduled,87754,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,Sparta Prag,AZ Alkmaar,,,,scheduled,87845,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,Crystal Palace FC,Real Sociedad,,,,scheduled,87846,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,Ferencváros Budapest,NK Celje,,,,scheduled,87847,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,Juventus Turin,Omonia Nikosia,,,,scheduled,87848,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,NEC Nijmegen,Stade Rennes,,,,scheduled,87849,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,OFI Kreta,RSC Anderlecht,,,,scheduled,87850,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,Olympique Lyon,Lillestrøm SK,,,,scheduled,87851,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,SC União Torreense,Celtic Glasgow,,,,scheduled,87852,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,5. Spieltag,2026-11-26,20:00,Sunderland AFC,Jagiellonia Bialystok,,,,scheduled,87853,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,RSC Anderlecht,TSG Hoffenheim,,,,scheduled,87755,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,AZ Alkmaar,Sturm Graz,,,,scheduled,87854,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,FC Ararat-Armenia,NEC Nijmegen,,,,scheduled,87855,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,Hapoel Beer Scheva,Juventus Turin,,,,scheduled,87856,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,Jagiellonia Bialystok,Crystal Palace FC,,,,scheduled,87857,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,Olympique Marseille,Celta Vigo,,,,scheduled,87858,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,Omonia Nikosia,Celtic Glasgow,,,,scheduled,87859,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,17:45,Stade Rennes,Dinamo Zagreb,,,,scheduled,87860,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,Bayer 04 Leverkusen,Besiktas Istanbul,,,,scheduled,87756,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,AC Mailand,Sunderland AFC,,,,scheduled,87861,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,AFC Bournemouth,Viktoria Pilsen,,,,scheduled,87862,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,RB Salzburg,Sparta Prag,,,,scheduled,87863,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,Lech Poznan,Ferencváros Budapest,,,,scheduled,87864,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,NK Celje,Olympiakos Piräus,,,,scheduled,87865,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,Olympique Lyon,Union Saint-Gilloise,,,,scheduled,87866,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,Levski Sofia,Lillestrøm SK,,,,scheduled,87867,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,Real Sociedad,SC União Torreense,,,,scheduled,87868,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,6. Spieltag,2026-12-10,20:00,Benfica Lissabon,OFI Kreta,,,,scheduled,87869,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,Olympiakos Piräus,TSG Hoffenheim,,,,scheduled,87757,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,Besiktas Istanbul,Union Saint-Gilloise,,,,scheduled,87870,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,FC Ararat-Armenia,NK Celje,,,,scheduled,87871,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,Ferencváros Budapest,Juventus Turin,,,,scheduled,87872,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,Jagiellonia Bialystok,Olympique Lyon,,,,scheduled,87873,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,Lillestrøm SK,AFC Bournemouth,,,,scheduled,87874,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,NEC Nijmegen,Benfica Lissabon,,,,scheduled,87875,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,Real Sociedad,Viktoria Pilsen,,,,scheduled,87876,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,17:45,Sturm Graz,OFI Kreta,,,,scheduled,87877,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,Bayer 04 Leverkusen,RB Salzburg,,,,scheduled,87758,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,AZ Alkmaar,Dinamo Zagreb,,,,scheduled,87878,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,Celtic Glasgow,Olympique Marseille,,,,scheduled,87879,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,Crystal Palace FC,Sparta Prag,,,,scheduled,87880,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,Hapoel Beer Scheva,Celta Vigo,,,,scheduled,87881,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,Lech Poznan,SC União Torreense,,,,scheduled,87882,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,Levski Sofia,AC Mailand,,,,scheduled,87883,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,RSC Anderlecht,Sunderland AFC,,,,scheduled,87884,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,7. Spieltag,2027-01-21,20:00,Stade Rennes,Omonia Nikosia,,,,scheduled,87885,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,TSG Hoffenheim,Ferencváros Budapest,,,,scheduled,87759,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Olympique Lyon,Bayer 04 Leverkusen,,,,scheduled,87760,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,AC Mailand,FC Ararat-Armenia,,,,scheduled,87886,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Sparta Prag,Stade Rennes,,,,scheduled,87887,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,AFC Bournemouth,Hapoel Beer Scheva,,,,scheduled,87888,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,RB Salzburg,Crystal Palace FC,,,,scheduled,87889,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Viktoria Pilsen,Jagiellonia Bialystok,,,,scheduled,87890,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Dinamo Zagreb,Sturm Graz,,,,scheduled,87891,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Juventus Turin,Real Sociedad,,,,scheduled,87892,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,NK Celje,NEC Nijmegen,,,,scheduled,87893,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,OFI Kreta,Lech Poznan,,,,scheduled,87894,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Olympique Marseille,RSC Anderlecht,,,,scheduled,87895,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Omonia Nikosia,Besiktas Istanbul,,,,scheduled,87896,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Union Saint-Gilloise,Celtic Glasgow,,,,scheduled,87897,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Celta Vigo,Lillestrøm SK,,,,scheduled,87898,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,SC União Torreense,Olympiakos Piräus,,,,scheduled,87899,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Benfica Lissabon,AZ Alkmaar,,,,scheduled,87900,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Europa League,2026-27,8. Spieltag,2027-01-28,20:00,Sunderland AFC,Levski Sofia,,,,scheduled,87901,https://api.openligadb.de/getmatchdata/uel2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,FC Lugano,Roter Stern Belgrad,3,2,after_90_minutes,finished,88279,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,Hajduk Split,Ajax Amsterdam,2,1,after_90_minutes,finished,88280,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,KAA Gent,AGF Aarhus,1,0,after_90_minutes,finished,88281,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,KF Egnatia,FC Midtjylland,1,1,after_90_minutes,finished,88282,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,KuPS Kuopio,Trabzonspor,2,4,after_90_minutes,finished,88283,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,Mjällby AIF,Inter Club d'Escaldes,2,0,after_90_minutes,finished,88284,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,Panathinaikos FC,Borac Banja Luka,2,1,after_90_minutes,finished,88285,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,ZSKA Sofia,AS Monaco,1,2,after_90_minutes,finished,88286,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,Riga FC,FK Kairat,1,1,after_90_minutes,finished,88287,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,16:45,Universitatea Craiova,FC Getafe,1,1,after_90_minutes,finished,88288,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,Atalanta Bergamo,Paphos FC,3,1,after_90_minutes,finished,88289,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,Brighton & Hove Albion F.C.,FK Kauno Žalgiris,4,0,after_90_minutes,finished,88290,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,FC Kopenhagen,Sporting Braga,3,0,after_90_minutes,finished,88291,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,FC Twente Enschede,FC Thun,1,0,after_90_minutes,finished,88292,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,Heart of Midlothian FC,FC Nordsjaelland,1,1,after_90_minutes,finished,88293,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,VV Sint-Truiden,FC Iberia 1999 Tiflis,2,0,after_90_minutes,finished,88294,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,SC Freiburg,FK Jablonec,3,2,after_90_minutes,finished,88295,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,1. Spieltag,2026-10-15,19:00,Brann,Lincoln Red Imps,2,1,after_90_minutes,finished,88296,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,14:30,FK Kairat,Panathinaikos FC,,,,scheduled,88297,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,FC Iberia 1999 Tiflis,Mjällby AIF,,,,scheduled,88298,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,FC Nordsjaelland,ZSKA Sofia,,,,scheduled,88299,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,Roter Stern Belgrad,FC Kopenhagen,,,,scheduled,88300,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,FK Jablonec,Brighton & Hove Albion F.C.,,,,scheduled,88301,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,FK Kauno Žalgiris,Brann,,,,scheduled,88302,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,FC Getafe,FC Lugano,,,,scheduled,88303,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,Inter Club d'Escaldes,Universitatea Craiova,,,,scheduled,88304,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,Paphos FC,Riga FC,,,,scheduled,88305,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,16:45,Trabzonspor,Heart of Midlothian FC,,,,scheduled,88306,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,Ajax Amsterdam,Atalanta Bergamo,,,,scheduled,88307,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,AGF Aarhus,KF Egnatia,,,,scheduled,88308,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,AS Monaco,SC Freiburg,3,0,after_90_minutes,finished,88309,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,FC Midtjylland,VV Sint-Truiden,,,,scheduled,88310,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,FC Thun,Hajduk Split,,,,scheduled,88311,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,Borac Banja Luka,KuPS Kuopio,,,,scheduled,88312,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,Lincoln Red Imps,FC Twente Enschede,,,,scheduled,88313,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,2. Spieltag,2026-10-22,19:00,Sporting Braga,KAA Gent,,,,scheduled,88314,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,AGF Aarhus,Sporting Braga,,,,scheduled,88315,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,Atalanta Bergamo,FK Kairat,,,,scheduled,88316,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,FC Midtjylland,Ajax Amsterdam,,,,scheduled,88317,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,FC Thun,Heart of Midlothian FC,,,,scheduled,88318,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,Roter Stern Belgrad,Inter Club d'Escaldes,,,,scheduled,88319,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,KuPS Kuopio,KAA Gent,,,,scheduled,88320,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,Lincoln Red Imps,Hajduk Split,,,,scheduled,88321,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,Mjällby AIF,Borac Banja Luka,,,,scheduled,88322,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,17:45,Trabzonspor,SC Freiburg,,,,scheduled,88323,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,AS Monaco,FC Nordsjaelland,,,,scheduled,88324,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,FC Kopenhagen,FC Iberia 1999 Tiflis,,,,scheduled,88325,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,FC Lugano,FK Kauno Žalgiris,,,,scheduled,88326,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,FC Twente Enschede,Paphos FC,,,,scheduled,88327,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,FC Getafe,Brighton & Hove Albion F.C.,,,,scheduled,88328,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,VV Sint-Truiden,Brann,,,,scheduled,88329,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,Panathinaikos FC,ZSKA Sofia,,,,scheduled,88330,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,Riga FC,FK Jablonec,,,,scheduled,88331,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,3. Spieltag,2026-11-05,20:00,Universitatea Craiova,KF Egnatia,,,,scheduled,88332,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,15:30,FK Kairat,Mjällby AIF,,,,scheduled,88333,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,Ajax Amsterdam,FC Thun,,,,scheduled,88334,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,Brighton & Hove Albion F.C.,Universitatea Craiova,,,,scheduled,88335,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,FC Iberia 1999 Tiflis,FC Getafe,,,,scheduled,88336,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,FK Jablonec,FC Lugano,,,,scheduled,88337,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,FK Kauno Žalgiris,Riga FC,,,,scheduled,88338,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,Heart of Midlothian FC,AS Monaco,,,,scheduled,88339,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,KF Egnatia,Lincoln Red Imps,,,,scheduled,88340,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,Paphos FC,FC Midtjylland,,,,scheduled,88341,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,17:45,Brann,AGF Aarhus,,,,scheduled,88342,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,FC Nordsjaelland,Panathinaikos FC,,,,scheduled,88343,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,Borac Banja Luka,Atalanta Bergamo,,,,scheduled,88344,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,Hajduk Split,VV Sint-Truiden,,,,scheduled,88345,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,Inter Club d'Escaldes,FC Kopenhagen,,,,scheduled,88346,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,KAA Gent,Roter Stern Belgrad,,,,scheduled,88347,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,ZSKA Sofia,Trabzonspor,,,,scheduled,88348,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,Sporting Braga,KuPS Kuopio,,,,scheduled,88349,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,4. Spieltag,2026-11-26,20:00,SC Freiburg,FC Twente Enschede,,,,scheduled,88350,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,15:30,FK Kairat,Universitatea Craiova,,,,scheduled,88351,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,FC Kopenhagen,FC Lugano,,,,scheduled,88352,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,FC Iberia 1999 Tiflis,Roter Stern Belgrad,,,,scheduled,88353,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,FC Getafe,Inter Club d'Escaldes,,,,scheduled,88354,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,KuPS Kuopio,ZSKA Sofia,,,,scheduled,88355,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,Lincoln Red Imps,FC Midtjylland,,,,scheduled,88356,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,Riga FC,Atalanta Bergamo,,,,scheduled,88357,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,SC Freiburg,Panathinaikos FC,,,,scheduled,88358,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,Brann,Sporting Braga,,,,scheduled,88359,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,17:45,Trabzonspor,FK Jablonec,,,,scheduled,88360,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,AGF Aarhus,FC Twente Enschede,,,,scheduled,88361,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,Brighton & Hove Albion F.C.,AS Monaco,,,,scheduled,88362,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,FC Thun,KAA Gent,,,,scheduled,88363,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,Heart of Midlothian FC,Borac Banja Luka,,,,scheduled,88364,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,Hajduk Split,FC Nordsjaelland,,,,scheduled,88365,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,VV Sint-Truiden,Ajax Amsterdam,,,,scheduled,88366,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,KF Egnatia,FK Kauno Žalgiris,,,,scheduled,88367,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,5. Spieltag,2026-12-10,20:00,Mjällby AIF,Paphos FC,,,,scheduled,88368,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Ajax Amsterdam,FC Getafe,,,,scheduled,88369,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,AS Monaco,Lincoln Red Imps,,,,scheduled,88370,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Atalanta Bergamo,Mjällby AIF,,,,scheduled,88371,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,FC Lugano,VV Sint-Truiden,,,,scheduled,88372,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,FC Midtjylland,Hajduk Split,,,,scheduled,88373,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,FC Nordsjaelland,KuPS Kuopio,,,,scheduled,88374,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,FC Twente Enschede,FK Kairat,,,,scheduled,88375,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Borac Banja Luka,Riga FC,,,,scheduled,88376,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Roter Stern Belgrad,Trabzonspor,,,,scheduled,88377,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,FK Jablonec,FC Iberia 1999 Tiflis,,,,scheduled,88378,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,FK Kauno Žalgiris,SC Freiburg,,,,scheduled,88379,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Inter Club d'Escaldes,AGF Aarhus,,,,scheduled,88380,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,KAA Gent,Brann,,,,scheduled,88381,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Paphos FC,Heart of Midlothian FC,,,,scheduled,88382,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Panathinaikos FC,Brighton & Hove Albion F.C.,,,,scheduled,88383,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,ZSKA Sofia,FC Thun,,,,scheduled,88384,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Sporting Braga,KF Egnatia,,,,scheduled,88385,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL
+UEFA Conference League,2026-27,6. Spieltag,2026-12-17,20:00,Universitatea Craiova,FC Kopenhagen,,,,scheduled,88386,https://api.openligadb.de/getmatchdata/uecl2026/2026,ODbL

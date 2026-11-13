@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-10-25T18:43:44.207139+00:00",
+  "source_url": "https://api.openligadb.de/getmatchdata/uel2026/2026",
+  "provider": "OpenLigaDB",
+  "league": "uel2026",
+  "season": 2026,
+  "licence": "ODbL",
+  "sha256": "05fb2686decc451bf7d6440aba7948b3ac5156f1de11dfddf6efda08c28cdf99",
+  "matches": 144,
+  "finished": 54
+}

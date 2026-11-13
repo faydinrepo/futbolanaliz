@@ -1,0 +1,20 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\europe_official\\workspace\\data\\model\\la_liga_schedule.json",
+  "selected": {
+    "rest_weight": -0.15,
+    "congestion_weight": 0.0,
+    "one_x_two_log_loss": 0.9727938058936578
+  },
+  "baseline": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9805119864753239,
+    "exact_score_log_loss": 2.786252488970499
+  },
+  "schedule": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9794539930752006,
+    "exact_score_log_loss": 2.7860934064756453
+  },
+  "heldout_both_metrics_improve": true,
+  "active_in_score_forecast": false
+}

@@ -1,0 +1,94 @@
+{
+  "ligue1_overlay": {
+    "manifest_sha256": "debdad395c128ce2fc8f7c186b40d18a71b60bccd2fe2f2b1247650b61474b56",
+    "api_snapshot_sha256": "1c165495dba4b45bc8fb5fffad01f685b798011330ef7dc5bd3ae36e45baf72c",
+    "retrieved_utc": "2026-10-27T18:35:59.925243+00:00",
+    "score_sources": [
+      "https://www.thesportsdb.com/api/v1/json/123/searchevents.php"
+    ],
+    "fixture_source": "https://ligue1.com/en/articles/l1_article_5994-psg-ol-decale-au-lundi-26-octobre-l1-2627",
+    "toulouse_fixture_source": "https://ligue1.com/fr/articles/l1_article_5985-",
+    "scores_added": 26,
+    "fixture_dates_corrected": 2
+  },
+  "thesportsdb_overlay": {
+    "snapshot_sha256": "7d5a41eb3d26a6ce442c294fd2044e590293ddf62d1a0248cd78784826b5c378",
+    "terms_url": "https://www.thesportsdb.com/docs_terms_of_use.php",
+    "results_requested": 103,
+    "status_counts": {
+      "accepted": 102,
+      "no_event": 1
+    },
+    "official_laliga_sha256": "60a3679c3cc13ecb309c18486257271dcfb317e1e3eb514b7c59b51be1f9f53d",
+    "official_laliga_scores_added": 1,
+    "official_laliga_api_crosschecks": 2,
+    "official_26_oct_sha256": "6ed82f741b4ae6c4d1231793f69145136213689ad4cad527a3486fbe9376d63a",
+    "official_26_oct_scores_added": 2,
+    "scores_added": 105
+  },
+  "rolling_overlay": {
+    "scores_added": 71,
+    "snapshot_sha256": "935b96d693e1a88a1420bcdbe9e311deb79a03a3a0b8aad66ae65de56b75e1ac",
+    "unresolved": 11
+  },
+  "sources": {
+    "Bundesliga": {
+      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "retrieved_utc": "2026-10-25T18:38:55.870723+00:00",
+      "licence": "ODbL"
+    },
+    "La Liga": {
+      "source_url": "https://api.openligadb.de/getmatchdata/la1/2026",
+      "retrieved_utc": "2026-10-25T18:43:35.531699+00:00",
+      "licence": "ODbL"
+    },
+    "Premier League": {
+      "source_url": "https://api.openligadb.de/getmatchdata/pl/2026",
+      "retrieved_utc": "2026-10-26T05:15:21.414757+00:00",
+      "licence": "ODbL"
+    }
+  },
+  "warehouse_sha256": "aa46f63e54e674cd64a10dd4b6451eb97a8a8e483153eb4fe42f7bf0e6a9d959",
+  "curated_sha256": "8477a3c091ca17905ff95a1125399358a4c2a6326a81b7058ded0fd24b62ac89",
+  "crosscheck_sha256": "8f70b9550a3b5a6dfb3253add48fb2cfe8655e5f1a59f43e3f93a3af493c36ca",
+  "by_competition": {
+    "Bundesliga": {
+      "fixtures_matched": 306,
+      "scores_verified": 36,
+      "officially_resolved_source_conflicts": 0,
+      "scores_filled": 27,
+      "pending": 243,
+      "future_date_corrections": 18,
+      "finished_date_corrections": 0,
+      "source_sha256": "b725c2f3e30a3320f75da9891a2cfd2b5b93aed231da16aab253cf81a6bd6b46"
+    },
+    "La Liga": {
+      "fixtures_matched": 380,
+      "scores_verified": 69,
+      "officially_resolved_source_conflicts": 0,
+      "scores_filled": 25,
+      "pending": 286,
+      "future_date_corrections": 19,
+      "finished_date_corrections": 1,
+      "source_sha256": "a0fb7b7bde9a6ebcb6616df7a77407fc3cb7ff2c6f427280595e270ca5fbbae0"
+    },
+    "Premier League": {
+      "fixtures_matched": 380,
+      "scores_verified": 48,
+      "officially_resolved_source_conflicts": 2,
+      "scores_filled": 10,
+      "pending": 320,
+      "future_date_corrections": 31,
+      "finished_date_corrections": 0,
+      "source_sha256": "5bc7f2def9f9725461afae05ae8cc04038122291b3e6991bb7c678a0963bac9d"
+    }
+  },
+  "curated_fixtures": 15820,
+  "curated_scored": 13893,
+  "curated_prediction_eligible": 12256,
+  "curated_cross_source_agreement": 334,
+  "current_dated_on_or_before_as_of_without_scores": 0,
+  "score_conflicts": 2,
+  "unresolved_score_conflicts": 0,
+  "note": "ODbL-enriched local research table; attribution/share-alike obligations apply to redistribution. OpenLigaDB community scores may share upstream sources with OpenFootball; cross-source agreement does not establish independent origin."
+}

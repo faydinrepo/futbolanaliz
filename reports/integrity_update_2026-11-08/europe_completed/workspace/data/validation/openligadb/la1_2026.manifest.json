@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-10-25T18:43:35.531699+00:00",
+  "source_url": "https://api.openligadb.de/getmatchdata/la1/2026",
+  "provider": "OpenLigaDB",
+  "league": "la1",
+  "season": 2026,
+  "licence": "ODbL",
+  "sha256": "a0fb7b7bde9a6ebcb6616df7a77407fc3cb7ff2c6f427280595e270ca5fbbae0",
+  "matches": 380,
+  "finished": 94
+}

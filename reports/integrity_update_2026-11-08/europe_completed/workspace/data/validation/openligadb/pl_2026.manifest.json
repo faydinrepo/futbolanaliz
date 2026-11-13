@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-10-26T05:15:21.414757+00:00",
+  "source_url": "https://api.openligadb.de/getmatchdata/pl/2026",
+  "provider": "OpenLigaDB",
+  "league": "pl",
+  "season": 2026,
+  "licence": "ODbL",
+  "sha256": "5bc7f2def9f9725461afae05ae8cc04038122291b3e6991bb7c678a0963bac9d",
+  "matches": 380,
+  "finished": 60
+}

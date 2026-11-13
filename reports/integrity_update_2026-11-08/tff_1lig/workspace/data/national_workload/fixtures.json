@@ -1,0 +1,569 @@
+[
+  {
+    "match_id": "317759",
+    "date": "2026-10-05",
+    "home": "ITALY",
+    "away": "TURKEY",
+    "score": "3-1",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "317758",
+    "date": "2026-10-02",
+    "home": "BELGIUM",
+    "away": "TURKEY",
+    "score": "3-0",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "317757",
+    "date": "2026-09-28",
+    "home": "TURKEY",
+    "away": "ITALY",
+    "score": "1-4",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "317756",
+    "date": "2026-09-25",
+    "home": "TURKEY",
+    "away": "FRANCE",
+    "score": "0-1",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "316770",
+    "date": "2026-06-25",
+    "home": "TURKEY",
+    "away": "USA",
+    "score": "3-2",
+    "competition": "FIFA WORLD CUP FINALS 2026",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "316769",
+    "date": "2026-06-19",
+    "home": "TURKEY",
+    "away": "PARAGUAY",
+    "score": "0-1",
+    "competition": "FIFA WORLD CUP FINALS 2026",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "316768",
+    "date": "2026-06-13",
+    "home": "AUSTRALIA",
+    "away": "TURKEY",
+    "score": "2-0",
+    "competition": "FIFA WORLD CUP FINALS 2026",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "317490",
+    "date": "2026-06-06",
+    "home": "TURKEY",
+    "away": "VENEZUELA",
+    "score": "2-1",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "317489",
+    "date": "2026-06-01",
+    "home": "TURKEY",
+    "away": "FYR MACEDONIA",
+    "score": "4-0",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "316725",
+    "date": "2026-03-31",
+    "home": "KOSOVA REPUBLIC",
+    "away": "TURKEY",
+    "score": "0-1",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "313955",
+    "date": "2026-03-26",
+    "home": "TURKEY",
+    "away": "ROMANIA",
+    "score": "1-0",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "313655",
+    "date": "2025-11-18",
+    "home": "SPAIN",
+    "away": "TURKEY",
+    "score": "2-2",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "313654",
+    "date": "2025-11-15",
+    "home": "TURKEY",
+    "away": "BULGARIA",
+    "score": "2-0",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "311233",
+    "date": "2025-10-14",
+    "home": "TURKEY",
+    "away": "GEORGIA",
+    "score": "4-1",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "311232",
+    "date": "2025-10-11",
+    "home": "BULGARIA",
+    "away": "TURKEY",
+    "score": "1-6",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "283488",
+    "date": "2025-09-07",
+    "home": "TURKEY",
+    "away": "SPAIN",
+    "score": "0-6",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "283487",
+    "date": "2025-09-04",
+    "home": "GEORGIA",
+    "away": "TURKEY",
+    "score": "2-3",
+    "competition": "FIFA WORLD CUP - 2026 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "282370",
+    "date": "2025-06-10",
+    "home": "MEXICO",
+    "away": "TURKEY",
+    "score": "1-0",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "282369",
+    "date": "2025-06-07",
+    "home": "USA",
+    "away": "TURKEY",
+    "score": "1-2",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "281470",
+    "date": "2025-03-23",
+    "home": "HUNGARY",
+    "away": "TURKEY",
+    "score": "0-3",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "281469",
+    "date": "2025-03-20",
+    "home": "TURKEY",
+    "away": "HUNGARY",
+    "score": "3-1",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "281114",
+    "date": "2024-11-19",
+    "home": "MONTENEGRO",
+    "away": "TURKEY",
+    "score": "3-1",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "281113",
+    "date": "2024-11-16",
+    "home": "TURKEY",
+    "away": "WALES",
+    "score": "0-0",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "269593",
+    "date": "2024-10-14",
+    "home": "ICELAND",
+    "away": "TURKEY",
+    "score": "2-4",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "264348",
+    "date": "2024-10-11",
+    "home": "TURKEY",
+    "away": "MONTENEGRO",
+    "score": "1-0",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "264347",
+    "date": "2024-09-09",
+    "home": "TURKEY",
+    "away": "ICELAND",
+    "score": "3-1",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "264346",
+    "date": "2024-09-06",
+    "home": "WALES",
+    "away": "TURKEY",
+    "score": "0-0",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "263987",
+    "date": "2024-07-06",
+    "home": "NETHERLANDS",
+    "away": "TURKEY",
+    "score": "2-1",
+    "competition": "EUROPEAN CHAMPIONSHIP 2024",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "263954",
+    "date": "2024-07-02",
+    "home": "AUSTRIA",
+    "away": "TURKEY",
+    "score": "1-2",
+    "competition": "EUROPEAN CHAMPIONSHIP 2024",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "263908",
+    "date": "2024-06-26",
+    "home": "CZECH REPUBLIC",
+    "away": "TURKEY",
+    "score": "1-2",
+    "competition": "EUROPEAN CHAMPIONSHIP 2024",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "263907",
+    "date": "2024-06-22",
+    "home": "TURKEY",
+    "away": "PORTUGAL",
+    "score": "0-3",
+    "competition": "EUROPEAN CHAMPIONSHIP 2024",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "263906",
+    "date": "2024-06-18",
+    "home": "TURKEY",
+    "away": "GEORGIA",
+    "score": "3-1",
+    "competition": "EUROPEAN CHAMPIONSHIP 2024",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "263116",
+    "date": "2024-06-10",
+    "home": "POLAND",
+    "away": "TURKEY",
+    "score": "2-1",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "263115",
+    "date": "2024-06-04",
+    "home": "ITALY",
+    "away": "TURKEY",
+    "score": "0-0",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "261353",
+    "date": "2024-03-26",
+    "home": "AUSTRIA",
+    "away": "TURKEY",
+    "score": "6-1",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "261352",
+    "date": "2024-03-22",
+    "home": "HUNGARY",
+    "away": "TURKEY",
+    "score": "1-0",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "260081",
+    "date": "2023-11-21",
+    "home": "WALES",
+    "away": "TURKEY",
+    "score": "1-1",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "260080",
+    "date": "2023-11-18",
+    "home": "GERMANY",
+    "away": "TURKEY",
+    "score": "2-3",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "253685",
+    "date": "2023-10-15",
+    "home": "TURKEY",
+    "away": "LATVIA",
+    "score": "4-0",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "253684",
+    "date": "2023-10-12",
+    "home": "CROATIA",
+    "away": "TURKEY",
+    "score": "0-1",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "249153",
+    "date": "2023-09-12",
+    "home": "JAPAN",
+    "away": "TURKEY",
+    "score": "4-2",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "249152",
+    "date": "2023-09-08",
+    "home": "TURKEY",
+    "away": "ARMENIA",
+    "score": "1-1",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "248748",
+    "date": "2023-06-19",
+    "home": "TURKEY",
+    "away": "WALES",
+    "score": "2-0",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "248747",
+    "date": "2023-06-16",
+    "home": "LATVIA",
+    "away": "TURKEY",
+    "score": "2-3",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "247936",
+    "date": "2023-03-28",
+    "home": "TURKEY",
+    "away": "CROATIA",
+    "score": "0-2",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "247935",
+    "date": "2023-03-25",
+    "home": "ARMENIA",
+    "away": "TURKEY",
+    "score": "1-2",
+    "competition": "EUROPEAN CHAMPIONSHIP QUALIFYING GROUP 2024",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "247138",
+    "date": "2022-11-19",
+    "home": "TURKEY",
+    "away": "CZECH REPUBLIC",
+    "score": "2-1",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "247137",
+    "date": "2022-11-16",
+    "home": "TURKEY",
+    "away": "SCOTLAND",
+    "score": "2-1",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "240644",
+    "date": "2022-09-25",
+    "home": "FAROE ISLANDS",
+    "away": "TURKEY",
+    "score": "2-1",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "240643",
+    "date": "2022-09-22",
+    "home": "TURKEY",
+    "away": "LUXEMBOURG",
+    "score": "3-3",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "234501",
+    "date": "2022-06-14",
+    "home": "TURKEY",
+    "away": "LITHUNIA",
+    "score": "2-0",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "234500",
+    "date": "2022-06-11",
+    "home": "LUXEMBOURG",
+    "away": "TURKEY",
+    "score": "0-2",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "234499",
+    "date": "2022-06-07",
+    "home": "LITHUNIA",
+    "away": "TURKEY",
+    "score": "0-6",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "234498",
+    "date": "2022-06-04",
+    "home": "TURKEY",
+    "away": "FAROE ISLANDS",
+    "score": "4-0",
+    "competition": "UEFA NATIONS LEAGUE",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "233479",
+    "date": "2022-03-29",
+    "home": "TURKEY",
+    "away": "ITALY",
+    "score": "2-3",
+    "competition": "FRIENDLY MATCH",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "233478",
+    "date": "2022-03-24",
+    "home": "PORTUGAL",
+    "away": "TURKEY",
+    "score": "3-1",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "229897",
+    "date": "2021-11-16",
+    "home": "MONTENEGRO",
+    "away": "TURKEY",
+    "score": "1-2",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "229896",
+    "date": "2021-11-13",
+    "home": "TURKEY",
+    "away": "GIBRALTAR",
+    "score": "6-0",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "229895",
+    "date": "2021-10-11",
+    "home": "LATVIA",
+    "away": "TURKEY",
+    "score": "1-2",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "229894",
+    "date": "2021-10-08",
+    "home": "TURKEY",
+    "away": "NORWAY",
+    "score": "1-1",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "1"
+  },
+  {
+    "match_id": "225359",
+    "date": "2021-09-07",
+    "home": "NETHERLANDS",
+    "away": "TURKEY",
+    "score": "6-1",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "225330",
+    "date": "2021-09-04",
+    "home": "GIBRALTAR",
+    "away": "TURKEY",
+    "score": "0-3",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "2"
+  },
+  {
+    "match_id": "225326",
+    "date": "2021-09-01",
+    "home": "TURKEY",
+    "away": "MONTENEGRO",
+    "score": "2-2",
+    "competition": "FIFA WORLD CUP - 2022 QUALIFIERS",
+    "turkey_side": "1"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-10-26T05:12:00.873980+00:00",
+  "source_url": "https://api.openligadb.de/getmatchdata/wm2026/2026",
+  "provider": "OpenLigaDB",
+  "league": "wm2026",
+  "season": 2026,
+  "licence": "ODbL",
+  "sha256": "aa9b82bcfc957a1e3aff1e3e802af318d16c02dd3f896600437febebb807155b",
+  "matches": 72,
+  "finished": 72
+}

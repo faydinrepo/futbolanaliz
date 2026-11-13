@@ -1,0 +1,25 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\tff_1lig\\workspace\\data\\model\\tff_1lig_player_context.json",
+  "validation_baseline": {
+    "matches": 127,
+    "one_x_two_log_loss": 0.9225542175883369,
+    "exact_score_log_loss": 2.947852283324705
+  },
+  "validation_selected": {
+    "weight": 0.0,
+    "matches": 127,
+    "one_x_two_log_loss": 0.9225542175883369,
+    "exact_score_log_loss": 2.947852283324705
+  },
+  "test_baseline": {
+    "matches": 119,
+    "one_x_two_log_loss": 1.0951574160316973,
+    "exact_score_log_loss": 2.982930938540727
+  },
+  "test_selected": {
+    "matches": 119,
+    "one_x_two_log_loss": 1.0951574160316973,
+    "exact_score_log_loss": 2.982930938540727
+  },
+  "active": false
+}

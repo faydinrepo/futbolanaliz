@@ -1,0 +1,84 @@
+{
+  "model": "ucl_group_league_phase_poisson_v1",
+  "training_seasons": [
+    "2021-22",
+    "2022-23",
+    "2023-24"
+  ],
+  "validation_season": "2024-25",
+  "test_season": "2025-26",
+  "selected_on_validation": {
+    "prior_goals": 10.0,
+    "half_life_days": 730.0,
+    "temperature": 0.85,
+    "log_loss": 0.8915673593435353
+  },
+  "validation": {
+    "all": {
+      "matches": 144,
+      "log_loss": 0.8915673593435353,
+      "baseline_log_loss": 0.984070596921479,
+      "brier": 0.5224163427924571,
+      "baseline_brier": 0.5939974711726504,
+      "score_log_loss": 3.304157976450964,
+      "total_goals_mae": 1.5933483807201265,
+      "over_2_5_brier": 0.22709301719404762,
+      "both_teams_score_brier": 0.24869176083049066,
+      "pooled_calibration_error": 0.052025306286807946
+    },
+    "leagues": {
+      "UEFA Champions League": {
+        "matches": 144,
+        "log_loss": 0.8915673593435353,
+        "baseline_log_loss": 0.984070596921479,
+        "brier": 0.5224163427924571,
+        "baseline_brier": 0.5939974711726504,
+        "score_log_loss": 3.304157976450964,
+        "total_goals_mae": 1.5933483807201265,
+        "over_2_5_brier": 0.22709301719404762,
+        "both_teams_score_brier": 0.24869176083049066,
+        "pooled_calibration_error": 0.052025306286807946
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "matches": 144,
+      "log_loss": 0.9388531322002289,
+      "baseline_log_loss": 1.020889459660161,
+      "brier": 0.5531501811743261,
+      "baseline_brier": 0.616810116317141,
+      "score_log_loss": 3.2980302703749813,
+      "total_goals_mae": 1.5716587389787764,
+      "over_2_5_brier": 0.23238542725492906,
+      "both_teams_score_brier": 0.25277698338025606,
+      "pooled_calibration_error": 0.04046980533766234
+    },
+    "leagues": {
+      "UEFA Champions League": {
+        "matches": 144,
+        "log_loss": 0.9388531322002289,
+        "baseline_log_loss": 1.020889459660161,
+        "brier": 0.5531501811743261,
+        "baseline_brier": 0.616810116317141,
+        "score_log_loss": 3.2980302703749813,
+        "total_goals_mae": 1.5716587389787764,
+        "over_2_5_brier": 0.23238542725492906,
+        "both_teams_score_brier": 0.25277698338025606,
+        "pooled_calibration_error": 0.04046980533766234
+      }
+    }
+  },
+  "rows_by_season": {
+    "2021-22": 96,
+    "2022-23": 96,
+    "2023-24": 96,
+    "2024-25": 144,
+    "2025-26": 144
+  },
+  "limitations": [
+    "Group/league phase only; knockout and advancement are excluded.",
+    "OpenFootball is a single score origin here; current 2026-27 scores are not independently verified.",
+    "Club aliases, lineup, injury, corner and xG features are absent."
+  ]
+}

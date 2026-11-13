@@ -1,0 +1,19 @@
+{
+  "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\integrity_update_2026-11-08\\tff_1lig\\workspace\\data\\model\\tff_1lig_context.json",
+  "weights": {
+    "venue_weight": 0.0,
+    "h2h_weight": 0.25,
+    "one_x_two_log_loss": 0.989604467407924
+  },
+  "baseline": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9452553578364072,
+    "exact_score_log_loss": 2.9733505526403317
+  },
+  "context": {
+    "matches": 380,
+    "one_x_two_log_loss": 0.9453540396319748,
+    "exact_score_log_loss": 2.9731338624311276
+  },
+  "active_in_score_forecast": false
+}

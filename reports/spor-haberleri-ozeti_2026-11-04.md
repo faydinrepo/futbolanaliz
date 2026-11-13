@@ -1,5 +1,5 @@
 # Günlük Doğrulanmış Spor Haberleri Özeti (2026-11-04)
-*Güncelleme Zamanı: 2026-11-06 01:58:58 (Europe/Istanbul)*  
+*Güncelleme Zamanı: 2026-11-09 11:56:05 (Europe/Istanbul)*  
 *Taranan Kaynaklar: TRT Haber, Anadolu Ajansı (AA), BBC Sport, The Guardian, Sky Sports, Habertürk*
 
 ---
