@@ -1,7 +1,7 @@
 {
   "model": "league_schedule_context_v1",
   "league": "Türkiye 1. Lig",
-  "source_data_sha256": "19c63004d4b34b990600b9b246efaee3fc575c4b33069f4e61aeecff78b45c9d",
+  "source_data_sha256": "25d3e2460174fbf58b6e66da6a614704a84ce8a7e57911435809ac9d6b522614",
   "base_model": "tff_1lig_time_ordered_poisson_v1",
   "selected_on_validation": {
     "rest_weight": -0.075,

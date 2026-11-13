@@ -1,7 +1,7 @@
 {
   "model": "tff_league_cup_uefa_schedule_experiment_v1",
   "league": "Süper Lig",
-  "source_data_sha256": "0dd9704dfeb2a34806003afc6fcfd817b208cc1976454b5c0a1ea0edfc763bf2",
+  "source_data_sha256": "54474d7fd4b23040db03dd16e4fef58fb16c48a3ab1252b72f4d67e80723024f",
   "selected_on_validation": {
     "rest_weight": 0.0,
     "congestion_weight": 0.075,
@@ -26,7 +26,7 @@
       "cup_2023-24": "ca56380affc459102ab92d1cc9a59e32bf6226889f9e24e36eb4c72704dd3014",
       "cup_2024-25": "f24ca78cf679ca147f56f87088f5e9bf260e72d1667139650ab12bdabf2d6359",
       "cup_2025-26": "a2a7d99ad4712e5ecab14e888561a81a989a5e8d6cfb54c6f93d77b46d657746",
-      "uefa_history_csv_sha256": "7afa0fc4a7c54b4877363a724c17904fee30c2370742f9c5a9e0ea7173b9d68b"
+      "uefa_history_csv_sha256": "072f62a84ce8df165df51612a3cbf0d1938ce3f1e09b0833477aacc3ca53dd0c"
     },
     "cup_completed_matches_by_season": {
       "2021-22": 133,

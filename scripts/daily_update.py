@@ -292,7 +292,7 @@ def refresh_europe(stage: Path, through: date, offline: bool, job: Path, state: 
         except Exception as error:
             result["errors"].append({"league": row["competition"], "fixture": identity(row), "error": str(error)})
         time.sleep(5)
-    if ready:
+    if ready or (stage / "data/validation/official_results.json").exists():
         execute(stage, ["scripts/enrich_openligadb.py"], job / "logs/enrich.log")
     return result
 

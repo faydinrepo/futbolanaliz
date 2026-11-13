@@ -12,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import math
 import re
 import urllib.parse
 import urllib.request
@@ -254,23 +255,9 @@ VERIFIED_REFEREES: dict[str, dict[str, Any]] = {
 
 def find_stadium_info(home_team: str) -> dict[str, Any] | None:
     """Find registered stadium coordinates and pitch data for home club."""
-    import unicodedata
-    def norm(s: str) -> str:
-        s_norm = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
-        s_norm = s_norm.replace("ø", "o").replace("Ø", "O").lower()
-        return "".join(c for c in s_norm if c.isalnum())
-
-    target = norm(home_team)
-    for k, info in STADIUM_REGISTRY.items():
-        if norm(k) in target or target in norm(k):
-            return info
-    # Distinctive token search
-    tokens = [norm(t) for t in re.split(r"[\s\.\-_/]+", home_team) if len(t) >= 4]
-    for t in tokens:
-        for k, info in STADIUM_REGISTRY.items():
-            if t in norm(k):
-                return info
-    return None
+    from dynamic_team_ratings import teams_match
+    matches = [info for name, info in STADIUM_REGISTRY.items() if teams_match(home_team, name)]
+    return matches[0] if matches and all(info == matches[0] for info in matches) else None
 
 
 def fetch_live_weather(lat: float, lon: float, target_datetime: datetime) -> dict[str, Any]:
@@ -286,25 +273,30 @@ def fetch_live_weather(lat: float, lon: float, target_datetime: datetime) -> dic
     if cache_path.exists():
         try:
             cached = json.loads(cache_path.read_text(encoding="utf-8"))
-            return cached
+            age = datetime.now(timezone.utc) - datetime.fromisoformat(cached["as_of"])
+            if (timedelta(0) <= age < timedelta(hours=2)
+                    and cached.get("target_datetime") == target_datetime.isoformat()):
+                return cached
         except Exception:
             pass
 
     api_url = (
         f"https://api.open-meteo.com/v1/forecast?latitude={lat:.4f}&longitude={lon:.4f}"
-        f"&current=temperature_2m,precipitation,wind_speed_10m,relative_humidity_2m"
-        f"&timezone=auto"
+        f"&hourly=temperature_2m,precipitation,wind_speed_10m,relative_humidity_2m"
+        f"&timezone=UTC&start_date={target_datetime.astimezone(timezone.utc).date()}&end_date={target_datetime.astimezone(timezone.utc).date()}"
     )
     req = urllib.request.Request(api_url, headers={"User-Agent": "AntigravityResearch/1.0 (scientific audit)"})
 
     try:
         with urllib.request.urlopen(req, timeout=6) as response:
             payload = json.loads(response.read().decode("utf-8"))
-            cur = payload.get("current", {})
-            temp = float(cur.get("temperature_2m", 15.0))
-            precip = float(cur.get("precipitation", 0.0))
-            wind = float(cur.get("wind_speed_10m", 10.0))
-            hum = float(cur.get("relative_humidity_2m", 60.0))
+            hourly = payload["hourly"]
+            hour = target_datetime.astimezone(timezone.utc).replace(minute=0, second=0, microsecond=0)
+            index = hourly["time"].index(hour.strftime("%Y-%m-%dT%H:%M"))
+            temp, precip, wind, hum = (float(hourly[field][index]) for field in
+                ("temperature_2m", "precipitation", "wind_speed_10m", "relative_humidity_2m"))
+            if not all(math.isfinite(v) for v in (temp, precip, wind, hum)):
+                raise ValueError("Incomplete hourly weather")
 
             # Environmental category classifier
             if temp < 0.0:
@@ -319,7 +311,9 @@ def fetch_live_weather(lat: float, lon: float, target_datetime: datetime) -> dic
                 weather_key = "normal"
 
             result = {
-                "status": "live_api_fetched",
+                "status": "hourly_forecast_fetched",
+                "target_datetime": target_datetime.isoformat(),
+                "forecast_hour": hour.isoformat(),
                 "temperature_c": temp,
                 "precipitation_mm": precip,
                 "wind_kmh": wind,
@@ -333,12 +327,12 @@ def fetch_live_weather(lat: float, lon: float, target_datetime: datetime) -> dic
     except Exception as exc:
         # Transparent fallback to neutral without fabrication
         return {
-            "status": "live_fetch_offline_neutral",
-            "temperature_c": 15.0,
-            "precipitation_mm": 0.0,
-            "wind_kmh": 10.0,
-            "relative_humidity_pct": 60.0,
-            "weather_key": "normal",
+            "status": "weather_unavailable",
+            "temperature_c": None,
+            "precipitation_mm": None,
+            "wind_kmh": None,
+            "relative_humidity_pct": None,
+            "weather_key": "unknown",
             "note": f"Weather API unreachable ({exc}). Neutral fallback applied.",
         }
 
@@ -360,7 +354,8 @@ def get_referee_profile(referee_name: str | None) -> dict[str, Any]:
 
     clean_ref = referee_name.strip().lower()
     for ref_key, stats in VERIFIED_REFEREES.items():
-        if ref_key in clean_ref or clean_ref in ref_key:
+        if (ref_key == clean_ref and stats.get("source_url")
+                and stats.get("verified_at") and stats.get("matches", 0) >= 5):
             foul_mod = 0.90 if stats["tempo"] == "strict_stoppage" else 1.05
             card_mod = round(stats["yellow_per_match"] / 4.0, 2)
             return {
@@ -401,14 +396,10 @@ def evaluate_squad_lineup_stage(
         stage = "pending_official_xi"
         stage_desc = f"Kadro Bekleniyor (Maça {int(time_to_kickoff)} dk var; Resmî 11'ler T-60 dk kala açıklanır)"
         is_confirmed = False
-    elif time_to_kickoff >= -120:
-        stage = "official_xi_confirmed"
-        stage_desc = "Resmî İlk 11'ler Onaylandı"
-        is_confirmed = True
     else:
-        stage = "match_completed"
-        stage_desc = "Maç Sona Erdi"
-        is_confirmed = True
+        stage = "awaiting_official_evidence"
+        stage_desc = "Resmî ilk 11 kaynağı doğrulanmadı"
+        is_confirmed = False
 
     return {
         "stage": stage,
@@ -436,23 +427,24 @@ def get_match_live_context(
     else:
         weather_info = {
             "status": "stadium_unmapped_neutral",
-            "temperature_c": 15.0,
-            "precipitation_mm": 0.0,
-            "wind_kmh": 10.0,
-            "weather_key": "normal",
+            "temperature_c": None,
+            "precipitation_mm": None,
+            "wind_kmh": None,
+            "weather_key": "unknown",
         }
-        pitch_surface = "natural_grass"
+        pitch_surface = "unknown"
         turf_brake = False
-        stadium_name = f"{home_team} Stadyumu (Genel)"
+        stadium_name = "Stadyum doğrulanamadı"
 
     ref_info = get_referee_profile(referee_name)
     lineup_info = evaluate_squad_lineup_stage(home_team, away_team, match_datetime, current_time)
 
     # Weather summary badge
     w_key = weather_info.get("weather_key", "normal")
-    temp = weather_info.get("temperature_c", 15.0)
-    wind = weather_info.get("wind_kmh", 10.0)
-    w_badge = f"{temp:.1f}°C, {w_key} ({wind:.0f} km/s rüzgar)"
+    temp = weather_info.get("temperature_c")
+    wind = weather_info.get("wind_kmh")
+    w_badge = (f"Maç saati tahmini: {temp:.1f}°C, {w_key} ({wind:.0f} km/sa rüzgar)"
+               if temp is not None and wind is not None else "Hava verisi doğrulanamadı")
 
     return {
         "home": home_team,

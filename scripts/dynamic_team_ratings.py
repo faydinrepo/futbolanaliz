@@ -17,10 +17,12 @@ from __future__ import annotations
 
 import math
 import re
-from datetime import date
+import unicodedata
+from datetime import date, datetime
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
@@ -29,20 +31,103 @@ CURRENT_MATCHES_PATH = ROOT / "data" / "current" / "matches.csv"
 CURATED_MATCHES_PATH = ROOT / "data" / "matches_curated.csv"
 UEFA_MATCHES_PATH = ROOT / "data" / "uefa_history" / "matches.csv"
 ALL_MATCHES_PATH = ROOT / "data" / "matches_all.csv"
+TFF_SUPERLIG_CUR_PATH = ROOT / "data" / "tff_superlig" / "matches_2026-27.csv"
+TFF_1LIG_CUR_PATH = ROOT / "data" / "tff_1lig" / "matches_2026-27.csv"
+TFF_SUPERLIG_VERIFIED_PATH = ROOT / "data" / "tff_superlig" / "matches_verified.csv"
+TFF_1LIG_VERIFIED_PATH = ROOT / "data" / "tff_1lig" / "matches_verified.csv"
 
 _STOPWORDS = {
     "fc", "rc", "sk", "ssc", "fk", "club", "de", "cf", "kv", "1907",
-    "afc", "as", "if", "bk", "il", "balompie", "calcio", "athletic"
+    "afc", "as", "if", "bk", "il", "balompie", "calcio", "athletic",
+    "the", "and", "a", "s", "sp", "futbol", "kulubu", "holding", "grup",
+    "belediyesi", "belediyespor", "bld", "sportif", "faaliyetler", "faaliyetleri"
 }
+
+GENERIC_QUALIFIERS = {
+    "city", "united", "town", "racing", "sporting", "real",
+    "inter", "wanderers", "rovers", "county", "hotspur", "borussia",
+    "atletico", "albion", "athletic"
+}
+
+TIER_2_COMPETITIONS = {
+    "Türkiye 1. Lig", "Championship", "Serie B", "2. Bundesliga", "La Liga 2", "Ligue 2"
+}
+
+
+def normalize_text(s: str) -> str:
+    """Normalize text by converting Turkish characters to ASCII and stripping accents."""
+    if not isinstance(s, str):
+        return ""
+    s = s.lower().replace("ø", "o")
+    s = (
+        s.replace("ı", "i")
+        .replace("İ", "i")
+        .replace("ğ", "g")
+        .replace("Ğ", "g")
+        .replace("ü", "u")
+        .replace("Ü", "u")
+        .replace("ş", "s")
+        .replace("Ş", "s")
+        .replace("ö", "o")
+        .replace("Ö", "o")
+        .replace("ç", "c")
+        .replace("Ç", "c")
+    )
+    nfkd = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in nfkd if not unicodedata.combining(c))
+    return s
 
 
 def _clean_tokens(name: str) -> set[str]:
     """Extract distinctive alphanumeric tokens from team name."""
     if not isinstance(name, str) or not name.strip():
         return set()
-    s = re.sub(r"\(.*?\)", "", name).lower()
+    s = normalize_text(name)
+    s = re.sub(r"\(.*?\)", "", s)
     tokens = [re.sub(r"[^a-z0-9]", "", w) for w in s.split()]
-    return {t for t in tokens if len(t) >= 3 and t not in _STOPWORDS}
+    return {t for t in tokens if len(t) >= 2 and t not in _STOPWORDS}
+
+
+# Explicit aliases only; generic words such as City never identify a club.
+_ALIAS_GROUPS = (
+    ("Manchester City", "Man City"), ("Manchester United", "Man United", "Man Utd"),
+    ("Slavia Prag", "Slavia Prague", "SK Slavia Prague", "Slavia Praha"),
+    ("AEK Athens", "AEK Atina"), ("RB Leipzig", "Leipzig", "Rasenballsport Leipzig"),
+    ("Borussia Dortmund", "B. Dortmund", "Dortmund"),
+    ("PSV", "PSV Eindhoven"), ("Fenerbahçe", "Fenerbahçe Istanbul"),
+    ("Başakşehir", "İstanbul Başakşehir FK"), ("Lens", "RC Lens", "Racing Club de Lens"),
+    ("Galatasaray", "Galatasaray Istanbul"), ("Beşiktaş", "Besiktas Istanbul"),
+    ("Konyaspor", "Tümosan Konyaspor"), ("Çorum FK", "Arca Çorum FK"),
+    ("Alanyaspor", "Corendon Alanyaspor"), ("Gaziantep FK", "Gaziantep Futbol Kulübü A.Ş."),
+    ("Iğdır FK", "Alagöz Holding Iğdır Futbol Kulübü"),
+    ("Sivasspor", "Ekenler Beton Sivasspor"), ("Ümraniyespor", "Eminevim Ümraniyespor"),
+    ("Kayserispor", "Metro Holding Kayserispor"),
+    ("Fatih Karagümrük", "Misirlicomtr Fatih Karagümrük A.Ş."),
+    ("Pendikspor", "Orfa Yapı Pendikspor Futbol A.Ş."), ("Sarıyer", "SMS Grup Sarıyer"),
+    ("Van Spor FK", "Artı Değer Van Spor Futbol Kulübü"),
+    ("Esenler Erokspor", "Turka Esenler Erokspor"),
+    ("Ankara Keçiörengücü", "Keçtaş Ankara Keçiörengücü"),
+    ("Rizespor", "Çaykur Rizespor"), ("Bandırmaspor", "Bandırma Spor"),
+    ("Batman Petrolspor", "Batman Petrol Spor A.Ş."),
+    ("Bodø/Glimt", "Bodo Glimt"),
+    ("FC Bayern München", "Bayern Munich", "Bayern München"),
+)
+
+
+@lru_cache(maxsize=16384)
+def team_key(name: str) -> str:
+    tokens = _clean_tokens(name)
+    key = " ".join(sorted(tokens))
+    for group in _ALIAS_GROUPS:
+        if any(tokens == _clean_tokens(alias) for alias in group):
+            return " ".join(sorted(_clean_tokens(group[0])))
+    return key
+
+
+def teams_match(query: str, target: str) -> bool:
+    """Match normalized official names or explicitly supported aliases."""
+    q, t = team_key(query), team_key(target)
+    return bool(q and t and q == t)
 
 
 class TeamDatasetRepository:
@@ -62,22 +147,32 @@ class TeamDatasetRepository:
         return cls._instance
 
     def _load_datasets(self) -> None:
+        cur_list = []
         if CURATED_MATCHES_PATH.exists():
             try:
                 df = pd.read_csv(CURATED_MATCHES_PATH)
                 cur_mask = (df["season"] == "2026-27") & df["ft_home"].notna()
                 if cur_mask.any():
-                    self.cur_df = df[cur_mask].copy()
-                else:
-                    self.cur_df = df.dropna(subset=["ft_home", "ft_away"]).copy()
+                    cur_list.append(df[cur_mask].copy())
             except Exception:
                 pass
         elif CURRENT_MATCHES_PATH.exists():
             try:
                 df = pd.read_csv(CURRENT_MATCHES_PATH)
-                self.cur_df = df.dropna(subset=["ft_home", "ft_away"]).copy()
+                cur_list.append(df.dropna(subset=["ft_home", "ft_away"]).copy())
             except Exception:
                 pass
+
+        for p in (TFF_SUPERLIG_CUR_PATH, TFF_1LIG_CUR_PATH):
+            if p.exists():
+                try:
+                    tdf = pd.read_csv(p)
+                    cur_list.append(tdf.dropna(subset=["ft_home", "ft_away"]).copy())
+                except Exception:
+                    pass
+
+        if cur_list:
+            self.cur_df = pd.concat(cur_list, ignore_index=True)
 
         if UEFA_MATCHES_PATH.exists():
             try:
@@ -86,33 +181,41 @@ class TeamDatasetRepository:
             except Exception:
                 pass
 
+        all_list = []
         if ALL_MATCHES_PATH.exists():
             try:
                 df = pd.read_csv(ALL_MATCHES_PATH)
-                self.all_df = df.dropna(subset=["ft_home", "ft_away"]).copy()
+                all_list.append(df.dropna(subset=["ft_home", "ft_away"]).copy())
             except Exception:
                 pass
 
+        for p in (TFF_SUPERLIG_VERIFIED_PATH, TFF_1LIG_VERIFIED_PATH):
+            if p.exists():
+                try:
+                    tdf = pd.read_csv(p)
+                    all_list.append(tdf.dropna(subset=["ft_home", "ft_away"]).copy())
+                except Exception:
+                    pass
+
+        if all_list:
+            self.all_df = pd.concat(all_list, ignore_index=True)
+
     def filter_team_matches(self, query: str, df: pd.DataFrame) -> pd.DataFrame:
-        """Filter matches for a given team using token-based similarity."""
+        """Filter matches for a given team using robust token matching."""
         if df.empty or not query:
-            return pd.DataFrame()
-        q_tokens = _clean_tokens(query)
-        if not q_tokens:
             return pd.DataFrame()
 
         def row_matches(val: Any) -> bool:
             if not isinstance(val, str):
                 return False
-            row_tokens = _clean_tokens(val)
-            return len(q_tokens.intersection(row_tokens)) > 0
+            return teams_match(query, val)
 
         h_mask = df["home"].apply(row_matches)
         a_mask = df["away"].apply(row_matches)
         return df[h_mask | a_mask].copy()
 
 
-def get_team_dynamic_profile(team_name: str) -> dict[str, Any]:
+def get_team_dynamic_profile(team_name: str, match_date: date | None = None) -> dict[str, Any]:
     """Compute empirical dynamic offensive and defensive profile for a team.
 
     Aggregates:
@@ -121,19 +224,38 @@ def get_team_dynamic_profile(team_name: str) -> dict[str, Any]:
     - Historical baseline
     """
     repo = TeamDatasetRepository.get_instance()
-    cur_m = repo.filter_team_matches(team_name, repo.cur_df)
-    uefa_m = repo.filter_team_matches(team_name, repo.uefa_df)
-    all_m = repo.filter_team_matches(team_name, repo.all_df)
+    cutoff = match_date or datetime.now(ZoneInfo("Europe/Istanbul")).date()
+    seen = set()
+
+    def eligible(df):
+        if df.empty:
+            return df
+        df = df.copy()
+        df = df.dropna(subset=["ft_home", "ft_away"])
+        df["_date"] = pd.to_datetime(df["date"], errors="coerce", utc=True)
+        df = df[df["_date"] < pd.Timestamp(cutoff, tz="UTC")]
+        df = df.sort_values("_date", ascending=False)
+        keep = []
+        for _, row in df.iterrows():
+            identity = (str(row["_date"].date()), team_key(row["home"]), team_key(row["away"]))
+            valid = identity not in seen
+            keep.append(valid)
+            seen.add(identity)
+        return df.loc[keep]
+
+    cur_m = eligible(repo.filter_team_matches(team_name, repo.cur_df))
+    uefa_m = eligible(repo.filter_team_matches(team_name, repo.uefa_df))
+    all_m = eligible(repo.filter_team_matches(team_name, repo.all_df))
 
     # 1. Current Season Metrics
     cur_scored, cur_conceded = [], []
     cur_home_scored, cur_home_conceded = [], []
     cur_away_scored, cur_away_conceded = [], []
 
-    q_tokens = _clean_tokens(team_name)
-
-    def is_home(val: str) -> bool:
-        return len(q_tokens.intersection(_clean_tokens(val))) > 0
+    def is_home(val: Any) -> bool:
+        if not isinstance(val, str):
+            return False
+        return teams_match(team_name, val)
 
     if not cur_m.empty:
         for _, row in cur_m.iterrows():
@@ -161,8 +283,12 @@ def get_team_dynamic_profile(team_name: str) -> dict[str, Any]:
 
     # 3. All Historical Metrics
     all_scored, all_conceded = [], []
+    t2_count = 0
     if not all_m.empty:
         for _, row in all_m.iterrows():
+            comp = row.get("competition", "")
+            if comp in TIER_2_COMPETITIONS:
+                t2_count += 1
             if is_home(row["home"]):
                 sc, con = float(row["ft_home"]), float(row["ft_away"])
             else:
@@ -173,6 +299,7 @@ def get_team_dynamic_profile(team_name: str) -> dict[str, Any]:
     n_cur = len(cur_scored)
     n_uefa = len(uefa_scored)
     n_all = len(all_scored)
+    primary_tier = 2 if (n_all > 0 and t2_count / n_all >= 0.50) else 1
 
     # Empirical weighted means
     # Priority: current season (5x weight) > UEFA history (2x weight) > all matches (1x weight)
@@ -189,15 +316,25 @@ def get_team_dynamic_profile(team_name: str) -> dict[str, Any]:
         emp_defense = 1.25
         is_empirically_grounded = False
 
-    # Home/Away Venue Specifics (fallback to general if venue samples < 2)
-    home_attack = round(sum(cur_home_scored) / len(cur_home_scored), 2) if len(cur_home_scored) >= 2 else emp_attack
-    home_defense = round(sum(cur_home_conceded) / len(cur_home_conceded), 2) if len(cur_home_conceded) >= 2 else emp_defense
-    away_attack = round(sum(cur_away_scored) / len(cur_away_scored), 2) if len(cur_away_scored) >= 2 else emp_attack
-    away_defense = round(sum(cur_away_conceded) / len(cur_away_conceded), 2) if len(cur_away_conceded) >= 2 else emp_defense
+    # Home/Away Venue Specifics (Bayesian shrinkage for small venue samples < 6)
+    def shrink_venue_sample(samples: list[float], fallback: float, min_established: int = 6) -> float:
+        n = len(samples)
+        if n == 0:
+            return fallback
+        if n >= min_established:
+            return round(sum(samples) / n, 2)
+        w = n / float(min_established)
+        return round(w * (sum(samples) / n) + (1.0 - w) * fallback, 2)
+
+    home_attack = shrink_venue_sample(cur_home_scored, emp_attack)
+    home_defense = shrink_venue_sample(cur_home_conceded, emp_defense)
+    away_attack = shrink_venue_sample(cur_away_scored, emp_attack)
+    away_defense = shrink_venue_sample(cur_away_conceded, emp_defense)
 
     return {
         "team": team_name,
         "is_empirically_grounded": is_empirically_grounded,
+        "primary_tier": primary_tier,
         "sample_sizes": {
             "current_season": n_cur,
             "uefa_competitions": n_uefa,
@@ -228,13 +365,30 @@ def resolve_dynamic_fixture_rates(
     Eliminates arbitrary manual guesses by grounding expected rates in
     team attacking and defensive metrics across home/away venues.
     """
-    home_prof = get_team_dynamic_profile(home_team)
-    away_prof = get_team_dynamic_profile(away_team)
+    home_prof = get_team_dynamic_profile(home_team, match_date)
+    away_prof = get_team_dynamic_profile(away_team, match_date)
 
     h_att = home_prof["venue"]["home_attack"]
     a_def = away_prof["venue"]["away_defense"]
     a_att = away_prof["venue"]["away_attack"]
     h_def = home_prof["venue"]["home_defense"]
+
+    # Tier Disparity Adjustment for Top-Flight / Cup Fixtures
+    h_tier = home_prof.get("primary_tier", 1)
+    a_tier = away_prof.get("primary_tier", 1)
+
+    is_top_tier_match = competition not in TIER_2_COMPETITIONS
+    if is_top_tier_match:
+        if h_tier == 2 and a_tier == 1:
+            h_att = round(h_att * 0.72, 2)
+            h_def = round(h_def * 1.35, 2)
+            a_att = round(a_att * 1.25, 2)
+            a_def = round(a_def * 0.80, 2)
+        elif h_tier == 1 and a_tier == 2:
+            a_att = round(a_att * 0.70, 2)
+            a_def = round(a_def * 1.35, 2)
+            h_att = round(h_att * 1.25, 2)
+            h_def = round(h_def * 0.80, 2)
 
     # League regular baseline average goals
     league_avg_goal = 1.35
@@ -251,8 +405,25 @@ def resolve_dynamic_fixture_rates(
         home_xg = max(0.65, min(3.50, home_xg))
         away_xg = max(0.50, min(3.20, away_xg))
     else:
-        home_xg = max(0.60, min(3.50, home_xg))
-        away_xg = max(0.50, min(3.20, away_xg))
+        # Domestic league tempo dampening & Bayesian regression to mean
+        # Deflates extreme early-season variance (e.g. Bundesliga 3.8+ xG) down to realistic ~2.6-2.85 xG
+        raw_tot = home_xg + away_xg
+        if raw_tot > 2.75:
+            excess = raw_tot - 2.75
+            comp_tot = 2.75 + excess * 0.10
+            diff = raw_tot - comp_tot
+            if home_xg > away_xg * 1.25:
+                # Home favorite protects its attacking output
+                home_xg = round(home_xg - diff * 0.30, 2)
+                away_xg = round(away_xg - diff * 0.70, 2)
+            else:
+                # Proportional compression avoids unfairly crushing home underdogs
+                p_home = home_xg / max(0.01, raw_tot)
+                p_away = away_xg / max(0.01, raw_tot)
+                home_xg = round(home_xg - diff * p_home, 2)
+                away_xg = round(away_xg - diff * p_away, 2)
+        home_xg = max(0.60, min(3.20, home_xg))
+        away_xg = max(0.45, min(2.80, away_xg))
 
     total_xg = round(home_xg + away_xg, 2)
 
@@ -351,7 +522,7 @@ def validate_cross_league_market(
             return False, f"VETO: 3.5 Alt engellendi ({'; '.join(uv['reasons'])})"
 
     if not rates["is_empirically_grounded"]:
-        return False, f"VETO: Yetersiz doğrulanmış veri ({basis_note:=rates['basis']}). Bahis önerilemez."
+        return False, f"VETO: Yetersiz doğrulanmış veri ({rates['basis']}). Bahis önerilemez."
 
     return True, "ELIGIBLE: Dinamik ampirik oranlar ve güvenlik kontrolleri doğrulandı."
 

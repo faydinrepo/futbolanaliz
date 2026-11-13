@@ -515,7 +515,7 @@ def analyze_performance(prematch_eval_report: dict, benchmarks: dict) -> dict:
     })
 
     # Horizon groupings
-    horizon_stats = defaultdict(lambda: {"count": 0, "pending": 0, "scored": 0, "excluded": 0})
+    horizon_stats = defaultdict(lambda: {"count": 0, "pending": 0, "scored": 0, "postponed": 0, "excluded": 0, "data_error": 0})
 
     for rec in records:
         model_name = rec.get("model", "")
