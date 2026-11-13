@@ -9,8 +9,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from dynamic_team_ratings import (
+    TeamDatasetRepository,
     get_team_dynamic_profile,
     resolve_dynamic_fixture_rates,
+    teams_match,
     validate_cross_league_market,
 )
 
@@ -59,6 +61,55 @@ class DynamicTeamRatingsTest(unittest.TestCase):
         eligible, reason = validate_cross_league_market("Fictional FC", "Nonexistent United", "Champions League", "total_goals_2_5", "under")
         self.assertFalse(eligible)
         self.assertIn("VETO", reason)
+
+    def test_token_matching_distinctiveness(self):
+        # Must not match rival/generic clubs
+        self.assertFalse(teams_match("Manchester City FC", "Manchester United FC"))
+        self.assertFalse(teams_match("Manchester City FC", "Hull City AFC"))
+        self.assertFalse(teams_match("Manchester City FC", "Coventry City FC"))
+        self.assertFalse(teams_match("Real Madrid CF", "Real Betis Balompié"))
+        self.assertFalse(teams_match("Real Madrid CF", "Real Sociedad"))
+        self.assertFalse(teams_match("Real Madrid CF", "Rayo Vallecano de Madrid"))
+        self.assertFalse(teams_match("Real Madrid CF", "Club Atlético de Madrid"))
+
+        # Must match official sponsor/corporate names
+        self.assertTrue(teams_match("Galatasaray", "GALATASARAY A.Ş."))
+        self.assertTrue(teams_match("Fenerbahçe", "FENERBAHÇE A.Ş."))
+        self.assertTrue(teams_match("Amed SK", "AMED SPORTİF FAALİYETLER"))
+        self.assertTrue(teams_match("Kasımpaşa", "KASIMPAŞA A.Ş."))
+        self.assertTrue(teams_match("Başakşehir", "İSTANBUL BAŞAKŞEHİR FK"))
+
+    def test_man_city_and_real_madrid_sample_cleanliness(self):
+        repo = TeamDatasetRepository.get_instance()
+        mc_cur = repo.filter_team_matches("Manchester City FC", repo.cur_df)
+        # Should be exactly the current season match count for City (~9), definitely NOT 119
+        self.assertGreaterEqual(len(mc_cur), 7)
+        self.assertLessEqual(len(mc_cur), 15)
+
+        rm_cur = repo.filter_team_matches("Real Madrid CF", repo.cur_df)
+        # Should be exactly the current season match count for Real (~10), definitely NOT 52
+        self.assertGreaterEqual(len(rm_cur), 8)
+        self.assertLessEqual(len(rm_cur), 15)
+
+    def test_turkish_teams_empirical_coverage(self):
+        gs_prof = get_team_dynamic_profile("Galatasaray")
+        self.assertTrue(gs_prof["is_empirically_grounded"])
+        self.assertGreater(gs_prof["sample_sizes"]["total_observed"], 50)
+
+        amed_prof = get_team_dynamic_profile("Amed SK")
+        self.assertTrue(amed_prof["is_empirically_grounded"])
+        self.assertGreater(amed_prof["sample_sizes"]["total_observed"], 50)
+
+    def test_stuttgart_bremen_deflation_and_elite_preservation(self):
+        # Fix 2 verification: Stuttgart vs Bremen must deflate from 3.83 down to ~2.6-2.85
+        st_br = resolve_dynamic_fixture_rates("VfB Stuttgart", "SV Werder Bremen", "Bundesliga")
+        self.assertLessEqual(st_br["total_expected_goals"], 2.90)
+        self.assertGreaterEqual(st_br["total_expected_goals"], 2.60)
+
+        # High-scoring elite teams must not be excessively crushed
+        mc_south = resolve_dynamic_fixture_rates("Manchester City FC", "Southampton FC", "Premier League")
+        self.assertGreaterEqual(mc_south["home_expected_goals"], 1.65)
+        self.assertGreaterEqual(mc_south["total_expected_goals"], 2.60)
 
 
 if __name__ == "__main__":

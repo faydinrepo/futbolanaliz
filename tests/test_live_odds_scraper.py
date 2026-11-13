@@ -3,7 +3,7 @@
 import json
 import tempfile
 import unittest
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -94,6 +94,12 @@ class LiveOddsScraperTest(unittest.TestCase):
                 },
                 "corners": {"9.5": {"under": 1.85, "over": 1.85}},
             }
+            now = datetime.now(ISTANBUL)
+            kickoff = now + timedelta(hours=2)
+            snapshot.update(date=str(kickoff.date()), kickoff=kickoff.isoformat(),
+                            captured_at=now.isoformat(), event_id=123)
+            snapshot["source_fixture"] = {k: snapshot[k] for k in
+                ("league", "home", "away", "date", "kickoff", "event_id")}
             saved = save_odds_snapshots([snapshot], tmp_path)
             self.assertEqual(len(saved), 1)
             loaded = load_odds(
@@ -101,9 +107,9 @@ class LiveOddsScraperTest(unittest.TestCase):
                 "Champions League",
                 "Test Home",
                 "Test Away",
-                date(2026, 11, 4),
-                kickoff=datetime(2026, 11, 4, 21, 0, tzinfo=ISTANBUL),
-                now=datetime(2026, 11, 4, 19, 0, tzinfo=ISTANBUL),
+                kickoff.date(),
+                kickoff=kickoff,
+                now=now,
                 allow_historical=True,
             )
             self.assertIn("result", loaded["markets"])

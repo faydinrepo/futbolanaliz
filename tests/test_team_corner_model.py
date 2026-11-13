@@ -37,11 +37,11 @@ class TeamCornerModelTest(unittest.TestCase):
 
     def test_validate_corner_market_eligibility_missing_teams(self):
         # Unknown club missing from Wyscout tracking
-        eligible, reason = validate_corner_market_eligibility("Champions League", "Fenerbahçe", "Liverpool")
-        # Fenerbahçe has no Wyscout corner event sample in 5 major leagues
+        eligible, reason = validate_corner_market_eligibility("Süper Lig", "Amed SK", "Galatasaray")
+        # Amed SK has no Wyscout corner event sample in 5 major leagues
         self.assertFalse(eligible)
         self.assertIn("VETO", reason)
-        self.assertIn("Fenerbahçe", reason)
+        self.assertIn("Amed SK", reason)
 
     def test_validate_corner_market_eligibility_high_bookmaker_margin(self):
         # Both teams verified (Arsenal vs Chelsea), but bookmaker margin is exorbitant (e.g. 15%)
@@ -67,7 +67,7 @@ class TeamCornerModelTest(unittest.TestCase):
         self.assertLess(amiens_res["expected_corners"]["home"], rm_res["expected_corners"]["home"])
 
     def test_ineligible_match_has_warning_and_veto(self):
-        res = calculate_corner_expectation("Champions League", "Slavia Prag", "Arsenal", 1.0, 1.8)
+        res = calculate_corner_expectation("Süper Lig", "Amed SK", "Galatasaray", 1.0, 1.8)
         self.assertFalse(res["is_bet_eligible"])
         self.assertIn("UYARI", res["summary_text"])
         self.assertIn("VETO", res["veto_reason"])

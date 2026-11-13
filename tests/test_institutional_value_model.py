@@ -14,6 +14,7 @@ from institutional_value_model import (
     calculate_devigged_fair_probs,
     calculate_kelly_stake,
     evaluate_market_selection,
+    generate_game_state_calibrated_scores,
     analyze_fixture_institutional,
 )
 
@@ -51,6 +52,41 @@ class InstitutionalValueModelTest(unittest.TestCase):
         stake = calculate_kelly_stake(model_prob=0.80, odds=2.50, fraction=0.25)
         self.assertLessEqual(stake, 2.5)
         self.assertGreaterEqual(stake, 0.5)
+
+    def test_minority_trap_directional_veto(self):
+        # Fix 4 verification: Galatasaray vs Amed SK scenario
+        # Model predicts Over 2.5 with 56.6%, Under 2.5 with only 43.4%
+        # Bookmaker offers high odds (2.51) on Under 2.5, creating a naive +EV of +8.9%
+        audit = evaluate_market_selection(
+            selection="under",
+            odds=2.51,
+            model_prob=0.434,
+            fair_market_prob=0.380,
+            market_name="total_goals_2_5",
+            opposite_model_prob=0.566,
+        )
+        self.assertEqual(audit["verdict"], "TRAP")
+        self.assertIn("AZINLIK TUZAĞI", audit["verdict_badge"])
+        self.assertEqual(audit["quarter_kelly_stake_pct"], 0.0)
+        self.assertIn("YÖN ÇELİŞKİSİ VETOSU", audit["reason"])
+
+    def test_game_state_calibrated_scores_coherence_and_dampening(self):
+        # Fix 3 verification: Heavy favorite game management and low tempo compression
+        outcomes, scores = generate_game_state_calibrated_scores(1.95, 0.75, temperature=1.05)
+        # Must be valid probability distribution summing to 1.0
+        self.assertAlmostEqual(sum(p for _, _, p in scores), 1.0, places=5)
+        self.assertAlmostEqual(sum(outcomes), 1.0, places=5)
+
+        # 2-0 and 1-0 should have solid probability mass reflecting game control
+        p_20 = next(p for h, a, p in scores if (h, a) == (2, 0))
+        p_10 = next(p for h, a, p in scores if (h, a) == (1, 0))
+        self.assertGreater(p_20, 0.12)
+        self.assertGreater(p_10, 0.08)
+
+        # Low tempo grind match
+        low_outcomes, low_scores = generate_game_state_calibrated_scores(1.00, 0.80, temperature=1.05)
+        p_00 = next(p for h, a, p in low_scores if (h, a) == (0, 0))
+        self.assertGreater(p_00, 0.14)
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import sys
+import csv
 import hashlib
 import io
 import json
@@ -114,8 +115,21 @@ class BatchPrematchArchiveTest(unittest.TestCase):
         self.assertIn("kickoff passed", result["skipped_fixtures"][0]["reason"])
 
     def test_load_fixtures_filters_by_date_and_league(self):
-        fixtures = load_fixtures(date(2026, 11, 6), date(2026, 11, 8), league_filter="Süper Lig")
-        self.assertEqual(len(fixtures), 9)
+        rows = [dict(competition="Süper Lig", season="2026-27", date="2026-11-07",
+                     home="Home", away="Away", ft_home="", ft_away="")]
+        rows.extend([{**rows[0], **change} for change in (
+            {"competition": "Premier League"}, {"season": "2025-26"},
+            {"date": "2026-11-05"}, {"date": "2026-11-09"},
+            {"ft_home": "0", "ft_away": "0"})])
+        with tempfile.TemporaryDirectory() as folder:
+            source = Path(folder) / "fixtures.csv"
+            with source.open("w", encoding="utf-8", newline="") as handle:
+                writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+                writer.writeheader()
+                writer.writerows(rows)
+            with patch.object(batch, "SOURCES", (source,)):
+                fixtures = load_fixtures(date(2026, 11, 6), date(2026, 11, 8), league_filter="Süper Lig")
+        self.assertEqual(fixtures, rows[:1])
         for f in fixtures:
             self.assertEqual(f["competition"], "Süper Lig")
             self.assertTrue(date(2026, 11, 6) <= date.fromisoformat(f["date"]) <= date(2026, 11, 8))

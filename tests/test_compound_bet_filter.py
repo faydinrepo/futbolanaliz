@@ -9,7 +9,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from compound_bet_filter import decompose_compound_selection, evaluate_compound_bet
+from compound_bet_filter import (
+    decompose_compound_selection,
+    evaluate_compound_bet,
+    validate_single_bet_safety,
+    audit_and_optimize_coupon,
+)
 
 
 class CompoundBetFilterTest(unittest.TestCase):
@@ -65,6 +70,65 @@ class CompoundBetFilterTest(unittest.TestCase):
         self.assertTrue(res["approved"])
         self.assertFalse(res["is_compound"])
         self.assertIn("ATOMIC", res["verdict"])
+
+
+    def test_fake_banko_and_clean_sheet_single_safety_vetoes(self):
+        # In self.scores:
+        # cs_home = sum(p for sh, sa, p in self.scores if sa == 0) = 0.25 (2-0) + 0.20 (1-0) + 0.10 (3-0) = 0.55 (55%!)
+        # BTTS yes probability is 0.15 (2-1) + 0.15 (1-1) = 0.30
+        # If bookmaker offers 1.41 on BTTS yes:
+        res_fake_banko = validate_single_bet_safety(
+            self.scores,
+            market="both_teams_score",
+            selection="yes",
+            odds=1.41,
+        )
+        self.assertFalse(res_fake_banko["approved"])
+        self.assertTrue(any("Yalancı Banko" in r for r in res_fake_banko["reasons"]))
+        self.assertTrue(any("Clean-Sheet" in r for r in res_fake_banko["reasons"]))
+
+    def test_audit_and_optimize_coupon(self):
+        scores_by_fixture = {
+            "Match A": self.scores,
+            "Match B": [
+                (1, 2, 0.40),
+                (0, 2, 0.35),
+                (1, 1, 0.25),
+            ],
+        }
+        coupon_legs = [
+            {
+                "key": "Match A",
+                "home": "Team A1",
+                "away": "Team A2",
+                "market": "both_teams_score",
+                "sel": "yes",
+                "odds": 1.41,
+                "name": "Match A KG Var",
+            },
+            {
+                "key": "Match B",
+                "home": "Team B1",
+                "away": "Team B2",
+                "market": "double_chance",
+                "sel": "X2",
+                "odds": 1.45,
+                "name": "Match B X2",
+            },
+        ]
+        audit = audit_and_optimize_coupon(coupon_legs, scores_by_fixture, max_combo_legs=2)
+        # Match A should be vetoed due to clean sheet / fake banko
+        self.assertEqual(len(audit["vetoed_legs"]), 1)
+        self.assertEqual(audit["vetoed_legs"][0]["key"], "Match A")
+
+        # Match B should be approved
+        self.assertEqual(len(audit["approved_legs"]), 1)
+        self.assertEqual(audit["approved_legs"][0]["key"], "Match B")
+
+        # Optimized coupon must select the approved leg
+        self.assertEqual(len(audit["optimized_legs"]), 1)
+        self.assertEqual(audit["optimized_legs"][0]["key"], "Match B")
+        self.assertGreater(audit["optimized_coupon"]["joint_probability_pct"], audit["original_coupon"]["joint_probability_pct"])
 
 
 if __name__ == "__main__":

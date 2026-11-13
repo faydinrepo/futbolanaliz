@@ -37,14 +37,14 @@ class MatchLiveContextTest(unittest.TestCase):
         self.assertIn("Signal Iduna Park", dortmund["stadium"])
 
     def test_referee_profile_calibration(self):
-        # Verified referee with sample >= 5
+        # Unsourced hardcoded samples cannot establish verification
         meler = get_referee_profile("Halil Umut Meler")
-        self.assertTrue(meler["is_calibrated"])
-        self.assertEqual(meler["status"], "verified_empirical")
-        self.assertGreater(meler["yellow_per_match"], 4.0)
+        self.assertFalse(meler["is_calibrated"])
+        self.assertEqual(meler["status"], "uncalibrated_sparse_sample")
+        self.assertEqual(meler["card_rate_modifier"], 1.0)
 
         marciniak = get_referee_profile("Szymon Marciniak")
-        self.assertTrue(marciniak["is_calibrated"])
+        self.assertFalse(marciniak["is_calibrated"])
 
         # Uncalibrated / unknown referee must remain strictly neutral (1.0)
         unknown = get_referee_profile("John Doe (New Referee)")
@@ -62,11 +62,11 @@ class MatchLiveContextTest(unittest.TestCase):
         self.assertEqual(res_future["stage"], "pending_official_xi")
         self.assertIn("Kadro Bekleniyor", res_future["stage_description"])
 
-        # Match 30 minutes away -> official XI confirmed
+        # Match 30 minutes away still requires official evidence
         imminent_match = now + timedelta(minutes=30)
         res_imminent = evaluate_squad_lineup_stage("Arsenal", "Chelsea", imminent_match, current_time=now)
-        self.assertTrue(res_imminent["is_confirmed"])
-        self.assertEqual(res_imminent["stage"], "official_xi_confirmed")
+        self.assertFalse(res_imminent["is_confirmed"])
+        self.assertEqual(res_imminent["stage"], "awaiting_official_evidence")
 
     def test_get_match_live_context_synthesis(self):
         match_time = datetime.now(ISTANBUL) + timedelta(minutes=45)
@@ -75,8 +75,8 @@ class MatchLiveContextTest(unittest.TestCase):
         self.assertEqual(ctx["home"], "Real Madrid")
         self.assertIn("Santiago Bernabéu", ctx["venue"]["stadium"])
         self.assertIn("weather", ctx)
-        self.assertTrue(ctx["referee"]["is_calibrated"])
-        self.assertTrue(ctx["lineup_status"]["is_confirmed"])
+        self.assertFalse(ctx["referee"]["is_calibrated"])
+        self.assertFalse(ctx["lineup_status"]["is_confirmed"])
         self.assertGreater(len(ctx["epistemic_tags"]), 2)
 
 
