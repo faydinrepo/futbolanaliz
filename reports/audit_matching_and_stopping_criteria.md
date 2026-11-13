@@ -10,16 +10,26 @@
 ### A. 615 Maçlık Walk-Forward Kulüp Modeli Testi
 Önceki raporda takım adı eşleştirmelerinin sonuçları etkileyip etkilemediği sorusu üzerine kod tabanı ve veritabanı satır satır denetlenmiştir:
 
-1. **6 Büyük Avrupa Ligi (545 Maç):**
-   - Ligler: Premier League (80), Championship (144), La Liga (89), Serie A (89), Bundesliga (72), Ligue 1 (71).
-   - Eşleştirme Yöntemi: `scripts/evaluate_pinnacle_walk_forward.py` içinde tanımlı `TEAM_MAP` sözlüğü üzerinden **%100 deterministik ve birebir** olarak yapılmıştır. Fuzzy veya kelime benzerliği kullanılmamıştır.
-   - **Sonuç:** 545 maçın tamamında ev sahibi, deplasman, lig ve tarih tarihsel veritabanıyla eksiksiz eşleşmiştir. **Sıfır (0) takım adı hatası / sıfır kayıp.**
-   - **Metrik:** Bu 545 maçta Model Log-Loss `0.98841` vs Pinnacle Shin `0.96940` çıkmış; $\Delta LL = \mathbf{+0.01901}$ ve %95 kümelenmiş bootstrap güven aralığı tamamen pozitif kalmıştır (`[+0.00302, +0.03363]`). Modelin Pinnacle kapanışını yenemediği bulgusu eşleştirme hatasından bağımsız olarak sağlamdır.
+> [!IMPORTANT]
+> **Protokol Uyarısı (Protokolden Sapma):**
+> Ön kayıtlı birincil karar kuralı (`PRE_REGISTRATION_DECISION_RULE.md`), Süper Lig dahil **615 maçlık** tam örneklem üzerinden kilitlenmiştir. Aşağıdaki Süper Lig hariç 545 maçlık inceleme, veri sorununu sonradan gördükten sonra yapılan **post-hoc bir duyarlılık analizidir (protokolden sapmadır)**. Birincil hakem sonucu 615 maçlık testtir.
 
-2. **Süper Lig (70 Maç):**
+1. **6 Büyük Avrupa Ligi (545 Maç):**
+   - Ligler ve Maç Sayıları (Doğrulanmış):
+     - **Championship:** 143 maç
+     - **Serie A:** 90 maç
+     - **La Liga:** 88 maç
+     - **Premier League:** 80 maç
+     - **Bundesliga:** 72 maç
+     - **Ligue 1:** 72 maç
+     - *(Toplam 6 Lig: 545 maç; Süper Lig 70 maç ile birlikte genel toplam tam 615 maçtır. Önceki metin taslağındaki 144, 89, 89, 71 sayıları rapordaki yazım hatasından kaynaklanmış olup, `walk_forward_evaluation_records.csv` kayıtlarında sayılar 143, 90, 88, 80, 72, 72 olarak kayıtlıdır).*
+   - **Eşleştirme Yöntemi:** `scripts/evaluate_pinnacle_walk_forward.py` içinde tanımlı `TEAM_MAP` sözlüğü üzerinden **%100 deterministik ve birebir** olarak yapılmıştır. Fuzzy veya kelime benzerliği kullanılmamıştır.
+   - **Veritabanı Formatı:** 6 Avrupa liginin tamamında takımların metin olarak ('Brentford FC', 'Valencia CF' vb.) saklandığı ve hiçbir ligde sayısal kimlik kullanılmadığı doğrulanmıştır. 545 maçın tamamında ev sahibi, deplasman, lig ve tarihler tarihsel veritabanıyla eksiksiz eşleşmiştir. **Sıfır (0) takım adı hatası / sıfır kayıp.**
+   - **Metrik:** Bu 545 maçta Model Log-Loss `0.98841` vs Pinnacle Shin `0.96940` çıkmış; $\Delta LL = \mathbf{+0.01901}$ ve %95 kümelenmiş bootstrap güven aralığı `[+0.00302, +0.03363]` aralığında kalmıştır. Alt sınır sıfıra yakın (+0.0030) olmakla birlikte **testin ana yönü korunmaktadır**.
+
+2. **Süper Lig Hatası (Gerçek Model Hatası - 70 Maç):**
    - Yapılan incelemede, tarihsel Süper Lig dosyasında (`data/model/tff_superlig_backtest.csv`) takımların isim yerine TFF sayısal kulüp kimlikleriyle (örn. '3590', '3591') saklandığı tespit edilmiştir.
-   - Bu durum modelin takımlara ait geçmişi okuyamamasına ve lig ortalaması öncülüne (prior) dönmesine yol açmış, Süper Lig'deki $\Delta LL$'yi +0.053'e yükseltmiştir.
-   - Ancak yukarıda belirtildiği üzere, Süper Lig analizden tamamen çıkarıldığında dahi sonuç değişmemektedir.
+   - Bu durum modelin takımlara ait geçmişi okuyamamasına ve lig ortalaması öncülüne (prior) dönmesine yol açmış, Süper Lig'deki $\Delta LL$'yi +0.053'e yükseltmiştir. Bu hata, modelin üretim hattında Süper Lig için bozuk tahmin ürettiğini gösteren gerçek bir veri boru hattı hatasıdır.
 
 ### B. İddaa – Pinnacle Örtüşmesi Düzeltmesi (86 $\rightarrow$ 55 Maç)
 - İlk taramada `crosscheck_pinnacle_iddaa.py` betiğindeki basit kelime eşleştirme kuralı, "FC", "FK", "City", "United" gibi jenerik kısaltmalar nedeniyle 31 alakasız maçı eşleştirmiştir.
@@ -47,21 +57,19 @@ Pozitif CLV seçimlerinin uzun şanslara (underdogs/draws) kayması durumunda ma
 
 ---
 
-## 3. Canlı Keskin Referans Kaynağı Durumu ve Prospektif Uygulanamazlık
+## 3. Canlı Keskin Referans Kaynağı Durumu ve Veri İncelemesi
 
-Kâğıt üzerinde takip (paper trading) veya canlı sinyal motoru kurabilmek için karar anında keskin bir referans gereklidir. Yapılan piyasa ve teknik fizibilite incelemesi:
+Kâğıt üzerinde takip (paper trading) veya canlı sinyal motoru kurabilmek için karar anında eşzamanlı keskin bir piyasa referansı gereklidir. Yapılan web doğrulamaları ve teknik inceleme:
 
-1. **Pinnacle API:**
-   - Türkiye'den doğrudan erişim yasal ve teknik olarak engellidir (BTK IP blokajı).
-   - Resmi API erişimi için minimum 500$ ve üzeri aylık bahis hacmi şartı koşulmaktadır.
-2. **Betfair Exchange API:**
-   - Betfair Türkiye'de lisanslı değildir; hesap açılışı ve API erişimi kapalıdır.
-3. **Üçüncü Parti Toplayıcılar (The Odds API vb.):**
-   - Ücretsiz katmanda Pinnacle bulunmamakta, gecikmeli (5-15 dakika) veri sunulmaktadır. Gecikmeli veriyle "hantallık/gecikme (latency)" ticareti yapılamaz.
-4. **Sonuç:**
-   - Karar anında kullanılabilecek, zaman damgalı, keskin, erişilebilir ve yasal bir canlı oran akışı **mevcut değildir**.
-   - Canlı keskin referans olmaksızın "İddaa küresel piyasayı geç takip ediyor" hipotezi ampirik olarak test edilemez.
-   - Dolayısıyla gerçek zamanlı veya prospektif bir değer/sinyal motoru inşa etmek eldeki imkanlarla mümkün değildir.
+1. **Pinnacle ve Doğrudan Bahis Büroları:**
+   - 7258 sayılı Kanun uyarınca Türkiye'de yalnızca Spor Toto teşkilatına bağlı yasal bayiler (İddaa vb.) lisanslıdır. Yabancı büro ve borsa siteleri BTK tarafından idari/yargı kararlarıyla erişime engellenmektedir. Doğrudan bir bahis sitesi API'si üzerinden veri akışı kurmak ortam sınırları ve regülasyon açısından uygun değildir.
+2. **Ticari Oran Toplayıcılar (The Odds API vb. - Doğrulandı):**
+   - Yapılan resmi sayfa kontrolünde, The Odds API'nin Pinnacle oranlarını `region=eu` altında sunduğu doğrulanmıştır.
+   - Ücretsiz katmanda aylık 500 istek hakkı verilmekte (günde ~16 çağrı; sürekli tarama için yetersiz), ücretli katmanlar aylık $30 (20k istek) ile başlamaktadır.
+   - *Gecikme (Latency) Değerlendirmesi:* Toplayıcıların birkaç dakikalık önbellek gecikmesi maçtan saatler önceki oran karşılaştırmaları için bir engel teşkil etmez; bu gecikme yalnızca başlama vuruşuna dakikalar kala veya canlı (in-play) haber arbitrajı için sorun yaratır.
+3. **Temel Kısıt ve Durma Gerekçesi:**
+   - Bir toplayıcı aboneliği alınsa dahi, İddaa'nın ölçülen %11.5'lik yüksek marjı ve kulüp modelinde 615 maçta ölçülen piyasa geriliği dikkate alındığında, perakende pazarda sürdürülebilir bir pozitif beklenen değer (+EV) olasılığı son derece düşüktür.
+   - Prospektif bir paper trading sistemi kurabilmek için önce bu ek veri kaynağının entegre edilmesi ve birkaç yüz maçlık kilitli bir gözlem protokolü işletilmesi gerekir.
 
 ---
 
@@ -73,5 +81,5 @@ Sürekli yeni alt-hipotezler türeterek döngüye girmeyi engellemek amacıyla a
 > **Durma Protokolü:**
 > 1. **Hafta Sonu Kayıtları (14–16 Kasım):** Uluslar Ligi'nde kalan 10 maç için kurulan 16 adet Windows Task Scheduler görevi otomatik olarak çalışacak ve kapanış snapshot'larını kaydedecektir.
 > 2. **Final Betimleyici Rapor:** Maçlar tamamlandığında sonuçlar betimleyici olarak raporlanacaktır (kupon kârı/ROI iddiaları olmaksızın).
-> 3. **Projenin Kapatılması:** Zaman damgalı, erişilebilir keskin bir piyasa veri akışı bulunmadığı için canlı sinyal üretme hedefi **resmen sonlandırılacaktır**.
-> 4. **Nihai Çıktı:** Proje, yeni varsayımlar eklenmeksizin, bilimsel olarak test edilmiş, ön kayıtlı ve denetlenebilir bir **"Spor Bahisleri Değerlendirme ve Denetim Altyapısı" (Sports Betting Audit & Evaluation Pipeline)** olarak dondurulacak ve arşivlenecektir.
+> 3. **Canlı Sinyal Hedefinin Kapatılması:** Ek veri toplayıcı abonelikleri ve doğrulanmamış getiri varsayımları peşinde koşulmayacak; canlı sinyal üretme hedefi bu noktada resmen sonlandırılacaktır.
+> 4. **Nihai Çıktı:** Proje, yeni varsayımlar eklenmeksizin, zaman damgalı ve git'te kayıtlı ön protokollerle denetlenebilir bir **"Spor Bahisleri Değerlendirme ve Denetim Altyapısı" (Sports Betting Audit & Evaluation Pipeline)** olarak dondurulacak ve arşivlenecektir.
