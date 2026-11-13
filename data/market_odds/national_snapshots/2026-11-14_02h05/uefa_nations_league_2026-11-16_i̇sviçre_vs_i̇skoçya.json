@@ -1,0 +1,86 @@
+{
+  "event_id": 3301088,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "İsviçre",
+  "away": "İskoçya",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-14T02:03:49.205983+03:00",
+  "lead_time_hours": 68.69,
+  "bucket": "2026-11-14_02h05",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.53,
+      "X": 3.4,
+      "2": 4.74
+    },
+    "result_and_btts": {
+      "1_yes": 3.82,
+      "1_no": 2.41,
+      "X_yes": 4.97,
+      "X_no": 9.43,
+      "2_yes": 10.7,
+      "2_no": 8.03
+    },
+    "total_goals_3_5": {
+      "under": 1.16,
+      "over": 3.43
+    },
+    "both_teams_score": {
+      "yes": 1.87,
+      "no": 1.61
+    },
+    "total_goals_1_5": {
+      "under": 2.95,
+      "over": 1.22
+    },
+    "total_goals_2_5": {
+      "under": 1.59,
+      "over": 1.9
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.87,
+      "proportional": {
+        "1": 0.5640842556229918,
+        "X": 0.2538379150303463,
+        "2": 0.1820778293466619
+      },
+      "power_method": {
+        "1": 0.6051600083750052,
+        "X": 0.2356659967599791,
+        "2": 0.15917399486503922
+      },
+      "shin_method": {
+        "1": 0.5907883716645741,
+        "X": 0.24424097949179094,
+        "2": 0.164970648843635
+      },
+      "shin_insider_z": 0.08129
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.52,
+      "proportional": {
+        "under": 0.5444126074498568,
+        "over": 0.45558739255014324
+      },
+      "power_method": {
+        "under": 0.5561091400120585,
+        "over": 0.4438908599879881
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.59,
+      "proportional": {
+        "yes": 0.46264367816091956,
+        "no": 0.5373563218390806
+      },
+      "power_method": {
+        "yes": 0.4527629787997819,
+        "no": 0.5472370212002597
+      }
+    }
+  }
+}

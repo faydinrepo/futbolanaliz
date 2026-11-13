@@ -78,9 +78,13 @@ def extract_shin_novig(outcomes: dict[str, float]) -> tuple[dict[str, float] | N
         return None, None
 
 
-def normalize_tr(text: str) -> str:
-    """Normalize Turkish characters for case-insensitive matching."""
-    return text.replace("İ", "i").replace("I", "ı").lower()
+import unicodedata
+
+def canonical_name(s: str) -> str:
+    """Canonical normalization: fold dotted/undotted I/i, strip diacritics via NFKD."""
+    s = s.replace("İ", "i").replace("I", "i").replace("ı", "i").lower()
+    nfkd = unicodedata.normalize("NFKD", s)
+    return "".join(c for c in nfkd if not unicodedata.combining(c))
 
 
 def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
@@ -89,27 +93,29 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
     events = live_odds_scraper.fetch_iddaa_events()
     
     national_events = []
-    uefa_teams = {
+    uefa_teams_raw = [
         "türkiye", "fransa", "belçika", "italya", "almanya", "hollanda", 
         "yunanistan", "sırbistan", "ispanya", "ingiltere", "hırvatistan", "çekya",
         "portekiz", "danimarka", "norveç", "galler", "isviçre", "iskoçya",
         "avusturya", "irlanda", "polonya", "isveç", "romanya", "bosna hersek",
         "kuzey makedonya", "slovenya", "macaristan", "ukrayna", "gürcistan",
         "kosova", "kuzey irlanda", "moldova", "kazakistan", "slovakya", "faroe adaları"
-    }
+    ]
+    uefa_teams_canonical = {canonical_name(t) for t in uefa_teams_raw}
     
     for ev in events:
         if ev.get("sid") != 1:
             continue
         hn = str(ev.get("hn", "")).strip()
         an = str(ev.get("an", "")).strip()
+        # Exclude youth, women, and esports which contain parentheses like (U21), (K), (E-spor)
         if "(" in hn or "(" in an:
             continue
             
-        hn_low = normalize_tr(hn)
-        an_low = normalize_tr(an)
+        hn_c = canonical_name(hn)
+        an_c = canonical_name(an)
         
-        is_uefa = any(t in hn_low for t in uefa_teams) and any(t in an_low for t in uefa_teams)
+        is_uefa = any(t in hn_c for t in uefa_teams_canonical) and any(t in an_c for t in uefa_teams_canonical)
         if is_uefa:
             national_events.append(ev)
             
@@ -198,8 +204,58 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
         filepath = output_dir / f"{slug}.json"
         filepath.write_text(json.dumps(snapshot_data, indent=2, ensure_ascii=False), encoding="utf-8")
         records.append(snapshot_data)
-        
-    print(f"Toplam kaydedilen kilitli milli snapshot: {len(records)} dosya -> {output_dir}")
+
+    print(f"\n==================================================================================")
+    print(f"📊 SNAPSHOT KAYIT RAPORU (Bucket: {bucket})")
+    print(f"==================================================================================")
+    print(f"Toplam kaydedilen UEFA maçı: {len(records)} dosya -> {output_dir}")
+    print(f"{'Tarih / Saat':16s} | {'Maç':35s} | {'1X2 Oranları':18s} | {'2.5 Ü/A':12s} | {'KG V/Y':12s}")
+    print("-" * 102)
+    for r in sorted(records, key=lambda x: (x.get("date", ""), x.get("kickoff", ""))):
+        m = r.get("markets", {})
+        res = m.get("result", {})
+        res_str = f"{res.get('1', '-')}/{res.get('X', '-')}/{res.get('2', '-')}"
+        ou = m.get("total_goals_2_5", {})
+        ou_str = f"{ou.get('over', '-')}/{ou.get('under', '-')}"
+        btts = m.get("both_teams_score", {})
+        btts_str = f"{btts.get('yes', '-')}/{btts.get('no', '-')}"
+        ko = r.get("kickoff", "")[:16].replace("T", " ")
+        lbl = f"{r.get('home')} vs {r.get('away')}"
+        print(f"{ko:16s} | {lbl[:35]:35s} | {res_str:18s} | {ou_str:12s} | {btts_str:12s}")
+
+    # Bütünlük Kontrolü (Integrity Check against locked predictions)
+    locked_path = ROOT / "reports" / "national_evaluation" / "pre_kickoff_predictions_locked.json"
+    if locked_path.exists():
+        try:
+            locked_data = json.loads(locked_path.read_text(encoding="utf-8"))
+            captured_names = {canonical_name(r.get("home", "")) + " vs " + canonical_name(r.get("away", "")) for r in records}
+            # Also check individual team occurrences
+            captured_teams = {canonical_name(r.get("home", "")) for r in records} | {canonical_name(r.get("away", "")) for r in records}
+            
+            missing_locked = []
+            today_str = datetime.now(ISTANBUL).strftime("%Y-%m-%d")
+            for fix in locked_data.get("fixtures", []):
+                fix_date = fix.get("date", "")
+                h_c = canonical_name(fix.get("home_team", ""))
+                a_c = canonical_name(fix.get("away_team", ""))
+                
+                # If match is today or upcoming
+                if fix_date >= today_str:
+                    # Check if teams are matched
+                    h_found = any(h_c in t or t in h_c for t in captured_teams)
+                    a_found = any(a_c in t or t in a_c for t in captured_teams)
+                    if not (h_found and a_found):
+                        missing_locked.append(f"{fix_date} | {fix.get('home_team')} vs {fix.get('away_team')}")
+
+            if missing_locked:
+                print("\n⚠️ [BÜTÜNLÜK UYARISI / INTEGRITY WARNING] Aşağıdaki kilitli fikstürler bültende bulunamadı:")
+                for m_fix in missing_locked:
+                    print(f"   - {m_fix}")
+            else:
+                print("\n✅ [BÜTÜNLÜK DOĞRULANDI] Kilitli listedeki tüm yaklaşan maçlar snapshot'ta mevcuttur.")
+        except Exception as e:
+            print(f"Bütünlük kontrolü sırasında hata: {e}")
+
     return records
 
 

@@ -1,0 +1,90 @@
+{
+  "event_id": 3294332,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "İsveç",
+  "away": "Bosna Hersek",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-14T02:03:54.015598+03:00",
+  "lead_time_hours": 20.68,
+  "bucket": "2026-11-14_02h05",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 2.72,
+      "1_no": 2.59,
+      "X_yes": 5.15,
+      "X_no": 17.2,
+      "2_yes": 9.21,
+      "2_no": 11.35
+    },
+    "result": {
+      "1": 1.38,
+      "X": 4.15,
+      "2": 5.25
+    },
+    "total_goals_3_5": {
+      "under": 1.41,
+      "over": 2.23
+    },
+    "both_teams_score": {
+      "yes": 1.56,
+      "no": 1.94
+    },
+    "total_goals_1_5": {
+      "under": 4.52,
+      "over": 1.07
+    },
+    "total_goals_4_5": {
+      "under": 1.1,
+      "over": 4.0
+    },
+    "total_goals_2_5": {
+      "under": 2.16,
+      "over": 1.44
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.61,
+      "proportional": {
+        "1": 0.626807059940448,
+        "X": 0.20843222716092002,
+        "2": 0.16476071289863203
+      },
+      "power_method": {
+        "1": 0.6802318640992994,
+        "X": 0.18222332944158037,
+        "2": 0.1375448064591202
+      },
+      "shin_method": {
+        "1": 0.6603207144817881,
+        "X": 0.193798173885776,
+        "2": 0.14588111163243592
+      },
+      "shin_insider_z": 0.08107
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.74,
+      "proportional": {
+        "under": 0.39999999999999997,
+        "over": 0.6
+      },
+      "power_method": {
+        "under": 0.37304957479911877,
+        "over": 0.6269504252010794
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.65,
+      "proportional": {
+        "yes": 0.5542857142857143,
+        "no": 0.4457142857142858
+      },
+      "power_method": {
+        "yes": 0.5687288726612352,
+        "no": 0.4312711273388195
+      }
+    }
+  }
+}

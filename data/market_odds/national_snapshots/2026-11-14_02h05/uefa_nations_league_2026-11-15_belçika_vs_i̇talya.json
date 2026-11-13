@@ -1,0 +1,90 @@
+{
+  "event_id": 3299200,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Belçika",
+  "away": "İtalya",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-14T02:03:52.239677+03:00",
+  "lead_time_hours": 44.69,
+  "bucket": "2026-11-14_02h05",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.97,
+      "X": 3.4,
+      "2": 2.82
+    },
+    "result_and_btts": {
+      "1_yes": 3.55,
+      "1_no": 4.07,
+      "X_yes": 4.15,
+      "X_no": 15.2,
+      "2_yes": 4.92,
+      "2_no": 6.07
+    },
+    "total_goals_3_5": {
+      "under": 1.35,
+      "over": 2.39
+    },
+    "both_teams_score": {
+      "yes": 1.43,
+      "no": 2.17
+    },
+    "total_goals_1_5": {
+      "under": 4.18,
+      "over": 1.09
+    },
+    "total_goals_4_5": {
+      "under": 1.08,
+      "over": 4.4
+    },
+    "total_goals_2_5": {
+      "under": 2.03,
+      "over": 1.5
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.63,
+      "proportional": {
+        "1": 0.43898284908476565,
+        "X": 0.2543518272638201,
+        "2": 0.30666532365141436
+      },
+      "power_method": {
+        "1": 0.4562189264946648,
+        "X": 0.2425747320834691,
+        "2": 0.30120634142186614
+      },
+      "shin_method": {
+        "1": 0.4509798133121963,
+        "X": 0.24547659228876936,
+        "2": 0.30354359439903444
+      },
+      "shin_insider_z": 0.07856
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.93,
+      "proportional": {
+        "under": 0.42492917847025496,
+        "over": 0.575070821529745
+      },
+      "power_method": {
+        "under": 0.4044884994007167,
+        "over": 0.5955115005993714
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 16.01,
+      "proportional": {
+        "yes": 0.6027777777777779,
+        "no": 0.3972222222222222
+      },
+      "power_method": {
+        "yes": 0.6310619207841159,
+        "no": 0.36893807921610244
+      }
+    }
+  }
+}

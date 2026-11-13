@@ -1,0 +1,86 @@
+{
+  "event_id": 3293479,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Kuzey İrlanda",
+  "away": "Ukrayna",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-14T02:03:53.666454+03:00",
+  "lead_time_hours": 20.69,
+  "bucket": "2026-11-14_02h05",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 6.24,
+      "1_no": 3.4,
+      "X_yes": 4.48,
+      "X_no": 6.43,
+      "2_yes": 7.56,
+      "2_no": 4.24
+    },
+    "result": {
+      "1": 2.28,
+      "X": 2.76,
+      "2": 2.81
+    },
+    "total_goals_3_5": {
+      "under": 1.05,
+      "over": 4.95
+    },
+    "both_teams_score": {
+      "yes": 2.01,
+      "no": 1.51
+    },
+    "total_goals_1_5": {
+      "under": 2.27,
+      "over": 1.4
+    },
+    "total_goals_2_5": {
+      "under": 1.34,
+      "over": 2.44
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.68,
+      "proportional": {
+        "1": 0.37915053384958347,
+        "X": 0.31321131057139506,
+        "2": 0.30763815557902147
+      },
+      "power_method": {
+        "1": 0.3864111296546105,
+        "X": 0.30997169189284995,
+        "2": 0.3036171784525395
+      },
+      "shin_method": {
+        "1": 0.38435445735650575,
+        "X": 0.31092169891260785,
+        "2": 0.30472384373088646
+      },
+      "shin_insider_z": 0.07846
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.61,
+      "proportional": {
+        "under": 0.6455026455026455,
+        "over": 0.35449735449735453
+      },
+      "power_method": {
+        "under": 0.6847259291871043,
+        "over": 0.3152740708128956
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.98,
+      "proportional": {
+        "yes": 0.4289772727272727,
+        "no": 0.5710227272727272
+      },
+      "power_method": {
+        "yes": 0.40957846012253446,
+        "no": 0.5904215398775442
+      }
+    }
+  }
+}
