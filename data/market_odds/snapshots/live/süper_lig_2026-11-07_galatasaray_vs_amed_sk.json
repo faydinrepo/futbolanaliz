@@ -1,0 +1,23 @@
+{
+  "league": "Süper Lig",
+  "home": "Galatasaray",
+  "away": "Amed SK",
+  "date": "2026-11-07",
+  "kickoff": "2026-11-07T19:00:00+03:00",
+  "source_url": "https://vd.mackolik.com/livedata",
+  "captured_at": "2026-11-07T17:01:01.647187+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3368935,
+  "markets": {
+    "result": {
+      "1": 1.26,
+      "X": 4.59,
+      "2": 5.72
+    },
+    "total_goals_2_5": {
+      "under": 2.51,
+      "over": 1.27
+    }
+  },
+  "corners": {}
+}

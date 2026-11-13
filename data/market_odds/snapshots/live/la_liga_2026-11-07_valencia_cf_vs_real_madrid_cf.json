@@ -1,0 +1,64 @@
+{
+  "league": "La Liga",
+  "home": "Valencia CF",
+  "away": "Real Madrid CF",
+  "date": "2026-11-07",
+  "kickoff": "2026-11-07T23:00:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-07T17:01:01.647187+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3278995,
+  "markets": {
+    "result": {
+      "1": 8.87,
+      "X": 5.69,
+      "2": 1.16
+    },
+    "result_and_btts": {
+      "1_yes": 16.0,
+      "1_no": 18.95,
+      "X_yes": 7.29,
+      "X_no": 21.75,
+      "2_yes": 2.5,
+      "2_no": 2.01
+    },
+    "total_goals_3_5": {
+      "under": 1.52,
+      "over": 2.03
+    },
+    "both_teams_score": {
+      "yes": 1.74,
+      "no": 1.74
+    },
+    "total_goals_4_5": {
+      "under": 1.16,
+      "over": 3.45
+    },
+    "total_goals_2_5": {
+      "under": 2.43,
+      "over": 1.35
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 1.8,
+      "over": 1.59
+    },
+    "7.5": {
+      "under": 3.24,
+      "over": 1.15
+    },
+    "8.5": {
+      "under": 2.34,
+      "over": 1.32
+    },
+    "10.5": {
+      "under": 1.47,
+      "over": 1.99
+    },
+    "11.5": {
+      "under": 1.26,
+      "over": 2.57
+    }
+  }
+}

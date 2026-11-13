@@ -1,0 +1,23 @@
+{
+  "league": "Serie A",
+  "home": "Parma Calcio 1913",
+  "away": "Bologna FC 1909",
+  "date": "2026-11-07",
+  "kickoff": "2026-11-07T18:00:00+03:00",
+  "source_url": "https://vd.mackolik.com/livedata",
+  "captured_at": "2026-11-07T17:01:01.647187+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3368963,
+  "markets": {
+    "result": {
+      "1": 4.57,
+      "X": 3.23,
+      "2": 1.52
+    },
+    "total_goals_2_5": {
+      "under": 1.52,
+      "over": 1.89
+    }
+  },
+  "corners": {}
+}

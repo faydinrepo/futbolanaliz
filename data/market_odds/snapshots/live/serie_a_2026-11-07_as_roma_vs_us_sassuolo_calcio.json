@@ -1,0 +1,23 @@
+{
+  "league": "Serie A",
+  "home": "AS Roma",
+  "away": "US Sassuolo Calcio",
+  "date": "2026-11-07",
+  "kickoff": "2026-11-07T20:45:00+03:00",
+  "source_url": "https://vd.mackolik.com/livedata",
+  "captured_at": "2026-11-07T17:01:01.647187+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3368964,
+  "markets": {
+    "result": {
+      "1": 1.16,
+      "X": 5.29,
+      "2": 7.17
+    },
+    "total_goals_2_5": {
+      "under": 2.66,
+      "over": 1.23
+    }
+  },
+  "corners": {}
+}

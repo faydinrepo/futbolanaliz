@@ -1,0 +1,12 @@
+{
+  "status": "hourly_forecast_fetched",
+  "target_datetime": "2026-11-08T21:00:00+03:00",
+  "forecast_hour": "2026-11-08T18:00:00+00:00",
+  "temperature_c": 8.8,
+  "precipitation_mm": 0.0,
+  "wind_kmh": 3.7,
+  "relative_humidity_pct": 77.0,
+  "weather_key": "normal",
+  "source_url": "https://api.open-meteo.com/v1/forecast?latitude=41.0392&longitude=28.9944&hourly=temperature_2m,precipitation,wind_speed_10m,relative_humidity_2m&timezone=UTC&start_date=2026-11-08&end_date=2026-11-08",
+  "as_of": "2026-11-08T09:42:31.957679+00:00"
+}

@@ -10,6 +10,8 @@ import argparse
 import hashlib
 import json
 import math
+import os
+import tempfile
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -18,7 +20,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from market_odds import load_odds, market_probabilities
+from market_odds import load_odds, market_probabilities, validate_odds
 
 ISTANBUL = ZoneInfo("Europe/Istanbul")
 DEFAULT_SOURCE_URL = "https://www.iddaa.com/program/futbol"
@@ -59,17 +61,11 @@ def create_odds_snapshot(
 
 def save_odds_snapshot(snapshot: dict, out_dir: Path) -> Path:
     """Save snapshot to disk and validate against load_odds invariants."""
-    out_dir.mkdir(parents=True, exist_ok=True)
     slug = fixture_slug(snapshot["league"], snapshot["home"], snapshot["away"], snapshot["date"])
     path = out_dir / f"{slug}.json"
-
-    raw_json = json.dumps(snapshot, ensure_ascii=False, indent=2)
-    path.write_text(raw_json, encoding="utf-8")
-
-    # Validate using core market_odds validator
     kickoff_dt = datetime.fromisoformat(snapshot["kickoff"]) if snapshot.get("kickoff") else None
-    load_odds(
-        path,
+    validate_odds(
+        snapshot,
         snapshot["league"],
         snapshot["home"],
         snapshot["away"],
@@ -77,6 +73,24 @@ def save_odds_snapshot(snapshot: dict, out_dir: Path) -> Path:
         kickoff=kickoff_dt,
         allow_historical=True,
     )
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        if datetime.fromisoformat(previous["captured_at"]) > datetime.fromisoformat(snapshot["captured_at"]):
+            raise ValueError("Refusing to replace newer odds")
+    raw_json = json.dumps(snapshot, ensure_ascii=False, indent=2, allow_nan=False)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=out_dir,
+                                         delete=False, suffix=".tmp") as handle:
+            temporary = Path(handle.name)
+            handle.write(raw_json)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
     return path
 
 

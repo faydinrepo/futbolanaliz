@@ -76,12 +76,19 @@ def load_odds(path: Path, league: str, home: str, away: str, match_date: date,
               allow_historical: bool = False) -> dict:
     """Validate a fresh or archived, cited iddaa.com odds snapshot for the selected fixture."""
     data = json.loads(path.read_text(encoding="utf-8"))
+    return validate_odds(data, league, home, away, match_date, kickoff, now, allow_historical)
+
+
+def validate_odds(data: dict, league: str, home: str, away: str, match_date: date,
+                  kickoff: datetime | None = None, now: datetime | None = None,
+                  allow_historical: bool = False) -> dict:
+    """Validate in memory before any durable file is replaced."""
     if (data.get("league"), data.get("home"), data.get("away"), data.get("date")) != (
             league, home, away, str(match_date)):
         raise ValueError("Odds do not match the selected fixture")
     source = urlparse(data.get("source_url", ""))
     allowed_hosts = (
-        "iddaa.com", "www.iddaa.com",
+        "iddaa.com", "www.iddaa.com", "sportsbookv2.iddaa.com",
         "vd.mackolik.com", "mackolik.com", "www.mackolik.com",
         "misli.com", "www.misli.com",
     )
@@ -97,8 +104,26 @@ def load_odds(path: Path, league: str, home: str, away: str, match_date: date,
         raise ValueError("Odds snapshot cannot be future-dated")
     if captured.astimezone(ZoneInfo("Europe/Istanbul")).date() > match_date:
         raise ValueError("Odds snapshot cannot postdate the fixture")
-    if kickoff is not None and captured >= kickoff:
-        raise ValueError("Odds snapshot must predate kickoff")
+    if kickoff is not None:
+        stored = datetime.fromisoformat(data.get("kickoff", ""))
+        if kickoff.tzinfo is None or stored.tzinfo is None or stored != kickoff:
+            raise ValueError("Odds kickoff does not match verified fixture kickoff")
+        if stored.astimezone(ZoneInfo("Europe/Istanbul")).date() != match_date:
+            raise ValueError("Odds kickoff contradicts fixture date")
+        if captured >= kickoff:
+            raise ValueError("Odds snapshot must predate kickoff")
+    evidence = data.get("source_fixture")
+    if evidence is not None:
+        from dynamic_team_ratings import teams_match
+        if source.hostname == "sportsbookv2.iddaa.com" and source.path != f"/sportsbook/event/{data.get('event_id')}":
+            raise ValueError("Odds source URL does not identify the selected event")
+        if (not data.get("event_id") or str(evidence.get("event_id")) != str(data["event_id"])
+                or evidence.get("league") != league
+                or not teams_match(home, evidence.get("home", ""))
+                or not teams_match(away, evidence.get("away", ""))
+                or evidence.get("date") != str(match_date)
+                or datetime.fromisoformat(evidence.get("kickoff", "")) != datetime.fromisoformat(data["kickoff"])):
+            raise ValueError("Provider fixture evidence contradicts odds identity")
     markets = data.get("markets")
     if not isinstance(markets, dict) or not markets:
         raise ValueError("Odds snapshot needs at least one market")

@@ -1,6 +1,6 @@
 # Piyasa Oranları ve Model Karşılaştırma Raporu
 
-- **Değerlendirme Zamanı:** 2026-10-30T15:36:25.597570+03:00
+- **Değerlendirme Zamanı:** 2026-11-13T12:57:45.236441+03:00
 - **Eşleşen Fikstür Sayısı:** 79 / 79 oran anlık görüntüsü
 - **Kullanılan Model:** `joint_regularized_poisson_laplace_selected_v1`
 - **Piyasa Veri Kaynağı:** iddaa.com (doğrulanmış HTTPS oran kayıtları)

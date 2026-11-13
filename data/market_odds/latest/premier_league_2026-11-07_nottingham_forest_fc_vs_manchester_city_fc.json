@@ -1,0 +1,23 @@
+{
+  "league": "Premier League",
+  "home": "Nottingham Forest FC",
+  "away": "Manchester City FC",
+  "date": "2026-11-07",
+  "kickoff": "2026-11-07T15:00:00+03:00",
+  "source_url": "https://vd.mackolik.com/livedata",
+  "captured_at": "2026-11-07T17:00:44.339273+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3368945,
+  "markets": {
+    "result": {
+      "1": 4.03,
+      "X": 3.57,
+      "2": 1.52
+    },
+    "total_goals_2_5": {
+      "under": 1.98,
+      "over": 1.47
+    }
+  },
+  "corners": {}
+}

@@ -1,0 +1,64 @@
+{
+  "league": "Bundesliga",
+  "home": "VfB Stuttgart",
+  "away": "SV Werder Bremen",
+  "date": "2026-11-07",
+  "kickoff": "2026-11-07T18:30:00+03:00",
+  "source_url": "https://www.iddaa.com/program/futbol",
+  "captured_at": "2026-11-07T17:01:01.647187+03:00",
+  "lead_time_bucket": "live",
+  "event_id": 3275613,
+  "markets": {
+    "result": {
+      "1": 1.74,
+      "X": 3.82,
+      "2": 3.2
+    },
+    "result_and_btts": {
+      "1_yes": 2.69,
+      "1_no": 4.43,
+      "X_yes": 4.24,
+      "X_no": 26.5,
+      "2_yes": 4.7,
+      "2_no": 9.04
+    },
+    "total_goals_3_5": {
+      "under": 1.71,
+      "over": 1.77
+    },
+    "both_teams_score": {
+      "yes": 1.27,
+      "no": 2.75
+    },
+    "total_goals_4_5": {
+      "under": 1.24,
+      "over": 2.87
+    },
+    "total_goals_2_5": {
+      "under": 2.81,
+      "over": 1.25
+    }
+  },
+  "corners": {
+    "9.5": {
+      "under": 2.09,
+      "over": 1.42
+    },
+    "8.5": {
+      "under": 2.78,
+      "over": 1.22
+    },
+    "11.5": {
+      "under": 1.38,
+      "over": 2.17
+    },
+    "12.5": {
+      "under": 1.21,
+      "over": 2.81
+    },
+    "10.5": {
+      "under": 1.66,
+      "over": 1.73
+    }
+  }
+}
