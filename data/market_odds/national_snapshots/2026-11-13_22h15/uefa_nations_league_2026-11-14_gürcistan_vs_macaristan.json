@@ -1,0 +1,86 @@
+{
+  "event_id": 3294343,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Gürcistan",
+  "away": "Macaristan",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T20:00:00+03:00",
+  "captured_at": "2026-11-13T22:15:06.037550+03:00",
+  "lead_time_hours": 21.75,
+  "bucket": "2026-11-13_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 7.01,
+      "1_no": 4.37,
+      "X_yes": 4.36,
+      "X_no": 7.09,
+      "2_yes": 5.77,
+      "2_no": 3.49
+    },
+    "result": {
+      "1": 2.79,
+      "X": 2.82,
+      "2": 2.25
+    },
+    "total_goals_3_5": {
+      "under": 1.08,
+      "over": 4.43
+    },
+    "both_teams_score": {
+      "yes": 1.9,
+      "no": 1.58
+    },
+    "total_goals_1_5": {
+      "under": 2.44,
+      "over": 1.34
+    },
+    "total_goals_2_5": {
+      "under": 1.4,
+      "over": 2.26
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.75,
+      "proportional": {
+        "1": 0.3096587165634471,
+        "X": 0.30636447489787855,
+        "2": 0.38397680853867444
+      },
+      "power_method": {
+        "1": 0.30584189453468363,
+        "X": 0.3020882826130669,
+        "2": 0.3920698228522496
+      },
+      "shin_method": {
+        "1": 0.30695459517702445,
+        "X": 0.303289961498647,
+        "2": 0.3897554433243285
+      },
+      "shin_insider_z": 0.07882
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.68,
+      "proportional": {
+        "under": 0.6174863387978142,
+        "over": 0.38251366120218583
+      },
+      "power_method": {
+        "under": 0.6491013934108232,
+        "over": 0.35089860658907285
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.92,
+      "proportional": {
+        "yes": 0.4540229885057471,
+        "no": 0.5459770114942528
+      },
+      "power_method": {
+        "yes": 0.44154568689263585,
+        "no": 0.5584543131074103
+      }
+    }
+  }
+}

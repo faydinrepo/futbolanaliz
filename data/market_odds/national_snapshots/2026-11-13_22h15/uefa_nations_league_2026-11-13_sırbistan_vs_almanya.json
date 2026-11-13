@@ -1,0 +1,86 @@
+{
+  "event_id": 3290774,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Sırbistan",
+  "away": "Almanya",
+  "date": "2026-11-13",
+  "kickoff": "2026-11-13T22:45:00+03:00",
+  "captured_at": "2026-11-13T22:15:06.883678+03:00",
+  "lead_time_hours": 0.5,
+  "bucket": "2026-11-13_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 10.7,
+      "X": 6.46,
+      "2": 1.1
+    },
+    "result_and_btts": {
+      "1_yes": 19.1,
+      "1_no": 23.6,
+      "X_yes": 8.28,
+      "X_no": 24.9,
+      "2_yes": 2.39,
+      "2_no": 1.89
+    },
+    "total_goals_3_5": {
+      "under": 1.6,
+      "over": 1.88
+    },
+    "both_teams_score": {
+      "yes": 1.77,
+      "no": 1.69
+    },
+    "total_goals_4_5": {
+      "under": 1.19,
+      "over": 3.11
+    },
+    "total_goals_2_5": {
+      "under": 2.63,
+      "over": 1.29
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.73,
+      "proportional": {
+        "1": 0.0807518352689834,
+        "X": 0.1337530398418146,
+        "2": 0.785495124889202
+      },
+      "power_method": {
+        "1": 0.04059204614834085,
+        "X": 0.08029670430710571,
+        "2": 0.8791112495445534
+      },
+      "shin_method": {
+        "1": 0.0536945412490504,
+        "X": 0.10868778619175905,
+        "2": 0.8376176725591906
+      },
+      "shin_insider_z": 0.09179
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.54,
+      "proportional": {
+        "under": 0.3290816326530613,
+        "over": 0.6709183673469388
+      },
+      "power_method": {
+        "under": 0.28288497499410686,
+        "over": 0.717115025005893
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.67,
+      "proportional": {
+        "yes": 0.4884393063583815,
+        "no": 0.5115606936416185
+      },
+      "power_method": {
+        "yes": 0.4853658927249628,
+        "no": 0.5146341072750701
+      }
+    }
+  }
+}
