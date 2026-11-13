@@ -1,0 +1,90 @@
+{
+  "event_id": 3291215,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Hollanda",
+  "away": "Yunanistan",
+  "date": "2026-11-13",
+  "kickoff": "2026-11-13T22:45:00+03:00",
+  "captured_at": "2026-11-13T22:40:09.784975+03:00",
+  "lead_time_hours": 0.08,
+  "bucket": "2026-11-13_22h40",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 2.56,
+      "1_no": 2.62,
+      "X_yes": 5.32,
+      "X_no": 19.65,
+      "2_yes": 9.08,
+      "2_no": 12.3
+    },
+    "result": {
+      "1": 1.34,
+      "X": 4.38,
+      "2": 5.38
+    },
+    "total_goals_3_5": {
+      "under": 1.48,
+      "over": 2.08
+    },
+    "both_teams_score": {
+      "yes": 1.51,
+      "no": 2.01
+    },
+    "total_goals_4_5": {
+      "under": 1.14,
+      "over": 3.61
+    },
+    "total_goals_1_5": {
+      "under": 4.94,
+      "over": 1.05
+    },
+    "total_goals_2_5": {
+      "under": 2.32,
+      "over": 1.38
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 16.05,
+      "proportional": {
+        "1": 0.6430840437957798,
+        "X": 0.19674260700601484,
+        "2": 0.1601733491982054
+      },
+      "power_method": {
+        "1": 0.7018599278685302,
+        "X": 0.16751542579517695,
+        "2": 0.13062464633629278
+      },
+      "shin_method": {
+        "1": 0.6794458336045545,
+        "X": 0.1803364822288881,
+        "2": 0.14021768416655736
+      },
+      "shin_insider_z": 0.08387
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.57,
+      "proportional": {
+        "under": 0.37297297297297294,
+        "over": 0.6270270270270271
+      },
+      "power_method": {
+        "under": 0.33900245805359325,
+        "over": 0.6609975419464067
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.98,
+      "proportional": {
+        "yes": 0.5710227272727272,
+        "no": 0.4289772727272727
+      },
+      "power_method": {
+        "yes": 0.5904215398775442,
+        "no": 0.40957846012253446
+      }
+    }
+  }
+}

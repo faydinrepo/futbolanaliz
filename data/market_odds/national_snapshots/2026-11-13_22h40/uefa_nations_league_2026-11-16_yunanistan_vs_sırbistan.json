@@ -1,0 +1,90 @@
+{
+  "event_id": 3301034,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Yunanistan",
+  "away": "Sırbistan",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-13T22:40:05.009613+03:00",
+  "lead_time_hours": 72.08,
+  "bucket": "2026-11-13_22h40",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.29,
+      "X": 4.44,
+      "2": 6.33
+    },
+    "result_and_btts": {
+      "1_yes": 2.86,
+      "1_no": 2.21,
+      "X_yes": 5.87,
+      "X_no": 15.4,
+      "2_yes": 12.1,
+      "2_no": 12.4
+    },
+    "both_teams_score": {
+      "yes": 1.73,
+      "no": 1.73
+    },
+    "total_goals_3_5": {
+      "under": 1.34,
+      "over": 2.44
+    },
+    "total_goals_1_5": {
+      "under": 4.08,
+      "over": 1.09
+    },
+    "total_goals_4_5": {
+      "under": 1.07,
+      "over": 4.49
+    },
+    "total_goals_2_5": {
+      "under": 2.01,
+      "over": 1.51
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.84,
+      "proportional": {
+        "1": 0.6691953284045858,
+        "X": 0.19442837244187292,
+        "2": 0.13637629915354121
+      },
+      "power_method": {
+        "1": 0.7328167590605392,
+        "X": 0.16206687321431607,
+        "2": 0.10511636772514468
+      },
+      "shin_method": {
+        "1": 0.7081155631047859,
+        "X": 0.17760877557501803,
+        "2": 0.1142756613201961
+      },
+      "shin_insider_z": 0.08383
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.98,
+      "proportional": {
+        "under": 0.4289772727272727,
+        "over": 0.5710227272727272
+      },
+      "power_method": {
+        "under": 0.40957846012253446,
+        "over": 0.5904215398775442
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.61,
+      "proportional": {
+        "yes": 0.5,
+        "no": 0.5
+      },
+      "power_method": {
+        "yes": 0.5000000000000162,
+        "no": 0.5000000000000162
+      }
+    }
+  }
+}
