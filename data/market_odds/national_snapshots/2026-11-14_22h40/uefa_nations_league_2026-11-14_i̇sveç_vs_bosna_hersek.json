@@ -1,0 +1,90 @@
+{
+  "event_id": 3294332,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "İsveç",
+  "away": "Bosna Hersek",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-14T22:40:10.192500+03:00",
+  "lead_time_hours": 0.08,
+  "bucket": "2026-11-14_22h40",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 2.68,
+      "1_no": 2.42,
+      "X_yes": 5.46,
+      "X_no": 17.55,
+      "2_yes": 10.4,
+      "2_no": 12.6
+    },
+    "result": {
+      "1": 1.32,
+      "X": 4.34,
+      "2": 5.88
+    },
+    "total_goals_3_5": {
+      "under": 1.42,
+      "over": 2.22
+    },
+    "both_teams_score": {
+      "yes": 1.59,
+      "no": 1.89
+    },
+    "total_goals_1_5": {
+      "under": 4.57,
+      "over": 1.07
+    },
+    "total_goals_4_5": {
+      "under": 1.1,
+      "over": 3.93
+    },
+    "total_goals_2_5": {
+      "under": 2.19,
+      "over": 1.43
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.81,
+      "proportional": {
+        "1": 0.6541774332472007,
+        "X": 0.19896640826873385,
+        "2": 0.14685615848406544
+      },
+      "power_method": {
+        "1": 0.7143070605781205,
+        "X": 0.1688383445930005,
+        "2": 0.116854594828879
+      },
+      "shin_method": {
+        "1": 0.691280436795191,
+        "X": 0.18286050928428405,
+        "2": 0.1258590539205248
+      },
+      "shin_insider_z": 0.08303
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.59,
+      "proportional": {
+        "under": 0.39502762430939226,
+        "over": 0.6049723756906078
+      },
+      "power_method": {
+        "under": 0.3670290144395817,
+        "over": 0.632970985560658
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.8,
+      "proportional": {
+        "yes": 0.543103448275862,
+        "no": 0.45689655172413796
+      },
+      "power_method": {
+        "yes": 0.5546946820871611,
+        "no": 0.4453053179128835
+      }
+    }
+  }
+}
