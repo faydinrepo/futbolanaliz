@@ -1,0 +1,86 @@
+{
+  "event_id": 3301147,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Faroe Adaları",
+  "away": "Moldova",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T18:00:00+03:00",
+  "captured_at": "2026-11-14T22:15:07.664334+03:00",
+  "lead_time_hours": 43.75,
+  "bucket": "2026-11-14_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.66,
+      "X": 3.2,
+      "2": 4.11
+    },
+    "result_and_btts": {
+      "1_yes": 4.37,
+      "1_no": 2.54,
+      "X_yes": 4.9,
+      "X_no": 8.13,
+      "2_yes": 9.97,
+      "2_no": 6.6
+    },
+    "total_goals_3_5": {
+      "under": 1.1,
+      "over": 3.98
+    },
+    "both_teams_score": {
+      "yes": 1.95,
+      "no": 1.56
+    },
+    "total_goals_1_5": {
+      "under": 2.63,
+      "over": 1.29
+    },
+    "total_goals_2_5": {
+      "under": 1.48,
+      "over": 2.09
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.82,
+      "proportional": {
+        "1": 0.5201173744196531,
+        "X": 0.26981088798019504,
+        "2": 0.21007173760015183
+      },
+      "power_method": {
+        "1": 0.5525302931738729,
+        "X": 0.25627426233654427,
+        "2": 0.19119544448958278
+      },
+      "shin_method": {
+        "1": 0.5416509651084086,
+        "X": 0.262255787569886,
+        "2": 0.1960932473217054
+      },
+      "shin_insider_z": 0.08031
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.41,
+      "proportional": {
+        "under": 0.5854341736694677,
+        "over": 0.41456582633053224
+      },
+      "power_method": {
+        "under": 0.6078434107412662,
+        "over": 0.3921565892588559
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.38,
+      "proportional": {
+        "yes": 0.44444444444444453,
+        "no": 0.5555555555555556
+      },
+      "power_method": {
+        "yes": 0.4299555712304365,
+        "no": 0.5700444287696209
+      }
+    }
+  }
+}

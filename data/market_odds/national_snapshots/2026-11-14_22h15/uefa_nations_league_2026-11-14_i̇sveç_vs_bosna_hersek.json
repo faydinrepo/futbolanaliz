@@ -1,0 +1,90 @@
+{
+  "event_id": 3294332,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "İsveç",
+  "away": "Bosna Hersek",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-14T22:15:10.795920+03:00",
+  "lead_time_hours": 0.5,
+  "bucket": "2026-11-14_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 2.71,
+      "1_no": 2.39,
+      "X_yes": 5.5,
+      "X_no": 17.05,
+      "2_yes": 10.55,
+      "2_no": 12.4
+    },
+    "result": {
+      "1": 1.32,
+      "X": 4.34,
+      "2": 5.88
+    },
+    "total_goals_3_5": {
+      "under": 1.4,
+      "over": 2.26
+    },
+    "both_teams_score": {
+      "yes": 1.62,
+      "no": 1.86
+    },
+    "total_goals_1_5": {
+      "under": 4.46,
+      "over": 1.07
+    },
+    "total_goals_4_5": {
+      "under": 1.09,
+      "over": 4.05
+    },
+    "total_goals_2_5": {
+      "under": 2.14,
+      "over": 1.45
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.81,
+      "proportional": {
+        "1": 0.6541774332472007,
+        "X": 0.19896640826873385,
+        "2": 0.14685615848406544
+      },
+      "power_method": {
+        "1": 0.7143070605781205,
+        "X": 0.1688383445930005,
+        "2": 0.116854594828879
+      },
+      "shin_method": {
+        "1": 0.691280436795191,
+        "X": 0.18286050928428405,
+        "2": 0.1258590539205248
+      },
+      "shin_insider_z": 0.08303
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.69,
+      "proportional": {
+        "under": 0.4038997214484679,
+        "over": 0.596100278551532
+      },
+      "power_method": {
+        "under": 0.37810768449927873,
+        "over": 0.6218923155008934
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.49,
+      "proportional": {
+        "yes": 0.5344827586206896,
+        "no": 0.4655172413793103
+      },
+      "power_method": {
+        "yes": 0.5435358822536575,
+        "no": 0.4564641177463829
+      }
+    }
+  }
+}

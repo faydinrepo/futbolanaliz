@@ -1,0 +1,90 @@
+{
+  "event_id": 3301034,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Yunanistan",
+  "away": "Sırbistan",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-14T22:04:13.837042+03:00",
+  "lead_time_hours": 48.68,
+  "bucket": "2026-11-14_22h05",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.3,
+      "X": 4.42,
+      "2": 6.26
+    },
+    "result_and_btts": {
+      "1_yes": 2.9,
+      "1_no": 2.19,
+      "X_yes": 5.9,
+      "X_no": 15.0,
+      "2_yes": 12.15,
+      "2_no": 12.1
+    },
+    "both_teams_score": {
+      "yes": 1.74,
+      "no": 1.71
+    },
+    "total_goals_3_5": {
+      "under": 1.32,
+      "over": 2.5
+    },
+    "total_goals_1_5": {
+      "under": 3.97,
+      "over": 1.1
+    },
+    "total_goals_4_5": {
+      "under": 1.06,
+      "over": 4.64
+    },
+    "total_goals_2_5": {
+      "under": 1.98,
+      "over": 1.53
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.52,
+      "proportional": {
+        "1": 0.6658741083719184,
+        "X": 0.19584532599174073,
+        "2": 0.1382805656363409
+      },
+      "power_method": {
+        "1": 0.7273140252955167,
+        "X": 0.1647160843746468,
+        "2": 0.1079698903298365
+      },
+      "shin_method": {
+        "1": 0.7036533321356091,
+        "X": 0.17955755027521367,
+        "2": 0.11678911758917722
+      },
+      "shin_insider_z": 0.08192
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.86,
+      "proportional": {
+        "under": 0.4358974358974359,
+        "over": 0.5641025641025641
+      },
+      "power_method": {
+        "under": 0.41854768336045683,
+        "over": 0.58145231663961
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.95,
+      "proportional": {
+        "yes": 0.4956521739130435,
+        "no": 0.5043478260869565
+      },
+      "power_method": {
+        "yes": 0.49447182358896646,
+        "no": 0.5055281764110648
+      }
+    }
+  }
+}

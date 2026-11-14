@@ -1,0 +1,90 @@
+{
+  "event_id": 3295136,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Romanya",
+  "away": "Polonya",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-14T22:04:17.412127+03:00",
+  "lead_time_hours": 0.68,
+  "bucket": "2026-11-14_22h05",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 7.57,
+      "1_no": 8.99,
+      "X_yes": 4.68,
+      "X_no": 15.3,
+      "2_yes": 2.98,
+      "2_no": 2.9
+    },
+    "result": {
+      "1": 4.25,
+      "X": 3.75,
+      "2": 1.52
+    },
+    "total_goals_3_5": {
+      "under": 1.35,
+      "over": 2.39
+    },
+    "both_teams_score": {
+      "yes": 1.53,
+      "no": 1.98
+    },
+    "total_goals_1_5": {
+      "under": 4.17,
+      "over": 1.09
+    },
+    "total_goals_4_5": {
+      "under": 1.08,
+      "over": 4.4
+    },
+    "total_goals_2_5": {
+      "under": 2.04,
+      "over": 1.5
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.99,
+      "proportional": {
+        "1": 0.2028650235786102,
+        "X": 0.22991369338909154,
+        "2": 0.5672212830322982
+      },
+      "power_method": {
+        "1": 0.1807889344856327,
+        "X": 0.20961814252833147,
+        "2": 0.6095929229860358
+      },
+      "shin_method": {
+        "1": 0.18778551092242027,
+        "X": 0.21768647913081238,
+        "2": 0.5945280099467674
+      },
+      "shin_insider_z": 0.08176
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.69,
+      "proportional": {
+        "under": 0.42372881355932207,
+        "over": 0.576271186440678
+      },
+      "power_method": {
+        "under": 0.40333066984762905,
+        "over": 0.596669330152463
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.86,
+      "proportional": {
+        "yes": 0.5641025641025641,
+        "no": 0.4358974358974359
+      },
+      "power_method": {
+        "yes": 0.58145231663961,
+        "no": 0.41854768336045683
+      }
+    }
+  }
+}

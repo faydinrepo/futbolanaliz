@@ -1,0 +1,90 @@
+{
+  "event_id": 3295136,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Romanya",
+  "away": "Polonya",
+  "date": "2026-11-14",
+  "kickoff": "2026-11-14T22:45:00+03:00",
+  "captured_at": "2026-11-14T22:15:09.761625+03:00",
+  "lead_time_hours": 0.5,
+  "bucket": "2026-11-14_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result_and_btts": {
+      "1_yes": 8.2,
+      "1_no": 9.52,
+      "X_yes": 4.87,
+      "X_no": 15.4,
+      "2_yes": 2.94,
+      "2_no": 2.75
+    },
+    "result": {
+      "1": 4.56,
+      "X": 3.87,
+      "2": 1.47
+    },
+    "total_goals_3_5": {
+      "under": 1.35,
+      "over": 2.39
+    },
+    "both_teams_score": {
+      "yes": 1.56,
+      "no": 1.94
+    },
+    "total_goals_1_5": {
+      "under": 4.17,
+      "over": 1.09
+    },
+    "total_goals_4_5": {
+      "under": 1.08,
+      "over": 4.4
+    },
+    "total_goals_2_5": {
+      "under": 2.03,
+      "over": 1.5
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.8,
+      "proportional": {
+        "1": 0.18938190969829524,
+        "X": 0.2231476765437277,
+        "2": 0.587470413757977
+      },
+      "power_method": {
+        "1": 0.16553716404112445,
+        "X": 0.20107420024218914,
+        "2": 0.6333886357166865
+      },
+      "shin_method": {
+        "1": 0.17297853384802714,
+        "X": 0.2102087458805396,
+        "2": 0.6168127202714334
+      },
+      "shin_insider_z": 0.08115
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.93,
+      "proportional": {
+        "under": 0.42492917847025496,
+        "over": 0.575070821529745
+      },
+      "power_method": {
+        "under": 0.4044884994007167,
+        "over": 0.5955115005993714
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.65,
+      "proportional": {
+        "yes": 0.5542857142857143,
+        "no": 0.4457142857142858
+      },
+      "power_method": {
+        "yes": 0.5687288726612352,
+        "no": 0.4312711273388195
+      }
+    }
+  }
+}

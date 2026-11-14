@@ -1,0 +1,86 @@
+{
+  "event_id": 3299190,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Fransa",
+  "away": "Türkiye",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-14T22:04:15.572734+03:00",
+  "lead_time_hours": 24.68,
+  "bucket": "2026-11-14_22h05",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.1,
+      "X": 6.6,
+      "2": 9.92
+    },
+    "result_and_btts": {
+      "1_yes": 2.15,
+      "1_no": 2.09,
+      "X_yes": 7.96,
+      "X_no": 31.5,
+      "2_yes": 16.0,
+      "2_no": 24.9
+    },
+    "total_goals_3_5": {
+      "under": 1.78,
+      "over": 1.68
+    },
+    "both_teams_score": {
+      "yes": 1.6,
+      "no": 1.88
+    },
+    "total_goals_4_5": {
+      "under": 1.28,
+      "over": 2.63
+    },
+    "total_goals_2_5": {
+      "under": 3.03,
+      "over": 1.21
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 16.14,
+      "proportional": {
+        "1": 0.7827459231983167,
+        "X": 0.1304576538663861,
+        "2": 0.08679642293529723
+      },
+      "power_method": {
+        "1": 0.8785874425785317,
+        "X": 0.07708772871035677,
+        "2": 0.04432482871112628
+      },
+      "shin_method": {
+        "1": 0.8359026131363319,
+        "X": 0.10476986770924296,
+        "2": 0.05932751915442531
+      },
+      "shin_insider_z": 0.09371
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.65,
+      "proportional": {
+        "under": 0.28537735849056606,
+        "over": 0.714622641509434
+      },
+      "power_method": {
+        "under": 0.22577992010039735,
+        "over": 0.7742200798996
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.69,
+      "proportional": {
+        "yes": 0.5402298850574713,
+        "no": 0.45977011494252873
+      },
+      "power_method": {
+        "yes": 0.5509561090978303,
+        "no": 0.4490438909022127
+      }
+    }
+  }
+}
