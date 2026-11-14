@@ -43,10 +43,11 @@
 
 ### Maç 2: Norveç 3 – 1 Galler
 - **Gerçekleşen Skor:** 3–1 (Sonuç: MS 1, 2.5 Üst, KG Var)
-- **Model Tahmini (Kilitli):** MS1 %79.3 \| X %11.8 \| MS2 %8.9 (Model skor projeksiyonunda "3-1" ilk sıradaydı)
-- **Piyasa Snapshot'ı (02:05 Shin):** MS1 %84.3 \| X %10.4 \| MS2 %5.2 (Ham Oranlar: 1.09 / 6.59 / 10.70)
+- **Model Tahmini (Kilitli):** MS1 %79.3 | X %11.8 | MS2 %8.9 (Model skor projeksiyonunda "3-1" ilk sıradaydı)
+- **Piyasa Erken Snapshot'ı (02:05 Shin, T-18s):** MS1 %84.3 | X %10.4 | MS2 %5.2 (Ham Oranlar: 1.09 / 6.59 / 10.70)
+  *(Not: 19:30 kapanış görevi bilgisayar uyku modunda olduğu için çalışamamış ve 21:51'de 0xC000013A hatasıyla sonlanmıştır. Bu nedenle bu maç gerçek bir kapanış hattı değil, T-18s erken bülten çizgisi olarak kaydedilmiştir.)*
 - **Metrikler:**
-  - Norveç galibiyetinde her iki taraf da güçlü favori ataması yapmış, ancak piyasa kapanışı %84.3 ile daha keskin güven sergilemiştir.
+  - Norveç galibiyetinde her iki taraf da güçlü favori ataması yapmış, erken bülten çizgisi %84.3 ile modele göre daha yüksek güven sergilemiştir.
   - **1X2 Log-Loss:** Model `0.2319` vs Piyasa Shin `0.1703` ($\Delta LL = \mathbf{+0.0616}$, piyasa lehine)
   - **Brier Skoru:** Model `0.0647` vs Piyasa Shin `0.0381` ($\Delta Brier = \mathbf{+0.0265}$)
   - 2.5 Üst Log-Loss: Model `0.1528` vs Piyasa `0.3051` ($\Delta LL = -0.1523$)
@@ -66,13 +67,18 @@
 
 ---
 
-## 3. Metodolojik Çıkarımlar ve 5 Maçlık Kümülatif Tablo
+## 3. Metodolojik Çıkarımlar ve Kümülatif Tablo
 
-İlk iki gecede tamamlanan 5 kilitli maçın tamamı incelendiğinde:
-- **Kümülatif 1X2 Log-Loss:** Model `0.6747` vs Piyasa Shin `0.6011` ($\Delta LL = \mathbf{+0.0736}$)
-- 5 maçın 4'ünde (Almanya, Norveç, Danimarka sürprizi ve Hollanda genel dengesi) piyasa kapanış çizgisi daha keskin kalibre edilmiştir.
-- Sadece Avusturya maçında model piyasadan daha agresif favori atamasıyla 1X2'de düşük hata almış, fakat o maçta da 2.5 Alt pazarı piyasa lehine devasa fark (+0.4615) yazmıştır.
-- Bu bulgular, kulüp modelinde 615 maçta ölçülen ana eğilimi (modelin piyasa kapanış çizgisini yenemediği gerçeğini) milli maç gözleminde de doğrulamaya devam etmektedir.
+İlk iki gecede tamamlanan maçlar incelendiğinde:
+- **Tüm Sonuçlanan Maçlar ($N = 5$, Norveç T-18s Dahil):**
+  - 1X2 Log-Loss: Model `0.6747` vs Piyasa Shin `0.6011` ($\Delta LL = \mathbf{+0.0736}$)
+  - 1X2 Kafa Kafaya: Piyasa **3 maçta** daha iyi (Sırbistan, Portekiz, Norveç), Model **2 maçta** daha iyi (Hollanda, Avusturya).
+- **Salt Kapanış Hattı ($N = 4$, Norveç Hariç):**
+  - 1X2 Log-Loss: Model `0.7854` vs Piyasa Shin `0.7088` ($\Delta LL = \mathbf{+0.0766}$)
+  - 1X2 Kafa Kafaya: Piyasa **2 maçta** daha iyi (Sırbistan, Portekiz), Model **2 maçta** daha iyi (Hollanda, Avusturya).
+- **İstatistiksel Güç Uyarısı:**
+  - $N=4$ veya $N=5$ maçlık örneklemler hiçbir istatistiksel genelleme gücüne sahip değildir. Güven aralığı sıfırı kapsar ve sonuçlar saf betimleyicidir.
+  - Gol pazarlarında (Ü/A ve KG) modelin görünürdeki başarısı, örneklemin yüksek skorlu maçlara denk gelmesinden (toplam goller: 5, 4, 5, 4, 1) kaynaklanmaktadır; bu bir bulgu değil, küçük örneklem varyansıdır.
 
 ---
 

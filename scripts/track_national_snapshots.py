@@ -254,7 +254,24 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
                 print("\n❌ [KRİTİK BÜTÜNLÜK HATASI] Bugün oynanacak aşağıdaki kilitli maçlar bültende bulunamadı:")
                 for m_fix in missing_locked_active:
                     print(f"   - {m_fix}")
-                print("Task Scheduler sıfır olmayan çıkış koduyla uyarılacak (exit code 2).")
+                
+                # Sesli ve dosya tabanlı uyarı mekanizması
+                try:
+                    import winsound
+                    winsound.MessageBeep(winsound.MB_ICONHAND)
+                    winsound.Beep(1000, 1000)
+                except Exception:
+                    pass
+                
+                alert_file = ROOT / "SNAPSHOT_ALERT.txt"
+                alert_msg = (
+                    f"[{datetime.now(ISTANBUL).strftime('%Y-%m-%d %H:%M:%S')}] KRİTİK BÜTÜNLÜK UYARISI\n"
+                    f"Bucket: {bucket}\n"
+                    f"Eksik Maçlar:\n" + "\n".join(f" - {m}" for m in missing_locked_active) + "\n"
+                )
+                alert_file.write_text(alert_msg, encoding="utf-8")
+                
+                print(f"Task Scheduler sıfır olmayan çıkış koduyla uyarılacak (exit code 2). Uyarı dosyası yazıldı: {alert_file}")
                 sys.exit(2)
             else:
                 print("\n✅ [BÜTÜNLÜK DOĞRULANDI] Bugün oynanacak tüm kilitli maçlar snapshot'ta mevcuttur.")
