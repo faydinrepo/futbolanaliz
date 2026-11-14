@@ -232,27 +232,32 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
             # Also check individual team occurrences
             captured_teams = {canonical_name(r.get("home", "")) for r in records} | {canonical_name(r.get("away", "")) for r in records}
             
-            missing_locked = []
+            missing_locked_active = []
             today_str = datetime.now(ISTANBUL).strftime("%Y-%m-%d")
+            now_dt = datetime.now(ISTANBUL)
             for fix in locked_data.get("fixtures", []):
                 fix_date = fix.get("date", "")
+                ko_iso = fix.get("kickoff_iso", "")
+                ko_dt = datetime.fromisoformat(ko_iso) if ko_iso else None
                 h_c = canonical_name(fix.get("home_team", ""))
                 a_c = canonical_name(fix.get("away_team", ""))
                 
-                # If match is today or upcoming
-                if fix_date >= today_str:
-                    # Check if teams are matched
+                # Check if match is upcoming (kickoff in the future or within 10 minutes of start)
+                is_upcoming_today = (fix_date == today_str) and (ko_dt is None or ko_dt > now_dt)
+                if is_upcoming_today:
                     h_found = any(h_c in t or t in h_c for t in captured_teams)
                     a_found = any(a_c in t or t in a_c for t in captured_teams)
                     if not (h_found and a_found):
-                        missing_locked.append(f"{fix_date} | {fix.get('home_team')} vs {fix.get('away_team')}")
+                        missing_locked_active.append(f"{fix_date} | {fix.get('home_team')} vs {fix.get('away_team')}")
 
-            if missing_locked:
-                print("\n⚠️ [BÜTÜNLÜK UYARISI / INTEGRITY WARNING] Aşağıdaki kilitli fikstürler bültende bulunamadı:")
-                for m_fix in missing_locked:
+            if missing_locked_active:
+                print("\n❌ [KRİTİK BÜTÜNLÜK HATASI] Bugün oynanacak aşağıdaki kilitli maçlar bültende bulunamadı:")
+                for m_fix in missing_locked_active:
                     print(f"   - {m_fix}")
+                print("Task Scheduler sıfır olmayan çıkış koduyla uyarılacak (exit code 2).")
+                sys.exit(2)
             else:
-                print("\n✅ [BÜTÜNLÜK DOĞRULANDI] Kilitli listedeki tüm yaklaşan maçlar snapshot'ta mevcuttur.")
+                print("\n✅ [BÜTÜNLÜK DOĞRULANDI] Bugün oynanacak tüm kilitli maçlar snapshot'ta mevcuttur.")
         except Exception as e:
             print(f"Bütünlük kontrolü sırasında hata: {e}")
 

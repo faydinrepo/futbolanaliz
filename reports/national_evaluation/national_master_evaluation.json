@@ -1,0 +1,248 @@
+{
+  "total_locked_fixtures": 12,
+  "evaluated_count": 5,
+  "data_missing_count": 2,
+  "pending_count": 5,
+  "fixtures": [
+    {
+      "match_id": "UNL_01",
+      "date": "2026-11-13",
+      "fixture": "Hollanda vs Yunanistan",
+      "status": "EVALUATED",
+      "score": "5-0",
+      "note": "T-5m kapanış hattı ile değerlendirildi.",
+      "outcome_1x2": "1",
+      "model_1x2": [
+        0.8087,
+        0.1239,
+        0.0673
+      ],
+      "market_shin_1x2": [
+        0.6794458336045545,
+        0.1803364822288881,
+        0.14021768416655736
+      ],
+      "ll_model_1x2": 0.21232725888036064,
+      "ll_shin_1x2": 0.38647776364627273,
+      "delta_ll_1x2": -0.1741505047659121,
+      "brier_model": 0.05647619,
+      "brier_shin": 0.15493721936920146,
+      "delta_brier": -0.09846102936920145,
+      "ll_model_ou": 0.29598309749116736,
+      "ll_shin_ou": 0.4140051578266137,
+      "delta_ll_ou": -0.11802206033544632,
+      "ll_model_btts": 0.7817598389165489,
+      "ll_shin_btts": 0.8926267942312756,
+      "delta_ll_btts": -0.11086695531472668,
+      "winner_1x2": "MODEL"
+    },
+    {
+      "match_id": "UNL_02",
+      "date": "2026-11-13",
+      "fixture": "Sırbistan vs Almanya",
+      "status": "EVALUATED",
+      "score": "1-3",
+      "note": "T-5m kapanış hattı ile değerlendirildi.",
+      "outcome_1x2": "2",
+      "model_1x2": [
+        0.2579,
+        0.1874,
+        0.5547
+      ],
+      "market_shin_1x2": [
+        0.0536945412490504,
+        0.10868778619175905,
+        0.8376176725591906
+      ],
+      "ll_model_1x2": 0.5893278519209483,
+      "ll_shin_1x2": 0.1771935206044678,
+      "delta_ll_1x2": 0.4121343313164805,
+      "brier_model": 0.29992326,
+      "brier_shin": 0.04106415889230574,
+      "delta_brier": 0.2588591011076943,
+      "ll_model_ou": 0.18344218446265767,
+      "ll_shin_ou": 0.32560735647634426,
+      "delta_ll_ou": -0.14216517201368659,
+      "ll_model_btts": 0.23496312811955194,
+      "ll_shin_btts": 0.7153330456257597,
+      "delta_ll_btts": -0.4803699175062078,
+      "winner_1x2": "PIYASA"
+    },
+    {
+      "match_id": "UNL_03",
+      "date": "2026-11-13",
+      "fixture": "Slovenya vs İsviçre",
+      "status": "DATA_MISSING",
+      "score": "0-0",
+      "note": "13 Kasım'da Türkçe 'İ' normalizasyon hatası nedeniyle snapshot alınamadı. Kapanış hattı verisi yok."
+    },
+    {
+      "match_id": "UNL_04",
+      "date": "2026-11-13",
+      "fixture": "İskoçya vs Kuzey Makedonya",
+      "status": "DATA_MISSING",
+      "score": "2-1",
+      "note": "13 Kasım'da Türkçe 'İ' normalizasyon hatası nedeniyle snapshot alınamadı. Kapanış hattı verisi yok."
+    },
+    {
+      "match_id": "UNL_05",
+      "date": "2026-11-14",
+      "fixture": "Portekiz vs Danimarka",
+      "status": "EVALUATED",
+      "score": "1-4",
+      "note": "T-5m kapanış hattı ile değerlendirildi.",
+      "outcome_1x2": "2",
+      "model_1x2": [
+        0.7188,
+        0.1566,
+        0.1246
+      ],
+      "market_shin_1x2": [
+        0.6123251340383455,
+        0.2095595312299675,
+        0.178115334731687
+      ],
+      "ll_model_1x2": 2.0826466726287842,
+      "ll_shin_1x2": 1.7253239905868532,
+      "delta_ll_1x2": 0.3573226820419311,
+      "brier_model": 1.30752216,
+      "brier_shin": 1.0943516699076083,
+      "delta_brier": 0.21317049009239164,
+      "ll_model_ou": 0.26006690541880756,
+      "ll_shin_ou": 0.44651589011735776,
+      "delta_ll_ou": -0.1864489846985502,
+      "ll_model_btts": 0.41794262961927703,
+      "ll_shin_btts": 0.491348228323595,
+      "delta_ll_btts": -0.07340559870431795,
+      "winner_1x2": "PIYASA"
+    },
+    {
+      "match_id": "UNL_06",
+      "date": "2026-11-14",
+      "fixture": "Norveç vs Galler",
+      "status": "EVALUATED",
+      "score": "3-1",
+      "note": "19:30 kapanışı bilgisayar uykuda olduğu için kaçtı; 02:05 erken snapshot'ı ile değerlendirildi.",
+      "outcome_1x2": "1",
+      "model_1x2": [
+        0.793,
+        0.1176,
+        0.0894
+      ],
+      "market_shin_1x2": [
+        0.8433728912104983,
+        0.10419485409550715,
+        0.05243225469399462
+      ],
+      "ll_model_1x2": 0.23193205734728903,
+      "ll_shin_1x2": 0.17034608045504634,
+      "delta_ll_1x2": 0.06158597689224268,
+      "brier_model": 0.06467111999999998,
+      "brier_shin": 0.03813776016003834,
+      "delta_brier": 0.02653335983996164,
+      "ll_model_ou": 0.15280159025796283,
+      "ll_shin_ou": 0.305146592048533,
+      "delta_ll_ou": -0.15234500179057017,
+      "ll_model_btts": 0.3599660680369462,
+      "ll_shin_btts": 0.6895284254479142,
+      "delta_ll_btts": -0.32956235741096795,
+      "winner_1x2": "PIYASA"
+    },
+    {
+      "match_id": "UNL_07",
+      "date": "2026-11-14",
+      "fixture": "Avusturya vs İrlanda Cumhuriyeti",
+      "status": "EVALUATED",
+      "score": "1-0",
+      "note": "T-5m kapanış hattı ile değerlendirildi (Feed adı: Avusturya vs İrlanda).",
+      "outcome_1x2": "1",
+      "model_1x2": [
+        0.773,
+        0.1477,
+        0.0793
+      ],
+      "market_shin_1x2": [
+        0.5791411710862134,
+        0.24803705715638563,
+        0.1728217717574008
+      ],
+      "ll_model_1x2": 0.25747623039471507,
+      "ll_shin_1x2": 0.546209012326365,
+      "delta_ll_1x2": -0.2887327819316499,
+      "brier_model": 0.07963277999999999,
+      "brier_shin": 0.2685119003908511,
+      "delta_brier": -0.1888791203908511,
+      "ll_model_ou": 1.1187129603751127,
+      "ll_shin_ou": 0.6571954082782885,
+      "delta_ll_ou": 0.4615175520968242,
+      "ll_model_btts": 0.7107003398075346,
+      "ll_shin_btts": 0.6821515023894832,
+      "delta_ll_btts": 0.028548837418051365,
+      "winner_1x2": "MODEL"
+    },
+    {
+      "match_id": "UNL_08",
+      "date": "2026-11-15",
+      "fixture": "Fransa vs Türkiye",
+      "status": "PENDING",
+      "score": null,
+      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+    },
+    {
+      "match_id": "UNL_09",
+      "date": "2026-11-15",
+      "fixture": "Belçika vs İtalya",
+      "status": "PENDING",
+      "score": null,
+      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+    },
+    {
+      "match_id": "UNL_10",
+      "date": "2026-11-15",
+      "fixture": "İspanya vs İngiltere",
+      "status": "PENDING",
+      "score": null,
+      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+    },
+    {
+      "match_id": "UNL_11",
+      "date": "2026-11-15",
+      "fixture": "Hırvatistan vs Çekya",
+      "status": "PENDING",
+      "score": null,
+      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+    },
+    {
+      "match_id": "UNL_12",
+      "date": "2026-11-16",
+      "fixture": "Almanya vs Hollanda",
+      "status": "PENDING",
+      "score": null,
+      "note": "16 Kasım 22:45 TSİ'de oynanacak."
+    }
+  ],
+  "metrics_symmetric": {
+    "1x2_log_loss": {
+      "model": 0.6747420142344194,
+      "market_shin": 0.601110073523801,
+      "delta": 0.0736319407106184
+    },
+    "1x2_brier": {
+      "model": 0.36164510200000005,
+      "market_shin": 0.319400541744001,
+      "delta": 0.04224456025599904
+    },
+    "ou_25_log_loss": {
+      "model": 0.4022013476011416,
+      "market_shin": 0.42969408094942746,
+      "delta": -0.027492733348285836
+    },
+    "btts_log_loss": {
+      "model": 0.5010664008999718,
+      "market_shin": 0.6941975992036055,
+      "delta": -0.19313119830363368
+    },
+    "market_win_count": 3,
+    "model_win_count": 2
+  }
+}
