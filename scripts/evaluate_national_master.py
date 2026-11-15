@@ -177,6 +177,35 @@ def main():
             snap_path = SNAPSHOTS_DIR / bucket / snap_file
             snap_data = json.loads(snap_path.read_text(encoding="utf-8"))
             
+            # Dinamik lead time hesaplama ve katı kapanış denetimi
+            cat_iso = snap_data.get("captured_at")
+            ko_iso = snap_data.get("kickoff")
+            if cat_iso and ko_iso:
+                from datetime import datetime
+                cat_dt = datetime.fromisoformat(cat_iso)
+                ko_dt = datetime.fromisoformat(ko_iso)
+                computed_lead = (ko_dt - cat_dt).total_seconds() / 3600.0
+            else:
+                computed_lead = info.get("lead_hours")
+                
+            # Katı kural: Maç başladıktan sonra çekilmişse asla kullanılamaz
+            if computed_lead is not None and computed_lead < 0.0:
+                record["status"] = "INVALID_POST_KICKOFF"
+                record["line_type"] = None
+                record["note"] = f"HATA: Oran çekimi maç başladıktan sonra yapılmış ({computed_lead:.2f}s). Kapanış verisi yok sayıldı."
+                rows.append(record)
+                continue
+                
+            # Katı kural: Kapanış hattı yalnızca 0.05 ile 0.50 saat (3-30 dk) aralığında olabilir
+            if computed_lead is not None and 0.05 <= computed_lead <= 0.50:
+                line_type_eval = "CLOSING_LINE"
+            else:
+                lead_tag = round(computed_lead) if computed_lead is not None else 0
+                line_type_eval = f"EARLY_LINE_T{lead_tag}H"
+                
+            record["line_type"] = line_type_eval
+            record["lead_hours"] = round(computed_lead, 2) if computed_lead is not None else None
+            
             act_out = info["outcome"]
             act_ou = info["over_25"]
             act_btts = info["btts"]
