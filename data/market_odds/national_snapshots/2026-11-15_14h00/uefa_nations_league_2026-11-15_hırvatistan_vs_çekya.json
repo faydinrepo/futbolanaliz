@@ -1,0 +1,86 @@
+{
+  "event_id": 3299045,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Hırvatistan",
+  "away": "Çekya",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-15T14:00:12.075147+03:00",
+  "lead_time_hours": 8.75,
+  "bucket": "2026-11-15_14h00",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.42,
+      "X": 3.88,
+      "2": 5.18
+    },
+    "result_and_btts": {
+      "1_yes": 3.09,
+      "1_no": 2.45,
+      "X_yes": 5.14,
+      "X_no": 13.35,
+      "2_yes": 10.0,
+      "2_no": 10.0
+    },
+    "total_goals_3_5": {
+      "under": 1.29,
+      "over": 2.63
+    },
+    "both_teams_score": {
+      "yes": 1.68,
+      "no": 1.77
+    },
+    "total_goals_1_5": {
+      "under": 3.76,
+      "over": 1.12
+    },
+    "total_goals_2_5": {
+      "under": 1.89,
+      "over": 1.59
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.5,
+      "proportional": {
+        "1": 0.6097149583176595,
+        "X": 0.22314310330182385,
+        "2": 0.1671419383805167
+      },
+      "power_method": {
+        "1": 0.6590644067043462,
+        "X": 0.19946837477194562,
+        "2": 0.14146721852370814
+      },
+      "shin_method": {
+        "1": 0.6410387087372696,
+        "X": 0.2102402509676162,
+        "2": 0.14872104029511415
+      },
+      "shin_insider_z": 0.08016
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.8,
+      "proportional": {
+        "under": 0.45689655172413796,
+        "over": 0.543103448275862
+      },
+      "power_method": {
+        "under": 0.4453053179128835,
+        "over": 0.5546946820871611
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 16.02,
+      "proportional": {
+        "yes": 0.5130434782608696,
+        "no": 0.48695652173913045
+      },
+      "power_method": {
+        "yes": 0.5166034001987887,
+        "no": 0.4833965998012436
+      }
+    }
+  }
+}

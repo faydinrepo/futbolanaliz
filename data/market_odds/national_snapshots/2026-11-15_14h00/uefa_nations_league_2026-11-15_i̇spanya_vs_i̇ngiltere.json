@@ -1,0 +1,90 @@
+{
+  "event_id": 3299148,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "İspanya",
+  "away": "İngiltere",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-15T14:00:12.690536+03:00",
+  "lead_time_hours": 8.75,
+  "bucket": "2026-11-15_14h00",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.76,
+      "X": 3.47,
+      "2": 3.31
+    },
+    "result_and_btts": {
+      "1_yes": 3.15,
+      "1_no": 3.68,
+      "X_yes": 4.17,
+      "X_no": 16.4,
+      "2_yes": 5.6,
+      "2_no": 7.45
+    },
+    "total_goals_3_5": {
+      "under": 1.41,
+      "over": 2.25
+    },
+    "both_teams_score": {
+      "yes": 1.42,
+      "no": 2.21
+    },
+    "total_goals_4_5": {
+      "under": 1.09,
+      "over": 4.07
+    },
+    "total_goals_1_5": {
+      "under": 4.49,
+      "over": 1.07
+    },
+    "total_goals_2_5": {
+      "under": 2.13,
+      "over": 1.45
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.85,
+      "proportional": {
+        "1": 0.4904541281465508,
+        "X": 0.24876059525588742,
+        "2": 0.26078527659756173
+      },
+      "power_method": {
+        "1": 0.5174964203367842,
+        "X": 0.23461795319408726,
+        "2": 0.2478856264691286
+      },
+      "shin_method": {
+        "1": 0.508597168109631,
+        "X": 0.23903139802035836,
+        "2": 0.2523714338700108
+      },
+      "shin_insider_z": 0.08001
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.91,
+      "proportional": {
+        "under": 0.4050279329608938,
+        "over": 0.5949720670391061
+      },
+      "power_method": {
+        "under": 0.37911976845019213,
+        "over": 0.6208802315499723
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.67,
+      "proportional": {
+        "yes": 0.6088154269972452,
+        "no": 0.3911845730027548
+      },
+      "power_method": {
+        "yes": 0.6380352619849375,
+        "no": 0.3619647380148299
+      }
+    }
+  }
+}
