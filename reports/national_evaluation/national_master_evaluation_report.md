@@ -31,7 +31,12 @@ Aşağıdaki tablo, önceden kilitlenen 12 fikstürün tamamını hiçbir maç d
 ### Not 1: Norveç–Galler Kapanış Hattı Değildir (T-18s Erken Çizgi)
 - **Başlama Saati:** 14 Kasım 2026, 20:00 TSİ.
 - **Kullanılan Snapshot:** `2026-11-14_02h05` (02:05:08 TSİ). Bu veri maçtan **17.92 saat (~18 saat)** öncesine aittir.
-- **19:30 Görevi Neden Çalışmadı?** Windows Görev Zamanlayıcısı'nda `\NationalOdds_2026-11-14_19h30` görevi kayıtlıydı; ancak bilgisayar 17:00 ile 21:51 arasında uyku modunda kalmıştır. Cihaz 21:51:30'da açıldığında Windows görevi çalıştırmayı denemiş, fakat etkileşimli oturum kilitli olduğu için görev `Last Result: -1073741510` (`0xC000013A`) ile sonlanmıştır. Zaten 21:51 itibarıyla maç bitmiş olduğundan `19h30` klasörü hiç oluşmamıştır.
+- **19:30 Görevi Neden Çalışmadı? (Windows Olay Günlüğü Denetimi):**
+  - Windows Sistem Olay Günlüğü (`Microsoft-Windows-Kernel-Power`) incelenmiştir:
+    * `14.11.2026 17:11:54` (Olay Kimliği 506): Sistem modern bekleme (Modern Standby / Sleep) konumuna girmiştir (Neden: Idle Timeout).
+    * `14.11.2026 21:51:32` (Olay Kimliği 507): Sistem modern bekleme konumundan çıkmıştır (Neden: Input Mouse).
+  - Bilgisayar saat 17:11 ile 21:51 arasında uykuda olduğu için 19:30:00'da hiçbir işlem yürütülememiştir.
+  - Cihaz 21:51:30'da uyandığında Windows Görev Zamanlayıcısı geciken `\NationalOdds_2026-11-14_19h30` görevini çalıştırmayı denemiş, fakat oturum kilitli olduğu için görev `LastTaskResult: 3221225786` (`0xC000013A` - STATUS_CONTROL_C_EXIT) ile sonlanmıştır. Zaten 21:51'de maç bitmiş olduğundan `19h30` klasörü hiç oluşmamıştır.
 - **Düzeltme:** Önceki taslak metinlerdeki "kapanış %84.3" ifadesi maddi hatadır. Bu maç gerçek bir kapanış hattı olarak kabul edilemez. Aşağıdaki analizlerde hem **Salt Kapanış Hattı ($N=4$, Norveç hariç)** hem de **Tüm Sonuçlanan Maçlar ($N=5$, Norveç T-18s dahil)** ayrı ayrı raporlanmıştır.
 
 ### Not 2: Avusturya–İrlanda Zamanlama Teyidi
@@ -129,11 +134,18 @@ Pazar seansında (bu akşam) oynanacak 4 maç bültende mevcuttur:
 3. `Hırvatistan vs Çekya` (22:45 TSİ)
 4. `İspanya vs İngiltere` (22:45 TSİ)
 
-### Operasyonel Önlemler:
-- **Zamanlanmış Görevler:** `14:00`, `16:30`, `19:45`, `22:15` ve `22:40` görevleri Windows Görev Zamanlayıcısı'nda `Ready` durumundadır.
-- **Sesli ve Dosya Tabanlı Uyarı Mekanizması:** `scripts/track_national_snapshots.py` içerisine, günün kilitli maçlarından biri bile bültende eksik kalırsa `winsound.MessageBeep` sesli alarmı çalma, proje köküne `SNAPSHOT_ALERT.txt` dosyası bırakma ve `exit code 2` ile görevi hata durumuna geçirme mekanizması eklenmiştir.
-- **Manuel Kontrol Protokolü:** Bilgisayarın uyku moduna geçmesi veya etkileşimli oturum hatalarına karşı (Norveç–Galler vakasındaki gibi bir erken çizgiye mahkûm kalmamak adına):
-  - **19:45 TSİ:** `2026-11-15_19h45` klasörünün oluştuğu ve 4 maçın JSON dosyalarını içerdiği teyit edilecek.
-  - **22:15 TSİ (T-30m):** Ara kapanış klasörü teyit edilecek.
-  - **22:40 TSİ (T-5m):** Nihai kapanış snapshot'ı teyit edilecek.
-  - Kapanış etiketi ancak çekim zamanı başlama vuruşundan **en fazla 30 dakika ile 5 dakika önce** (lead time $0.08 - 0.50$ saat) ise verilecektir.
+### Zamanlanmış Görevler ve Katı Etiketleme Kuralı:
+- **14:00 TSİ:** `NationalOdds_2026-11-15_14h00` (T-8s Erken Çizgi, Lead Time: 8.75h)
+- **16:30 TSİ:** `NationalOdds_2026-11-15_16h30` (T-6s Erken Çizgi, Lead Time: 6.25h)
+- **19:45 TSİ:** `NationalOdds_2026-11-15_19h45` (T-3s Erken Çizgi, Lead Time: 3.00h) — *Kapanış kelimesi kesinlikle kullanılmayacaktır.*
+- **22:15 TSİ:** `NationalOdds_2026-11-15_22h15` (T-30dk Ara Kapanış Hattı, Lead Time: 0.50h)
+- **22:30 TSİ:** `NationalOdds_2026-11-15_22h30` (**Yedek Kapanış Hattı**, Lead Time: 0.25h — *22:40 öncesi tek hata noktasını engellemek için sisteme eklenmiştir*)
+- **22:40 TSİ:** `NationalOdds_2026-11-15_22h40` (T-5dk Nihai Kapanış Hattı, Lead Time: 0.08h)
+
+> [!IMPORTANT]
+> **Etiketleme Kuralı:** Yalnızca başlama vuruşundan önceki 30 dakika ile 5 dakika aralığında ($0.08 - 0.50$ saat lead time) kaydedilen çizgiler "Kapanış Hattı" olarak kabul edilecektir. 19:45 veya daha önceki çekimler istisnasız "Erken Çizgi" olarak adlandırılacaktır.
+
+### Zamanlayıcı Doğrulama ve Emniyet Testleri:
+1. **Canlı Görev Testi (`Start-ScheduledTask`):** `Test_Sched_Live` görevi zamanlayıcı ortamında çalıştırılmış, betiğin doğru Python ve çalışma diziniyle başarıyla tamamlandığı ve `LastTaskResult: 0` ürettiği doğrulanmıştır.
+2. **Hata Çıkış Testi (`sys.exit(2)`):** Bütünlük hatasını simüle eden `Test_Sched_Exit2` görevi zamanlayıcıda çalıştırılmış ve Görev Zamanlayıcısı'nın `LastTaskResult: 2` değerini eksiksiz yakaladığı kanıtlanmıştır.
+3. **Manuel Denetim ve Alarm:** `SNAPSHOT_ALERT.txt` yerel uyarı dosyası `.gitignore` kapsamına alınmıştır. Uyku modu riskine karşı saat 19:45, 22:15, 22:30 ve 22:40 zamanlarında ilgili klasörlerin oluşumu ve maç dosyaları manuel olarak kontrol edilecektir.
