@@ -1,0 +1,86 @@
+{
+  "event_id": 3301039,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Kazakistan",
+  "away": "Slovakya",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T18:00:00+03:00",
+  "captured_at": "2026-11-15T16:49:35.508936+03:00",
+  "lead_time_hours": 25.17,
+  "bucket": "2026-11-15_16h30",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 3.93,
+      "X": 3.36,
+      "2": 1.66
+    },
+    "result_and_btts": {
+      "1_yes": 8.05,
+      "1_no": 7.18,
+      "X_yes": 4.57,
+      "X_no": 10.8,
+      "2_yes": 3.66,
+      "2_no": 2.82
+    },
+    "total_goals_3_5": {
+      "under": 1.2,
+      "over": 3.05
+    },
+    "both_teams_score": {
+      "yes": 1.69,
+      "no": 1.77
+    },
+    "total_goals_1_5": {
+      "under": 3.25,
+      "over": 1.17
+    },
+    "total_goals_2_5": {
+      "under": 1.7,
+      "over": 1.76
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.45,
+      "proportional": {
+        "1": 0.22040448585722075,
+        "X": 0.2577945325651421,
+        "2": 0.5218009815776371
+      },
+      "power_method": {
+        "1": 0.20276459332049285,
+        "X": 0.24340868694828816,
+        "2": 0.553826719731219
+      },
+      "shin_method": {
+        "1": 0.20781394151032884,
+        "X": 0.24913981721484085,
+        "2": 0.5430462412748303
+      },
+      "shin_insider_z": 0.07833
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.64,
+      "proportional": {
+        "under": 0.5086705202312138,
+        "over": 0.49132947976878616
+      },
+      "power_method": {
+        "under": 0.5109707843692578,
+        "over": 0.489029215630775
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.67,
+      "proportional": {
+        "yes": 0.5115606936416185,
+        "no": 0.4884393063583815
+      },
+      "power_method": {
+        "yes": 0.5146341072750701,
+        "no": 0.4853658927249628
+      }
+    }
+  }
+}
