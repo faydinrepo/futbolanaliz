@@ -1,0 +1,90 @@
+{
+  "event_id": 3299148,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "İspanya",
+  "away": "İngiltere",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-15T22:40:14.810203+03:00",
+  "lead_time_hours": 0.08,
+  "bucket": "2026-11-15_22h40",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.94,
+      "X": 3.56,
+      "2": 2.77
+    },
+    "result_and_btts": {
+      "1_yes": 3.31,
+      "1_no": 4.3,
+      "X_yes": 4.2,
+      "X_no": 18.1,
+      "2_yes": 4.57,
+      "2_no": 6.41
+    },
+    "total_goals_3_5": {
+      "under": 1.43,
+      "over": 2.16
+    },
+    "both_teams_score": {
+      "yes": 1.38,
+      "no": 2.32
+    },
+    "total_goals_4_5": {
+      "under": 1.11,
+      "over": 3.84
+    },
+    "total_goals_1_5": {
+      "under": 4.7,
+      "over": 1.06
+    },
+    "total_goals_2_5": {
+      "under": 2.23,
+      "over": 1.42
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.74,
+      "proportional": {
+        "1": 0.4453738246000704,
+        "X": 0.24270371340565636,
+        "2": 0.31192246199427315
+      },
+      "power_method": {
+        "1": 0.4637525733882771,
+        "X": 0.22939251280785689,
+        "2": 0.306854913803866
+      },
+      "shin_method": {
+        "1": 0.4581714558961549,
+        "X": 0.23248479718960843,
+        "2": 0.3093437469142366
+      },
+      "shin_insider_z": 0.07917
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.27,
+      "proportional": {
+        "under": 0.3890410958904109,
+        "over": 0.610958904109589
+      },
+      "power_method": {
+        "under": 0.3601464072440003,
+        "over": 0.639853592755791
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.57,
+      "proportional": {
+        "yes": 0.6270270270270271,
+        "no": 0.37297297297297294
+      },
+      "power_method": {
+        "yes": 0.6609975419464067,
+        "no": 0.33900245805359325
+      }
+    }
+  }
+}

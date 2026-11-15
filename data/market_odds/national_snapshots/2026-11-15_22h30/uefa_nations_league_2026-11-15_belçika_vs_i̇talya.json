@@ -1,0 +1,90 @@
+{
+  "event_id": 3299200,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Belçika",
+  "away": "İtalya",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-15T22:30:10.004133+03:00",
+  "lead_time_hours": 0.25,
+  "bucket": "2026-11-15_22h30",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.83,
+      "X": 3.42,
+      "2": 3.12
+    },
+    "result_and_btts": {
+      "1_yes": 3.2,
+      "1_no": 3.95,
+      "X_yes": 4.07,
+      "X_no": 16.85,
+      "2_yes": 5.2,
+      "2_no": 7.17
+    },
+    "total_goals_3_5": {
+      "under": 1.42,
+      "over": 2.2
+    },
+    "both_teams_score": {
+      "yes": 1.39,
+      "no": 2.29
+    },
+    "total_goals_1_5": {
+      "under": 4.62,
+      "over": 1.06
+    },
+    "total_goals_4_5": {
+      "under": 1.1,
+      "over": 3.93
+    },
+    "total_goals_2_5": {
+      "under": 2.17,
+      "over": 1.43
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.94,
+      "proportional": {
+        "1": 0.47133656674882723,
+        "X": 0.2522064085234953,
+        "2": 0.2764570247276775
+      },
+      "power_method": {
+        "1": 0.4949420620079275,
+        "X": 0.23905075795118247,
+        "2": 0.26600718004089013
+      },
+      "shin_method": {
+        "1": 0.4873415774320188,
+        "X": 0.2428607179028453,
+        "2": 0.26979770466513603
+      },
+      "shin_insider_z": 0.08029
+    },
+    "total_goals_2_5": {
+      "overround_pct": 16.01,
+      "proportional": {
+        "under": 0.3972222222222222,
+        "over": 0.6027777777777779
+      },
+      "power_method": {
+        "under": 0.36893807921610244,
+        "over": 0.6310619207841159
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.61,
+      "proportional": {
+        "yes": 0.6222826086956522,
+        "no": 0.37771739130434784
+      },
+      "power_method": {
+        "yes": 0.6550577863546955,
+        "no": 0.3449422136452988
+      }
+    }
+  }
+}

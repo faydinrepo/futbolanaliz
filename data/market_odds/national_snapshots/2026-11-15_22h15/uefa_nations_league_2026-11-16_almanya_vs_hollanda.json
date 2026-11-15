@@ -1,0 +1,86 @@
+{
+  "event_id": 3301069,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Almanya",
+  "away": "Hollanda",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-15T22:15:20.730291+03:00",
+  "lead_time_hours": 24.49,
+  "bucket": "2026-11-15_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.73,
+      "X": 3.71,
+      "2": 3.25
+    },
+    "result_and_btts": {
+      "1_yes": 2.73,
+      "1_no": 4.25,
+      "X_yes": 4.17,
+      "X_no": 24.05,
+      "2_yes": 4.86,
+      "2_no": 8.82
+    },
+    "total_goals_3_5": {
+      "under": 1.65,
+      "over": 1.82
+    },
+    "both_teams_score": {
+      "yes": 1.28,
+      "no": 2.63
+    },
+    "total_goals_4_5": {
+      "under": 1.21,
+      "over": 3.01
+    },
+    "total_goals_2_5": {
+      "under": 2.66,
+      "over": 1.28
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.53,
+      "proportional": {
+        "1": 0.500346497470776,
+        "X": 0.2333152131063187,
+        "2": 0.2663382894229054
+      },
+      "power_method": {
+        "1": 0.5285576571323737,
+        "X": 0.21760787074218826,
+        "2": 0.25383447212543814
+      },
+      "shin_method": {
+        "1": 0.5192530263890742,
+        "X": 0.22209746116753884,
+        "2": 0.2586495124433871
+      },
+      "shin_insider_z": 0.07849
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.72,
+      "proportional": {
+        "under": 0.3248730964467005,
+        "over": 0.6751269035532994
+      },
+      "power_method": {
+        "under": 0.2768161638385739,
+        "over": 0.7231838361614261
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 16.15,
+      "proportional": {
+        "yes": 0.6726342710997442,
+        "no": 0.3273657289002557
+      },
+      "power_method": {
+        "yes": 0.7215337934758799,
+        "no": 0.2784662065241201
+      }
+    }
+  }
+}

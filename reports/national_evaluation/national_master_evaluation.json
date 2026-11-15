@@ -139,7 +139,7 @@
       "fixture": "Norveç vs Galler",
       "status": "EVALUATED",
       "line_type": "EARLY_LINE_T18H",
-      "lead_hours": 17.92,
+      "lead_hours": 17.93,
       "score": "3-1",
       "note": "19:30 kapanış görevi bilgisayar uyku modunda olduğu için 21:51'de 0xC000013A ile sonlandı; maç 20:00'de bittiğinden kapanış yakalanamadı. Maçtan 18 saat önceki 02:05 snapshot'ı T-18s erken çizgi olarak değerlendirildi.",
       "outcome_1x2": "1",

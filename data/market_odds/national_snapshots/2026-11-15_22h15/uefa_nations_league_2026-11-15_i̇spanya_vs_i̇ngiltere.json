@@ -1,0 +1,90 @@
+{
+  "event_id": 3299148,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "İspanya",
+  "away": "İngiltere",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-15T22:15:22.214729+03:00",
+  "lead_time_hours": 0.49,
+  "bucket": "2026-11-15_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.82,
+      "X": 3.49,
+      "2": 3.11
+    },
+    "result_and_btts": {
+      "1_yes": 3.22,
+      "1_no": 3.86,
+      "X_yes": 4.17,
+      "X_no": 16.7,
+      "2_yes": 5.23,
+      "2_no": 7.01
+    },
+    "total_goals_3_5": {
+      "under": 1.41,
+      "over": 2.24
+    },
+    "both_teams_score": {
+      "yes": 1.41,
+      "no": 2.23
+    },
+    "total_goals_4_5": {
+      "under": 1.1,
+      "over": 4.04
+    },
+    "total_goals_1_5": {
+      "under": 4.5,
+      "over": 1.07
+    },
+    "total_goals_2_5": {
+      "under": 2.14,
+      "over": 1.45
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.75,
+      "proportional": {
+        "1": 0.4746762646561036,
+        "X": 0.24753891165447237,
+        "2": 0.277784823689424
+      },
+      "power_method": {
+        "1": 0.49857886733249396,
+        "X": 0.2339402676280363,
+        "2": 0.2674808650394696
+      },
+      "shin_method": {
+        "1": 0.4908861056329895,
+        "X": 0.2377787634043138,
+        "2": 0.2713351309626967
+      },
+      "shin_insider_z": 0.07939
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.69,
+      "proportional": {
+        "under": 0.4038997214484679,
+        "over": 0.596100278551532
+      },
+      "power_method": {
+        "under": 0.37810768449927873,
+        "over": 0.6218923155008934
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.77,
+      "proportional": {
+        "yes": 0.6126373626373626,
+        "no": 0.3873626373626373
+      },
+      "power_method": {
+        "yes": 0.6431214023915997,
+        "no": 0.3568785976082185
+      }
+    }
+  }
+}

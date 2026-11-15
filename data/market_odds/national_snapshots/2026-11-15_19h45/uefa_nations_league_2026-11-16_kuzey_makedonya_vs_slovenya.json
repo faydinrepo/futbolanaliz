@@ -1,0 +1,86 @@
+{
+  "event_id": 3301078,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Kuzey Makedonya",
+  "away": "Slovenya",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-15T19:45:17.268201+03:00",
+  "lead_time_hours": 27.0,
+  "bucket": "2026-11-15_19h45",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 5.84,
+      "X": 3.6,
+      "2": 1.42
+    },
+    "result_and_btts": {
+      "1_yes": 14.45,
+      "1_no": 9.26,
+      "X_yes": 5.65,
+      "X_no": 8.74,
+      "2_yes": 3.97,
+      "2_no": 2.07
+    },
+    "total_goals_3_5": {
+      "under": 1.12,
+      "over": 3.73
+    },
+    "both_teams_score": {
+      "yes": 2.09,
+      "no": 1.48
+    },
+    "total_goals_1_5": {
+      "under": 2.76,
+      "over": 1.25
+    },
+    "total_goals_2_5": {
+      "under": 1.52,
+      "over": 1.99
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.32,
+      "proportional": {
+        "1": 0.14848034203922295,
+        "X": 0.24086811041918393,
+        "2": 0.6106515475415931
+      },
+      "power_method": {
+        "1": 0.12273294671958247,
+        "X": 0.21813250952981209,
+        "2": 0.6591345437506054
+      },
+      "shin_method": {
+        "1": 0.12850180183043472,
+        "X": 0.229829610164252,
+        "2": 0.6416685880053133
+      },
+      "shin_insider_z": 0.07958
+    },
+    "total_goals_2_5": {
+      "overround_pct": 16.04,
+      "proportional": {
+        "under": 0.566951566951567,
+        "over": 0.433048433048433
+      },
+      "power_method": {
+        "under": 0.5853170533303207,
+        "over": 0.41468294666975
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.41,
+      "proportional": {
+        "yes": 0.41456582633053224,
+        "no": 0.5854341736694677
+      },
+      "power_method": {
+        "yes": 0.3921565892588559,
+        "no": 0.6078434107412662
+      }
+    }
+  }
+}
