@@ -1,0 +1,90 @@
+{
+  "event_id": 3299200,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Belçika",
+  "away": "İtalya",
+  "date": "2026-11-15",
+  "kickoff": "2026-11-15T22:45:00+03:00",
+  "captured_at": "2026-11-15T11:29:55.990417+03:00",
+  "lead_time_hours": 11.25,
+  "bucket": "2026-11-15_11h30",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.96,
+      "X": 3.33,
+      "2": 2.88
+    },
+    "result_and_btts": {
+      "1_yes": 3.66,
+      "1_no": 3.92,
+      "X_yes": 4.14,
+      "X_no": 13.95,
+      "2_yes": 5.19,
+      "2_no": 5.98
+    },
+    "total_goals_3_5": {
+      "under": 1.32,
+      "over": 2.52
+    },
+    "both_teams_score": {
+      "yes": 1.47,
+      "no": 2.09
+    },
+    "total_goals_1_5": {
+      "under": 3.94,
+      "over": 1.1
+    },
+    "total_goals_4_5": {
+      "under": 1.06,
+      "over": 4.73
+    },
+    "total_goals_2_5": {
+      "under": 1.94,
+      "over": 1.56
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.77,
+      "proportional": {
+        "1": 0.4406947890818859,
+        "X": 0.25938792390405296,
+        "2": 0.29991728701406123
+      },
+      "power_method": {
+        "1": 0.4584582618664261,
+        "X": 0.24804535091007843,
+        "2": 0.2934963872234954
+      },
+      "shin_method": {
+        "1": 0.45299781125147454,
+        "X": 0.2509898724425469,
+        "2": 0.2960123163059786
+      },
+      "shin_insider_z": 0.07925
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.65,
+      "proportional": {
+        "under": 0.4457142857142858,
+        "over": 0.5542857142857143
+      },
+      "power_method": {
+        "under": 0.4312711273388195,
+        "over": 0.5687288726612352
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.87,
+      "proportional": {
+        "yes": 0.5870786516853932,
+        "no": 0.41292134831460675
+      },
+      "power_method": {
+        "yes": 0.6107334866751569,
+        "no": 0.38926651332496925
+      }
+    }
+  }
+}
