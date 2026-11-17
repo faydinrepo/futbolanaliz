@@ -1,0 +1,90 @@
+{
+  "event_id": 3301034,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Yunanistan",
+  "away": "Sırbistan",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-16T22:40:09.172210+03:00",
+  "lead_time_hours": 0.08,
+  "bucket": "2026-11-16_22h40",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.32,
+      "X": 4.27,
+      "2": 6.17
+    },
+    "result_and_btts": {
+      "1_yes": 2.9,
+      "1_no": 2.24,
+      "X_yes": 5.64,
+      "X_no": 14.8,
+      "2_yes": 11.85,
+      "2_no": 12.1
+    },
+    "both_teams_score": {
+      "yes": 1.72,
+      "no": 1.74
+    },
+    "total_goals_3_5": {
+      "under": 1.33,
+      "over": 2.47
+    },
+    "total_goals_1_5": {
+      "under": 4.01,
+      "over": 1.1
+    },
+    "total_goals_4_5": {
+      "under": 1.07,
+      "over": 4.57
+    },
+    "total_goals_2_5": {
+      "under": 1.98,
+      "over": 1.53
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.38,
+      "proportional": {
+        "1": 0.6565678214256343,
+        "X": 0.2029671017053483,
+        "2": 0.14046507686901738
+      },
+      "power_method": {
+        "1": 0.7153017959880387,
+        "X": 0.17345580821051132,
+        "2": 0.11124239580145001
+      },
+      "shin_method": {
+        "1": 0.692956791152129,
+        "X": 0.1876276565134685,
+        "2": 0.11941555233440256
+      },
+      "shin_insider_z": 0.08089
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.86,
+      "proportional": {
+        "under": 0.4358974358974359,
+        "over": 0.5641025641025641
+      },
+      "power_method": {
+        "under": 0.41854768336045683,
+        "over": 0.58145231663961
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.61,
+      "proportional": {
+        "yes": 0.5028901734104047,
+        "no": 0.4971098265895953
+      },
+      "power_method": {
+        "yes": 0.5036551034781078,
+        "no": 0.49634489652192465
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "event_id": 3303434,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Bosna Hersek",
+  "away": "Romanya",
+  "date": "2026-11-17",
+  "kickoff": "2026-11-17T22:45:00+03:00",
+  "captured_at": "2026-11-16T19:45:17.262472+03:00",
+  "lead_time_hours": 27.0,
+  "bucket": "2026-11-16_19h45",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.74,
+      "X": 3.32,
+      "2": 3.58
+    },
+    "result_and_btts": {
+      "1_yes": 3.55,
+      "1_no": 3.16,
+      "X_yes": 4.32,
+      "X_no": 12.05,
+      "2_yes": 6.84,
+      "2_no": 6.95
+    },
+    "total_goals_3_5": {
+      "under": 1.25,
+      "over": 2.78
+    },
+    "both_teams_score": {
+      "yes": 1.58,
+      "no": 1.9
+    },
+    "total_goals_1_5": {
+      "under": 3.57,
+      "over": 1.14
+    },
+    "total_goals_2_5": {
+      "under": 1.81,
+      "over": 1.66
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.52,
+      "proportional": {
+        "1": 0.49748028595824473,
+        "X": 0.2607276197492006,
+        "2": 0.2417920942925547
+      },
+      "power_method": {
+        "1": 0.5252006833226798,
+        "X": 0.24779841070753558,
+        "2": 0.22700090596978448
+      },
+      "shin_method": {
+        "1": 0.5160623399921856,
+        "X": 0.25244979807924683,
+        "2": 0.23148786192856755
+      },
+      "shin_insider_z": 0.07843
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.49,
+      "proportional": {
+        "under": 0.4783861671469741,
+        "over": 0.521613832853026
+      },
+      "power_method": {
+        "under": 0.4727158848069514,
+        "over": 0.5272841151930842
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.92,
+      "proportional": {
+        "yes": 0.5459770114942528,
+        "no": 0.4540229885057471
+      },
+      "power_method": {
+        "yes": 0.5584543131074103,
+        "no": 0.44154568689263585
+      }
+    }
+  }
+}

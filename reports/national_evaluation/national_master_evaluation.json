@@ -1,10 +1,10 @@
 {
   "total_locked_fixtures": 12,
-  "evaluated_count": 5,
-  "closing_line_count": 4,
+  "evaluated_count": 10,
+  "closing_line_count": 9,
   "early_line_count": 1,
   "data_missing_count": 2,
-  "pending_count": 5,
+  "pending_count": 0,
   "methodology": {
     "1x2_devig": "Shin (1993) model with insider proportion z estimation",
     "ou_25_devig": "Two-way Power Method solving (1/O_over)^k + (1/O_under)^k = 1, fallback proportional",
@@ -205,101 +205,221 @@
       "match_id": "UNL_08",
       "date": "2026-11-15",
       "fixture": "Fransa vs Türkiye",
-      "status": "PENDING",
-      "line_type": null,
-      "lead_hours": null,
-      "score": null,
-      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+      "status": "EVALUATED",
+      "line_type": "CLOSING_LINE",
+      "lead_hours": 0.08,
+      "score": "2-1",
+      "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45).",
+      "outcome_1x2": "1",
+      "model_1x2": [
+        0.916,
+        0.0572,
+        0.0268
+      ],
+      "market_shin_1x2": [
+        0.8712140262789435,
+        0.08504609691367992,
+        0.04373987680737662
+      ],
+      "ll_model_1x2": 0.08773891430800675,
+      "ll_shin_1x2": 0.13786760754011557,
+      "delta_ll_1x2": -0.05012869323210882,
+      "brier_model": 0.011046079999999995,
+      "brier_shin": 0.025731842450656177,
+      "delta_brier": -0.014685762450656182,
+      "ll_model_ou": 0.11305672229229666,
+      "ll_shin_ou": 0.183220547930208,
+      "delta_ll_ou": -0.07016382563791135,
+      "ll_model_btts": 0.5631721041381998,
+      "ll_shin_btts": 0.5800906254901027,
+      "delta_ll_btts": -0.01691852135190286,
+      "winner_1x2": "MODEL"
     },
     {
       "match_id": "UNL_09",
       "date": "2026-11-15",
       "fixture": "Belçika vs İtalya",
-      "status": "PENDING",
-      "line_type": null,
-      "lead_hours": null,
-      "score": null,
-      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+      "status": "EVALUATED",
+      "line_type": "CLOSING_LINE",
+      "lead_hours": 0.08,
+      "score": "4-1",
+      "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45).",
+      "outcome_1x2": "1",
+      "model_1x2": [
+        0.4507,
+        0.1929,
+        0.3564
+      ],
+      "market_shin_1x2": [
+        0.4873415774320188,
+        0.2428607179028453,
+        0.26979770466513603
+      ],
+      "ll_model_1x2": 0.7969533492855345,
+      "ll_shin_1x2": 0.7187900107284412,
+      "delta_ll_1x2": 0.07816333855709334,
+      "brier_model": 0.46596185999999995,
+      "brier_shin": 0.39459078797275215,
+      "delta_brier": 0.0713710720272478,
+      "ll_model_ou": 0.15291810642471276,
+      "ll_shin_ou": 0.46035129006036224,
+      "delta_ll_ou": -0.3074331836356495,
+      "ll_model_btts": 0.18765575838465653,
+      "ll_shin_btts": 0.42303182379606097,
+      "delta_ll_btts": -0.23537606541140443,
+      "winner_1x2": "PIYASA"
     },
     {
       "match_id": "UNL_10",
       "date": "2026-11-15",
       "fixture": "İspanya vs İngiltere",
-      "status": "PENDING",
-      "line_type": null,
-      "lead_hours": null,
-      "score": null,
-      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+      "status": "EVALUATED",
+      "line_type": "CLOSING_LINE",
+      "lead_hours": 0.08,
+      "score": "2-3",
+      "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45).",
+      "outcome_1x2": "2",
+      "model_1x2": [
+        0.6157,
+        0.1782,
+        0.2062
+      ],
+      "market_shin_1x2": [
+        0.4581714558961549,
+        0.23248479718960843,
+        0.3093437469142366
+      ],
+      "ll_model_1x2": 1.5789087073992776,
+      "ll_shin_1x2": 1.1733021708372486,
+      "delta_ll_1x2": 0.40560653656202894,
+      "brier_model": 1.0409601700000002,
+      "brier_shin": 0.7409763238487617,
+      "delta_brier": 0.2999838461512385,
+      "ll_model_ou": 0.1996711951290677,
+      "ll_shin_ou": 0.44651589011735776,
+      "delta_ll_ou": -0.24684469498829006,
+      "ll_model_btts": 0.27470003822861183,
+      "ll_shin_btts": 0.4140051578266137,
+      "delta_ll_btts": -0.13930511959800185,
+      "winner_1x2": "PIYASA"
     },
     {
       "match_id": "UNL_11",
       "date": "2026-11-15",
       "fixture": "Hırvatistan vs Çekya",
-      "status": "PENDING",
-      "line_type": null,
-      "lead_hours": null,
-      "score": null,
-      "note": "15 Kasım 22:45 TSİ'de oynanacak."
+      "status": "EVALUATED",
+      "line_type": "CLOSING_LINE",
+      "lead_hours": 0.08,
+      "score": "2-1",
+      "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45).",
+      "outcome_1x2": "1",
+      "model_1x2": [
+        0.6838,
+        0.1751,
+        0.1411
+      ],
+      "market_shin_1x2": [
+        0.7397202443743401,
+        0.168045613059158,
+        0.09223414256650181
+      ],
+      "ll_model_1x2": 0.3800898017769362,
+      "ll_shin_1x2": 0.3014832124049197,
+      "delta_ll_1x2": 0.07860658937201648,
+      "brier_model": 0.15055166000000003,
+      "brier_shin": 0.10449201631195924,
+      "delta_brier": 0.04605964368804079,
+      "ll_model_ou": 0.32351652546099696,
+      "ll_shin_ou": 0.5422263110054119,
+      "delta_ll_ou": -0.2187097855444149,
+      "ll_model_btts": 0.45318584431957604,
+      "ll_shin_btts": 0.7728968917989495,
+      "delta_ll_btts": -0.31971104747937346,
+      "winner_1x2": "PIYASA"
     },
     {
       "match_id": "UNL_12",
       "date": "2026-11-16",
       "fixture": "Almanya vs Hollanda",
-      "status": "PENDING",
-      "line_type": null,
-      "lead_hours": null,
-      "score": null,
-      "note": "16 Kasım 22:45 TSİ'de oynanacak."
+      "status": "EVALUATED",
+      "line_type": "CLOSING_LINE",
+      "lead_hours": 0.08,
+      "score": "5-0",
+      "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45).",
+      "outcome_1x2": "1",
+      "model_1x2": [
+        0.6123,
+        0.1661,
+        0.2216
+      ],
+      "market_shin_1x2": [
+        0.5249044701333403,
+        0.20391120729248582,
+        0.27118432257417396
+      ],
+      "ll_model_1x2": 0.49053292049822833,
+      "ll_shin_1x2": 0.6445389945983234,
+      "delta_ll_1x2": -0.1540060741000951,
+      "brier_model": 0.22700706000000004,
+      "brier_shin": 0.34083647976877485,
+      "delta_brier": -0.11382941976877481,
+      "ll_model_ou": 0.12228063470883253,
+      "ll_shin_ou": 0.25638024496844025,
+      "delta_ll_ou": -0.1340996102596077,
+      "ll_model_btts": 1.7469773264561617,
+      "ll_shin_btts": 1.3953280086295456,
+      "delta_ll_btts": 0.351649317826616,
+      "winner_1x2": "MODEL"
     }
   ],
   "metrics_strictly_closing_lines_n4": {
-    "n": 4,
+    "n": 9,
     "1x2_log_loss": {
-      "model": 0.785444503456202,
-      "market_shin": 0.7088010717909896,
-      "delta": 0.07664343166521237
+      "model": 0.7195557452325324,
+      "market_shin": 0.6456873648081118,
+      "delta": 0.07386838042442057
     },
     "1x2_brier": {
-      "model": 0.43588859750000003,
-      "market_shin": 0.38971623713999165,
-      "delta": 0.04617236036000838
+      "model": 0.4043423577777778,
+      "market_shin": 0.35172137765698563,
+      "delta": 0.05262098012079219
     },
     "ou_25_log_loss": {
-      "model": 0.4645512869369363,
-      "market_shin": 0.46083095317465106,
-      "delta": 0.003720333762285255
+      "model": 0.30773870352929467,
+      "market_shin": 0.4146686774200427,
+      "delta": -0.10692997389074804
     },
     "btts_log_loss": {
-      "model": 0.5363414841157281,
-      "market_shin": 0.6953648926425283,
-      "delta": -0.1590234085268002
+      "model": 0.596784111998902,
+      "market_shin": 0.7074235642345984,
+      "delta": -0.11063945223569638
     },
-    "market_win_count": 2,
-    "model_win_count": 2
+    "market_win_count": 5,
+    "model_win_count": 4
   },
   "metrics_all_settled_n5": {
-    "n": 5,
+    "n": 10,
     "1x2_log_loss": {
-      "model": 0.6747420142344194,
-      "market_shin": 0.601110073523801,
-      "delta": 0.0736319407106184
+      "model": 0.6707933764440082,
+      "market_shin": 0.5981532363728054,
+      "delta": 0.07264014007120279
     },
     "1x2_brier": {
-      "model": 0.36164510200000005,
-      "market_shin": 0.319400541744001,
-      "delta": 0.04224456025599904
+      "model": 0.37037523400000005,
+      "market_shin": 0.3203630159072909,
+      "delta": 0.05001221809270917
     },
     "ou_25_log_loss": {
-      "model": 0.4022013476011416,
-      "market_shin": 0.42969408094942746,
-      "delta": -0.027492733348285836
+      "model": 0.2922449922021615,
+      "market_shin": 0.4037164688828917,
+      "delta": -0.11147147668073021
     },
     "btts_log_loss": {
-      "model": 0.5010664008999718,
-      "market_shin": 0.6941975992036055,
-      "delta": -0.19313119830363368
+      "model": 0.5731023076027064,
+      "market_shin": 0.70563405035593,
+      "delta": -0.13253174275322355
     },
-    "market_win_count": 3,
-    "model_win_count": 2
+    "market_win_count": 6,
+    "model_win_count": 4
   }
 }

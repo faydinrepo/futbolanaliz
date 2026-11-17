@@ -1,0 +1,86 @@
+{
+  "event_id": 3303517,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Danimarka",
+  "away": "Norveç",
+  "date": "2026-11-17",
+  "kickoff": "2026-11-17T22:45:00+03:00",
+  "captured_at": "2026-11-16T22:40:05.342564+03:00",
+  "lead_time_hours": 24.08,
+  "bucket": "2026-11-16_22h40",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 2.12,
+      "X": 3.48,
+      "2": 2.52
+    },
+    "result_and_btts": {
+      "1_yes": 3.4,
+      "1_no": 5.1,
+      "X_yes": 3.99,
+      "X_no": 20.25,
+      "2_yes": 3.98,
+      "2_no": 6.22
+    },
+    "total_goals_3_5": {
+      "under": 1.52,
+      "over": 1.99
+    },
+    "both_teams_score": {
+      "yes": 1.31,
+      "no": 2.54
+    },
+    "total_goals_4_5": {
+      "under": 1.16,
+      "over": 3.43
+    },
+    "total_goals_2_5": {
+      "under": 2.4,
+      "over": 1.35
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.59,
+      "proportional": {
+        "1": 0.4080857717221354,
+        "X": 0.2486039758767032,
+        "2": 0.34331025240116153
+      },
+      "power_method": {
+        "1": 0.41965136919689344,
+        "X": 0.2366763980143809,
+        "2": 0.3436722327887256
+      },
+      "shin_method": {
+        "1": 0.41650327485474864,
+        "X": 0.2391616899797626,
+        "2": 0.3443350351654888
+      },
+      "shin_insider_z": 0.07826
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.74,
+      "proportional": {
+        "under": 0.36,
+        "over": 0.6399999999999999
+      },
+      "power_method": {
+        "under": 0.3219395026999553,
+        "over": 0.6780604973000446
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.71,
+      "proportional": {
+        "yes": 0.6597402597402597,
+        "no": 0.34025974025974026
+      },
+      "power_method": {
+        "yes": 0.7033014868788283,
+        "no": 0.2966985131211716
+      }
+    }
+  }
+}

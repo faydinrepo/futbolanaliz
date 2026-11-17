@@ -106,43 +106,58 @@ SETTLED_FIXTURES = {
         "note": "19:30 kapanış görevi bilgisayar uyku modunda olduğu için 21:51'de 0xC000013A ile sonlandı; maç 20:00'de bittiğinden kapanış yakalanamadı. Maçtan 18 saat önceki 02:05 snapshot'ı T-18s erken çizgi olarak değerlendirildi."
     },
 
-    # 15 Kasım 2026 (Bugün)
+    # 15 Kasım 2026
     "Fransa vs Türkiye": {
-        "status": "PENDING",
-        "score": None,
-        "outcome": None,
-        "snap_bucket": None,
-        "note": "15 Kasım 22:45 TSİ'de oynanacak."
+        "status": "EVALUATED",
+        "score": "2-1",
+        "outcome": 0,
+        "over_25": 1,
+        "btts": 1,
+        "snap_bucket": "2026-11-15_22h40",
+        "snap_file": "uefa_nations_league_2026-11-15_fransa_vs_türkiye.json",
+        "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45)."
     },
     "Belçika vs İtalya": {
-        "status": "PENDING",
-        "score": None,
-        "outcome": None,
-        "snap_bucket": None,
-        "note": "15 Kasım 22:45 TSİ'de oynanacak."
+        "status": "EVALUATED",
+        "score": "4-1",
+        "outcome": 0,
+        "over_25": 1,
+        "btts": 1,
+        "snap_bucket": "2026-11-15_22h40",
+        "snap_file": "uefa_nations_league_2026-11-15_belçika_vs_i̇talya.json",
+        "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45)."
     },
     "İspanya vs İngiltere": {
-        "status": "PENDING",
-        "score": None,
-        "outcome": None,
-        "snap_bucket": None,
-        "note": "15 Kasım 22:45 TSİ'de oynanacak."
+        "status": "EVALUATED",
+        "score": "2-3",
+        "outcome": 2,
+        "over_25": 1,
+        "btts": 1,
+        "snap_bucket": "2026-11-15_22h40",
+        "snap_file": "uefa_nations_league_2026-11-15_i̇spanya_vs_i̇ngiltere.json",
+        "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45)."
     },
     "Hırvatistan vs Çekya": {
-        "status": "PENDING",
-        "score": None,
-        "outcome": None,
-        "snap_bucket": None,
-        "note": "15 Kasım 22:45 TSİ'de oynanacak."
+        "status": "EVALUATED",
+        "score": "2-1",
+        "outcome": 0,
+        "over_25": 1,
+        "btts": 1,
+        "snap_bucket": "2026-11-15_22h40",
+        "snap_file": "uefa_nations_league_2026-11-15_hırvatistan_vs_çekya.json",
+        "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45)."
     },
 
     # 16 Kasım 2026
     "Almanya vs Hollanda": {
-        "status": "PENDING",
-        "score": None,
-        "outcome": None,
-        "snap_bucket": None,
-        "note": "16 Kasım 22:45 TSİ'de oynanacak."
+        "status": "EVALUATED",
+        "score": "5-0",
+        "outcome": 0,
+        "over_25": 1,
+        "btts": 0,
+        "snap_bucket": "2026-11-16_22h40",
+        "snap_file": "uefa_nations_league_2026-11-16_almanya_vs_hollanda.json",
+        "note": "T-5m kapanış hattı ile değerlendirildi (22:40 snapshot, kickoff 22:45)."
     }
 }
 

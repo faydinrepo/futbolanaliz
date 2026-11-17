@@ -1,0 +1,90 @@
+{
+  "event_id": 3303505,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Polonya",
+  "away": "İsveç",
+  "date": "2026-11-17",
+  "kickoff": "2026-11-17T22:45:00+03:00",
+  "captured_at": "2026-11-16T19:45:17.902736+03:00",
+  "lead_time_hours": 27.0,
+  "bucket": "2026-11-16_19h45",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 2.12,
+      "X": 3.28,
+      "2": 2.63
+    },
+    "result_and_btts": {
+      "1_yes": 3.77,
+      "1_no": 4.45,
+      "X_yes": 4.0,
+      "X_no": 14.95,
+      "2_yes": 4.58,
+      "2_no": 5.65
+    },
+    "total_goals_3_5": {
+      "under": 1.35,
+      "over": 2.38
+    },
+    "both_teams_score": {
+      "yes": 1.42,
+      "no": 2.21
+    },
+    "total_goals_1_5": {
+      "under": 4.2,
+      "over": 1.09
+    },
+    "total_goals_4_5": {
+      "under": 1.08,
+      "over": 4.4
+    },
+    "total_goals_2_5": {
+      "under": 2.03,
+      "over": 1.5
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.68,
+      "proportional": {
+        "1": 0.40775964756376554,
+        "X": 0.26355196732779973,
+        "2": 0.3286883851084346
+      },
+      "power_method": {
+        "1": 0.4195841633536391,
+        "X": 0.25336695381103974,
+        "2": 0.3270488828353213
+      },
+      "shin_method": {
+        "1": 0.41621053660412605,
+        "X": 0.2557034537642311,
+        "2": 0.32808600963164297
+      },
+      "shin_insider_z": 0.07864
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.93,
+      "proportional": {
+        "under": 0.42492917847025496,
+        "over": 0.575070821529745
+      },
+      "power_method": {
+        "under": 0.4044884994007167,
+        "over": 0.5955115005993714
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.67,
+      "proportional": {
+        "yes": 0.6088154269972452,
+        "no": 0.3911845730027548
+      },
+      "power_method": {
+        "yes": 0.6380352619849375,
+        "no": 0.3619647380148299
+      }
+    }
+  }
+}

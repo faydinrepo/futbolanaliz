@@ -1,0 +1,90 @@
+{
+  "event_id": 3301034,
+  "competition": "UEFA Uluslar Ligi",
+  "home": "Yunanistan",
+  "away": "Sırbistan",
+  "date": "2026-11-16",
+  "kickoff": "2026-11-16T22:45:00+03:00",
+  "captured_at": "2026-11-16T22:15:24.878224+03:00",
+  "lead_time_hours": 0.49,
+  "bucket": "2026-11-16_22h15",
+  "source_url": "https://sportsbookv2.iddaa.com/",
+  "markets": {
+    "result": {
+      "1": 1.28,
+      "X": 4.42,
+      "2": 6.7
+    },
+    "result_and_btts": {
+      "1_yes": 3.0,
+      "1_no": 2.09,
+      "X_yes": 6.06,
+      "X_no": 14.05,
+      "2_yes": 13.55,
+      "2_no": 12.5
+    },
+    "both_teams_score": {
+      "yes": 1.82,
+      "no": 1.65
+    },
+    "total_goals_3_5": {
+      "under": 1.29,
+      "over": 2.6
+    },
+    "total_goals_1_5": {
+      "under": 3.81,
+      "over": 1.12
+    },
+    "total_goals_4_5": {
+      "under": 1.05,
+      "over": 4.89
+    },
+    "total_goals_2_5": {
+      "under": 1.91,
+      "over": 1.58
+    }
+  },
+  "no_vig_analysis": {
+    "result": {
+      "overround_pct": 15.67,
+      "proportional": {
+        "1": 0.6753847416962387,
+        "X": 0.19558653153194244,
+        "2": 0.12902872677181873
+      },
+      "power_method": {
+        "1": 0.7395583152809405,
+        "X": 0.16262663965436838,
+        "2": 0.09781504506469109
+      },
+      "shin_method": {
+        "1": 0.7146038428784831,
+        "X": 0.1789284081413163,
+        "2": 0.1064677489802006
+      },
+      "shin_insider_z": 0.08328
+    },
+    "total_goals_2_5": {
+      "overround_pct": 15.65,
+      "proportional": {
+        "under": 0.4527220630372493,
+        "over": 0.5472779369627507
+      },
+      "power_method": {
+        "under": 0.4401523721993764,
+        "over": 0.5598476278006718
+      }
+    },
+    "both_teams_score": {
+      "overround_pct": 15.55,
+      "proportional": {
+        "yes": 0.47550432276657056,
+        "no": 0.5244956772334294
+      },
+      "power_method": {
+        "yes": 0.46904727797052637,
+        "no": 0.5309527220295098
+      }
+    }
+  }
+}
