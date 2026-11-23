@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from corner_stats import calculate_corner_expectation, validate_corner_market_eligibility
 from dynamic_team_ratings import resolve_dynamic_fixture_rates, validate_cross_league_market, teams_match
 from match_live_context import get_match_live_context
-from market_odds import market_probabilities, load_odds
+from market_odds import devig_probabilities, market_probabilities, load_odds
 from unified_forecast import run_baseline, validate_prematch_kickoff
 from evaluate_goal_model import SLUGS
 from fixture_kickoffs import verified_kickoff
@@ -37,22 +37,17 @@ ISTANBUL = ZoneInfo("Europe/Istanbul")
 LATEST_ODDS_DIR = ROOT / "data" / "market_odds" / "latest"
 
 
-def calculate_devigged_fair_probs(offered_odds: dict[str, float]) -> tuple[dict[str, float], float]:
+def calculate_devigged_fair_probs(offered_odds: dict[str, float], method: str = "proportional") -> tuple[dict[str, float], float]:
     """Strip bookmaker overround to compute fair market probabilities and overround percentage."""
     if not offered_odds:
         return {}, 0.0
-    reciprocal_sum = sum(1.0 / decimal for decimal in offered_odds.values() if decimal > 0)
-    overround = reciprocal_sum - 1.0
-    fair_probs = {
-        sel: round((1.0 / decimal) / reciprocal_sum, 4)
-        for sel, decimal in offered_odds.items()
-        if decimal > 0
-    }
+    raw_probs, overround = devig_probabilities(offered_odds, method=method)
+    fair_probs = {sel: round(prob, 4) for sel, prob in raw_probs.items()}
     return fair_probs, round(overround, 4)
 
 
 def calculate_kelly_stake(model_prob: float, odds: float, fraction: float = 0.25) -> float:
-    """Calculate fractional Kelly stake percentage (Quarter-Kelly bounded to 0.5% - 2.5%)."""
+    """Calculate fractional Kelly stake percentage (Quarter-Kelly; 0 if < 0.5%, capped at 2.5%)."""
     if odds <= 1.0 or model_prob <= 0.0:
         return 0.0
     b = odds - 1.0
@@ -60,10 +55,10 @@ def calculate_kelly_stake(model_prob: float, odds: float, fraction: float = 0.25
     full_kelly = (model_prob * b - q) / b
     if full_kelly <= 0:
         return 0.0
-    # Quarter Kelly
     stake = full_kelly * fraction * 100.0
-    # Strict conservative bounds: minimum 0.5%, maximum 2.5% of bankroll per bet
-    return round(max(0.5, min(2.5, stake)), 1)
+    if stake < 0.5:
+        return 0.0
+    return round(min(2.5, stake), 1)
 
 
 def generate_game_state_calibrated_scores(

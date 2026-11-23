@@ -1,0 +1,163 @@
+{
+  "n_matches": 615,
+  "n_clusters": 57,
+  "selected_v2_configs": {
+    "Premier League": {
+      "val_log_loss": 1.0221796312647518,
+      "base_prior": 10.0,
+      "base_half_life": 365.0,
+      "joint_half_life": 365.0,
+      "joint_precision": 5.0,
+      "rho": -0.12,
+      "blend": 0.0,
+      "temperature": 0.9
+    },
+    "Championship": {
+      "val_log_loss": 1.0596814269960437,
+      "base_prior": 10.0,
+      "base_half_life": 180.0,
+      "joint_half_life": 365.0,
+      "joint_precision": 5.0,
+      "rho": -0.06,
+      "blend": 0.0,
+      "temperature": 1.1
+    },
+    "La Liga": {
+      "val_log_loss": 0.9765321113654062,
+      "base_prior": 10.0,
+      "base_half_life": 365.0,
+      "joint_half_life": 730.0,
+      "joint_precision": 5.0,
+      "rho": 0.0,
+      "blend": 1.0,
+      "temperature": 0.9
+    },
+    "Serie A": {
+      "val_log_loss": 0.9912282287532408,
+      "base_prior": 10.0,
+      "base_half_life": 365.0,
+      "joint_half_life": 730.0,
+      "joint_precision": 5.0,
+      "rho": 0.0,
+      "blend": 1.0,
+      "temperature": 0.9
+    },
+    "Bundesliga": {
+      "val_log_loss": 0.9658236059299025,
+      "base_prior": 10.0,
+      "base_half_life": 365.0,
+      "joint_half_life": 730.0,
+      "joint_precision": 5.0,
+      "rho": -0.06,
+      "blend": 1.0,
+      "temperature": 0.9
+    },
+    "Ligue 1": {
+      "val_log_loss": 0.996343937926163,
+      "base_prior": 10.0,
+      "base_half_life": 365.0,
+      "joint_half_life": 730.0,
+      "joint_precision": 15.0,
+      "rho": 0.0,
+      "blend": 1.0,
+      "temperature": 0.9
+    },
+    "Süper Lig": {
+      "val_log_loss": 0.9914048368651268,
+      "base_prior": 10.0,
+      "base_half_life": 365.0,
+      "joint_half_life": 365.0,
+      "joint_precision": 5.0,
+      "rho": -0.12,
+      "blend": 0.0,
+      "temperature": 0.9
+    }
+  },
+  "metrics": {
+    "ll_v1": 0.9839295945771505,
+    "ll_v2": 0.9871954875060815,
+    "ll_pinnacle_shin": 0.9617561822528287,
+    "delta_v2_minus_shin": 0.025439305253252886,
+    "ci_95_v2_minus_shin": [
+      0.010608093338954357,
+      0.03887835110512583
+    ],
+    "delta_v2_minus_v1": 0.003265892928931091,
+    "ci_95_v2_minus_v1": [
+      -0.002607839094990527,
+      0.009892145256020762
+    ],
+    "brier_v1": 0.5848117284025695,
+    "brier_v2": 0.5872002294354822,
+    "brier_shin": 0.5702330612772559,
+    "top1_ece": {
+      "v1": 0.04644134813894068,
+      "v2": 0.03904137711913072,
+      "pinnacle_shin": 0.030361909739939463
+    },
+    "classwise_ece": {
+      "v1": 0.028270634267047994,
+      "v2": 0.031713443463022496,
+      "pinnacle_shin": 0.03099023247169756
+    }
+  },
+  "leagues": {
+    "Premier League": {
+      "n": 80,
+      "ll_v1": 1.0430170425166754,
+      "ll_v2": 1.0360639619027556,
+      "ll_shin": 1.0286574867037577,
+      "delta_v2_vs_v1": -0.006953080613919749,
+      "delta_v2_vs_shin": 0.007406475198997953
+    },
+    "Championship": {
+      "n": 143,
+      "ll_v1": 1.0553218487340548,
+      "ll_v2": 1.0572969710274387,
+      "ll_shin": 1.0176724902306162,
+      "delta_v2_vs_v1": 0.001975122293383924,
+      "delta_v2_vs_shin": 0.03962448079682246
+    },
+    "La Liga": {
+      "n": 88,
+      "ll_v1": 0.9323328196520393,
+      "ll_v2": 0.9217049124908953,
+      "ll_shin": 0.8989824249583211,
+      "delta_v2_vs_v1": -0.010627907161144035,
+      "delta_v2_vs_shin": 0.02272248753257411
+    },
+    "Serie A": {
+      "n": 90,
+      "ll_v1": 0.9154879820299099,
+      "ll_v2": 0.9255958371036136,
+      "ll_shin": 0.9082105913094878,
+      "delta_v2_vs_v1": 0.010107855073703709,
+      "delta_v2_vs_shin": 0.017385245794125814
+    },
+    "Bundesliga": {
+      "n": 72,
+      "ll_v1": 0.995028456186487,
+      "ll_v2": 0.9938070426013021,
+      "ll_shin": 1.0146705101342837,
+      "delta_v2_vs_v1": -0.001221413585184905,
+      "delta_v2_vs_shin": -0.020863467532981517
+    },
+    "Ligue 1": {
+      "n": 72,
+      "ll_v1": 0.947984365256764,
+      "ll_v2": 0.9555598354293279,
+      "ll_shin": 0.9249546432420392,
+      "delta_v2_vs_v1": 0.007575470172563881,
+      "delta_v2_vs_shin": 0.030605192187288632
+    },
+    "Süper Lig": {
+      "n": 70,
+      "ll_v1": 0.9489740462665468,
+      "ll_v2": 0.9754081164338085,
+      "ll_shin": 0.9022552769847084,
+      "delta_v2_vs_v1": 0.026434070167261736,
+      "delta_v2_vs_shin": 0.07315283944910012
+    }
+  },
+  "decision_rule_passed": false
+}

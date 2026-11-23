@@ -12,6 +12,7 @@ import hashlib
 import json
 import logging
 import os
+import re
 import tempfile
 import ssl
 import sys
@@ -190,7 +191,7 @@ def parse_iddaa_markets(raw_markets: list[dict]) -> tuple[dict[str, dict[str, fl
             for k, v in outcomes.items():
                 if v <= 1.0:
                     continue
-                clean_k = k.replace("st", "Üst")
+                clean_k = re.sub(r"(?<![ÜUüu])st\b", "Üst", k)
                 if clean_k in map_comb:
                     comb_dict[map_comb[clean_k]] = v
             line_str = sov.replace(".", "_")

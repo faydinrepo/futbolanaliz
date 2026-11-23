@@ -17,15 +17,16 @@ import os
 import sys
 from datetime import datetime
 from pathlib import Path
+import unicodedata
 from zoneinfo import ZoneInfo
 import numpy as np
-from scipy.optimize import minimize_scalar, root_scalar
+from scipy.optimize import minimize_scalar
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import live_odds_scraper
-from market_odds import market_probabilities, validate_odds
+from market_odds import devig_probabilities
 from record_market_odds import fixture_slug
 
 ISTANBUL = ZoneInfo("Europe/Istanbul")
@@ -33,24 +34,16 @@ ISTANBUL = ZoneInfo("Europe/Istanbul")
 
 def extract_proportional_novig(outcomes: dict[str, float]) -> tuple[dict[str, float], float]:
     """Calculate bookmaker overround and proportional no-vig fair probabilities."""
-    inv_sum = sum(1.0 / odd for odd in outcomes.values() if odd > 1.0)
-    overround = inv_sum - 1.0
-    no_vig_probs = {k: (1.0 / odd) / inv_sum for k, odd in outcomes.items() if odd > 1.0}
-    return no_vig_probs, overround
+    return devig_probabilities(outcomes, method="proportional")
 
 
 def extract_power_novig(outcomes: dict[str, float]) -> dict[str, float] | None:
     """Solve for k in sum((1/odd)^k) = 1 to account for favourite-longshot bias."""
-    keys = [k for k, v in outcomes.items() if v > 1.0]
-    invs = [1.0 / outcomes[k] for k in keys]
-    if len(invs) < 2 or sum(invs) <= 1.0:
+    valid = {k: v for k, v in outcomes.items() if v > 1.0}
+    if len(valid) < 2 or sum(1.0 / v for v in valid.values()) <= 1.0:
         return None
-    try:
-        sol = root_scalar(lambda k: sum(x**k for x in invs) - 1.0, bracket=[0.5, 4.0])
-        k_val = sol.root
-        return {k: float(inv**k_val) for k, inv in zip(keys, invs)}
-    except Exception:
-        return None
+    probs, _ = devig_probabilities(valid, method="power")
+    return probs or None
 
 
 def extract_shin_novig(outcomes: dict[str, float]) -> tuple[dict[str, float] | None, float | None]:
@@ -67,8 +60,8 @@ def extract_shin_novig(outcomes: dict[str, float]) -> tuple[dict[str, float] | N
             val = np.sqrt(z**2 + 4.0 * (1.0 - z) * (invs**2) / sum_inv) - z
             p = val / (2.0 * (1.0 - z))
             return float((np.sum(p) - 1.0)**2)
-            
-        res = minimize_scalar(loss, bounds=(1e-5, 0.45), method="bounded")
+
+        res = minimize_scalar(loss, bounds=(1e-5, 0.99), method="bounded")
         z_val = float(res.x)
         val = np.sqrt(z_val**2 + 4.0 * (1.0 - z_val) * (invs**2) / sum_inv) - z_val
         p = val / (2.0 * (1.0 - z_val))
@@ -78,13 +71,26 @@ def extract_shin_novig(outcomes: dict[str, float]) -> tuple[dict[str, float] | N
         return None, None
 
 
-import unicodedata
-
 def canonical_name(s: str) -> str:
     """Canonical normalization: fold dotted/undotted I/i, strip diacritics via NFKD."""
     s = s.replace("İ", "i").replace("I", "i").replace("ı", "i").lower()
     nfkd = unicodedata.normalize("NFKD", s)
-    return "".join(c for c in nfkd if not unicodedata.combining(c))
+    cleaned = "".join(c for c in nfkd if not unicodedata.combining(c))
+    return " ".join(cleaned.replace("-", " ").split())
+
+
+UEFA_TEAM_ALIASES = {
+    "irlanda cumhuriyeti": "irlanda",
+    "cek cumhuriyeti": "cekya",
+    "k makedonya": "kuzey makedonya",
+    "k irlanda": "kuzey irlanda",
+    "bosna-hersek": "bosna hersek",
+}
+
+
+def canonical_national_team(s: str) -> str:
+    c = canonical_name(s)
+    return UEFA_TEAM_ALIASES.get(c, c)
 
 
 def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
@@ -94,15 +100,19 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
     
     national_events = []
     uefa_teams_raw = [
-        "türkiye", "fransa", "belçika", "italya", "almanya", "hollanda", 
+        "türkiye", "fransa", "belçika", "italya", "almanya", "hollanda",
         "yunanistan", "sırbistan", "ispanya", "ingiltere", "hırvatistan", "çekya",
         "portekiz", "danimarka", "norveç", "galler", "isviçre", "iskoçya",
         "avusturya", "irlanda", "polonya", "isveç", "romanya", "bosna hersek",
         "kuzey makedonya", "slovenya", "macaristan", "ukrayna", "gürcistan",
-        "kosova", "kuzey irlanda", "moldova", "kazakistan", "slovakya", "faroe adaları"
+        "kosova", "kuzey irlanda", "moldova", "kazakistan", "slovakya", "faroe adaları",
+        "arnavutluk", "andorra", "ermenistan", "azerbaycan", "belarus", "bulgaristan",
+        "kıbrıs rum kesimi", "estonya", "finlandiya", "cebelitarık", "izlanda",
+        "israil", "letonya", "lihtenştayn", "litvanya", "lüksemburg", "malta",
+        "karadağ", "san marino",
     ]
-    uefa_teams_canonical = {canonical_name(t) for t in uefa_teams_raw}
-    
+    uefa_teams_canonical = {canonical_national_team(t) for t in uefa_teams_raw}
+
     for ev in events:
         if ev.get("sid") != 1:
             continue
@@ -111,12 +121,11 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
         # Exclude youth, women, and esports which contain parentheses like (U21), (K), (E-spor)
         if "(" in hn or "(" in an:
             continue
-            
-        hn_c = canonical_name(hn)
-        an_c = canonical_name(an)
-        
-        is_uefa = any(t in hn_c for t in uefa_teams_canonical) and any(t in an_c for t in uefa_teams_canonical)
-        if is_uefa:
+
+        hn_c = canonical_national_team(hn)
+        an_c = canonical_national_team(an)
+
+        if hn_c in uefa_teams_canonical and an_c in uefa_teams_canonical:
             national_events.append(ev)
             
     print(f"Tespit edilen UEFA Uluslar Ligi etkinliği: {len(national_events)}")
@@ -141,6 +150,7 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
             raw_markets = detail.get("m", [])
             markets, _ = live_odds_scraper.parse_iddaa_markets(raw_markets)
         except Exception as e:
+            print(f"[UYARI] Detay çekilemedi (event_id={eid}, {hn} vs {an}): {e}")
             continue
             
         if not markets or "result" not in markets:
@@ -228,10 +238,11 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
     if locked_path.exists():
         try:
             locked_data = json.loads(locked_path.read_text(encoding="utf-8"))
-            captured_names = {canonical_name(r.get("home", "")) + " vs " + canonical_name(r.get("away", "")) for r in records}
-            # Also check individual team occurrences
-            captured_teams = {canonical_name(r.get("home", "")) for r in records} | {canonical_name(r.get("away", "")) for r in records}
-            
+            captured_pairs = {
+                (canonical_national_team(r.get("home", "")), canonical_national_team(r.get("away", "")))
+                for r in records
+            }
+
             missing_locked_active = []
             today_str = datetime.now(ISTANBUL).strftime("%Y-%m-%d")
             now_dt = datetime.now(ISTANBUL)
@@ -239,16 +250,13 @@ def capture_national_slate_snapshot(bucket: str = "manual_snapshot") -> dict:
                 fix_date = fix.get("date", "")
                 ko_iso = fix.get("kickoff_iso", "")
                 ko_dt = datetime.fromisoformat(ko_iso) if ko_iso else None
-                h_c = canonical_name(fix.get("home_team", ""))
-                a_c = canonical_name(fix.get("away_team", ""))
-                
-                # Check if match is upcoming (kickoff in the future or within 10 minutes of start)
+                h_c = canonical_national_team(fix.get("home_team", ""))
+                a_c = canonical_national_team(fix.get("away_team", ""))
+
+                # Check if match is upcoming (kickoff in the future)
                 is_upcoming_today = (fix_date == today_str) and (ko_dt is None or ko_dt > now_dt)
-                if is_upcoming_today:
-                    h_found = any(h_c in t or t in h_c for t in captured_teams)
-                    a_found = any(a_c in t or t in a_c for t in captured_teams)
-                    if not (h_found and a_found):
-                        missing_locked_active.append(f"{fix_date} | {fix.get('home_team')} vs {fix.get('away_team')}")
+                if is_upcoming_today and (h_c, a_c) not in captured_pairs:
+                    missing_locked_active.append(f"{fix_date} | {fix.get('home_team')} vs {fix.get('away_team')}")
 
             if missing_locked_active:
                 print("\n❌ [KRİTİK BÜTÜNLÜK HATASI] Bugün oynanacak aşağıdaki kilitli maçlar bültende bulunamadı:")

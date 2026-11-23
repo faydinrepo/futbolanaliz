@@ -14,10 +14,97 @@ Outputs:
 
 from __future__ import annotations
 
-import math
-import numpy as np
+import csv
 from dataclasses import dataclass
+from datetime import date
+import math
+from pathlib import Path
 from typing import Any
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1]
+
+NATIONAL_COMPETITIONS = {"UEFA Nations League", "UEFA EURO", "Copa América", "FIFA World Cup"}
+
+TURKISH_TO_ENGLISH_NATIONAL = {
+    "hollanda": "Netherlands",
+    "yunanistan": "Greece",
+    "sırbistan": "Serbia",
+    "sirbistan": "Serbia",
+    "almanya": "Germany",
+    "slovenya": "Slovenia",
+    "isviçre": "Switzerland",
+    "isvicre": "Switzerland",
+    "iskoçya": "Scotland",
+    "iskocya": "Scotland",
+    "kuzey makedonya": "North Macedonia",
+    "portekiz": "Portugal",
+    "danimarka": "Denmark",
+    "norveç": "Norway",
+    "norvec": "Norway",
+    "galler": "Wales",
+    "avusturya": "Austria",
+    "irlanda cumhuriyeti": "Republic of Ireland",
+    "irlanda": "Republic of Ireland",
+    "fransa": "France",
+    "türkiye": "Turkey",
+    "turkiye": "Turkey",
+    "belçika": "Belgium",
+    "belcika": "Belgium",
+    "italya": "Italy",
+    "ispanya": "Spain",
+    "ingiltere": "England",
+    "hırvatistan": "Croatia",
+    "hirvatistan": "Croatia",
+    "çekya": "Czech Republic",
+    "cekya": "Czech Republic",
+    "polonya": "Poland",
+    "isveç": "Sweden",
+    "isvec": "Sweden",
+    "romanya": "Romania",
+    "ukrayna": "Ukraine",
+    "macaristan": "Hungary",
+    "gürcistan": "Georgia",
+    "gurcistan": "Georgia",
+    "slovakya": "Slovakia",
+    "kuzey irlanda": "Northern Ireland",
+    "bosna hersek": "Bosnia and Herzegovina",
+    "arnavutluk": "Albania",
+    "finlandiya": "Finland",
+    "izlanda": "Iceland",
+    "bulgaristan": "Bulgaria",
+    "karadağ": "Montenegro",
+    "karadag": "Montenegro",
+    "kosova": "Kosovo",
+}
+
+GERMAN_TO_ENGLISH_NATIONAL = {
+    "Algerien": "Algeria", "Argentinien": "Argentina", "Australien": "Australia",
+    "Belgien": "Belgium", "Bosnien-Herzegowina": "Bosnia and Herzegovina",
+    "Brasilien": "Brazil", "Curaçao": "Curacao", "DR Kongo": "DR Congo",
+    "Deutschland": "Germany", "Ecuador": "Ecuador", "Elfenbeinküste": "Ivory Coast",
+    "England": "England", "Frankreich": "France", "Ghana": "Ghana", "Haiti": "Haiti",
+    "Irak": "Iraq", "Iran": "Iran", "Japan": "Japan", "Jordanien": "Jordan",
+    "Kanada": "Canada", "Kap Verde": "Cape Verde", "Katar": "Qatar",
+    "Kolumbien": "Colombia", "Kroatien": "Croatia", "Marokko": "Morocco",
+    "Mexiko": "Mexico", "Neuseeland": "New Zealand", "Niederlande": "Netherlands",
+    "Norwegen": "Norway", "Panama": "Panama", "Paraguay": "Paraguay",
+    "Portugal": "Portugal", "Saudi-Arabien": "Saudi Arabia", "Schottland": "Scotland",
+    "Schweden": "Sweden", "Schweiz": "Switzerland", "Senegal": "Senegal",
+    "Spanien": "Spain", "Südafrika": "South Africa", "Südkorea": "South Korea",
+    "Tschechien": "Czech Republic", "Tunesien": "Tunisia", "Türkei": "Turkey",
+    "USA": "United States", "Uruguay": "Uruguay", "Usbekistan": "Uzbekistan",
+    "Ägypten": "Egypt", "Österreich": "Austria",
+}
+
+STYLE_MATCHUP_MODIFIERS = {
+    ("counter", "possession"): 1.04,
+    ("possession", "counter"): 0.98,
+    ("direct", "counter"): 1.02,
+    ("counter", "direct"): 0.99,
+    ("possession", "direct"): 1.02,
+    ("direct", "possession"): 0.99,
+}
 
 
 @dataclass
@@ -64,22 +151,166 @@ def poisson_pmf(k: int, lamb: float) -> float:
 
 
 def calculate_tactical_xg(home: TeamTacticalProfile, away: TeamTacticalProfile, home_pitch: float) -> tuple[float, float]:
-    """Translate tactical profiles, absence penalties and motivation into dynamic xG."""
-    # Ev sahibi gol beklentisi: Kendi hücumu * Ev avantajı * Motivasyonu * Rakip savunma zaafı * Rakip eksik cezası
-    home_xg = 1.35 * home.base_att * home_pitch * home.motivation_factor * away.base_def * away.def_absence_penalty
-    
-    # Deplasman gol beklentisi: Kendi hücumu * Motivasyonu * Ev sahibi savunma zaafı * Ev sahibi eksik cezası
-    away_xg = 1.10 * away.base_att * away.motivation_factor * home.base_def * home.def_absence_penalty
-    
+    """Translate tactical profiles, style matchups, absence penalties and motivation into dynamic xG."""
+    # Symmetric base rate avoids double-counting home advantage alongside home_pitch_boost.
+    base_rate = 1.20
+    home_style_mod = STYLE_MATCHUP_MODIFIERS.get((home.style, away.style), 1.0)
+    away_style_mod = STYLE_MATCHUP_MODIFIERS.get((away.style, home.style), 1.0)
+
+    home_xg = base_rate * home.base_att * home_pitch * home.motivation_factor * away.base_def * away.def_absence_penalty * home_style_mod
+    away_xg = base_rate * away.base_att * away.motivation_factor * home.base_def * home.def_absence_penalty * away_style_mod
+
     # Gerçekçi sınırlar (0.25 ile 4.50 arası)
     home_xg = max(0.25, min(4.50, home_xg))
     away_xg = max(0.25, min(4.50, away_xg))
-    
+
     return home_xg, away_xg
 
 
-def solve_bivariate_score_grid(home_xg: float, away_xg: float, max_goals: int = 7, rho: float = -0.06) -> np.ndarray:
-    """Construct calibrated 8x8 score grid using Dixon-Coles corrected bivariate distribution."""
+def load_national_matches(before_date: date | None = None) -> list[dict]:
+    """Load deduplicated historical international matches strictly before `before_date`."""
+    seen: set[tuple[str, str, str]] = set()
+    rows: list[dict] = []
+    for rel in ("data/national_history/matches.csv", "data/matches_all.csv"):
+        path = ROOT / rel
+        if not path.exists():
+            continue
+        with path.open(encoding="utf-8", newline="") as handle:
+            for raw in csv.DictReader(handle):
+                if raw.get("competition") not in NATIONAL_COMPETITIONS:
+                    continue
+                fh, fa = raw.get("ft_home", ""), raw.get("ft_away", "")
+                if not fh or not fa or not raw.get("date"):
+                    continue
+                m_date = date.fromisoformat(raw["date"])
+                if before_date is not None and m_date >= before_date:
+                    continue
+                key = (raw["date"], raw["home"], raw["away"])
+                if key in seen or raw["home"] == raw["away"]:
+                    continue
+                seen.add(key)
+                rows.append({
+                    "match_date": m_date,
+                    "home": raw["home"],
+                    "away": raw["away"],
+                    "goals_home": int(float(fh)),
+                    "goals_away": int(float(fa)),
+                })
+
+    wc_path = ROOT / "data/world_cup_2026/matches.csv"
+    if wc_path.exists():
+        with wc_path.open(encoding="utf-8", newline="") as handle:
+            for raw in csv.DictReader(handle):
+                fh, fa = raw.get("ft90_home", ""), raw.get("ft90_away", "")
+                if not fh or not fa or not raw.get("date_utc"):
+                    continue
+                m_date = date.fromisoformat(raw["date_utc"])
+                if before_date is not None and m_date >= before_date:
+                    continue
+                h = GERMAN_TO_ENGLISH_NATIONAL.get(raw["home"], raw["home"])
+                a = GERMAN_TO_ENGLISH_NATIONAL.get(raw["away"], raw["away"])
+                key = (raw["date_utc"], h, a)
+                if key in seen or h == a:
+                    continue
+                seen.add(key)
+                rows.append({
+                    "match_date": m_date,
+                    "home": h,
+                    "away": a,
+                    "goals_home": int(float(fh)),
+                    "goals_away": int(float(fa)),
+                })
+    return sorted(rows, key=lambda r: (r["match_date"], r["home"], r["away"]))
+
+
+def fit_national_ratings(before_date: date, half_life_days: float = 1460.0, team_precision: float = 2.0) -> dict[str, Any]:
+    """Fit regularized JointGoalModel on historical international matches strictly before `before_date`."""
+    import sys
+    if str(ROOT / "scripts") not in sys.path:
+        sys.path.insert(0, str(ROOT / "scripts"))
+    from joint_goal_model import JointGoalModel
+
+    matches = load_national_matches(before_date=before_date)
+    jm = JointGoalModel(half_life_days=half_life_days, team_precision=team_precision).fit(matches, before_date)
+    n_teams = len(jm.teams)
+    intercept = float(jm.parameters[0])
+    home_adv = float(jm.parameters[1])
+    ratings = {}
+    for team, idx in jm.teams.items():
+        att = float(jm.parameters[2 + idx])
+        defn = float(jm.parameters[2 + n_teams + idx])
+        ratings[team] = {
+            "base_att": round(math.exp(att), 4),
+            "base_def": round(math.exp(defn), 4),
+        }
+    return {
+        "model": jm,
+        "base_rate": math.exp(intercept),
+        "home_pitch_boost": math.exp(home_adv),
+        "ratings": ratings,
+        "training_matches": len(matches),
+    }
+
+
+def resolve_national_name(name: str) -> str:
+    key = name.strip().lower().replace("i̇", "i")
+    return TURKISH_TO_ENGLISH_NATIONAL.get(key, name)
+
+
+def build_data_driven_international_fixtures(as_of: date | None = None) -> list[MatchFixture]:
+    """Hydrate current international fixtures using data-fitted JointGoalModel ratings (no arbitrary hand-tuned ratings)."""
+    cutoff = as_of or date(2026, 11, 13)
+    fitted = fit_national_ratings(before_date=cutoff)
+    jm = fitted["model"]
+    ratings = fitted["ratings"]
+
+    base_fixtures = get_current_international_fixtures()
+    hydrated: list[MatchFixture] = []
+    for fx in base_fixtures:
+        h_en = resolve_national_name(fx.home_team.name)
+        a_en = resolve_national_name(fx.away_team.name)
+        h_rat = ratings.get(h_en, {"base_att": 1.0, "base_def": 1.0})
+        a_rat = ratings.get(a_en, {"base_att": 1.0, "base_def": 1.0})
+        hydrated.append(
+            MatchFixture(
+                match_id=fx.match_id,
+                match_date=fx.match_date,
+                match_time=fx.match_time,
+                league=fx.league,
+                home_team=TeamTacticalProfile(
+                    name=fx.home_team.name,
+                    base_att=h_rat["base_att"],
+                    base_def=h_rat["base_def"],
+                    def_absence_penalty=1.0,
+                    motivation_factor=1.0,
+                    style=fx.home_team.style,
+                ),
+                away_team=TeamTacticalProfile(
+                    name=fx.away_team.name,
+                    base_att=a_rat["base_att"],
+                    base_def=a_rat["base_def"],
+                    def_absence_penalty=1.0,
+                    motivation_factor=1.0,
+                    style=fx.away_team.style,
+                ),
+                home_pitch_boost=round(fitted["home_pitch_boost"], 4),
+                tactical_context=f"Data-driven JointGoalModel ({fitted['training_matches']} international matches < {cutoff}); model={jm.optimization['training_matches']}",
+                market_ref_odds=fx.market_ref_odds,
+            )
+        )
+    return hydrated
+
+
+def solve_bivariate_score_grid(
+    home_xg: float,
+    away_xg: float,
+    max_goals: int | None = None,
+    rho: float = -0.06,
+) -> np.ndarray:
+    """Construct calibrated score grid using Dixon-Coles corrected bivariate distribution."""
+    if max_goals is None:
+        peak = max(home_xg, away_xg, 0.25)
+        max_goals = min(100, max(12, math.ceil(peak + 10.0 * math.sqrt(peak) + 6)))
     grid = np.zeros((max_goals + 1, max_goals + 1), dtype=np.float64)
     
     for h in range(max_goals + 1):
@@ -168,6 +399,7 @@ def extract_betting_markets(grid: np.ndarray, ref_odds: dict[str, float] = None)
         "btts_yes": 1.0 / p_btts_yes if p_btts_yes > 0 else 99.0,
         "btts_no": 1.0 / (1.0 - p_btts_yes) if (1.0 - p_btts_yes) > 0 else 99.0,
         "h1": 1.0 / p_h1 if p_h1 > 0 else 99.0,
+        "h2_plus": 1.0 / p_h2_plus if p_h2_plus > 0 else 99.0,
     }
     
     # EV calculation against reference odds
@@ -223,6 +455,7 @@ def extract_betting_markets(grid: np.ndarray, ref_odds: dict[str, float] = None)
         "p_over_35": p_over_35,
         "p_btts": p_btts_yes,
         "p_h1": p_h1,
+        "p_h2_plus": p_h2_plus,
         "fair_odds": fair_odds,
         "top_scores": top_scores,
         "value_picks": value_picks
@@ -389,13 +622,14 @@ def get_current_international_fixtures() -> list[MatchFixture]:
     return fixtures
 
 
-def run_full_slate_analysis():
+def run_full_slate_analysis(data_driven: bool = True):
     """Execute analysis across all fixtures, find high EV bets and generate slips."""
-    fixtures = get_current_international_fixtures()
+    fixtures = build_data_driven_international_fixtures() if data_driven else get_current_international_fixtures()
     results = [analyze_fixture(f) for f in fixtures]
-    
+    mode_tag = "VERİYE DAYALI (JointGoalModel)" if data_driven else "ÖN KAYITLI STATİK"
+
     print("\n" + "="*85)
-    print("🚀 GELİŞMİŞ TAKTİKSEL İDDAA VE SAYISAL DEĞERLEME MOTORU")
+    print(f"🚀 GELİŞMİŞ TAKTİKSEL İDDAA VE SAYISAL DEĞERLEME MOTORU [{mode_tag}]")
     print("UEFA Uluslar Ligi Güncel Fikstürü (13 - 16 Kasım 2026)")
     print("="*85 + "\n")
     

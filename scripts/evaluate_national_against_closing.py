@@ -7,28 +7,27 @@ from __future__ import annotations
 
 import json
 import math
+import sys
 from pathlib import Path
 import numpy as np
-import scipy.optimize as opt
 
-ROOT = Path.cwd()
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from market_odds import devig_probabilities
+from track_national_snapshots import canonical_national_team
+
 LOCKED_PREDS_PATH = ROOT / "reports" / "national_evaluation" / "pre_kickoff_predictions_locked.json"
 SNAPSHOTS_DIR = ROOT / "data" / "market_odds" / "national_snapshots"
 
 
 def shin_devig(o_home: float, o_draw: float, o_away: float) -> tuple[np.ndarray, float]:
-    odds = np.array([o_home, o_draw, o_away], dtype=float)
-    inv = 1.0 / odds
-    inv_sum = np.sum(inv)
-    
-    def obj(z):
-        p = (np.sqrt(z**2 + 4 * (1 - z) * (inv**2 / inv_sum)) - z) / (2 * (1 - z))
-        return (np.sum(p) - 1.0)**2
-    
-    res = opt.minimize_scalar(obj, bounds=(1e-5, 0.45), method='bounded')
-    z_opt = float(res.x)
-    p = (np.sqrt(z_opt**2 + 4 * (1 - z_opt) * (inv**2 / inv_sum)) - z_opt) / (2 * (1 - z_opt))
-    p = p / np.sum(p)
+    probs_dict, _ = devig_probabilities({"1": o_home, "X": o_draw, "2": o_away}, method="shin")
+    p = np.array([probs_dict["1"], probs_dict["X"], probs_dict["2"]], dtype=float)
+    inv = np.array([1.0 / o_home, 1.0 / o_draw, 1.0 / o_away], dtype=float)
+    inv_sum = float(np.sum(inv))
+    # Recover implied z from Shin formula for reporting
+    z_opt = float(max(0.0, 1.0 - inv_sum / float(np.sum(np.sqrt(inv ** 2 / inv_sum))) if inv_sum > 1.0 else 0.0))
     return p, z_opt
 
 
@@ -66,12 +65,14 @@ def compare_with_snapshot(snapshot_tag: str):
         h = fix['home_team']
         a = fix['away_team']
         
-        # Match lookup in snapshot
+        # Match lookup in snapshot using canonical national team names
+        h_c = canonical_national_team(h)
+        a_c = canonical_national_team(a)
         snap_match = None
         for sm in snap_matches:
-            sm_h = sm.get('home', '')
-            sm_a = sm.get('away', '')
-            if (h in sm_h or sm_h in h) and (a in sm_a or sm_a in a):
+            sm_h = canonical_national_team(sm.get('home', ''))
+            sm_a = canonical_national_team(sm.get('away', ''))
+            if sm_h == h_c and sm_a == a_c:
                 snap_match = sm
                 break
         

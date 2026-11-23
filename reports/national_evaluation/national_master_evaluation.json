@@ -372,7 +372,7 @@
       "winner_1x2": "MODEL"
     }
   ],
-  "metrics_strictly_closing_lines_n4": {
+  "metrics_strictly_closing_lines": {
     "n": 9,
     "1x2_log_loss": {
       "model": 0.7195557452325324,
@@ -397,7 +397,7 @@
     "market_win_count": 5,
     "model_win_count": 4
   },
-  "metrics_all_settled_n5": {
+  "metrics_all_settled": {
     "n": 10,
     "1x2_log_loss": {
       "model": 0.6707933764440082,

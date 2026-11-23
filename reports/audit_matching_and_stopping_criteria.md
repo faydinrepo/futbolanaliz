@@ -27,9 +27,9 @@
    - **Veritabanı Formatı:** 6 Avrupa liginin tamamında takımların metin olarak ('Brentford FC', 'Valencia CF' vb.) saklandığı ve hiçbir ligde sayısal kimlik kullanılmadığı doğrulanmıştır. 545 maçın tamamında ev sahibi, deplasman, lig ve tarihler tarihsel veritabanıyla eksiksiz eşleşmiştir. **Sıfır (0) takım adı hatası / sıfır kayıp.**
    - **Metrik:** Bu 545 maçta Model Log-Loss `0.98841` vs Pinnacle Shin `0.96940` çıkmış; $\Delta LL = \mathbf{+0.01901}$ ve %95 kümelenmiş bootstrap güven aralığı `[+0.00302, +0.03363]` aralığında kalmıştır. Alt sınır sıfıra yakın (+0.0030) olmakla birlikte **testin ana yönü korunmaktadır**.
 
-2. **Süper Lig Hatası (Gerçek Model Hatası - 70 Maç):**
-   - Yapılan incelemede, tarihsel Süper Lig dosyasında (`data/model/tff_superlig_backtest.csv`) takımların isim yerine TFF sayısal kulüp kimlikleriyle (örn. '3590', '3591') saklandığı tespit edilmiştir.
-   - Bu durum modelin takımlara ait geçmişi okuyamamasına ve lig ortalaması öncülüne (prior) dönmesine yol açmış, Süper Lig'deki $\Delta LL$'yi +0.053'e yükseltmiştir. Bu hata, modelin üretim hattında Süper Lig için bozuk tahmin ürettiğini gösteren gerçek bir veri boru hattı hatasıdır.
+2. **Süper Lig Kimlik Eşleştirme Hatası (4 Maçlık Walk-Forward Hatası — Düzeltildi):**
+   - Önceki sürümde Süper Lig'deki `ΔLL = +0.0535` farkının tamamının TFF sayısal kulüp kimlikleri (`home_id`/`away_id`) kaynaklı olduğu düşünülmüştü; ancak satır bazlı denetimde 70 maçın **66'sının** önceden üretilmiş `tff_superlig_predictions.csv` dosyasından **doğru takım geçmişiyle** geldiği (`ΔLL = +0.0525`), kimlik eşleştirme hatasının yalnızca 1–2 Kasım 2026 tarihli **4 walk-forward maçında** (`dummy_row` içine kimlik yerine takım adı verilmesi nedeniyle) ortaya çıktığı tespit edilmiştir.
+   - `scripts/evaluate_pinnacle_walk_forward.py` içinde `league_name_to_id` eşlemesi eklenerek bu 4 maç düzeltilmiş, Süper Lig $\Delta LL$'si `+0.0535` $\rightarrow$ **`+0.0467`**, 615 maçlık genel $\Delta LL$ ise `+0.02294` $\rightarrow$ **`+0.02217`** (%95 GA: `[+0.00594, +0.03664]`) olarak güncellenmiştir. Ana karar (`DESTEKLENMEZ`) değişmemiştir.
 
 ### B. İddaa – Pinnacle Örtüşmesi Düzeltmesi (86 $\rightarrow$ 55 Maç)
 - İlk taramada `crosscheck_pinnacle_iddaa.py` betiğindeki basit kelime eşleştirme kuralı, "FC", "FK", "City", "United" gibi jenerik kısaltmalar nedeniyle 31 alakasız maçı eşleştirmiştir.

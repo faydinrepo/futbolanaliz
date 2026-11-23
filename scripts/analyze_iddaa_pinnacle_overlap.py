@@ -57,6 +57,7 @@ def main():
 
     tips_path = Path("data/validation/tipsaudit_predictions_all.csv")
     clean_matches = []
+    matched_local_keys = set()
     with open(tips_path, encoding="utf-8") as f:
         for r in csv.DictReader(f):
             dt = r["kickoff_utc"][:10]
@@ -67,7 +68,10 @@ def main():
                     lh_toks = clean_name(lh)
                     la_toks = clean_name(la)
                     if (th & lh_toks) and (ta & la_toks):
-                        clean_matches.append((r, lodds, r["home"], r["away"], dt, fname))
+                        if (ldt, lh, la) not in matched_local_keys:
+                            matched_local_keys.add((ldt, lh, la))
+                            clean_matches.append((r, lodds, r["home"], r["away"], dt, fname))
+                        break
 
     print(f"=== TEMİZ EŞLEŞEN {len(clean_matches)} MAÇIN ANALİZİ ===")
 
@@ -114,7 +118,7 @@ def main():
             pass
 
     clv_all = np.array(clv_all)
-    print(f"Toplam İncelenen Seçim Sayısı: {len(clv_all)} (55 maç x 3 = 165 seçim)")
+    print(f"Toplam İncelenen Seçim Sayısı: {len(clv_all)} ({len(clean_matches)} maç x 3 = {len(clv_all)} seçim)")
     print(f"Ortalama İddaa Marjı: %{np.mean(iddaa_margins):.2f}")
     print(f"Ortalama Pinnacle Kapanış Marjı: %{np.mean(pinnacle_margins):.2f}\n")
 

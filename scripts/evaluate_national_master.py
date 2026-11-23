@@ -12,7 +12,7 @@ import math
 from pathlib import Path
 import numpy as np
 
-ROOT = Path.cwd()
+ROOT = Path(__file__).resolve().parents[1]
 LOCKED_PATH = ROOT / "reports" / "national_evaluation" / "pre_kickoff_predictions_locked.json"
 SNAPSHOTS_DIR = ROOT / "data" / "market_odds" / "national_snapshots"
 OUTPUT_JSON = ROOT / "reports" / "national_evaluation" / "national_master_evaluation.json"
@@ -236,25 +236,27 @@ def main():
             
             # Model OU / BTTS
             p_m_over = m_p["p_over_25"]
-            ll_m_ou = -math.log(p_m_over if act_ou == 1 else (1.0 - p_m_over))
-            
+            ll_m_ou = -math.log(max(p_m_over if act_ou == 1 else (1.0 - p_m_over), 1e-12))
+
             p_m_btts = m_p["p_btts"]
-            ll_m_btts = -math.log(p_m_btts if act_btts == 1 else (1.0 - p_m_btts))
-            
+            ll_m_btts = -math.log(max(p_m_btts if act_btts == 1 else (1.0 - p_m_btts), 1e-12))
+
             # Market Shin Probs (1X2)
             no_vig = snap_data["no_vig_analysis"]["result"]["shin_method"]
             p_s_1x2 = np.array([no_vig["1"], no_vig["X"], no_vig["2"]])
             ll_s_1x2 = -math.log(max(p_s_1x2[act_out], 1e-12))
             brier_s_1x2 = float(np.sum((p_s_1x2 - y_1x2)**2))
-            
+
             # 2.5 OU and BTTS (Two-way Power Method devig, fallback proportional)
-            ou_probs = snap_data["no_vig_analysis"]["total_goals_2_5"].get("power_method", snap_data["no_vig_analysis"]["total_goals_2_5"]["proportional"])
+            ou_nv = snap_data["no_vig_analysis"]["total_goals_2_5"]
+            ou_probs = ou_nv.get("power_method") or ou_nv["proportional"]
             p_s_over = ou_probs["over"]
-            ll_s_ou = -math.log(p_s_over if act_ou == 1 else (1.0 - p_s_over))
-            
-            btts_probs = snap_data["no_vig_analysis"]["both_teams_score"].get("power_method", snap_data["no_vig_analysis"]["both_teams_score"]["proportional"])
+            ll_s_ou = -math.log(max(p_s_over if act_ou == 1 else (1.0 - p_s_over), 1e-12))
+
+            btts_nv = snap_data["no_vig_analysis"]["both_teams_score"]
+            btts_probs = btts_nv.get("power_method") or btts_nv["proportional"]
             p_s_btts = btts_probs["yes"]
-            ll_s_btts = -math.log(p_s_btts if act_btts == 1 else (1.0 - p_s_btts))
+            ll_s_btts = -math.log(max(p_s_btts if act_btts == 1 else (1.0 - p_s_btts), 1e-12))
             
             record.update({
                 "outcome_1x2": ["1", "X", "2"][act_out],
@@ -323,23 +325,30 @@ def main():
     metrics_closing = calc_metrics(closing_rows)
     metrics_all = calc_metrics(eval_rows)
 
+    def favor_label(delta: float) -> str:
+        if delta > 1e-12:
+            return "Piyasa lehine"
+        if delta < -1e-12:
+            return "Model lehine"
+        return "Eşit"
+
     print("\n---------------------------------------------------------------------------------------------------------")
-    print(f"📊 1. SALT KAPANIŞ HATTI ÖZETİ (N = {len(closing_rows)} Maç, Norveç Hariç):")
-    print(f"   1X2 Log-Loss:          Model {metrics_closing['1x2_log_loss']['model']:.4f} vs Piyasa {metrics_closing['1x2_log_loss']['market_shin']:.4f} | dLL: {metrics_closing['1x2_log_loss']['delta']:+.4f} (Piyasa lehine)")
-    print(f"   1X2 Brier Skoru:       Model {metrics_closing['1x2_brier']['model']:.4f} vs Piyasa {metrics_closing['1x2_brier']['market_shin']:.4f} | dBrier: {metrics_closing['1x2_brier']['delta']:+.4f} (Piyasa lehine)")
-    print(f"   2.5 Alt/Üst Log-Loss:  Model {metrics_closing['ou_25_log_loss']['model']:.4f} vs Piyasa {metrics_closing['ou_25_log_loss']['market_shin']:.4f} | dLL: {metrics_closing['ou_25_log_loss']['delta']:+.4f} (Piyasa lehine)")
-    print(f"   KG Var/Yok Log-Loss:   Model {metrics_closing['btts_log_loss']['model']:.4f} vs Piyasa {metrics_closing['btts_log_loss']['market_shin']:.4f} | dLL: {metrics_closing['btts_log_loss']['delta']:+.4f} (Model lehine)")
+    print(f"📊 1. SALT KAPANIŞ HATTI ÖZETİ (N = {len(closing_rows)} Maç, Erken Çizgiler Hariç):")
+    print(f"   1X2 Log-Loss:          Model {metrics_closing['1x2_log_loss']['model']:.4f} vs Piyasa {metrics_closing['1x2_log_loss']['market_shin']:.4f} | dLL: {metrics_closing['1x2_log_loss']['delta']:+.4f} ({favor_label(metrics_closing['1x2_log_loss']['delta'])})")
+    print(f"   1X2 Brier Skoru:       Model {metrics_closing['1x2_brier']['model']:.4f} vs Piyasa {metrics_closing['1x2_brier']['market_shin']:.4f} | dBrier: {metrics_closing['1x2_brier']['delta']:+.4f} ({favor_label(metrics_closing['1x2_brier']['delta'])})")
+    print(f"   2.5 Alt/Üst Log-Loss:  Model {metrics_closing['ou_25_log_loss']['model']:.4f} vs Piyasa {metrics_closing['ou_25_log_loss']['market_shin']:.4f} | dLL: {metrics_closing['ou_25_log_loss']['delta']:+.4f} ({favor_label(metrics_closing['ou_25_log_loss']['delta'])})")
+    print(f"   KG Var/Yok Log-Loss:   Model {metrics_closing['btts_log_loss']['model']:.4f} vs Piyasa {metrics_closing['btts_log_loss']['market_shin']:.4f} | dLL: {metrics_closing['btts_log_loss']['delta']:+.4f} ({favor_label(metrics_closing['btts_log_loss']['delta'])})")
     print(f"   1X2 Maç Sayımı:        Piyasa {metrics_closing['market_win_count']} maçta daha iyi, Model {metrics_closing['model_win_count']} maçta daha iyi")
 
     print("\n---------------------------------------------------------------------------------------------------------")
-    print(f"📊 2. TÜM SONUÇLANAN MAÇLAR ÖZETİ (N = {len(eval_rows)} Maç, Norveç T-18s Erken Çizgisi Dahil):")
-    print(f"   1X2 Log-Loss:          Model {metrics_all['1x2_log_loss']['model']:.4f} vs Piyasa {metrics_all['1x2_log_loss']['market_shin']:.4f} | dLL: {metrics_all['1x2_log_loss']['delta']:+.4f}")
-    print(f"   1X2 Brier Skoru:       Model {metrics_all['1x2_brier']['model']:.4f} vs Piyasa {metrics_all['1x2_brier']['market_shin']:.4f} | dBrier: {metrics_all['1x2_brier']['delta']:+.4f}")
-    print(f"   2.5 Alt/Üst Log-Loss:  Model {metrics_all['ou_25_log_loss']['model']:.4f} vs Piyasa {metrics_all['ou_25_log_loss']['market_shin']:.4f} | dLL: {metrics_all['ou_25_log_loss']['delta']:+.4f}")
-    print(f"   KG Var/Yok Log-Loss:   Model {metrics_all['btts_log_loss']['model']:.4f} vs Piyasa {metrics_all['btts_log_loss']['market_shin']:.4f} | dLL: {metrics_all['btts_log_loss']['delta']:+.4f}")
+    print(f"📊 2. TÜM SONUÇLANAN MAÇLAR ÖZETİ (N = {len(eval_rows)} Maç, Erken Çizgiler Dahil):")
+    print(f"   1X2 Log-Loss:          Model {metrics_all['1x2_log_loss']['model']:.4f} vs Piyasa {metrics_all['1x2_log_loss']['market_shin']:.4f} | dLL: {metrics_all['1x2_log_loss']['delta']:+.4f} ({favor_label(metrics_all['1x2_log_loss']['delta'])})")
+    print(f"   1X2 Brier Skoru:       Model {metrics_all['1x2_brier']['model']:.4f} vs Piyasa {metrics_all['1x2_brier']['market_shin']:.4f} | dBrier: {metrics_all['1x2_brier']['delta']:+.4f} ({favor_label(metrics_all['1x2_brier']['delta'])})")
+    print(f"   2.5 Alt/Üst Log-Loss:  Model {metrics_all['ou_25_log_loss']['model']:.4f} vs Piyasa {metrics_all['ou_25_log_loss']['market_shin']:.4f} | dLL: {metrics_all['ou_25_log_loss']['delta']:+.4f} ({favor_label(metrics_all['ou_25_log_loss']['delta'])})")
+    print(f"   KG Var/Yok Log-Loss:   Model {metrics_all['btts_log_loss']['model']:.4f} vs Piyasa {metrics_all['btts_log_loss']['market_shin']:.4f} | dLL: {metrics_all['btts_log_loss']['delta']:+.4f} ({favor_label(metrics_all['btts_log_loss']['delta'])})")
     print(f"   1X2 Maç Sayımı:        Piyasa {metrics_all['market_win_count']} maçta daha iyi, Model {metrics_all['model_win_count']} maçta daha iyi")
     print("---------------------------------------------------------------------------------------------------------")
-    print("⚠️  UYARI: N=4 veya N=5 hiçbir istatistiksel genelleme gücüne sahip değildir. Güven aralığı sıfırı kapsar.")
+    print(f"⚠️  UYARI: N={len(closing_rows)} veya N={len(eval_rows)} hiçbir istatistiksel genelleme gücüne sahip değildir. Güven aralığı sıfırı kapsar.")
     print("---------------------------------------------------------------------------------------------------------")
     
     # Save master evaluation json
@@ -357,8 +366,8 @@ def main():
                 "btts_devig": "Two-way Power Method solving (1/O_yes)^k + (1/O_no)^k = 1, fallback proportional"
             },
             "fixtures": rows,
-            "metrics_strictly_closing_lines_n4": metrics_closing,
-            "metrics_all_settled_n5": metrics_all
+            "metrics_strictly_closing_lines": metrics_closing,
+            "metrics_all_settled": metrics_all
         }, out, indent=2, ensure_ascii=False)
 
 

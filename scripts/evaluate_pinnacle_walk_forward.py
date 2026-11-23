@@ -5,6 +5,7 @@ Pre-registered in PRE_REGISTRATION_DECISION_RULE.md (Commit 38dced5).
 
 from __future__ import annotations
 
+import ast
 import csv
 import json
 import math
@@ -16,11 +17,12 @@ import pandas as pd
 import scipy.optimize as opt
 
 import sys
-sys.path.insert(0, 'scripts')
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 from evaluate_goal_model import load_matches, RunningLeague, temperature_scale, outcome_index
 from joint_goal_model import JointGoalModel
+from market_odds import devig_probabilities
 
-ROOT = Path.cwd()
 TIPSAUDIT_CSV = ROOT / "data" / "validation" / "tipsaudit_predictions_all.csv"
 REPORTS_DIR = ROOT / "reports" / "pinnacle_evaluation"
 REPORTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -102,12 +104,12 @@ def shin_devig(o_home: float, o_draw: float, o_away: float) -> tuple[np.ndarray,
     odds = np.array([o_home, o_draw, o_away], dtype=float)
     inv = 1.0 / odds
     inv_sum = np.sum(inv)
-    
+
     def obj(z):
         p = (np.sqrt(z**2 + 4 * (1 - z) * (inv**2 / inv_sum)) - z) / (2 * (1 - z))
         return (np.sum(p) - 1.0)**2
-    
-    res = opt.minimize_scalar(obj, bounds=(1e-5, 0.45), method='bounded')
+
+    res = opt.minimize_scalar(obj, bounds=(1e-5, 0.99), method='bounded')
     z_opt = float(res.x)
     p = (np.sqrt(z_opt**2 + 4 * (1 - z_opt) * (inv**2 / inv_sum)) - z_opt) / (2 * (1 - z_opt))
     p = p / np.sum(p)
@@ -115,22 +117,13 @@ def shin_devig(o_home: float, o_draw: float, o_away: float) -> tuple[np.ndarray,
 
 
 def power_devig(o_home: float, o_draw: float, o_away: float) -> np.ndarray:
-    odds = np.array([o_home, o_draw, o_away], dtype=float)
-    inv = 1.0 / odds
-    
-    def obj(k):
-        return (np.sum(inv**k) - 1.0)**2
-    
-    res = opt.minimize_scalar(obj, bounds=(0.8, 1.5), method='bounded')
-    k_opt = float(res.x)
-    p = inv**k_opt
-    return p / np.sum(p)
+    probs, _ = devig_probabilities({"1": o_home, "X": o_draw, "2": o_away}, method="power")
+    return np.array([probs["1"], probs["X"], probs["2"]], dtype=float)
 
 
 def prop_devig(o_home: float, o_draw: float, o_away: float) -> np.ndarray:
-    odds = np.array([o_home, o_draw, o_away], dtype=float)
-    inv = 1.0 / odds
-    return inv / np.sum(inv)
+    probs, _ = devig_probabilities({"1": o_home, "X": o_draw, "2": o_away}, method="proportional")
+    return np.array([probs["1"], probs["X"], probs["2"]], dtype=float)
 
 
 def main():
@@ -149,14 +142,22 @@ def main():
     model_df = pd.concat(all_preds, ignore_index=True)
     print(f"Loaded {len(model_df)} locked predictions from reports/joint_goal_model/")
 
-    # Load league configurations
+    # Load league configurations and team name -> internal ID mappings
     league_configs = {}
     league_raw_matches = {}
+    league_name_to_id = {}
     for t_lg, f_stem in LEAGUES_FILES.items():
         with open(ROOT / "reports" / "joint_goal_model" / f"{f_stem}_model.json", "r", encoding="utf-8") as f:
             league_configs[t_lg] = json.load(f)
         matches, _ = load_matches(t_lg)
         league_raw_matches[t_lg] = matches
+        name_map = {}
+        for row in matches:
+            if "home_name" in row:
+                name_map[row["home_name"]] = row["home"]
+            if "away_name" in row:
+                name_map[row["away_name"]] = row["away"]
+        league_name_to_id[t_lg] = name_map
 
     # Process all matches
     rows = []
@@ -168,26 +169,32 @@ def main():
         a_orig = r['away']
         h = TEAM_MAP.get(h_orig, h_orig)
         a = TEAM_MAP.get(a_orig, a_orig)
-        reversed_flag = (r.get('teams_reversed_after_logging') == 1)
-        if reversed_flag:
-            h, a = a, h
-
         pin_h = float(r['pin_close_home'])
         pin_x = float(r['pin_close_draw'])
         pin_a = float(r['pin_close_away'])
-        
+        raw_result = str(r['result']).strip()
+        reversed_flag = (r.get('teams_reversed_after_logging') == 1)
+        if reversed_flag:
+            h, a = a, h
+            pin_h, pin_a = pin_a, pin_h
+            if raw_result == '1':
+                raw_result = '2'
+            elif raw_result == '2':
+                raw_result = '1'
+
         p_shin, z_val = shin_devig(pin_h, pin_x, pin_a)
         p_power = power_devig(pin_h, pin_x, pin_a)
         p_prop = prop_devig(pin_h, pin_x, pin_a)
-        
-        act_idx = result_map[str(r['result']).strip()]
-        
+
+        act_idx = result_map[raw_result]
+
         # Check if pre-recorded prediction exists
         m = model_df[(model_df['league'] == lg) & (model_df['home_name'] == h) & (model_df['away_name'] == a)]
         is_pre_recorded = False
         if len(m) == 1:
             is_pre_recorded = True
-            m_probs = eval(m.iloc[0]['probabilities']) if isinstance(m.iloc[0]['probabilities'], str) else m.iloc[0]['probabilities']
+            raw_probs = m.iloc[0]['probabilities']
+            m_probs = ast.literal_eval(raw_probs) if isinstance(raw_probs, str) else raw_probs
             p_model = np.array(m_probs, dtype=float)
         else:
             # Walk-forward prediction for remaining matches using exact frozen config
@@ -195,37 +202,44 @@ def main():
             sel = cfg['selected']
             base_cfg = cfg['baseline_settings']
             all_m = league_raw_matches[lg]
-            
+            name_map = league_name_to_id[lg]
+            h_model = name_map.get(h, h)
+            a_model = name_map.get(a, a)
+
             # Match date
             m_date_str = str(r['kickoff_utc'])[:10]
             m_date = date.fromisoformat(m_date_str)
-            
+
             # Baseline RunningLeague
             hist_matches = [row for row in all_m if row['match_date'] < m_date]
             rl = RunningLeague(base_cfg['prior_goals'], base_cfg['half_life_days'])
             for row in hist_matches:
                 rl.update(row)
-            
+
             # Dummy row for predict
-            dummy_row = {'home': h, 'away': a, 'season': '2026-27', 'match_date': m_date}
+            dummy_row = {'home': h_model, 'away': a_model, 'season': '2026-27', 'match_date': m_date}
             base_p, _, _, _ = rl.predict(dummy_row)
             base_cal = np.array(temperature_scale(base_p, base_cfg['temperature']))
-            
+
             weight = sel['blend']
             if weight == 0:
                 p_model = base_cal
             else:
-                # Joint model refit as of month start
-                month_start = m_date.replace(day=1)
-                joint_hist = [row for row in all_m if row['match_date'] < month_start]
-                jm = JointGoalModel(sel['half_life_days'], sel['team_precision']).fit(joint_hist, month_start)
-                fc = jm.forecast(h, a, m_date, False)
+                # Joint model refit as of first fixture date of month (matching train_joint_goal_model.py)
+                month_dates = [
+                    row['match_date'] for row in all_m
+                    if row['match_date'].year == m_date.year and row['match_date'].month == m_date.month
+                ]
+                cutoff = min(month_dates + [m_date])
+                joint_hist = [row for row in all_m if row['match_date'] < cutoff]
+                jm = JointGoalModel(sel['half_life_days'], sel['team_precision']).fit(joint_hist, cutoff)
+                fc = jm.forecast(h_model, a_model, m_date, bool(sel.get('uncertainty', False)))
                 mat = fc['matrix']
                 h_idx, a_idx = np.indices(mat.shape)
                 outcomes = np.array([mat[h_idx > a_idx].sum(), mat[h_idx == a_idx].sum(), mat[h_idx < a_idx].sum()])
                 joint_cal = np.array(temperature_scale(outcomes.tolist(), sel['temperature']))
                 p_model = (1 - weight) * base_cal + weight * joint_cal
-            
+
             p_model = p_model / np.sum(p_model)
 
         # Log losses
@@ -247,7 +261,7 @@ def main():
             'league': lg,
             'home': h,
             'away': a,
-            'result': r['result'],
+            'result': raw_result,
             'actual_idx': act_idx,
             'is_pre_recorded': is_pre_recorded,
             'p_model_home': p_model[0], 'p_model_draw': p_model[1], 'p_model_away': p_model[2],
@@ -359,27 +373,49 @@ def main():
         }
 
     # Calibration evaluation
-    # Expected Calibration Error (ECE) for model vs Pinnacle
+    # Expected Calibration Error (ECE) for model vs Pinnacle (Top-1 and Classwise)
     def compute_ece(probs, actuals, n_bins=10):
-        # Evaluate max predicted confidence vs accuracy
         conf = np.max(probs, axis=1)
         pred_class = np.argmax(probs, axis=1)
         correct = (pred_class == actuals).astype(float)
-        
+
         bins = np.linspace(0.0, 1.0, n_bins + 1)
         ece = 0.0
         n_total = len(actuals)
-        
+
         bin_data = []
         for i in range(n_bins):
-            mask = (conf >= bins[i]) & (conf < bins[i+1])
+            if i == n_bins - 1:
+                mask = (conf >= bins[i]) & (conf <= bins[i + 1])
+                bracket = f"[{bins[i]:.1f}-{bins[i+1]:.1f}]"
+            else:
+                mask = (conf >= bins[i]) & (conf < bins[i + 1])
+                bracket = f"[{bins[i]:.1f}-{bins[i+1]:.1f})"
             if np.sum(mask) > 0:
-                bin_acc = np.mean(correct[mask])
-                bin_conf = np.mean(conf[mask])
-                bin_weight = np.sum(mask) / n_total
+                bin_acc = float(np.mean(correct[mask]))
+                bin_conf = float(np.mean(conf[mask]))
+                bin_weight = float(np.sum(mask) / n_total)
                 ece += bin_weight * abs(bin_acc - bin_conf)
-                bin_data.append({'bin': f"[{bins[i]:.1f}-{bins[i+1]:.1f})", 'count': int(np.sum(mask)), 'acc': bin_acc, 'conf': bin_conf})
+                bin_data.append({'bin': bracket, 'count': int(np.sum(mask)), 'acc': bin_acc, 'conf': bin_conf})
         return float(ece), bin_data
+
+    def compute_classwise_ece(probs, actuals, n_bins=10):
+        bins = np.linspace(0.0, 1.0, n_bins + 1)
+        n_total = len(actuals)
+        per_class_ece = []
+        for cls_idx in range(probs.shape[1]):
+            cls_probs = probs[:, cls_idx]
+            cls_actuals = (actuals == cls_idx).astype(float)
+            cls_ece = 0.0
+            for i in range(n_bins):
+                if i == n_bins - 1:
+                    mask = (cls_probs >= bins[i]) & (cls_probs <= bins[i + 1])
+                else:
+                    mask = (cls_probs >= bins[i]) & (cls_probs < bins[i + 1])
+                if np.sum(mask) > 0:
+                    cls_ece += float(np.sum(mask) / n_total) * abs(float(np.mean(cls_actuals[mask])) - float(np.mean(cls_probs[mask])))
+            per_class_ece.append(cls_ece)
+        return float(np.mean(per_class_ece)), {'home': per_class_ece[0], 'draw': per_class_ece[1], 'away': per_class_ece[2]}
 
     m_probs_arr = df[['p_model_home', 'p_model_draw', 'p_model_away']].values
     shin_probs_arr = df[['p_shin_home', 'p_shin_draw', 'p_shin_away']].values
@@ -387,6 +423,8 @@ def main():
 
     ece_model, model_bins = compute_ece(m_probs_arr, act_arr)
     ece_shin, shin_bins = compute_ece(shin_probs_arr, act_arr)
+    cw_ece_model, cw_model_detail = compute_classwise_ece(m_probs_arr, act_arr)
+    cw_ece_shin, cw_shin_detail = compute_classwise_ece(shin_probs_arr, act_arr)
 
     # Save summary report
     summary = {
@@ -394,6 +432,12 @@ def main():
         'locked_subset': res_locked,
         'leagues': league_breakdown,
         'ece': {'model': ece_model, 'pinnacle_shin': ece_shin},
+        'ece_classwise': {
+            'model': cw_ece_model,
+            'pinnacle_shin': cw_ece_shin,
+            'model_by_class': cw_model_detail,
+            'pinnacle_shin_by_class': cw_shin_detail,
+        },
         'calibration_bins': {'model': model_bins, 'pinnacle_shin': shin_bins}
     }
     with open(REPORTS_DIR / "evaluation_summary.json", "w", encoding="utf-8") as f:

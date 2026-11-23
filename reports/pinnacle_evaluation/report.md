@@ -11,13 +11,13 @@
 
 | Kapsam | Örneklem ($N$) | Küme ($K$) | Model Log-Loss | Pinnacle Shin Log-Loss | $\Delta LL$ Farkı | %95 Kümelenmiş Bootstrap GA | Bağlayıcı Karar Kuralı |
 |---|---:|---:|---:|---:|---:|:---:|:---:|
-| **Tüm Örneklem (Tam Küme)** | **615** | 57 | **0.98469** | **0.96176** | **+0.02294** | **[+0.00704, +0.03704]** | **DESTEKLENMEZ** |
-| **Kilitli Alt Küme (29 Ekim Öncesi)** | **537** | 53 | **0.99253** | **0.96754** | **+0.02499** | **[+0.00838, +0.04005]** | **DESTEKLENMEZ** |
+| **Tüm Örneklem (Tam Küme)** | **615** | 57 | **0.98393** | **0.96176** | **+0.02217** | **[+0.00594, +0.03664]** | **DESTEKLENMEZ** |
+| **Kilitli Alt Küme (29 Ekim Öncesi)** | **537** | 53 | **0.99253** | **0.96754** | **+0.02500** | **[+0.00838, +0.04005]** | **DESTEKLENMEZ** |
 
 > [!IMPORTANT]
 > **BAĞLAYICI KARAR KURALI ÇIKTISI:**  
-> $\Delta LL$ kümelenmiş bootstrap güven aralığının üst sınırı sıfırdan küçük değildir ($\text{CI}_{\text{upper}} = +0.03704 \ge 0$).  
-> Aksine, %95 güven aralığının tamamı pozitif bölgededir (`[+0.00704, +0.03704]`).  
+> $\Delta LL$ kümelenmiş bootstrap güven aralığının üst sınırı sıfırdan küçük değildir ($\text{CI}_{\text{upper}} = +0.03664 \ge 0$).  
+> Aksine, %95 güven aralığının tamamı pozitif bölgededir (`[+0.00594, +0.03664]`).  
 > **HİPOTEZ DESTEKLENMEZ.**  
 > Test edilen kulüp modelinin (`joint_regularized_poisson_laplace_selected_v1`) Pinnacle kapanış çizgisine kıyasla daha yüksek log-loss ve daha zayıf kalibrasyona sahip olduğu ölçülmüştür. Model, gerçek para bahis kararlarında bağımsız bir karar verici olarak **kullanılamaz**.
 
@@ -51,9 +51,9 @@ Piyasa oranlarından marjı arındırma yöntemlerinin log-loss farkına etkisi:
 
 | Arındırma Yöntemi | Pinnacle Log-Loss | $\Delta LL$ (Model − Piyasa) | %95 Kümelenmiş Bootstrap GA |
 |---|---:|---:|:---:|
-| **Shin (1993) [Birincil]** | **0.96176** | **+0.02294** | **[+0.00704, +0.03704]** |
-| **Power Yöntemi ($k \approx 1.023$)** | 0.96131 | +0.02338 | [+0.00749, +0.03755] |
-| **Orantılı (Proportional)** | 0.96372 | +0.02097 | [+0.00622, +0.03582] |
+| **Shin (1993) [Birincil]** | **0.96176** | **+0.02217** | **[+0.00594, +0.03664]** |
+| **Power Yöntemi** | 0.96132 | +0.02261 | [+0.00634, +0.03709] |
+| **Orantılı (Proportional)** | 0.96273 | +0.02120 | [+0.00513, +0.03542] |
 
 *Bulgu:* Düşük marjlı keskin piyasada yöntem tercihi sonucu etkilememektedir. Her üç yöntemde de %95 güven aralığı tamamen pozitif bölgededir.
 
@@ -62,15 +62,15 @@ Piyasa oranlarından marjı arındırma yöntemlerinin log-loss farkına etkisi:
 ## 3. İkincil Metrikler ve Kalibrasyon Kalitesi
 
 ### Brier Skoru
-* **Model Brier Skoru:** 0.5821
-* **Pinnacle Shin Brier Skoru:** 0.5670
-* **$\Delta \text{Brier}$:** **+0.01513** (%95 GA: `[+0.00474, +0.02454]`)
+* **Model Brier Skoru:** 0.5848
+* **Pinnacle Shin Brier Skoru:** 0.5702
+* **$\Delta \text{Brier}$:** **+0.01458** (%95 GA: `[+0.00414, +0.02419]`)
 
 ### Beklenen Kalibrasyon Hatası (ECE)
-* **Model ECE:** **%4.74**
-* **Pinnacle Shin ECE:** **%3.04**
+* **Top-1 Model ECE:** **%4.64** (Sınıf-Bazlı ECE: **%2.83**)
+* **Top-1 Pinnacle Shin ECE:** **%3.04** (Sınıf-Bazlı ECE: **%3.10**)
 
-Modelin olasılık kalibrasyon hatası Pinnacle kapanış çizgisine kıyasla belirgin biçimde daha yüksektir.
+Modelin en yüksek olasılıklı (Top-1) tahmin kalibrasyon hatası Pinnacle kapanış çizgisine kıyasla belirgin biçimde daha yüksektir (`%4.64` vs `%3.04`).
 
 ---
 
@@ -80,13 +80,13 @@ Modelin olasılık kalibrasyon hatası Pinnacle kapanış çizgisine kıyasla be
 
 | Lig | Maç Sayısı | Model LL | Pinnacle Shin LL | $\Delta LL$ | Model Brier | Pinnacle Brier |
 |---|---:|---:|---:|---:|---:|---:|
-| **Süper Lig** | 70 | 0.95574 | 0.90226 | +0.05349 | 0.56638 | 0.52788 |
-| **Championship** | 143 | 1.05531 | 1.01767 | +0.03763 | 0.63715 | 0.61016 |
+| **Süper Lig** | 70 | 0.94897 | 0.90226 | +0.04672 | 0.56146 | 0.52788 |
+| **Championship** | 143 | 1.05532 | 1.01767 | +0.03765 | 0.63716 | 0.61016 |
 | **La Liga** | 88 | 0.93233 | 0.89898 | +0.03335 | 0.54923 | 0.52930 |
-| **Ligue 1** | 72 | 0.94800 | 0.92495 | +0.02304 | 0.55778 | 0.54240 |
+| **Ligue 1** | 72 | 0.94798 | 0.92495 | +0.02303 | 0.55777 | 0.54240 |
 | **Premier League** | 80 | 1.04302 | 1.02866 | +0.01436 | 0.62505 | 0.61761 |
-| **Serie A** | 90 | 0.91547 | 0.90821 | +0.00726 | 0.53188 | 0.52685 |
-| **Bundesliga** | 72 | 0.99501 | 1.01467 | -0.01966 | 0.59550 | 0.61156 |
+| **Serie A** | 90 | 0.91549 | 0.90821 | +0.00728 | 0.53189 | 0.52685 |
+| **Bundesliga** | 72 | 0.99503 | 1.01467 | -0.01964 | 0.59551 | 0.61156 |
 
 *Metodolojik Not:*  
 Bundesliga'daki negatif fark ($\Delta LL = -0.0197$) gibi, Süper Lig'deki yüksek pozitif fark da ($\Delta LL = +0.0535$) 70-72 maçlık küçük alt örneklemlerdeki örneklem varyansını yansıtmaktadır. Ayrıca Süper Lig'de resmi TFF kulüp adları ile veri seti adları arasındaki karmaşık eşleştirme süreci potansiyel eşleştirme gürültüsünü artırmaktadır. Karar kuralı cherry-picking'i engellemek için yalnızca 615 maçın tamamı üzerinden verilmiştir.

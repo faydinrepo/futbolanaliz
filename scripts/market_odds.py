@@ -21,6 +21,54 @@ BTTS = {"yes": lambda h, a: h > 0 and a > 0,
         "no": lambda h, a: h == 0 or a == 0}
 
 
+def devig_probabilities(offered_odds: dict[str, float], method: str = "proportional") -> tuple[dict[str, float], float]:
+    """Remove bookmaker overround using proportional, power, or Shin (1993) devigging."""
+    valid = {k: float(v) for k, v in offered_odds.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v) and v > 1.0}
+    if not valid:
+        return {}, 0.0
+    keys = list(valid.keys())
+    invs = [1.0 / valid[k] for k in keys]
+    inv_sum = sum(invs)
+    overround = inv_sum - 1.0
+
+    if method == "proportional" or len(keys) < 2 or inv_sum <= 1.0:
+        return {k: inv / inv_sum for k, inv in zip(keys, invs)}, overround
+
+    if method == "power":
+        lo, hi = 1.0, 2.0
+        while sum(inv ** hi for inv in invs) > 1.0 and hi < 64.0:
+            hi *= 2.0
+        for _ in range(80):
+            mid = 0.5 * (lo + hi)
+            if sum(inv ** mid for inv in invs) > 1.0:
+                lo = mid
+            else:
+                hi = mid
+        k_val = 0.5 * (lo + hi)
+        probs = [inv ** k_val for inv in invs]
+        norm = sum(probs)
+        return {k: p / norm for k, p in zip(keys, probs)}, overround
+
+    if method == "shin":
+        def shin_probs(z: float) -> list[float]:
+            denom = 2.0 * (1.0 - z)
+            return [(math.sqrt(z * z + 4.0 * (1.0 - z) * (inv * inv / inv_sum)) - z) / denom for inv in invs]
+
+        lo, hi = 0.0, 1.0 - 1e-9
+        for _ in range(80):
+            mid = 0.5 * (lo + hi)
+            if sum(shin_probs(mid)) > 1.0:
+                lo = mid
+            else:
+                hi = mid
+        z_opt = 0.5 * (lo + hi)
+        probs = shin_probs(z_opt)
+        norm = sum(probs)
+        return {k: p / norm for k, p in zip(keys, probs)}, overround
+
+    raise ValueError(f"Unsupported devig method: {method}")
+
+
 def market_probabilities(scores: list[tuple[int, int, float]], market: str) -> dict[str, float]:
     """Return a complete selection partition for a supported full-time market."""
     if market == "result":
