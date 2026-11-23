@@ -508,9 +508,10 @@ def validate_cross_league_market(
     competition: str,
     market: str,
     selection: str,
+    match_date: date | None = None,
 ) -> tuple[bool, str]:
     """Strict validation gate for betting recommendations in cross-league matches."""
-    rates = resolve_dynamic_fixture_rates(home_team, away_team, competition)
+    rates = resolve_dynamic_fixture_rates(home_team, away_team, competition, match_date=match_date)
     uv = rates["under_veto"]
 
     if market in ("total_goals_2_5", "over_under_2_5") and selection in ("under", "alt"):

@@ -409,19 +409,19 @@
       "backtest_file": "data/model/backtest_predictions.csv",
       "backtest_sha256": "8bb2ac345716e77ed7cfde118e7fbeca13a4a37a604f52538bb3b6aa973b29a2",
       "model_file": "data/model/goal_model.json",
-      "model_sha256": "4554d042aa7901e365dd3e34e8655de042809e45b6759c7702940e3dd3c4907c"
+      "model_sha256": "417aca10bf1793621bac6774c41961c255228424a25b4e86775dcec7a460537d"
     },
     {
       "backtest_file": "data/model/tff_superlig_backtest.csv",
       "backtest_sha256": "91dbc4dacecc0c85c64f972a8f6a63c256f0341b5c596cdbf222b6b5a8d72f12",
       "model_file": "data/model/tff_superlig_model.json",
-      "model_sha256": "f336d28c4a2d3e526b191d46cc6674f2866a79b12447a569662593b8dd79fb2b"
+      "model_sha256": "121cb5aaf7283b2251dd06173dce3d4ce5810b24c8edfecc95dcbf458517de91"
     },
     {
       "backtest_file": "data/model/tff_1lig_backtest.csv",
       "backtest_sha256": "5f2863a9329cb8c52e8807afc1d15071a47809b53f09077cd61e3a6a63347dc3",
       "model_file": "data/model/tff_1lig_model.json",
-      "model_sha256": "3bfc4538bb66ad5bd6adf4e5eada7b66917046ed930496314061d7ec9799b9e8"
+      "model_sha256": "5a3c6d4e743d50e65f42955d318183cfd3ada4048ed415b3b55f2d75d3f7ba74"
     }
   ]
 }

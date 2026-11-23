@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import sys
 import unittest
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -31,15 +32,16 @@ class DynamicTeamRatingsTest(unittest.TestCase):
         self.assertGreater(lens_prof["venue"]["home_defense"], 1.0)
 
     def test_lens_como_cross_league_under_veto(self):
-        # The exact fixture where the hardcoded fallback caused catastrophic failure
-        rates = resolve_dynamic_fixture_rates("RC Lens", "Como 1907", "Champions League")
+        # The exact fixture where the hardcoded fallback caused catastrophic failure (pinned to Nov 8, 2026 snapshot)
+        cutoff = date(2026, 11, 8)
+        rates = resolve_dynamic_fixture_rates("RC Lens", "Como 1907", "Champions League", match_date=cutoff)
         self.assertIn("current_season_dynamic_empirical", rates["basis"])
         self.assertGreater(rates["total_expected_goals"], 3.0)
         self.assertTrue(rates["under_veto"]["under_2_5_vetoed"])
         self.assertTrue(rates["under_veto"]["under_3_5_vetoed"])
 
         # Market validation must strictly veto Under 3.5
-        eligible, reason = validate_cross_league_market("RC Lens", "Como 1907", "Champions League", "total_goals_3_5", "under")
+        eligible, reason = validate_cross_league_market("RC Lens", "Como 1907", "Champions League", "total_goals_3_5", "under", match_date=cutoff)
         self.assertFalse(eligible)
         self.assertIn("VETO", reason)
 
@@ -101,13 +103,14 @@ class DynamicTeamRatingsTest(unittest.TestCase):
         self.assertGreater(amed_prof["sample_sizes"]["total_observed"], 50)
 
     def test_stuttgart_bremen_deflation_and_elite_preservation(self):
-        # Fix 2 verification: Stuttgart vs Bremen must deflate from 3.83 down to ~2.6-2.85
-        st_br = resolve_dynamic_fixture_rates("VfB Stuttgart", "SV Werder Bremen", "Bundesliga")
+        # Fix 2 verification (pinned to Nov 8, 2026 snapshot so future matches do not drift fixture expectations)
+        cutoff = date(2026, 11, 8)
+        st_br = resolve_dynamic_fixture_rates("VfB Stuttgart", "SV Werder Bremen", "Bundesliga", match_date=cutoff)
         self.assertLessEqual(st_br["total_expected_goals"], 2.90)
         self.assertGreaterEqual(st_br["total_expected_goals"], 2.60)
 
         # High-scoring elite teams must not be excessively crushed
-        mc_south = resolve_dynamic_fixture_rates("Manchester City FC", "Southampton FC", "Premier League")
+        mc_south = resolve_dynamic_fixture_rates("Manchester City FC", "Southampton FC", "Premier League", match_date=cutoff)
         self.assertGreaterEqual(mc_south["home_expected_goals"], 1.65)
         self.assertGreaterEqual(mc_south["total_expected_goals"], 2.60)
 

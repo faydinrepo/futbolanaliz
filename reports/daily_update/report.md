@@ -1,26 +1,26 @@
 # Sekiz lig günlük işletim raporu
 
-Çalışma: `682a6bff06a24216876fc3d009bc39aa`
-Zaman: 2026-11-23T22:43:47.164180+03:00
+Çalışma: `e19ce54f46c24516ace989c4b2edb542`
+Zaman: 2026-11-23T23:20:07.693381+03:00
 Eksik sonuç kontrol tarihi: 2026-11-22
-Çevrimdışı: True
+Çevrimdışı: False
 
 | Lig | Durum | Son skor | Eksik geçmiş sonuç | Erteleme |
 |---|---|---|---:|---:|
-| Premier League | incomplete | 2026-11-07 | 14 | 0 |
-| Championship | incomplete | 2026-11-07 | 12 | 0 |
-| La Liga | incomplete | 2026-11-07 | 14 | 0 |
-| Bundesliga | incomplete | 2026-11-07 | 12 | 0 |
-| Serie A | incomplete | 2026-11-07 | 13 | 0 |
-| Ligue 1 | incomplete | 2026-11-07 | 15 | 0 |
-| Süper Lig | incomplete | 2026-11-07 | 12 | 0 |
-| Türkiye 1. Lig | incomplete | 2026-11-07 | 13 | 1 |
+| Premier League | updated | 2026-11-22 | 0 | 0 |
+| Championship | updated | 2026-11-22 | 0 | 0 |
+| La Liga | incomplete | 2026-11-21 | 11 | 0 |
+| Bundesliga | updated | 2026-11-22 | 0 | 0 |
+| Serie A | updated | 2026-11-22 | 0 | 0 |
+| Ligue 1 | updated | 2026-11-22 | 0 | 0 |
+| Süper Lig | updated | 2026-11-23 | 0 | 0 |
+| Türkiye 1. Lig | updated | 2026-11-23 | 0 | 1 |
 
 ## İşlem ayrıntıları
 
-- europe: unchanged; yeniden eğitilen: goals, schedule_premier_league, schedule_championship, schedule_la_liga, schedule_bundesliga, schedule_serie_a, schedule_ligue_1, bivariate; yayımlanan dosya: 0
-- tff_superlig: updated; yeniden eğitilen: goals, schedule_tff_superlig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 1
-- tff_1lig: updated; yeniden eğitilen: goals, schedule_tff_1lig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 1
+- europe: updated; yeniden eğitilen: goals, schedule_premier_league, schedule_championship, schedule_la_liga, schedule_bundesliga, schedule_serie_a, schedule_ligue_1, bivariate; yayımlanan dosya: 11
+- tff_superlig: updated; yeniden eğitilen: goals, schedule_tff_superlig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 15
+- tff_1lig: updated; yeniden eğitilen: goals, schedule_tff_1lig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 15
 
 Pazar raporu: updated
 Tahmin arşivi değerlendirmesi: failed
