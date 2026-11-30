@@ -1,6 +1,6 @@
 # Tahmin Performansı ve Veri Kalitesi Paneli
 
-Raporlama Zamanı: 2026-11-23 23:20:07 (TSİ)  
+Raporlama Zamanı: 2026-11-30 23:42:11 (TSİ)  
 Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)
 
 ## 1. Yürütme ve Arşiv Özeti
@@ -9,9 +9,9 @@ Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)
 |---|---:|---:|---|
 | Bekleyen (Pending) | 0 | %0.0 | Hafta sonu maçlarının tamamlanması ve resmî skor teyidi bekleniyor |
 | Sonuçlanan (Scored) | 248 | %95.8 | Resmî 90 dakika sonucu eşleşen ve ölçülen tahminler |
-| Dışlanan (Excluded) | 2 | %0.8 | Hash eşleşmeli geçersizlik veya mükerrer grup kayıtları |
+| Dışlanan (Excluded) | 11 | %4.2 | Hash eşleşmeli geçersizlik veya mükerrer grup kayıtları |
 | Ertelenen (Postponed) | 0 | %0.0 | Resmî erteleme |
-| Veri Hatası (Data Error) | 9 | %0.0 | Şema veya olasılık toplamı hatası |
+| Veri Hatası (Data Error) | 0 | %0.0 | Şema veya olasılık toplamı hatası |
 | **Toplam Arşiv Dosyası** | **259** | **%100.0** | 8 ligdeki 79 maç için üretilmiş tüm arşiv kayıtları |
 
 ## 2. Model Aileleri ve Performans Benchmark'ları
@@ -40,14 +40,14 @@ Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)
 
 | Lig | Fikstür | Kadro Protokolü | xG Veri Durumu | Korner Hesap Yöntemi | Son Maç Tarihi | Güncellik | Bütünlük |
 |---|---:|---|---|---|---|---|---|
-| Premier League | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-22 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Championship | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-11-22 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| La Liga | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-21 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Bundesliga | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-22 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Serie A | 0 | TFF resmî esame listesi teyitli | 28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-22 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Ligue 1 | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-22 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Süper Lig | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-11-23 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
-| Türkiye 1. Lig | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-11-23 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Premier League | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-29 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Championship | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-11-29 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| La Liga | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-29 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Bundesliga | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-29 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Serie A | 0 | TFF resmî esame listesi teyitli | 28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-29 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Ligue 1 | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Kalibre Negatif Binom (Wyscout 908 eğitim maçı) | 2026-11-29 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Süper Lig | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-11-30 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
+| Türkiye 1. Lig | 0 | TFF resmî esame listesi teyitli | Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri) | Avrupa çapraz öncülü (Cross-league prior) | 2026-11-29 | 4 gün önce | Doğrulandı (SHA-256 Eşleşti) |
 
 ## 5. Hafta Sonu Fikstür Denetim Listesi (Özet)
 

@@ -27,9 +27,9 @@
     "scores_added": 105
   },
   "rolling_overlay": {
-    "scores_added": 140,
-    "snapshot_sha256": "59877d829e11bd07790a134650cf1af87a8e054417149564cbdb780d58e5232b",
-    "unresolved": 22
+    "scores_added": 213,
+    "snapshot_sha256": "4abdc1e8a760caa8006fb3cbb4615c61a88e66c4e309699ef9d1cc6dad86940b",
+    "unresolved": 25
   },
   "official_overlay": {
     "results": 47,
@@ -53,7 +53,7 @@
     }
   },
   "warehouse_sha256": "aa46f63e54e674cd64a10dd4b6451eb97a8a8e483153eb4fe42f7bf0e6a9d959",
-  "curated_sha256": "4bb7f325c01d1bd8d43683878672a36a5bdd68dc0b0ca4f9c176376b5ea3b87f",
+  "curated_sha256": "9db26670cf6f2f38f75bf08903841374041806fda1a6c735ccf698f741f8ce0c",
   "crosscheck_sha256": "8f70b9550a3b5a6dfb3253add48fb2cfe8655e5f1a59f43e3f93a3af493c36ca",
   "by_competition": {
     "Bundesliga": {
@@ -88,8 +88,8 @@
     }
   },
   "curated_fixtures": 15820,
-  "curated_scored": 14009,
-  "curated_prediction_eligible": 12372,
+  "curated_scored": 14082,
+  "curated_prediction_eligible": 12445,
   "curated_cross_source_agreement": 334,
   "current_dated_on_or_before_as_of_without_scores": 0,
   "score_conflicts": 2,

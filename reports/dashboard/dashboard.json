@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dashboard_id": "51dff7f557a646d0bb60c8d2f4a5a4b3",
-  "generated_at": "2026-11-23T23:20:07.673512+03:00",
-  "as_of": "2026-11-23T23:20:04.316112+03:00",
+  "dashboard_id": "1afce915607a47fb8be9c93997a69a59",
+  "generated_at": "2026-11-30T23:42:11.783116+03:00",
+  "as_of": "2026-11-30T23:42:08.651226+03:00",
   "performance": {
     "summary": {
       "total_records": 259,
@@ -10,8 +10,8 @@
         "scored": 248,
         "pending": 0,
         "postponed": 0,
-        "excluded": 2,
-        "data_error": 9
+        "excluded": 11,
+        "data_error": 0
       },
       "metrics": {
         "result_log_loss": 0.9295713467213805,
@@ -37,9 +37,9 @@
           "total": 79,
           "pending": 0,
           "scored": 76,
-          "excluded": 0,
+          "excluded": 3,
           "postponed": 0,
-          "data_error": 3
+          "data_error": 0
         },
         "walk_forward_benchmark": {
           "matches": 9736,
@@ -77,9 +77,9 @@
           "total": 82,
           "pending": 0,
           "scored": 77,
-          "excluded": 2,
+          "excluded": 5,
           "postponed": 0,
-          "data_error": 3
+          "data_error": 0
         },
         "walk_forward_benchmark": {
           "matches": 9736,
@@ -117,9 +117,9 @@
           "total": 79,
           "pending": 0,
           "scored": 76,
-          "excluded": 0,
+          "excluded": 3,
           "postponed": 0,
-          "data_error": 3
+          "data_error": 0
         },
         "walk_forward_benchmark": {
           "matches": 9736,
@@ -7779,9 +7779,9 @@
           "total": 27,
           "pending": 0,
           "scored": 18,
-          "excluded": 0,
+          "excluded": 9,
           "postponed": 0,
-          "data_error": 9
+          "data_error": 0
         },
         "models_present": [
           "adaptive",
@@ -12335,8 +12335,8 @@
         "pending": 0,
         "scored": 172,
         "postponed": 0,
-        "excluded": 0,
-        "data_error": 9
+        "excluded": 9,
+        "data_error": 0
       },
       "48h_plus": {
         "count": 47,
@@ -12384,9 +12384,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-22",
+        "latest_match_date": "2026-11-29",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4bb7f325...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12400,9 +12400,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-11-22",
+        "latest_match_date": "2026-11-29",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4bb7f325...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12416,9 +12416,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-21",
+        "latest_match_date": "2026-11-29",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4bb7f325...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12432,9 +12432,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-22",
+        "latest_match_date": "2026-11-29",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4bb7f325...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12448,9 +12448,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-22",
+        "latest_match_date": "2026-11-29",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4bb7f325...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12464,9 +12464,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-22",
+        "latest_match_date": "2026-11-29",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 4bb7f325...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12480,9 +12480,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-11-23",
+        "latest_match_date": "2026-11-30",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: b6ded090...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: e5e00a81...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12496,9 +12496,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-11-23",
+        "latest_match_date": "2026-11-29",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: e5eb8982...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: e68e025b...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."

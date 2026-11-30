@@ -1,7 +1,7 @@
 {
   "model": "league_schedule_context_v1",
   "league": "Ligue 1",
-  "source_data_sha256": "4bb7f325c01d1bd8d43683878672a36a5bdd68dc0b0ca4f9c176376b5ea3b87f",
+  "source_data_sha256": "9db26670cf6f2f38f75bf08903841374041806fda1a6c735ccf698f741f8ce0c",
   "base_model": "time_ordered_shrunk_poisson_v1",
   "selected_on_validation": {
     "rest_weight": -0.075,

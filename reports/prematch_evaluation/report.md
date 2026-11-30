@@ -1,8 +1,8 @@
 # Maç öncesi tahminlerin sonuç değerlendirmesi
 
-Değerlendirme zamanı: 2026-11-23T23:20:02.331956+03:00
-Kayıt sınırı: 2026-11-23T23:20:01.634551+03:00
-Değerlendirme kimliği: `c141a188f56b4e4288522d26f4f40ca2`
+Değerlendirme zamanı: 2026-11-30T23:42:06.674205+03:00
+Kayıt sınırı: 2026-11-30T23:42:06.079680+03:00
+Değerlendirme kimliği: `0049fb175db042f0af380c4b8fe2e457`
 
 Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. Eski tahminler yeniden hesaplanmaz.
 
@@ -11,8 +11,8 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | Sonuçlanan ve ölçülen | 248 |
 | Bekleyen | 0 |
 | Ertelenmiş | 0 |
-| Dışlanan | 2 |
-| Veri sorunu | 9 |
+| Dışlanan | 11 |
+| Veri sorunu | 0 |
 
 | Ölçü | Değer |
 |---|---:|
@@ -43,7 +43,7 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ – SMS GRUP SARIYER | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Borussia Mönchengladbach – SC Paderborn 07 | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Udinese Calcio – AS Roma | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| OGC Nice – Stade Rennais FC 1901 | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| OGC Nice – Stade Rennais FC 1901 | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | SS Lazio – Cagliari Calcio | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ – SMS GRUP SARIYER | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Norwich City FC – Watford FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
@@ -86,7 +86,7 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | FC Bayern München – Borussia Dortmund | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | West Ham United FC – West Bromwich Albion FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Wolverhampton Wanderers FC – Cardiff City FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| FC Lorient – Stade Brestois 29 | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| FC Lorient – Stade Brestois 29 | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | AFC Bournemouth – Leeds United FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | ERZURUMSPOR FK – ARCA ÇORUM FK | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Bayer 04 Leverkusen – VfB Stuttgart | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
@@ -103,13 +103,13 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | Getafe CF – Sevilla FC | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Bolton Wanderers FC – Bristol City FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | 1. FC Union Berlin – 1. FC Köln | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| FC Lorient – Stade Brestois 29 | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| FC Lorient – Stade Brestois 29 | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | Bologna FC 1909 – AC Monza | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Chelsea FC – Manchester United FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | US Sassuolo Calcio – ACF Fiorentina | 2026-11-02 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Paris FC – AS Monaco FC | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | GENÇLERBİRLİĞİ – CORENDON ALANYASPOR | 2026-11-02 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| OGC Nice – Stade Rennais FC 1901 | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| OGC Nice – Stade Rennais FC 1901 | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | Millwall FC – Derby County FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ – ANTALYASPOR A.Ş. | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Millwall FC – Derby County FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
@@ -118,7 +118,7 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | METRO HOLDİNG KAYSERİSPOR – MUĞLASPOR KULÜBÜ | 2026-11-02 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Real Betis Balompié – Málaga CF | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Chelsea FC – Manchester United FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| Olympique Lyonnais – Angers SCO | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| Olympique Lyonnais – Angers SCO | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | AC Milan – FC Internazionale Milano | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Liverpool FC – Arsenal FC | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | EKENLER BETON SİVASSPOR – BOLUSPOR | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
@@ -181,7 +181,7 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | Eintracht Frankfurt – Hamburger SV | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | KASIMPAŞA A.Ş. – BEŞİKTAŞ A.Ş. | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Atalanta BC – Parma Calcio 1913 | 2026-11-02 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| OGC Nice – Stade Rennais FC 1901 | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| OGC Nice – Stade Rennais FC 1901 | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | METRO HOLDİNG KAYSERİSPOR – MUĞLASPOR KULÜBÜ | 2026-11-02 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | AC Milan – FC Internazionale Milano | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | FC Barcelona – Deportivo Alavés | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
@@ -193,7 +193,7 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | Villarreal CF – RCD Espanyol de Barcelona | 2026-10-30 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş. – ORFA YAPI PENDİKSPOR FUTBOL A.Ş. | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Borussia Mönchengladbach – SC Paderborn 07 | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| Olympique Lyonnais – Angers SCO | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| Olympique Lyonnais – Angers SCO | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | MANİSA FUTBOL KULÜBÜ – BATMAN PETROL SPOR A.Ş. | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | RC Strasbourg Alsace – AJ Auxerre | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Atalanta BC – Parma Calcio 1913 | 2026-11-02 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
@@ -241,9 +241,9 @@ Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. E
 | Le Havre AC – Paris Saint-Germain FC | 2026-10-30 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ – ANTALYASPOR A.Ş. | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Brentford FC – Nottingham Forest FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| FC Lorient – Stade Brestois 29 | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| FC Lorient – Stade Brestois 29 | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | Stoke City FC – Preston North End FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
-| Olympique Lyonnais – Angers SCO | 2026-10-31 | Veri sorunu | Fixture not found in the audited result source |
+| Olympique Lyonnais – Angers SCO | 2026-10-31 | Dışlanan | Rescheduled fixture; original forecast date no longer matches |
 | Middlesbrough FC – Charlton Athletic FC | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | Eintracht Frankfurt – Hamburger SV | 2026-11-01 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |
 | ERZURUMSPOR FK – ARCA ÇORUM FK | 2026-10-31 | Sonuçlanan ve ölçülen | Denetimli 90 dakika sonucu eşleşti |

@@ -1,7 +1,7 @@
 {
   "model": "tff_league_cup_uefa_schedule_experiment_v1",
   "league": "Türkiye 1. Lig",
-  "source_data_sha256": "e5eb89824b45ae6c3fb3c505f8e1b87e6b7926d6dd512413b864d45a0d00aeca",
+  "source_data_sha256": "e68e025bcb66f331e47d0383b9e1827a1e02ffe14fef4df68cb8765573842f49",
   "selected_on_validation": {
     "rest_weight": 0.0,
     "congestion_weight": 0.0,

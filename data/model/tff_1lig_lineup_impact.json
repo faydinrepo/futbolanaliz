@@ -1,7 +1,7 @@
 {
   "model": "tff_starting_lineup_goal_contribution_v1",
   "league": "Türkiye 1. Lig",
-  "score_data_sha256": "e5eb89824b45ae6c3fb3c505f8e1b87e6b7926d6dd512413b864d45a0d00aeca",
+  "score_data_sha256": "e68e025bcb66f331e47d0383b9e1827a1e02ffe14fef4df68cb8765573842f49",
   "lineup_hashes": {
     "2025-26": "3748f8e942ee9c3642293bddfcfc894fa56c7c10a043812b3488c633af786427",
     "2026-27": "fda20d0741416337e1cb3045e79f197b7fc242355e40b3d50c5fcb8a4c4d47ee"

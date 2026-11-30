@@ -1,7 +1,7 @@
 {
   "model": "league_schedule_context_v1",
   "league": "Süper Lig",
-  "source_data_sha256": "b6ded090abe49ae3ed3d7624fa77219f5644f75b060ab95be0f9163d017cf23c",
+  "source_data_sha256": "e5e00a8188731851129b4f410967a3a2d821fa6b90ad4bc6e866d41dc40e5524",
   "base_model": "tff_superlig_time_ordered_poisson_v1",
   "selected_on_validation": {
     "rest_weight": 0.075,

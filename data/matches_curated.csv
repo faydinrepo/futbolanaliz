@@ -13622,19 +13622,19 @@ Premier League,2026-27,2026-11-22,15:00,Liverpool FC,Manchester United FC,4,0,,,
 Premier League,2026-27,2026-11-22,15:00,Hull City AFC,Brighton & Hove Albion FC,2,0,,,Matchday 11,C01,105,league_regular_time,single_api_source,1,0,2026-11-21,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
 Premier League,2026-27,2026-11-21,15:00,AFC Bournemouth,Nottingham Forest FC,2,0,,,Matchday 11,C01,106,league_regular_time,single_api_source,1,0,2026-11-21,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Premier League,2026-27,2026-11-21,15:00,Tottenham Hotspur FC,Ipswich Town FC,2,0,,,Matchday 11,C01,107,league_regular_time,single_api_source,1,0,2026-11-21,OpenFootball,TheSportsDB,TheSportsDB_API_terms
-Premier League,2026-27,2026-11-23,15:00,Brentford FC,Everton FC,,,,,Matchday 11,C01,108,league_regular_time,single_source,0,0,2026-11-21,OpenLigaDB,,
+Premier League,2026-27,2026-11-23,15:00,Brentford FC,Everton FC,4,0,,,Matchday 11,C01,108,league_regular_time,single_api_source,1,0,2026-11-21,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
 Premier League,2026-27,2026-11-21,15:00,Coventry City FC,Crystal Palace FC,3,2,,,Matchday 11,C01,109,league_regular_time,single_api_source,1,0,2026-11-21,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Premier League,2026-27,2026-11-21,15:00,Newcastle United FC,Arsenal FC,2,2,,,Matchday 11,C01,110,league_regular_time,single_api_source,1,0,2026-11-21,OpenFootball,TheSportsDB,TheSportsDB_API_terms
-Premier League,2026-27,2026-11-28,15:00,Leeds United FC,Coventry City FC,,,,,Matchday 12,C01,111,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Premier League,2026-27,2026-11-28,15:00,Ipswich Town FC,Aston Villa FC,,,,,Matchday 12,C01,112,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Premier League,2026-27,2026-11-29,15:00,Arsenal FC,Manchester City FC,,,,,Matchday 12,C01,113,league_regular_time,single_source,0,0,2026-11-28,OpenLigaDB,,
-Premier League,2026-27,2026-11-28,15:00,Manchester United FC,Brentford FC,,,,,Matchday 12,C01,114,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Premier League,2026-27,2026-11-29,15:00,Everton FC,Liverpool FC,,,,,Matchday 12,C01,115,league_regular_time,single_source,0,0,2026-11-28,OpenLigaDB,,
-Premier League,2026-27,2026-11-29,15:00,Fulham FC,AFC Bournemouth,,,,,Matchday 12,C01,116,league_regular_time,single_source,0,0,2026-11-28,OpenLigaDB,,
-Premier League,2026-27,2026-11-27,15:00,Nottingham Forest FC,Chelsea FC,,,,,Matchday 12,C01,117,league_regular_time,single_source,0,0,2026-11-28,OpenLigaDB,,
-Premier League,2026-27,2026-11-29,15:00,Brighton & Hove Albion FC,Newcastle United FC,,,,,Matchday 12,C01,118,league_regular_time,single_source,0,0,2026-11-28,OpenLigaDB,,
-Premier League,2026-27,2026-11-29,15:00,Sunderland AFC,Tottenham Hotspur FC,,,,,Matchday 12,C01,119,league_regular_time,single_source,0,0,2026-11-28,OpenLigaDB,,
-Premier League,2026-27,2026-11-29,15:00,Crystal Palace FC,Hull City AFC,,,,,Matchday 12,C01,120,league_regular_time,single_source,0,0,2026-11-28,OpenLigaDB,,
+Premier League,2026-27,2026-11-28,15:00,Leeds United FC,Coventry City FC,3,0,,,Matchday 12,C01,111,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-28,15:00,Ipswich Town FC,Aston Villa FC,2,2,,,Matchday 12,C01,112,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-29,15:00,Arsenal FC,Manchester City FC,2,2,,,Matchday 12,C01,113,league_regular_time,single_api_source,1,0,2026-11-28,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-28,15:00,Manchester United FC,Brentford FC,0,4,,,Matchday 12,C01,114,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-29,15:00,Everton FC,Liverpool FC,1,1,,,Matchday 12,C01,115,league_regular_time,single_api_source,1,0,2026-11-28,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-29,15:00,Fulham FC,AFC Bournemouth,1,2,,,Matchday 12,C01,116,league_regular_time,single_api_source,1,0,2026-11-28,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-27,15:00,Nottingham Forest FC,Chelsea FC,3,2,,,Matchday 12,C01,117,league_regular_time,single_api_source,1,0,2026-11-28,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-29,15:00,Brighton & Hove Albion FC,Newcastle United FC,0,1,,,Matchday 12,C01,118,league_regular_time,single_api_source,1,0,2026-11-28,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-29,15:00,Sunderland AFC,Tottenham Hotspur FC,0,2,,,Matchday 12,C01,119,league_regular_time,single_api_source,1,0,2026-11-28,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+Premier League,2026-27,2026-11-29,15:00,Crystal Palace FC,Hull City AFC,2,3,,,Matchday 12,C01,120,league_regular_time,single_api_source,1,0,2026-11-28,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
 Premier League,2026-27,2026-12-03,20:00,Tottenham Hotspur FC,Fulham FC,,,,,Matchday 13,C01,121,league_regular_time,single_source,0,0,2026-12-02,OpenLigaDB,,
 Premier League,2026-27,2026-12-02,20:00,Liverpool FC,Sunderland AFC,,,,,Matchday 13,C01,122,league_regular_time,single_source,0,0,2026-12-02,OpenFootball,,
 Premier League,2026-27,2026-12-02,20:00,Hull City AFC,Nottingham Forest FC,,,,,Matchday 13,C01,123,league_regular_time,single_source,0,0,2026-12-02,OpenFootball,,
@@ -14087,30 +14087,30 @@ Championship,2026-27,2026-11-21,15:00,Lincoln City FC,Wrexham AFC,0,1,,,Matchday
 Championship,2026-27,2026-11-21,15:00,West Ham United FC,Preston North End FC,1,1,,,Matchday 16,C02,190,league_regular_time,single_api_source,1,0,2026-11-21,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Championship,2026-27,2026-11-21,15:00,Wolverhampton Wanderers FC,Charlton Athletic FC,2,1,,,Matchday 16,C02,191,league_regular_time,single_api_source,1,0,2026-11-21,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Championship,2026-27,2026-11-22,12:00,Burnley FC,Blackburn Rovers FC,2,2,,,Matchday 16,C02,192,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
-Championship,2026-27,2026-11-24,19:45,Cardiff City FC,Preston North End FC,,,,,Matchday 17,C02,193,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-24,19:45,Middlesbrough FC,Swansea City AFC,,,,,Matchday 17,C02,194,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-24,19:45,Portsmouth FC,West Ham United FC,,,,,Matchday 17,C02,195,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-24,19:45,Sheffield United FC,Southampton FC,,,,,Matchday 17,C02,196,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-24,19:45,Charlton Athletic FC,Lincoln City FC,,,,,Matchday 17,C02,197,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-24,19:45,Bristol City FC,Wrexham AFC,,,,,Matchday 17,C02,198,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-24,19:45,Norwich City FC,Queens Park Rangers FC,,,,,Matchday 17,C02,199,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-24,20:00,Wolverhampton Wanderers FC,Derby County FC,,,,,Matchday 17,C02,200,league_regular_time,single_source,0,0,2026-11-24,OpenFootball,,
-Championship,2026-27,2026-11-25,19:45,Watford FC,Blackburn Rovers FC,,,,,Matchday 17,C02,201,league_regular_time,single_source,0,0,2026-11-25,OpenFootball,,
-Championship,2026-27,2026-11-25,19:45,Bolton Wanderers FC,West Bromwich Albion FC,,,,,Matchday 17,C02,202,league_regular_time,single_source,0,0,2026-11-25,OpenFootball,,
-Championship,2026-27,2026-11-25,19:45,Burnley FC,Birmingham City FC,,,,,Matchday 17,C02,203,league_regular_time,single_source,0,0,2026-11-25,OpenFootball,,
-Championship,2026-27,2026-11-25,20:00,Stoke City FC,Millwall FC,,,,,Matchday 17,C02,204,league_regular_time,single_source,0,0,2026-11-25,OpenFootball,,
-Championship,2026-27,2026-11-27,20:00,Southampton FC,Middlesbrough FC,,,,,Matchday 18,C02,205,league_regular_time,single_source,0,0,2026-11-27,OpenFootball,,
-Championship,2026-27,2026-11-28,12:30,Blackburn Rovers FC,Charlton Athletic FC,,,,,Matchday 18,C02,206,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,12:30,Lincoln City FC,Wolverhampton Wanderers FC,,,,,Matchday 18,C02,207,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,12:30,Preston North End FC,Norwich City FC,,,,,Matchday 18,C02,208,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,15:00,Wrexham AFC,Portsmouth FC,,,,,Matchday 18,C02,209,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,15:00,Queens Park Rangers FC,Sheffield United FC,,,,,Matchday 18,C02,210,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,15:00,Millwall FC,Burnley FC,,,,,Matchday 18,C02,211,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,15:00,Birmingham City FC,Bolton Wanderers FC,,,,,Matchday 18,C02,212,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,15:00,Derby County FC,Watford FC,,,,,Matchday 18,C02,213,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,15:00,West Ham United FC,Stoke City FC,,,,,Matchday 18,C02,214,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-28,15:00,West Bromwich Albion FC,Bristol City FC,,,,,Matchday 18,C02,215,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Championship,2026-27,2026-11-29,12:00,Swansea City AFC,Cardiff City FC,,,,,Matchday 18,C02,216,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+Championship,2026-27,2026-11-24,19:45,Cardiff City FC,Preston North End FC,0,4,,,Matchday 17,C02,193,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-24,19:45,Middlesbrough FC,Swansea City AFC,2,1,,,Matchday 17,C02,194,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-24,19:45,Portsmouth FC,West Ham United FC,1,0,,,Matchday 17,C02,195,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-24,19:45,Sheffield United FC,Southampton FC,1,1,,,Matchday 17,C02,196,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-24,19:45,Charlton Athletic FC,Lincoln City FC,4,0,,,Matchday 17,C02,197,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-24,19:45,Bristol City FC,Wrexham AFC,1,1,,,Matchday 17,C02,198,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-24,19:45,Norwich City FC,Queens Park Rangers FC,1,1,,,Matchday 17,C02,199,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-24,20:00,Wolverhampton Wanderers FC,Derby County FC,3,0,,,Matchday 17,C02,200,league_regular_time,single_api_source,1,0,2026-11-24,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-25,19:45,Watford FC,Blackburn Rovers FC,0,1,,,Matchday 17,C02,201,league_regular_time,single_api_source,1,0,2026-11-25,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-25,19:45,Bolton Wanderers FC,West Bromwich Albion FC,1,3,,,Matchday 17,C02,202,league_regular_time,single_api_source,1,0,2026-11-25,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-25,19:45,Burnley FC,Birmingham City FC,0,2,,,Matchday 17,C02,203,league_regular_time,single_api_source,1,0,2026-11-25,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-25,20:00,Stoke City FC,Millwall FC,2,1,,,Matchday 17,C02,204,league_regular_time,single_api_source,1,0,2026-11-25,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-27,20:00,Southampton FC,Middlesbrough FC,2,0,,,Matchday 18,C02,205,league_regular_time,single_api_source,1,0,2026-11-27,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,12:30,Blackburn Rovers FC,Charlton Athletic FC,1,0,,,Matchday 18,C02,206,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,12:30,Lincoln City FC,Wolverhampton Wanderers FC,0,0,,,Matchday 18,C02,207,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,12:30,Preston North End FC,Norwich City FC,1,1,,,Matchday 18,C02,208,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,15:00,Wrexham AFC,Portsmouth FC,1,0,,,Matchday 18,C02,209,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,15:00,Queens Park Rangers FC,Sheffield United FC,1,1,,,Matchday 18,C02,210,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,15:00,Millwall FC,Burnley FC,0,1,,,Matchday 18,C02,211,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,15:00,Birmingham City FC,Bolton Wanderers FC,2,4,,,Matchday 18,C02,212,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,15:00,Derby County FC,Watford FC,0,0,,,Matchday 18,C02,213,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,15:00,West Ham United FC,Stoke City FC,1,0,,,Matchday 18,C02,214,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-28,15:00,West Bromwich Albion FC,Bristol City FC,1,0,,,Matchday 18,C02,215,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Championship,2026-27,2026-11-29,12:00,Swansea City AFC,Cardiff City FC,3,0,,,Matchday 18,C02,216,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Championship,2026-27,2026-12-04,20:00,Sheffield United FC,West Ham United FC,,,,,Matchday 19,C02,217,league_regular_time,single_source,0,0,2026-12-04,OpenFootball,,
 Championship,2026-27,2026-12-05,12:30,Bristol City FC,Swansea City AFC,,,,,Matchday 19,C02,218,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
 Championship,2026-27,2026-12-05,12:30,Bolton Wanderers FC,Blackburn Rovers FC,,,,,Matchday 19,C02,219,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
@@ -14557,35 +14557,35 @@ La Liga,2026-27,2026-10-31,,FC Barcelona,Deportivo Alavés,6,1,,,Matchday 11,C03
 La Liga,2026-27,2026-11-01,,Getafe CF,Sevilla FC,3,1,,,Matchday 11,C03,108,league_regular_time,single_api_source,1,0,2026-11-01,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-01,,Real Racing Club de Santander,Real Madrid CF,0,3,,,Matchday 11,C03,109,league_regular_time,reviewed_official_single_source,1,0,2026-11-01,OpenFootball,https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-11,official_source_terms
 La Liga,2026-27,2026-10-31,,Rayo Vallecano de Madrid,RC Celta de Vigo,3,0,,,Matchday 11,C03,110,league_regular_time,reviewed_official_single_source,1,0,2026-11-01,OpenLigaDB,https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-11,official_source_terms
-La Liga,2026-27,2026-11-08,,Elche CF,Real Betis Balompié,,,,,Matchday 12,C03,111,league_regular_time,single_source,0,0,2026-11-08,OpenFootball,,
+La Liga,2026-27,2026-11-08,,Elche CF,Real Betis Balompié,0,2,,,Matchday 12,C03,111,league_regular_time,single_api_source,1,0,2026-11-08,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-07,,CA Osasuna,Athletic Club,1,1,,,Matchday 12,C03,112,league_regular_time,reviewed_official_single_source,1,0,2026-11-08,OpenLigaDB,https://www.laliga.com/en-GB/laliga-easports/results,official_source_terms
 La Liga,2026-27,2026-11-06,,Sevilla FC,Deportivo Alavés,0,0,,,Matchday 12,C03,113,league_regular_time,reviewed_official_single_source,1,0,2026-11-08,OpenLigaDB,https://www.laliga.com/en-GB/laliga-easports/results,official_source_terms
 La Liga,2026-27,2026-11-07,,Valencia CF,Real Madrid CF,0,3,,,Matchday 12,C03,114,league_regular_time,reviewed_official_single_source,1,0,2026-11-08,OpenLigaDB,https://www.laliga.com/en-GB/laliga-easports/results,official_source_terms
 La Liga,2026-27,2026-11-08,,RC Celta de Vigo,Levante UD,0,0,,,Matchday 12,C03,115,league_regular_time,single_api_source,1,0,2026-11-08,OpenFootball,TheSportsDB,TheSportsDB_API_terms
-La Liga,2026-27,2026-11-08,,Real Sociedad de Fútbol,Rayo Vallecano de Madrid,,,,,Matchday 12,C03,116,league_regular_time,single_source,0,0,2026-11-08,OpenFootball,,
+La Liga,2026-27,2026-11-08,,Real Sociedad de Fútbol,Rayo Vallecano de Madrid,1,0,,,Matchday 12,C03,116,league_regular_time,single_api_source,1,0,2026-11-08,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-07,,Málaga CF,Real Racing Club de Santander,1,2,,,Matchday 12,C03,117,league_regular_time,reviewed_official_single_source,1,0,2026-11-08,OpenLigaDB,https://www.laliga.com/en-GB/laliga-easports/results,official_source_terms
 La Liga,2026-27,2026-11-07,,RCD Espanyol de Barcelona,RC Deportivo La Coruña,0,0,,,Matchday 12,C03,118,league_regular_time,reviewed_official_single_source,1,0,2026-11-08,OpenLigaDB,https://www.laliga.com/en-GB/laliga-easports/results,official_source_terms
-La Liga,2026-27,2026-11-08,,Club Atlético de Madrid,FC Barcelona,,,,,Matchday 12,C03,119,league_regular_time,single_source,0,0,2026-11-08,OpenFootball,,
-La Liga,2026-27,2026-11-08,,Villarreal CF,Getafe CF,,,,,Matchday 12,C03,120,league_regular_time,single_source,0,0,2026-11-08,OpenFootball,,
-La Liga,2026-27,2026-11-20,,Athletic Club,RCD Espanyol de Barcelona,,,,,Matchday 13,C03,121,league_regular_time,single_source,0,0,2026-11-22,OpenLigaDB,,
-La Liga,2026-27,2026-11-22,,FC Barcelona,Villarreal CF,,,,,Matchday 13,C03,122,league_regular_time,single_source,0,0,2026-11-22,OpenFootball,,
-La Liga,2026-27,2026-11-22,,Real Racing Club de Santander,Real Sociedad de Fútbol,,,,,Matchday 13,C03,123,league_regular_time,single_source,0,0,2026-11-22,OpenFootball,,
-La Liga,2026-27,2026-11-21,,Rayo Vallecano de Madrid,Valencia CF,,,,,Matchday 13,C03,124,league_regular_time,single_source,0,0,2026-11-22,OpenLigaDB,,
-La Liga,2026-27,2026-11-22,,CA Osasuna,Málaga CF,,,,,Matchday 13,C03,125,league_regular_time,single_source,0,0,2026-11-22,OpenFootball,,
-La Liga,2026-27,2026-11-22,,Getafe CF,Club Atlético de Madrid,,,,,Matchday 13,C03,126,league_regular_time,single_source,0,0,2026-11-22,OpenFootball,,
+La Liga,2026-27,2026-11-08,,Club Atlético de Madrid,FC Barcelona,1,2,,,Matchday 12,C03,119,league_regular_time,single_api_source,1,0,2026-11-08,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+La Liga,2026-27,2026-11-08,,Villarreal CF,Getafe CF,2,0,,,Matchday 12,C03,120,league_regular_time,single_api_source,1,0,2026-11-08,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+La Liga,2026-27,2026-11-20,,Athletic Club,RCD Espanyol de Barcelona,0,1,,,Matchday 13,C03,121,league_regular_time,single_api_source,1,0,2026-11-22,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+La Liga,2026-27,2026-11-22,,FC Barcelona,Villarreal CF,3,2,,,Matchday 13,C03,122,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+La Liga,2026-27,2026-11-22,,Real Racing Club de Santander,Real Sociedad de Fútbol,3,2,,,Matchday 13,C03,123,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+La Liga,2026-27,2026-11-21,,Rayo Vallecano de Madrid,Valencia CF,0,1,,,Matchday 13,C03,124,league_regular_time,single_api_source,1,0,2026-11-22,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
+La Liga,2026-27,2026-11-22,,CA Osasuna,Málaga CF,1,0,,,Matchday 13,C03,125,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+La Liga,2026-27,2026-11-22,,Getafe CF,Club Atlético de Madrid,0,3,,,Matchday 13,C03,126,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-21,,Real Madrid CF,RC Celta de Vigo,2,1,,,Matchday 13,C03,127,league_regular_time,single_api_source,1,0,2026-11-22,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
-La Liga,2026-27,2026-11-21,,Deportivo Alavés,RC Deportivo La Coruña,,,,,Matchday 13,C03,128,league_regular_time,single_source,0,0,2026-11-22,OpenLigaDB,,
+La Liga,2026-27,2026-11-21,,Deportivo Alavés,RC Deportivo La Coruña,3,1,,,Matchday 13,C03,128,league_regular_time,single_api_source,1,0,2026-11-22,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-21,,Sevilla FC,Real Betis Balompié,1,1,,,Matchday 13,C03,129,league_regular_time,single_api_source,1,0,2026-11-22,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
-La Liga,2026-27,2026-11-23,,Levante UD,Elche CF,,,,,Matchday 13,C03,130,league_regular_time,single_source,0,0,2026-11-22,OpenLigaDB,,
+La Liga,2026-27,2026-11-23,,Levante UD,Elche CF,1,1,,,Matchday 13,C03,130,league_regular_time,single_api_source,1,0,2026-11-22,OpenLigaDB,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-29,,RC Celta de Vigo,Villarreal CF,,,,,Matchday 14,C03,131,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 La Liga,2026-27,2026-11-29,,Elche CF,Club Atlético de Madrid,,,,,Matchday 14,C03,132,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 La Liga,2026-27,2026-11-29,,Real Betis Balompié,Rayo Vallecano de Madrid,,,,,Matchday 14,C03,133,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-La Liga,2026-27,2026-11-29,,Valencia CF,CA Osasuna,,,,,Matchday 14,C03,134,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+La Liga,2026-27,2026-11-29,,Valencia CF,CA Osasuna,1,1,,,Matchday 14,C03,134,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-29,,Real Madrid CF,Deportivo Alavés,,,,,Matchday 14,C03,135,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 La Liga,2026-27,2026-11-29,,RCD Espanyol de Barcelona,Getafe CF,,,,,Matchday 14,C03,136,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-La Liga,2026-27,2026-11-29,,Real Sociedad de Fútbol,Sevilla FC,,,,,Matchday 14,C03,137,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+La Liga,2026-27,2026-11-29,,Real Sociedad de Fútbol,Sevilla FC,2,4,,,Matchday 14,C03,137,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-29,,Levante UD,Real Racing Club de Santander,,,,,Matchday 14,C03,138,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-La Liga,2026-27,2026-11-29,,RC Deportivo La Coruña,FC Barcelona,,,,,Matchday 14,C03,139,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+La Liga,2026-27,2026-11-29,,RC Deportivo La Coruña,FC Barcelona,1,5,,,Matchday 14,C03,139,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 La Liga,2026-27,2026-11-29,,Málaga CF,Athletic Club,,,,,Matchday 14,C03,140,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 La Liga,2026-27,2026-12-06,,CA Osasuna,Elche CF,,,,,Matchday 15,C03,141,league_regular_time,single_source,0,0,2026-12-06,OpenFootball,,
 La Liga,2026-27,2026-12-06,,Sevilla FC,Málaga CF,,,,,Matchday 15,C03,142,league_regular_time,single_source,0,0,2026-12-06,OpenFootball,,
@@ -14917,15 +14917,15 @@ Bundesliga,2026-27,2026-11-21,15:30,Eintracht Frankfurt,TSG 1899 Hoffenheim,1,0,
 Bundesliga,2026-27,2026-11-21,18:30,FC Schalke 04,VfB Stuttgart,0,0,,,Matchday 10,C04,88,league_regular_time,single_api_source,1,0,2026-11-21,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Bundesliga,2026-27,2026-11-22,15:30,FC Augsburg,1. FSV Mainz 05,3,1,,,Matchday 10,C04,89,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Bundesliga,2026-27,2026-11-22,17:30,SV Werder Bremen,Hamburger SV,4,0,,,Matchday 10,C04,90,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
-Bundesliga,2026-27,2026-11-27,20:30,SV Werder Bremen,Borussia Mönchengladbach,,,,,Matchday 11,C04,91,league_regular_time,single_source,0,0,2026-11-27,OpenFootball,,
-Bundesliga,2026-27,2026-11-28,15:30,1. FC Köln,SV 07 Elversberg,,,,,Matchday 11,C04,92,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Bundesliga,2026-27,2026-11-28,15:30,1. FSV Mainz 05,1. FC Union Berlin,,,,,Matchday 11,C04,93,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Bundesliga,2026-27,2026-11-28,15:30,SC Paderborn 07,FC Schalke 04,,,,,Matchday 11,C04,94,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Bundesliga,2026-27,2026-11-28,15:30,Hamburger SV,FC Bayern München,,,,,Matchday 11,C04,95,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Bundesliga,2026-27,2026-11-28,18:30,VfB Stuttgart,Eintracht Frankfurt,,,,,Matchday 11,C04,96,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Bundesliga,2026-27,2026-11-29,15:30,SC Freiburg,RB Leipzig,,,,,Matchday 11,C04,97,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-Bundesliga,2026-27,2026-11-29,17:30,TSG 1899 Hoffenheim,FC Augsburg,,,,,Matchday 11,C04,98,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-Bundesliga,2026-27,2026-11-29,19:30,Borussia Dortmund,Bayer 04 Leverkusen,,,,,Matchday 11,C04,99,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+Bundesliga,2026-27,2026-11-27,20:30,SV Werder Bremen,Borussia Mönchengladbach,3,3,,,Matchday 11,C04,91,league_regular_time,single_api_source,1,0,2026-11-27,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-28,15:30,1. FC Köln,SV 07 Elversberg,5,0,,,Matchday 11,C04,92,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-28,15:30,1. FSV Mainz 05,1. FC Union Berlin,2,1,,,Matchday 11,C04,93,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-28,15:30,SC Paderborn 07,FC Schalke 04,8,1,,,Matchday 11,C04,94,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-28,15:30,Hamburger SV,FC Bayern München,0,0,,,Matchday 11,C04,95,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-28,18:30,VfB Stuttgart,Eintracht Frankfurt,2,2,,,Matchday 11,C04,96,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-29,15:30,SC Freiburg,RB Leipzig,2,2,,,Matchday 11,C04,97,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-29,17:30,TSG 1899 Hoffenheim,FC Augsburg,0,4,,,Matchday 11,C04,98,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Bundesliga,2026-27,2026-11-29,19:30,Borussia Dortmund,Bayer 04 Leverkusen,1,2,,,Matchday 11,C04,99,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Bundesliga,2026-27,2026-12-05,,1. FC Union Berlin,Hamburger SV,,,,,Matchday 12,C04,100,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
 Bundesliga,2026-27,2026-12-05,,FC Schalke 04,Borussia Dortmund,,,,,Matchday 12,C04,101,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
 Bundesliga,2026-27,2026-12-05,,Bayer 04 Leverkusen,Borussia Mönchengladbach,,,,,Matchday 12,C04,102,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
@@ -15251,17 +15251,17 @@ Serie A,2026-27,2026-11-22,12:30,US Sassuolo Calcio,Genoa CFC,0,2,,,Matchday 12,
 Serie A,2026-27,2026-11-22,15:00,AC Milan,Frosinone Calcio,5,1,,,Matchday 12,C05,116,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Serie A,2026-27,2026-11-22,18:00,Bologna FC 1909,Udinese Calcio,1,1,,,Matchday 12,C05,117,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Serie A,2026-27,2026-11-22,20:45,Atalanta BC,FC Internazionale Milano,4,4,,,Matchday 12,C05,118,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
-Serie A,2026-27,2026-11-23,18:30,AC Monza,ACF Fiorentina,,,,,Matchday 12,C05,119,league_regular_time,single_source,0,0,2026-11-23,OpenFootball,,
+Serie A,2026-27,2026-11-23,18:30,AC Monza,ACF Fiorentina,3,0,,,Matchday 12,C05,119,league_regular_time,single_api_source,1,0,2026-11-23,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Serie A,2026-27,2026-11-23,20:45,Juventus FC,Venezia FC,,,,,Matchday 12,C05,120,league_regular_time,single_source,0,0,2026-11-23,OpenFootball,,
-Serie A,2026-27,2026-11-29,,US Sassuolo Calcio,SSC Napoli,,,,,Matchday 13,C05,121,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+Serie A,2026-27,2026-11-29,,US Sassuolo Calcio,SSC Napoli,0,0,,,Matchday 13,C05,121,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Serie A,2026-27,2026-11-29,,Cagliari Calcio,AC Milan,,,,,Matchday 13,C05,122,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-Serie A,2026-27,2026-11-29,,Como 1907,Juventus FC,,,,,Matchday 13,C05,123,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-Serie A,2026-27,2026-11-29,,AS Roma,AC Monza,,,,,Matchday 13,C05,124,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+Serie A,2026-27,2026-11-29,,Como 1907,Juventus FC,3,0,,,Matchday 13,C05,123,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Serie A,2026-27,2026-11-29,,AS Roma,AC Monza,4,0,,,Matchday 13,C05,124,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Serie A,2026-27,2026-11-29,,Frosinone Calcio,Parma Calcio 1913,,,,,Matchday 13,C05,125,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 Serie A,2026-27,2026-11-29,,Torino FC,SS Lazio,,,,,Matchday 13,C05,126,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 Serie A,2026-27,2026-11-29,,Venezia FC,Bologna FC 1909,,,,,Matchday 13,C05,127,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 Serie A,2026-27,2026-11-29,,US Lecce,Atalanta BC,,,,,Matchday 13,C05,128,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-Serie A,2026-27,2026-11-29,,Udinese Calcio,ACF Fiorentina,,,,,Matchday 13,C05,129,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+Serie A,2026-27,2026-11-29,,Udinese Calcio,ACF Fiorentina,1,0,,,Matchday 13,C05,129,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Serie A,2026-27,2026-11-29,,FC Internazionale Milano,Genoa CFC,,,,,Matchday 13,C05,130,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
 Serie A,2026-27,2026-12-06,,Genoa CFC,Torino FC,,,,,Matchday 14,C05,131,league_regular_time,single_source,0,0,2026-12-06,OpenFootball,,
 Serie A,2026-27,2026-12-06,,Juventus FC,Udinese Calcio,,,,,Matchday 14,C05,132,league_regular_time,single_source,0,0,2026-12-06,OpenFootball,,
@@ -15612,15 +15612,15 @@ Ligue 1,2026-27,2026-11-21,20:45,RC Strasbourg Alsace,Stade Brestois 29,0,1,,,Ma
 Ligue 1,2026-27,2026-11-22,15:00,Paris FC,Angers SCO,4,0,,,Matchday 11,C06,97,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Ligue 1,2026-27,2026-11-22,17:15,FC Lorient,Stade Rennais FC 1901,1,1,,,Matchday 11,C06,98,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Ligue 1,2026-27,2026-11-22,20:45,Olympique de Marseille,Le Mans FC,2,3,,,Matchday 11,C06,99,league_regular_time,single_api_source,1,0,2026-11-22,OpenFootball,TheSportsDB,TheSportsDB_API_terms
-Ligue 1,2026-27,2026-11-27,20:45,Stade Brestois 29,Paris FC,,,,,Matchday 12,C06,100,league_regular_time,single_source,0,0,2026-11-27,OpenFootball,,
-Ligue 1,2026-27,2026-11-28,17:15,Angers SCO,Racing Club de Lens,,,,,Matchday 12,C06,101,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Ligue 1,2026-27,2026-11-28,20:45,Le Mans FC,Lille OSC,,,,,Matchday 12,C06,102,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Ligue 1,2026-27,2026-11-28,20:45,OGC Nice,ES Troyes AC,,,,,Matchday 12,C06,103,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Ligue 1,2026-27,2026-11-28,20:45,Le Havre AC,RC Strasbourg Alsace,,,,,Matchday 12,C06,104,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Ligue 1,2026-27,2026-11-28,20:45,Paris Saint-Germain FC,FC Lorient,,,,,Matchday 12,C06,105,league_regular_time,single_source,0,0,2026-11-28,OpenFootball,,
-Ligue 1,2026-27,2026-11-29,15:00,AJ Auxerre,Olympique de Marseille,,,,,Matchday 12,C06,106,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-Ligue 1,2026-27,2026-11-29,17:15,Toulouse FC,Stade Rennais FC 1901,,,,,Matchday 12,C06,107,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
-Ligue 1,2026-27,2026-11-29,20:45,Olympique Lyonnais,AS Monaco FC,,,,,Matchday 12,C06,108,league_regular_time,single_source,0,0,2026-11-29,OpenFootball,,
+Ligue 1,2026-27,2026-11-27,20:45,Stade Brestois 29,Paris FC,1,0,,,Matchday 12,C06,100,league_regular_time,single_api_source,1,0,2026-11-27,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-28,17:15,Angers SCO,Racing Club de Lens,2,5,,,Matchday 12,C06,101,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-28,20:45,Le Mans FC,Lille OSC,2,1,,,Matchday 12,C06,102,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-28,20:45,OGC Nice,ES Troyes AC,4,1,,,Matchday 12,C06,103,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-28,20:45,Le Havre AC,RC Strasbourg Alsace,1,3,,,Matchday 12,C06,104,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-28,20:45,Paris Saint-Germain FC,FC Lorient,2,0,,,Matchday 12,C06,105,league_regular_time,single_api_source,1,0,2026-11-28,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-29,15:00,AJ Auxerre,Olympique de Marseille,0,2,,,Matchday 12,C06,106,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-29,17:15,Toulouse FC,Stade Rennais FC 1901,3,2,,,Matchday 12,C06,107,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
+Ligue 1,2026-27,2026-11-29,20:45,Olympique Lyonnais,AS Monaco FC,1,3,,,Matchday 12,C06,108,league_regular_time,single_api_source,1,0,2026-11-29,OpenFootball,TheSportsDB,TheSportsDB_API_terms
 Ligue 1,2026-27,2026-12-05,,ES Troyes AC,Olympique Lyonnais,,,,,Matchday 13,C06,109,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
 Ligue 1,2026-27,2026-12-05,,AS Monaco FC,Angers SCO,,,,,Matchday 13,C06,110,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
 Ligue 1,2026-27,2026-12-05,,Racing Club de Lens,Le Havre AC,,,,,Matchday 13,C06,111,league_regular_time,single_source,0,0,2026-12-05,OpenFootball,,
