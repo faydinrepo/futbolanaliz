@@ -1,0 +1,251 @@
+{
+  "n_matches": 615,
+  "n_clusters": 57,
+  "selected_v3_config": {
+    "val_log_loss": 0.9986390430862129,
+    "half_life_days": 365.0,
+    "team_precision": 10.0,
+    "offseason_decay": 0.85,
+    "rho": -0.08,
+    "blend": 0.0,
+    "temperature": 1.0
+  },
+  "validation_top10": [
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 365.0,
+      "team_precision": 10.0,
+      "offseason_decay": 0.85,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 365.0,
+      "team_precision": 10.0,
+      "offseason_decay": 1.0,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 365.0,
+      "team_precision": 15.0,
+      "offseason_decay": 0.85,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 365.0,
+      "team_precision": 15.0,
+      "offseason_decay": 1.0,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 540.0,
+      "team_precision": 10.0,
+      "offseason_decay": 0.85,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 540.0,
+      "team_precision": 10.0,
+      "offseason_decay": 1.0,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 540.0,
+      "team_precision": 15.0,
+      "offseason_decay": 0.85,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9986390430862129,
+      "half_life_days": 540.0,
+      "team_precision": 15.0,
+      "offseason_decay": 1.0,
+      "rho": -0.08,
+      "blend": 0.0,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9988035771497347,
+      "half_life_days": 365.0,
+      "team_precision": 10.0,
+      "offseason_decay": 0.85,
+      "rho": -0.08,
+      "blend": 0.25,
+      "temperature": 1.0
+    },
+    {
+      "val_log_loss": 0.9988105482269501,
+      "half_life_days": 365.0,
+      "team_precision": 10.0,
+      "offseason_decay": 1.0,
+      "rho": -0.08,
+      "blend": 0.25,
+      "temperature": 1.0
+    }
+  ],
+  "transition_priors_2026_27": {
+    "established": [
+      0.0,
+      0.0
+    ],
+    "promoted": [
+      -0.19201576835908643,
+      0.11309108872016783
+    ],
+    "relegated": [
+      0.0956653520671707,
+      -0.13609124976089443
+    ]
+  },
+  "metrics": {
+    "ll_v1": 0.9839295945771505,
+    "ll_v2": 0.9871954875060815,
+    "ll_v3": 0.9974556874489946,
+    "ll_pinnacle_shin": 0.9617561822528287,
+    "delta_v3_minus_shin": 0.03569950519616594,
+    "ci_95_v3_minus_shin": [
+      0.022117767272912498,
+      0.047997481739532034
+    ],
+    "delta_v3_minus_v1": 0.013526092871844142,
+    "ci_95_v3_minus_v1": [
+      0.0038805493111090466,
+      0.02442462970887269
+    ],
+    "brier_v1": 0.5848117284025695,
+    "brier_v2": 0.5872002294354822,
+    "brier_v3": 0.5943962578906921,
+    "brier_shin": 0.5702330612772559,
+    "top1_ece": {
+      "v1": 0.04644134813894068,
+      "v2": 0.03904137711913072,
+      "v3": 0.01716857912557507,
+      "pinnacle_shin": 0.030361909739939463
+    },
+    "classwise_ece": {
+      "v1": 0.028270634267047994,
+      "v2": 0.031713443463022496,
+      "v3": 0.026645584328205796,
+      "pinnacle_shin": 0.03099023247169756
+    }
+  },
+  "leagues": {
+    "Premier League": {
+      "n": 80,
+      "ll_v1": 1.0430170425166754,
+      "ll_v2": 1.0360639619027556,
+      "ll_v3": 1.0469244731713137,
+      "ll_shin": 1.0286574867037577,
+      "delta_v3_vs_v1": 0.0039074306546382775,
+      "delta_v3_vs_shin": 0.01826698646755598
+    },
+    "Championship": {
+      "n": 143,
+      "ll_v1": 1.0553218487340548,
+      "ll_v2": 1.0572969710274387,
+      "ll_v3": 1.075772361530207,
+      "ll_shin": 1.0176724902306162,
+      "delta_v3_vs_v1": 0.020450512796152287,
+      "delta_v3_vs_shin": 0.05809987129959082
+    },
+    "La Liga": {
+      "n": 88,
+      "ll_v1": 0.9323328196520393,
+      "ll_v2": 0.9217049124908953,
+      "ll_v3": 0.9370931230629065,
+      "ll_shin": 0.8989824249583211,
+      "delta_v3_vs_v1": 0.004760303410867195,
+      "delta_v3_vs_shin": 0.03811069810458534
+    },
+    "Serie A": {
+      "n": 90,
+      "ll_v1": 0.9154879820299099,
+      "ll_v2": 0.9255958371036136,
+      "ll_v3": 0.9227347443455007,
+      "ll_shin": 0.9082105913094878,
+      "delta_v3_vs_v1": 0.007246762315590849,
+      "delta_v3_vs_shin": 0.014524153036012954
+    },
+    "Bundesliga": {
+      "n": 72,
+      "ll_v1": 0.995028456186487,
+      "ll_v2": 0.9938070426013021,
+      "ll_v3": 1.01456003068719,
+      "ll_shin": 1.0146705101342837,
+      "delta_v3_vs_v1": 0.019531574500702975,
+      "delta_v3_vs_shin": -0.00011047944709363655
+    },
+    "Ligue 1": {
+      "n": 72,
+      "ll_v1": 0.947984365256764,
+      "ll_v2": 0.9555598354293279,
+      "ll_v3": 0.9465395120699667,
+      "ll_shin": 0.9249546432420392,
+      "delta_v3_vs_v1": -0.0014448531867973236,
+      "delta_v3_vs_shin": 0.021584868827927428
+    },
+    "Süper Lig": {
+      "n": 70,
+      "ll_v1": 0.9489740462665468,
+      "ll_v2": 0.9754081164338085,
+      "ll_v3": 0.9876621904208688,
+      "ll_shin": 0.9022552769847084,
+      "delta_v3_vs_v1": 0.03868814415432198,
+      "delta_v3_vs_shin": 0.08540691343616036
+    }
+  },
+  "team_status_breakdown": {
+    "established_both": {
+      "n": 420,
+      "ll_v1": 0.9700982592344377,
+      "ll_v3": 0.978680947344084,
+      "ll_shin": 0.9519945170735146,
+      "delta_v3_vs_v1": 0.008582688109646242,
+      "delta_v3_vs_shin": 0.026686430270569383
+    },
+    "has_promoted": {
+      "n": 163,
+      "ll_v1": 0.9890941292199632,
+      "ll_v3": 1.0056919599484742,
+      "ll_shin": 0.9639878939835923,
+      "delta_v3_vs_v1": 0.016597830728510954,
+      "delta_v3_vs_shin": 0.04170406596488185
+    },
+    "has_relegated": {
+      "n": 32,
+      "ll_v1": 1.1391590226134287,
+      "ll_v3": 1.2019206382817216,
+      "ll_shin": 1.0785102561027526,
+      "delta_v3_vs_v1": 0.06276161566829286,
+      "delta_v3_vs_shin": 0.12341038217896894
+    },
+    "any_new_team": {
+      "n": 195,
+      "ll_v1": 1.013720163007609,
+      "ll_v3": 1.0378935892134173,
+      "ll_shin": 0.9827813072544289,
+      "delta_v3_vs_v1": 0.024173426205808424,
+      "delta_v3_vs_shin": 0.05511228195898843
+    }
+  },
+  "decision_rule_passed": false
+}
