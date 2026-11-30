@@ -178,6 +178,20 @@ class PrematchEvaluationTest(unittest.TestCase):
         report = self.evaluate([fixture(), copy.deepcopy(fixture())])
         self.assertIn("Ambiguous", report["records"][0]["reason"])
 
+    def test_legacy_rescheduled_within_week_is_excluded_and_wrong_team_is_error(self):
+        value = {**forecast(), "league": "Ligue 1"}
+        value.pop("fixture")
+        self.save("legacy_rescheduled.json", value)
+        rescheduled_row = {**fixture(), "competition": "Ligue 1", "date": "2026-10-02", "score_basis": "league_regular_time"}
+        rescheduled_row.pop("tff_match_id")
+        report = self.evaluate([rescheduled_row])
+        self.assertEqual(report["summary"]["counts"]["excluded"], 1)
+        self.assertEqual(report["summary"]["counts"]["data_error"], 0)
+        self.assertIn("Rescheduled", report["records"][0]["reason"])
+        wrong_team_row = {**rescheduled_row, "home": "Home II"}
+        report = self.evaluate([wrong_team_row])
+        self.assertEqual(report["summary"]["counts"]["data_error"], 1)
+
     def test_stable_ids_support_renames_but_never_swapped_teams(self):
         self.save("one.json", forecast())
         report = self.evaluate([{**fixture(), "home": "New Home Name"}])

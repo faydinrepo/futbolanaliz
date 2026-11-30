@@ -203,9 +203,19 @@ def match_result(snapshot: dict, validated: dict, rows: list[dict]) -> tuple[dic
         candidates = [row for row in candidates if row.get("tff_match_id") == captured["tff_match_id"]]
         basis = "tff_match_id"
     else:
-        candidates = [row for row in candidates if row.get("date") == snapshot["date"]
+        exact_date = [row for row in candidates if row.get("date") == snapshot["date"]
                       and row.get("home") == snapshot["home"] and row.get("away") == snapshot["away"]]
-        basis = "legacy_exact_league_season_date_teams"
+        if exact_date:
+            candidates = exact_date
+            basis = "legacy_exact_league_season_date_teams"
+        else:
+            same_teams = [row for row in candidates
+                          if row.get("home") == snapshot["home"] and row.get("away") == snapshot["away"]
+                          and row.get("date")]
+            snap_day = date.fromisoformat(snapshot["date"])
+            nearby = [row for row in same_teams if abs((date.fromisoformat(row["date"]) - snap_day).days) <= 7]
+            candidates = nearby if len(same_teams) == 1 and len(nearby) == 1 else []
+            basis = "legacy_exact_league_season_teams_rescheduled"
     if not candidates:
         raise ValueError("Fixture not found in the audited result source")
     if len(candidates) != 1:
