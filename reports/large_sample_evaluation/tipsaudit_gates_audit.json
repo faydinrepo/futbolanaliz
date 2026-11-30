@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-11-30T23:48:18.517498",
+  "source_csv": "data/validation/tipsaudit_predictions_2026-11-30.csv",
+  "license": "CC BY 4.0 (tipsaudit/track-record-public)",
+  "gate1_overlap": {
+    "tipsaudit_total_rows": 8124,
+    "tipsaudit_date_min": "2026-06-11T00:00:00+00:00",
+    "tipsaudit_date_max": "2026-11-06T00:30:00+00:00",
+    "target_leagues_total": 617,
+    "void_excluded": 2,
+    "invalid_result_excluded": 0,
+    "nonvoid_valid_target_rows": 615,
+    "overlap_with_seen_615_ids": 615,
+    "post_tuning_unseen_nonvoid": 0,
+    "overlap_with_tuning_seasons_le_2025_26": 0,
+    "matched_seen_615": 615,
+    "matched_post_tuning_unseen": 0,
+    "post_tuning_unseen_date_min": null,
+    "post_tuning_unseen_date_max": null,
+    "schema_note": "GitHub datasets/tipsaudit-predictions-all.csv stopped updating on 2026-11-06 (8,124 rows, 0 post-Nov-6 3-way target rows). Newer data/track-2026-11-30T05-40-01Z.json (9,933 rows, 214 settled post-Nov-6 target rows) omits 3-way pin_close_home/draw/away and pin_open_home/draw/away."
+  },
+  "gate3_quality": {
+    "columns": [
+      "id",
+      "kickoff_utc",
+      "league",
+      "country",
+      "home",
+      "away",
+      "result",
+      "void_reason",
+      "fair_prob_home",
+      "fair_prob_draw",
+      "fair_prob_away",
+      "pin_open_home",
+      "pin_open_draw",
+      "pin_open_away",
+      "pin_close_home",
+      "pin_close_draw",
+      "pin_close_away",
+      "best_soft_home",
+      "best_soft_draw",
+      "best_soft_away",
+      "best_soft_book_home",
+      "best_soft_book_draw",
+      "best_soft_book_away",
+      "prediction_pick",
+      "prediction_odds_taken",
+      "prediction_closing_odds",
+      "prediction_clv_pct",
+      "prediction_won",
+      "market_margin_min_pct",
+      "market_margin_avg_pct",
+      "books_priced",
+      "record_hash",
+      "teams_reversed_after_logging"
+    ],
+    "timestamp_columns": [
+      "kickoff_utc"
+    ],
+    "note": "Dataset stores kickoff_utc; exact closing/opening scrape timestamps are not separately recorded.",
+    "missing_close_odds": 0,
+    "bad_close_overround": 0,
+    "missing_open_odds": 0,
+    "bad_open_overround": 0,
+    "teams_reversed_after_logging": 1,
+    "close_overround_stats": {
+      "n": 615,
+      "min": 1.02235,
+      "p05": 1.02524,
+      "median": 1.03205,
+      "mean": 1.03326,
+      "p95": 1.05174,
+      "max": 1.06618
+    },
+    "open_overround_stats": {
+      "n": 615,
+      "min": 1.03173,
+      "p05": 1.03673,
+      "median": 1.05116,
+      "mean": 1.05189,
+      "p95": 1.06517,
+      "max": 1.10625
+    }
+  },
+  "gate4_matching_by_league": {
+    "Premier League": {
+      "nonvoid_total": 80,
+      "seen_615": 80,
+      "post_tuning_unseen": 0,
+      "matched_seen": 80,
+      "matched_unseen": 0,
+      "unmatched_awaiting_local_score": 0,
+      "unmatched_alias_or_date_gap": 0,
+      "open_valid_matched": 80
+    },
+    "Championship": {
+      "nonvoid_total": 143,
+      "seen_615": 143,
+      "post_tuning_unseen": 0,
+      "matched_seen": 143,
+      "matched_unseen": 0,
+      "unmatched_awaiting_local_score": 0,
+      "unmatched_alias_or_date_gap": 0,
+      "open_valid_matched": 143
+    },
+    "La Liga": {
+      "nonvoid_total": 88,
+      "seen_615": 88,
+      "post_tuning_unseen": 0,
+      "matched_seen": 88,
+      "matched_unseen": 0,
+      "unmatched_awaiting_local_score": 0,
+      "unmatched_alias_or_date_gap": 0,
+      "open_valid_matched": 88
+    },
+    "Serie A": {
+      "nonvoid_total": 90,
+      "seen_615": 90,
+      "post_tuning_unseen": 0,
+      "matched_seen": 90,
+      "matched_unseen": 0,
+      "unmatched_awaiting_local_score": 0,
+      "unmatched_alias_or_date_gap": 0,
+      "open_valid_matched": 90
+    },
+    "Bundesliga": {
+      "nonvoid_total": 72,
+      "seen_615": 72,
+      "post_tuning_unseen": 0,
+      "matched_seen": 72,
+      "matched_unseen": 0,
+      "unmatched_awaiting_local_score": 0,
+      "unmatched_alias_or_date_gap": 0,
+      "open_valid_matched": 72
+    },
+    "Ligue 1": {
+      "nonvoid_total": 72,
+      "seen_615": 72,
+      "post_tuning_unseen": 0,
+      "matched_seen": 72,
+      "matched_unseen": 0,
+      "unmatched_awaiting_local_score": 0,
+      "unmatched_alias_or_date_gap": 0,
+      "open_valid_matched": 72
+    },
+    "Süper Lig": {
+      "nonvoid_total": 70,
+      "seen_615": 70,
+      "post_tuning_unseen": 0,
+      "matched_seen": 70,
+      "matched_unseen": 0,
+      "unmatched_awaiting_local_score": 0,
+      "unmatched_alias_or_date_gap": 0,
+      "open_valid_matched": 70
+    }
+  },
+  "unmatched_records": []
+}
