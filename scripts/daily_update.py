@@ -1,6 +1,7 @@
 """Update eight leagues, publish validated bundles, then settle prematch forecasts.
 
-Run manually after a match day. Network is used only for overdue missing results.
+Run manually after a match day, or daily through log_iddaa_odds.py --update. Network is used for overdue missing
+results and for the official dates and kickoff times of the coming TFF rounds.
 Production goals/context models are maintained; optional research experiments
 are reported separately and are not automatically activated or retrained here.
 """
@@ -23,6 +24,7 @@ from pathlib import Path
 from evaluate_prematch_forecasts import AuditedResults, ISTANBUL, ROOT, TFF, EUROPE, evaluate, write_report as write_settlement
 
 GROUPS = ("europe", "tff_superlig", "tff_1lig")
+UPCOMING_DAYS = 7
 
 
 def now() -> str:
@@ -266,9 +268,9 @@ def current_stamp(stage: Path, spec: dict, stamp: dict | None) -> bool:
 
 
 def refresh_europe(stage: Path, through: date, offline: bool, job: Path, state: dict) -> dict:
-    from fetch_thesportsdb_scores import fetch
+    from fetch_thesportsdb_scores import ACCEPTED, fetch, fetch_moved
     missing = missing_results(stage, "europe", through)
-    result = {"checked": len(missing), "new_results": 0, "errors": [], "offline": offline}
+    result = {"checked": len(missing), "new_results": 0, "moved_dates": 0, "errors": [], "offline": offline}
     path = stage / "data/validation/thesportsdb/rolling_results.json"
     snapshot = read_json(path, {"source": "TheSportsDB free v1 API", "terms_url": "https://www.thesportsdb.com/docs_terms_of_use.php", "results": []})
     identity = lambda row: tuple(row[field] for field in ("competition", "season", "date", "home", "away"))
@@ -277,16 +279,20 @@ def refresh_europe(stage: Path, through: date, offline: bool, job: Path, state: 
         raise ValueError("Duplicate rolling result identities")
     ready = False
     for row in missing:
-        if index.get(identity(row), {}).get("status") == "accepted":
+        if index.get(identity(row), {}).get("status") in ACCEPTED:
             ready = True
             continue
         if offline:
             continue
         try:
             answer = fetch(row)
+            if answer["status"] == "no_event":
+                time.sleep(5)
+                answer = fetch_moved(row, through)
             index[identity(row)] = answer
-            result["new_results"] += answer["status"] == "accepted"
-            ready |= answer["status"] == "accepted"
+            result["new_results"] += answer["status"] in ACCEPTED
+            result["moved_dates"] += answer["status"] == "accepted_moved"
+            ready |= answer["status"] in ACCEPTED
             snapshot["results"] = list(index.values())
             write_json(path, snapshot)
         except Exception as error:
@@ -297,8 +303,43 @@ def refresh_europe(stage: Path, through: date, offline: bool, job: Path, state: 
     return result
 
 
-def refresh_tff(stage: Path, group: str, through: date, offline: bool, job: Path) -> dict:
-    rounds = sorted({int(row["round"]) for row in missing_results(stage, group, through)})
+def upcoming_rounds(root: Path, group: str, through: date) -> list[int]:
+    """TFF rounds with a match in the coming week; during a break, the next round alone."""
+    waiting = sorted((row["date"], int(row["round"])) for row in rows(source_path(root, group))
+                     if row["season"] == "2026-27" and row["date"] > str(through)
+                     and not row["ft_home"] and row.get("quality_flag") != "postponed")
+    horizon = str(through + timedelta(days=UPCOMING_DAYS))
+    return sorted({number for day, number in waiting if day <= horizon} or {number for _, number in waiting[:1]})
+
+
+def check_tff_schedule(root: Path, group: str, through: date) -> dict:
+    """Compare official dates and kickoff times of the coming rounds with the table.
+
+    TFF announces kickoff times shortly before a round, and a forecast needs them.
+    Reading the page first keeps unchanged days free of a rebuild. A failed check is
+    reported but never holds back finished results.
+    """
+    from fetch_tff_1lig import SEASONS, SUPER_SEASONS, fetch, parse_week
+    page = (SUPER_SEASONS if group == "tff_superlig" else SEASONS)["2026-27"][0]
+    schedule = lambda items: {row["tff_match_id"]: tuple(row[field] for field in ("date", "time", "home_id", "away_id")) for row in items}
+    table = [row for row in rows(source_path(root, group)) if row["season"] == "2026-27"]
+    result = {"rounds": upcoming_rounds(root, group, through), "changed": [], "errors": []}
+    for number, week in enumerate(result["rounds"]):
+        if number:
+            time.sleep(1.05)
+        url = f"https://www.tff.org/Default.aspx?pageID={page}&hafta={week}"
+        try:
+            official = schedule(parse_week(fetch(url), "2026-27", week, url, leagues(group)[0]))
+        except Exception as error:
+            result["errors"].append({"round": week, "error": str(error)})
+            continue
+        if official != schedule(row for row in table if int(row["round"]) == week):
+            result["changed"].append(week)
+    return result
+
+
+def refresh_tff(stage: Path, group: str, through: date, offline: bool, job: Path, changed: tuple | list = ()) -> dict:
+    rounds = sorted({int(row["round"]) for row in missing_results(stage, group, through)} | set(changed))
     result = {"rounds_to_check": rounds, "offline": offline}
     if rounds and not offline:
         competition = "superlig" if group == "tff_superlig" else "1lig"
@@ -383,10 +424,11 @@ def update_group(root: Path, group: str, through: date, offline: bool, force: bo
     if not state:
         # Fast path: no network work and every managed production component agrees.
         needed = missing_results(root, group, through)
+        upcoming = check_tff_schedule(root, group, through) if group != "europe" and not offline else None
         specs = component_specs(group)
-        if not force and not needed and all(current_stamp(root, spec, previous.get("components", {}).get(spec["name"])) for spec in specs):
+        if not force and not needed and not (upcoming and upcoming["changed"]) and all(current_stamp(root, spec, previous.get("components", {}).get(spec["name"])) for spec in specs):
             return {"status": "unchanged", "components": previous["components"], "rebuilt": [], "published_files": 0,
-                    "refresh": {"checked": 0, "offline": offline}, **verify_bundle(root, group)}
+                    "refresh": {"checked": 0, "offline": offline, "upcoming": upcoming}, **verify_bundle(root, group)}
         baseline = seed_workspace(root, stage, group)
         for spec in specs:
             for relative in spec["outputs"]:
@@ -394,11 +436,15 @@ def update_group(root: Path, group: str, through: date, offline: bool, force: bo
                     path = job / "originals" / relative
                     path.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(root / relative, path)
-        state = {"through": str(through), "offline": offline, "baseline": baseline,
+        state = {"through": str(through), "offline": offline, "baseline": baseline, "upcoming": upcoming,
                  "components": {}, "refresh_complete": False, "rebuilt": []}
         write_json(job / "job.json", state)
     if not state["refresh_complete"]:
-        state["refresh"] = refresh_europe(stage, through, offline, job, state) if group == "europe" else refresh_tff(stage, group, through, offline, job)
+        if group == "europe":
+            state["refresh"] = refresh_europe(stage, through, offline, job, state)
+        else:
+            upcoming = state.get("upcoming")
+            state["refresh"] = {**refresh_tff(stage, group, through, offline, job, (upcoming or {}).get("changed", ())), "upcoming": upcoming}
         state["refresh_complete"] = True
         write_json(job / "job.json", state)
     for spec in component_specs(group):
@@ -481,11 +527,17 @@ def write_status(report: dict, folder: Path) -> None:
         lines.append(f"- {group}: {item['status']}; yeniden eğitilen: {', '.join(item.get('rebuilt', [])) or 'yok'}; yayımlanan dosya: {item.get('published_files', 0)}")
         if item.get("error"):
             lines.append("  Hata: " + item["error"].replace("\n", " "))
+        upcoming = item.get("refresh", {}).get("upcoming")
+        if upcoming:
+            listed = lambda values: ", ".join(map(str, values)) or "yok"
+            lines.append(f"  Sıradaki hafta denetimi: {listed(upcoming['rounds'])}; tarihi/saati değişen: {listed(upcoming['changed'])}; "
+                         f"okunamayan: {listed(error['round'] for error in upcoming['errors'])}")
     lines += ["", f"Pazar raporu: {report['markets']['status']}", f"Tahmin arşivi değerlendirmesi: {report['settlement']['status']}", "",
         "Mevcut ana gol ve bağlam modelleri güncellenir. Olay/kadro verileri indirilmez; bunların kapsamı ayrıca sınırlıdır. "
         "Uyarlamalı ve ortak araştırma modelleri otomatik yeniden eğitilmez veya etkinleştirilmez; eski veri sürümünde kalanlar JSON raporunda listelenir.",
+        "Avrupa liglerinde listedeki gününde bulunamayan maç tarihsiz de aranır; lig, sezon ve iki takım aynıysa en fazla 3 gün kaymış bitmiş maçın sonucu ve gerçek tarihi alınır.",
         "Yalnız eksik geçmiş sonuçlar sorgulanır; daha önce yayımlanmış skorlara gelen düzeltmeler ve bilinen ertelemelerin yeni durumu otomatik taranmaz.",
-        "Zamanlanmış görev kurulmadı. Hatalı bir grup mevcut dosyalarını değiştirmeden raporlanır; diğer gruplar işlenir.", "",
+        "Hatalı bir grup mevcut dosyalarını değiştirmeden raporlanır; diğer gruplar işlenir.", "",
         "```powershell", "python scripts/daily_update.py", "python scripts/daily_update.py --offline", "```", ""]
     atomic_bytes(folder / "report.md", "\n".join(lines).encode("utf-8"))
 

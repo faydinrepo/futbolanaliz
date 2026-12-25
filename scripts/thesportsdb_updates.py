@@ -5,9 +5,10 @@ from __future__ import annotations
 import hashlib
 import json
 from collections import Counter
+from datetime import date, datetime
 from pathlib import Path
 
-from fetch_thesportsdb_scores import LEAGUES, norm, alias
+from fetch_thesportsdb_scores import ACCEPTED, LEAGUES, MAX_DATE_SHIFT_DAYS, norm, alias
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,9 +18,19 @@ CURRENT_OFFICIAL = ROOT / "data/validation/thesportsdb/official_results_2026-10-
 ROLLING = ROOT / "data/validation/thesportsdb/rolling_results.json"
 
 
+def valid_play_date(item: dict) -> bool:
+    """Same day for a dated lookup; one to three days either way for a moved fixture."""
+    if item["status"] == "accepted":
+        return item["dateEvent"] == item["date"]
+    played = date.fromisoformat(item["dateEvent"])
+    shift = abs((played - date.fromisoformat(item["date"])).days)
+    return (1 <= shift <= MAX_DATE_SHIFT_DAYS and
+            played <= datetime.fromisoformat(item["retrieved_utc"]).date())
+
+
 def apply_rolling_updates(rows: list[dict]) -> dict:
     if not ROLLING.exists():
-        return {"scores_added": 0, "snapshot_sha256": None}
+        return {"scores_added": 0, "dates_moved": 0, "snapshot_sha256": None}
     raw = ROLLING.read_bytes()
     snapshot = json.loads(raw)
     if snapshot.get("terms_url") != "https://www.thesportsdb.com/docs_terms_of_use.php":
@@ -27,17 +38,17 @@ def apply_rolling_updates(rows: list[dict]) -> dict:
     index = {(row["competition"], row["season"], row["date"], row["home"], row["away"]): row
              for row in rows}
     seen = set()
-    added = 0
+    added = moved = 0
     for item in snapshot["results"]:
         key = (item["competition"], item["season"], item["date"], item["home"], item["away"])
         if key in seen or key not in index:
             raise ValueError(f"Duplicate or unmatched rolling fixture: {key}")
         seen.add(key)
-        if item["status"] != "accepted":
+        if item["status"] not in ACCEPTED:
             continue
         league_id, league_name = LEAGUES[item["competition"]]
         if (str(item["idLeague"]) != league_id or item["strLeague"] != league_name or
-                item["strSeason"] != "2026-2027" or item["dateEvent"] != item["date"] or
+                item["strSeason"] != "2026-2027" or not valid_play_date(item) or
                 norm(item["strHomeTeam"]) != norm(alias(item["home"])) or
                 norm(item["strAwayTeam"]) != norm(alias(item["away"])) or
                 item["strStatus"] != "FT" or
@@ -57,8 +68,13 @@ def apply_rolling_updates(rows: list[dict]) -> dict:
         row["score_licence"] = "TheSportsDB_API_terms"
         row["verification"] = "single_api_source"
         added += 1
-    return {"scores_added": added, "snapshot_sha256": hashlib.sha256(raw).hexdigest(),
-            "unresolved": sum(item["status"] != "accepted" for item in snapshot["results"])}
+        if item["dateEvent"] != row["date"]:
+            row.setdefault("source_date", row["date"])
+            row["date"] = item["dateEvent"]
+            row["fixture_date_origin"] = "TheSportsDB"
+            moved += 1
+    return {"scores_added": added, "dates_moved": moved, "snapshot_sha256": hashlib.sha256(raw).hexdigest(),
+            "unresolved": sum(item["status"] not in ACCEPTED for item in snapshot["results"])}
 
 
 def apply_updates(rows: list[dict]) -> dict:

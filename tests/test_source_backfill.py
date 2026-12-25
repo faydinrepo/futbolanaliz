@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from uefa_schedule import enrich_tff_schedule
 from fetch_football_data_org import has_regular_result
-from fetch_thesportsdb_scores import fetch
+from fetch_thesportsdb_scores import fetch, fetch_moved
 from thesportsdb_updates import apply_rolling_updates
 from fixture_kickoffs import verified_kickoff
 
@@ -87,6 +87,65 @@ class SourceBackfillTest(unittest.TestCase):
                 path.write_text(json.dumps(snapshot), encoding="utf-8")
                 with self.assertRaises(ValueError):
                     apply_rolling_updates([row])
+
+    def test_undated_lookup_accepts_only_the_same_finished_fixture_within_three_days(self):
+        row = {"competition": "Serie A", "season": "2026-27", "date": "2026-12-20",
+               "home": "AS Roma", "away": "Juventus FC"}
+        event = {"idEvent": "1", "idLeague": "4332", "strLeague": "Italian Serie A", "strSeason": "2026-2027",
+                 "dateEvent": "2026-12-19", "strHomeTeam": "Roma", "strAwayTeam": "Juventus",
+                 "intHomeScore": "0", "intAwayScore": "3", "strStatus": "FT"}
+        def result(*events, through=date(2026, 12, 24)):
+            with patch("fetch_thesportsdb_scores.urllib.request.urlopen",
+                       return_value=BytesIO(json.dumps({"event": list(events)}).encode())) as opened:
+                answer = fetch_moved(row, through)
+            self.assertNotIn("&d=", opened.call_args.args[0].full_url)
+            return answer
+        moved = result(event)
+        self.assertEqual((moved["status"], moved["date"], moved["dateEvent"], moved["date_shift_days"]),
+                         ("accepted_moved", "2026-12-20", "2026-12-19", -1))
+        self.assertEqual(result({**event, "dateEvent": "2026-12-20"})["status"], "accepted")
+        self.assertEqual(result({**event, "dateEvent": "2026-12-23"})["status"], "accepted_moved")
+        self.assertEqual(result({**event, "dateEvent": "2026-12-24"})["status"], "date_shift_too_large")
+        self.assertEqual(result({**event, "dateEvent": "2026-12-22"}, through=date(2026, 12, 21))["status"], "not_final")
+        self.assertEqual(result({**event, "strStatus": "NS"})["status"], "not_final")
+        # The return fixture, a cup tie and another season are different matches.
+        self.assertEqual(result({**event, "strHomeTeam": "Juventus", "strAwayTeam": "Roma"})["status"], "no_event")
+        self.assertEqual(result({**event, "idLeague": "4506", "strLeague": "Coppa Italia"})["status"], "no_event")
+        self.assertEqual(result({**event, "strSeason": "2025-2026"})["status"], "no_event")
+        self.assertEqual(result(event, {**event, "idLeague": "4506", "strLeague": "Coppa Italia"})["status"],
+                         "accepted_moved")
+        self.assertEqual(result(event, event)["status"], "ambiguous_response")
+
+    def test_moved_result_corrects_the_date_and_keeps_the_original(self):
+        def row():
+            return {"competition": "Serie A", "season": "2026-27", "date": "2026-12-20", "source_date": "2026-12-20",
+                    "home": "AS Roma", "away": "Juventus FC", "ft_home": "", "ft_away": "",
+                    "fixture_date_origin": "OpenFootball"}
+        event = {"competition": "Serie A", "season": "2026-27", "date": "2026-12-20", "home": "AS Roma",
+                 "away": "Juventus FC", "status": "accepted_moved", "idLeague": "4332", "strLeague": "Italian Serie A",
+                 "strSeason": "2026-2027", "dateEvent": "2026-12-19", "strHomeTeam": "Roma",
+                 "strAwayTeam": "Juventus", "intHomeScore": "0", "intAwayScore": "3", "strStatus": "FT",
+                 "retrieved_utc": "2026-12-25T08:00:00+00:00"}
+        with tempfile.TemporaryDirectory(dir=ROOT) as directory:
+            path = Path(directory) / "rolling.json"
+            def apply(item, target):
+                path.write_text(json.dumps({"terms_url": "https://www.thesportsdb.com/docs_terms_of_use.php",
+                                            "results": [item]}), encoding="utf-8")
+                with patch("thesportsdb_updates.ROLLING", path):
+                    return apply_rolling_updates([target])
+            target = row()
+            report = apply(event, target)
+            self.assertEqual((report["scores_added"], report["dates_moved"], report["unresolved"]), (1, 1, 0))
+            self.assertEqual((target["date"], target["source_date"], target["fixture_date_origin"]),
+                             ("2026-12-19", "2026-12-20", "TheSportsDB"))
+            self.assertEqual((target["ft_home"], target["ft_away"]), ("0", "3"))
+            for change in ({"dateEvent": "2026-12-24"}, {"dateEvent": "2026-12-20"}, {"status": "accepted"},
+                           {"strAwayTeam": "Lazio"}, {"retrieved_utc": "2026-12-18T08:00:00+00:00"}):
+                with self.assertRaises(ValueError, msg=str(change)):
+                    apply({**event, **change}, row())
+            ignored = row()
+            self.assertEqual(apply({**event, "status": "date_shift_too_large"}, ignored)["scores_added"], 0)
+            self.assertEqual((ignored["date"], ignored["ft_home"]), ("2026-12-20", ""))
 
     def test_only_finished_regular_api_score_is_usable(self):
         base = {"score": {"duration": "REGULAR", "fullTime": {"home": 0, "away": 0}}}

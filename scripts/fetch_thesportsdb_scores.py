@@ -15,7 +15,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 
@@ -23,6 +23,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data/matches_curated.csv"
 OUTPUT = ROOT / "data/validation/thesportsdb/scores_2026-10-25.json"
 BASE = "https://www.thesportsdb.com/api/v1/json/123/searchevents.php"
+# Broadcasters move weekend fixtures after the source calendar is published.
+MAX_DATE_SHIFT_DAYS = 3
+ACCEPTED = ("accepted", "accepted_moved")
+EVENT_FIELDS = ("idEvent", "idLeague", "strLeague", "strSeason", "dateEvent", "strHomeTeam", "strAwayTeam",
+                "intHomeScore", "intAwayScore", "strStatus", "strTimestamp", "strTime")
 LEAGUES = {
     "Championship": ("4329", "English League Championship"),
     "Premier League": ("4328", "English Premier League"),
@@ -89,9 +94,9 @@ def missing() -> list[dict]:
             not row["ft_home"]]
 
 
-def fetch(row: dict) -> dict:
+def search(row: dict, **extra: str) -> tuple[str, bytes]:
     home, away = alias(row["home"]), alias(row["away"])
-    params = urllib.parse.urlencode({"e": f"{home} vs {away}", "s": "2026-2027", "d": row["date"]})
+    params = urllib.parse.urlencode({"e": f"{home} vs {away}", "s": "2026-2027", **extra})
     url = f"{BASE}?{params}"
     for attempt in range(12):
         try:
@@ -106,32 +111,74 @@ def fetch(row: dict) -> dict:
                 time.sleep(65)
             else:
                 time.sleep(5 * (attempt + 1))
-    body = json.loads(raw)
-    matches = body.get("event") or []
-    result = {"competition": row["competition"], "season": row["season"],
-              "date": row["date"], "home": row["home"], "away": row["away"],
-              "api_url": url, "response_sha256": hashlib.sha256(raw).hexdigest(),
-              "retrieved_utc": datetime.now(timezone.utc).isoformat(), "status": "no_event"}
+    return url, raw
+
+
+def same_fixture(event: dict, row: dict) -> bool:
+    """League, season and both clubs in the same home/away order; the date is checked separately."""
+    league_id, league_name = LEAGUES[row["competition"]]
+    return (str(event.get("idLeague")) == league_id and event.get("strLeague") == league_name and
+            event.get("strSeason") == "2026-2027" and
+            norm(event.get("strHomeTeam") or "") == norm(alias(row["home"])) and
+            norm(event.get("strAwayTeam") or "") == norm(alias(row["away"])))
+
+
+def has_final_score(event: dict) -> bool:
+    return (event.get("strStatus") == "FT" and
+            str(event.get("intHomeScore") if event.get("intHomeScore") is not None else "").isdecimal() and
+            str(event.get("intAwayScore") if event.get("intAwayScore") is not None else "").isdecimal())
+
+
+def empty_result(row: dict, url: str, raw: bytes) -> dict:
+    return {"competition": row["competition"], "season": row["season"],
+            "date": row["date"], "home": row["home"], "away": row["away"],
+            "api_url": url, "response_sha256": hashlib.sha256(raw).hexdigest(),
+            "retrieved_utc": datetime.now(timezone.utc).isoformat(), "status": "no_event"}
+
+
+def fetch(row: dict) -> dict:
+    url, raw = search(row, d=row["date"])
+    matches = json.loads(raw).get("event") or []
+    result = empty_result(row, url, raw)
     if len(matches) != 1:
         result["status"] = "ambiguous_response" if matches else "no_event"
         return result
     event = matches[0]
-    result.update({key: event.get(key) for key in ("idEvent", "idLeague", "strLeague", "strSeason",
-                                                 "dateEvent", "strHomeTeam", "strAwayTeam",
-                                                 "intHomeScore", "intAwayScore", "strStatus",
-                                                 "strTimestamp", "strTime")})
-    league_id, league_name = LEAGUES[row["competition"]]
-    if (str(event.get("idLeague")) != league_id or event.get("strLeague") != league_name or
-            event.get("strSeason") != "2026-2027" or event.get("dateEvent") != row["date"] or
-            norm(event.get("strHomeTeam") or "") != norm(home) or
-            norm(event.get("strAwayTeam") or "") != norm(away)):
+    result.update({key: event.get(key) for key in EVENT_FIELDS})
+    if not same_fixture(event, row) or event.get("dateEvent") != row["date"]:
         result["status"] = "identity_mismatch"
-    elif (event.get("strStatus") == "FT" and
-          str(event.get("intHomeScore") if event.get("intHomeScore") is not None else "").isdecimal() and
-          str(event.get("intAwayScore") if event.get("intAwayScore") is not None else "").isdecimal()):
-        result["status"] = "accepted"
     else:
+        result["status"] = "accepted" if has_final_score(event) else "not_final"
+    return result
+
+
+def fetch_moved(row: dict, through: date) -> dict:
+    """Look a fixture up without its date, after the dated lookup found nothing.
+
+    A home/away pairing occurs once per league season, so league, season and both
+    clubs identify the match. A final score is accepted only when the match was
+    played by `through` and at most three days from its listed date.
+    """
+    url, raw = search(row)
+    matches = [event for event in json.loads(raw).get("event") or [] if same_fixture(event, row)]
+    result = empty_result(row, url, raw)
+    if len(matches) != 1:
+        result["status"] = "ambiguous_response" if matches else "no_event"
+        return result
+    event = matches[0]
+    result.update({key: event.get(key) for key in EVENT_FIELDS})
+    if not event.get("dateEvent"):
+        result["status"] = "identity_mismatch"
+        return result
+    played = date.fromisoformat(event["dateEvent"])
+    shift = (played - date.fromisoformat(row["date"])).days
+    result["date_shift_days"] = shift
+    if abs(shift) > MAX_DATE_SHIFT_DAYS:
+        result["status"] = "date_shift_too_large"
+    elif played > through or not has_final_score(event):
         result["status"] = "not_final"
+    else:
+        result["status"] = "accepted_moved" if shift else "accepted"
     return result
 
 

@@ -208,6 +208,18 @@ class DailyUpdateTest(unittest.TestCase):
         self.assertEqual(update.read_json(self.root / "data/validation/thesportsdb/rolling_results.json")["results"], [answer])
         execute.assert_called_once()
 
+    def test_europe_looks_for_a_moved_date_only_when_the_dated_lookup_is_empty(self):
+        self.table("europe", [self.row(), self.row(home="Other")])
+        dated = [{**self.row(), "status": "accepted"}, {**self.row(home="Other"), "status": "no_event"}]
+        moved = {**self.row(home="Other"), "status": "accepted_moved"}
+        with patch("fetch_thesportsdb_scores.fetch", side_effect=dated), \
+                patch("fetch_thesportsdb_scores.fetch_moved", return_value=moved) as undated, \
+                patch.object(update.time, "sleep"), patch.object(update, "execute"):
+            result = update.refresh_europe(self.root, date(2026, 10, 2), False, self.job, {})
+        undated.assert_called_once()
+        self.assertEqual((undated.call_args.args[0]["home"], undated.call_args.args[1]), ("Other", date(2026, 10, 2)))
+        self.assertEqual((result["new_results"], result["moved_dates"]), (2, 1))
+
     def test_offline_refresh_uses_cached_accepted_results_without_network(self):
         self.table("europe", [self.row(), self.row(home="Other")])
         update.write_json(self.root / "data/validation/thesportsdb/rolling_results.json",
@@ -217,6 +229,66 @@ class DailyUpdateTest(unittest.TestCase):
         fetch.assert_not_called()
         execute.assert_called_once()
         self.assertEqual(result["new_results"], 0)
+
+    def tff_row(self, number, **changes):
+        return self.row(**{"competition": "Süper Lig", "round": "17", "date": "2027-01-17", "time": "", "tff_match_id": str(number),
+                           "home_id": f"h{number}", "away_id": f"a{number}", **changes})
+
+    def check_schedule(self, official):
+        with patch("fetch_tff_1lig.fetch", return_value=b"page") as fetch, \
+                patch("fetch_tff_1lig.parse_week", side_effect=official) as parse, patch.object(update.time, "sleep"):
+            return update.check_tff_schedule(self.root, "tff_superlig", date(2027, 1, 12)), fetch, parse
+
+    def test_upcoming_rounds_cover_the_week_and_fall_back_to_the_next_round(self):
+        self.table("tff_superlig", [self.tff_row(1, round="16", date="2026-12-20", ft_home="1", ft_away="0"),
+                   self.tff_row(2), self.tff_row(3, round="18", date="2027-01-20"), self.tff_row(4, round="19", date="2027-01-31"),
+                   self.tff_row(5, round="9", date="2027-01-14", quality_flag="postponed")])
+        rounds = lambda *day: update.upcoming_rounds(self.root, "tff_superlig", date(*day))
+        self.assertEqual(rounds(2026, 12, 24), [17])
+        self.assertEqual(rounds(2027, 1, 13), [17, 18])
+        self.assertEqual(rounds(2027, 1, 20), [19])
+        self.assertEqual(rounds(2027, 2, 1), [])
+
+    def test_schedule_check_reports_only_changed_dates_and_times(self):
+        self.table("tff_superlig", [self.tff_row(1), self.tff_row(2)])
+        same = [self.tff_row(1), self.tff_row(2)]
+        result, fetch, parse = self.check_schedule([same])
+        self.assertEqual(result, {"rounds": [17], "changed": [], "errors": []})
+        self.assertIn("pageID=198&hafta=17", fetch.call_args.args[0])
+        self.assertEqual(parse.call_args.args[4], "Süper Lig")
+        for official in ([self.tff_row(1, time="19:00"), same[1]], [self.tff_row(1, date="2027-01-16"), same[1]], same[:1]):
+            self.assertEqual(self.check_schedule([official])[0]["changed"], [17])
+
+    def test_unreadable_schedule_is_reported_without_raising(self):
+        self.table("tff_superlig", [self.tff_row(1)])
+        result = self.check_schedule(ValueError("format changed"))[0]
+        self.assertEqual((result["changed"], result["errors"]), ([], [{"round": 17, "error": "format changed"}]))
+
+    def test_group_is_rebuilt_only_when_the_schedule_changed(self):
+        self.table("tff_superlig", [self.tff_row(1)])
+        def run(changed, offline=False):
+            answer = {"rounds": [17], "changed": changed, "errors": []}
+            with patch.object(update, "check_tff_schedule", return_value=answer) as check, \
+                    patch.object(update, "component_specs", return_value=[]), patch.object(update, "verify_bundle", return_value={}), \
+                    patch.object(update, "seed_workspace", return_value={}), patch.object(update, "publish", return_value=1), \
+                    patch.object(update, "refresh_tff", return_value={}) as refresh:
+                job = self.base / f"job-{changed}-{offline}"
+                result = update.update_group(self.root, "tff_superlig", date(2027, 1, 12), offline, False, job, {"components": {}})
+            return result, refresh, check
+        result, refresh, _ = run([])
+        self.assertEqual((result["status"], result["refresh"]["upcoming"]["rounds"]), ("unchanged", [17]))
+        refresh.assert_not_called()
+        result, refresh, _ = run([17])
+        self.assertEqual(result["status"], "updated")
+        self.assertEqual(refresh.call_args.args[5], [17])
+        run([], offline=True)[2].assert_not_called()
+
+    def test_tff_refreshes_due_and_changed_rounds_once(self):
+        self.table("tff_1lig", [self.row(competition="Türkiye 1. Lig", round="7")])
+        with patch.object(update, "execute") as execute:
+            result = update.refresh_tff(self.root, "tff_1lig", date(2026, 10, 2), False, self.job, [7, 8])
+        self.assertEqual(result["rounds_to_check"], [7, 8])
+        self.assertEqual(execute.call_count, 3)
 
     def test_tff_only_refreshes_due_rounds_and_then_audits(self):
         self.table("tff_1lig", [self.row(competition="Türkiye 1. Lig", round="7"),
