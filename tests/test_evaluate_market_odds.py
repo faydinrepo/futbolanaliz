@@ -2,6 +2,7 @@
 
 import json
 import math
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -11,13 +12,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from dashboard import load_market_odds_summary
 from evaluate_market_odds import (
     evaluate_odds_archive,
     find_matching_forecast,
     format_markdown_report,
     load_forecast_index,
 )
-from market_odds import compare_odds, load_odds, market_probabilities
+from market_odds import compare_odds, is_model_derived, load_odds, market_probabilities
 from record_market_odds import (
     create_odds_snapshot,
     fixture_slug,
@@ -153,6 +155,60 @@ class MarketOddsEvaluationTest(unittest.TestCase):
         self.assertIn("Piyasa Oranları ve Model Karşılaştırma Raporu", md)
         self.assertIn("Premier League", md)
         self.assertIn("Team A - Team B", md)
+
+
+class ModelDerivedOddsTest(unittest.TestCase):
+    """Prices computed from our own forecast must never count as bookmaker odds."""
+
+    def setUp(self):
+        self.temp_dir = tempfile.TemporaryDirectory()
+        self.temp_path = Path(self.temp_dir.name)
+        self.addCleanup(self.temp_dir.cleanup)
+        self.odds = {
+            "league": "Premier League", "home": "Team A", "away": "Team B", "date": "2026-10-31",
+            "source_url": "https://www.iddaa.com/program/futbol",
+            "captured_at": "2026-10-30T11:00:00+03:00",
+            "markets": {"result": {"1": 2.10, "X": 3.20, "2": 3.40}},
+        }
+
+    def test_archived_prices_are_labelled_or_carry_a_provider_event(self):
+        for path in (ROOT / "data/market_odds").glob("*.json"):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            self.assertTrue(is_model_derived(data) or data.get("event_id"), path.name)
+
+    def test_loader_rejects_model_derived_prices(self):
+        path = self.temp_path / "odds.json"
+        args = (path, "Premier League", "Team A", "Team B", date(2026, 10, 31))
+        path.write_text(json.dumps(self.odds), encoding="utf-8")
+        load_odds(*args, allow_historical=True)
+        path.write_text(json.dumps({**self.odds, "provenance": "model_derived"}), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "not bookmaker odds"):
+            load_odds(*args, allow_historical=True)
+
+    def test_evaluation_excludes_model_derived_prices(self):
+        odds_dir, forecasts_dir = self.temp_path / "odds", self.temp_path / "forecasts"
+        odds_dir.mkdir()
+        forecasts_dir.mkdir()
+        (odds_dir / "o1.json").write_text(
+            json.dumps({**self.odds, "provenance": "model_derived"}), encoding="utf-8")
+        report = evaluate_odds_archive(odds_dir, forecasts_dir)
+        self.assertEqual((report["matched_fixtures"], report["excluded_model_derived"]), (0, 1))
+        self.assertEqual(report["overround_summary_by_market"], {})
+
+    def test_dashboard_only_shows_bookmaker_reports(self):
+        report = self.temp_path / "reports/market_odds/odds_comparison_report.json"
+        report.parent.mkdir(parents=True)
+        for provenance, shown in (("bookmaker", True), ("model_derived", False), (None, False)):
+            report.write_text(json.dumps({"odds_provenance": provenance, "matched_fixtures": 1}), encoding="utf-8")
+            self.assertEqual(load_market_odds_summary(self.temp_path) is not None, shown, provenance)
+
+    def test_bulk_archive_command_is_disabled(self):
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/record_market_odds.py"), "--archive-all-prematch",
+             "--out-dir", str(self.temp_path / "out")], capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("disabled", result.stderr)
+        self.assertFalse((self.temp_path / "out").exists())
 
 
 if __name__ == "__main__":

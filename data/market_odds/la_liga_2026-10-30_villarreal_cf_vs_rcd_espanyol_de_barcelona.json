@@ -1,4 +1,8 @@
 {
+  "provenance": "model_derived",
+  "provenance_note": "GERÇEK İDDAA ORANI DEĞİLDİR. Fiyatlar projenin kendi tahminine sabit marj eklenerek hesaplandı (1X2 %11,5; 2.5 Alt/Üst %8,0; KG %8,5). source_url ve captured_at gerçek bir çekimi göstermez. Düzeltme: 2026-12-25.",
+  "derived_from_forecast": "20fd587e912346e78f65e2c012ac5a07.json",
+  "derived_from_model": "daily_shrunk_score_mixture_v1",
   "league": "La Liga",
   "home": "Villarreal CF",
   "away": "RCD Espanyol de Barcelona",

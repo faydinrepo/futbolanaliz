@@ -21,6 +21,14 @@ BTTS = {"yes": lambda h, a: h > 0 and a > 0,
         "no": lambda h, a: h == 0 or a == 0}
 
 
+MODEL_DERIVED = "model_derived"
+
+
+def is_model_derived(data: dict) -> bool:
+    """True for prices computed from this project's own forecast, not read from a bookmaker."""
+    return data.get("provenance") == MODEL_DERIVED
+
+
 def devig_probabilities(offered_odds: dict[str, float], method: str = "proportional") -> tuple[dict[str, float], float]:
     """Remove bookmaker overround using proportional, power, or Shin (1993) devigging."""
     valid = {k: float(v) for k, v in offered_odds.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v) and v > 1.0}
@@ -131,6 +139,8 @@ def validate_odds(data: dict, league: str, home: str, away: str, match_date: dat
                   kickoff: datetime | None = None, now: datetime | None = None,
                   allow_historical: bool = False) -> dict:
     """Validate in memory before any durable file is replaced."""
+    if is_model_derived(data):
+        raise ValueError("Model-derived prices are not bookmaker odds")
     if (data.get("league"), data.get("home"), data.get("away"), data.get("date")) != (
             league, home, away, str(match_date)):
         raise ValueError("Odds do not match the selected fixture")

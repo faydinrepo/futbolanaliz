@@ -175,6 +175,8 @@ def validate_single_bet_safety(
             f"Yalancı Banko Tuzağı: Düşük oran ({odds:.2f}) için gereken başabaş (%{be_p*100:.1f}), "
             f"model olasılığının (%{model_p*100:.1f}) çok üzerinde; iddaa komisyon tuzağı (EV: %{ev_pct:+.1f})."
         )
+    elif ev_pct < 0:
+        reasons.append(f"Negatif beklenen getiri (EV: %{ev_pct:+.1f}): oran, model olasılığını karşılamıyor.")
 
     # 2. Clean sheet trap on atomic BTTS
     if market == "both_teams_score" and selection == "yes":

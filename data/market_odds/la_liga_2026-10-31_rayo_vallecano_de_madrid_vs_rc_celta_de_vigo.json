@@ -1,4 +1,8 @@
 {
+  "provenance": "model_derived",
+  "provenance_note": "GERÇEK İDDAA ORANI DEĞİLDİR. Fiyatlar projenin kendi tahminine sabit marj eklenerek hesaplandı (1X2 %11,5; 2.5 Alt/Üst %8,0; KG %8,5). source_url ve captured_at gerçek bir çekimi göstermez. Düzeltme: 2026-12-25.",
+  "derived_from_forecast": "30fd1179df21461ba7ae727286f0e5af.json",
+  "derived_from_model": "joint_regularized_poisson_laplace_selected_v1",
   "league": "La Liga",
   "home": "Rayo Vallecano de Madrid",
   "away": "RC Celta de Vigo",

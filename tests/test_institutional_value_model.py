@@ -40,8 +40,10 @@ class InstitutionalValueModelTest(unittest.TestCase):
         self.assertIn("TUZAK ORAN", audit["verdict_badge"])
 
     def test_value_detection_approves_positive_edge_with_stake(self):
-        # Positive EV selection: odds 2.20, model says 54%, fair market says 46%
-        audit = evaluate_market_selection("over", odds=2.20, model_prob=0.54, fair_market_prob=0.46)
+        # Positive EV selection: odds 2.20, model says 54%, fair market says 46%.
+        # Stakes require evidence that the model beats the market.
+        audit = evaluate_market_selection("over", odds=2.20, model_prob=0.54, fair_market_prob=0.46,
+                                          stake_allowed=True)
         self.assertEqual(audit["verdict"], "VALUE")
         self.assertGreater(audit["expected_value"], 0.05)
         self.assertGreater(audit["quarter_kelly_stake_pct"], 0.5)

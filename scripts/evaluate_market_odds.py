@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from market_odds import compare_odds, load_odds, market_probabilities
+from market_odds import compare_odds, is_model_derived, load_odds
 
 ISTANBUL = ZoneInfo("Europe/Istanbul")
 
@@ -76,6 +76,7 @@ def evaluate_odds_archive(
 
     evaluations = []
     missing_forecasts = []
+    excluded_model_derived = 0
     league_overrounds = defaultdict(lambda: defaultdict(list))
     market_overrounds = defaultdict(list)
     edge_distribution = {
@@ -89,6 +90,9 @@ def evaluate_odds_archive(
         try:
             raw = json.loads(path.read_text(encoding="utf-8"))
         except Exception:
+            continue
+        if is_model_derived(raw):
+            excluded_model_derived += 1
             continue
 
         f_path, f_data = find_matching_forecast(raw, forecast_index, preferred_model)
@@ -182,6 +186,8 @@ def evaluate_odds_archive(
 
     return {
         "schema_version": 1,
+        "odds_provenance": "bookmaker",
+        "excluded_model_derived": excluded_model_derived,
         "evaluated_at": datetime.now(ISTANBUL).isoformat(),
         "total_odds_files": len(odds_files),
         "matched_fixtures": len(evaluations),
@@ -297,8 +303,11 @@ def main() -> None:
     parser.add_argument("--out-dir", type=Path, default=ROOT / "reports" / "market_odds")
     args = parser.parse_args()
 
-    args.out_dir.mkdir(parents=True, exist_ok=True)
     result = evaluate_odds_archive(args.odds_dir, args.forecasts_dir, preferred_model=args.model)
+    if not result["matched_fixtures"]:
+        sys.exit(f"Tahminle eşleşen gerçek oran kaydı yok ({result['excluded_model_derived']} modelden türetilmiş kayıt "
+                 "hariç tutuldu); rapor yazılmadı.")
+    args.out_dir.mkdir(parents=True, exist_ok=True)
 
     json_path = args.out_dir / "odds_comparison_report.json"
     md_path = args.out_dir / "odds_comparison_report.md"

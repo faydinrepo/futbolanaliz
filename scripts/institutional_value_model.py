@@ -5,7 +5,9 @@ Implements the 4 core pillars of institutional sports betting:
 2. Bookmaker margin stripping (De-vigging) to extract true market fair probabilities.
 3. Strict Expected Value (+EV) filtering: Edge = P_model - P_fair >= 3.5%, EV >= +4%.
    ZERO negative-EV bets are ever approved, permanently eliminating the "Banko Fallacy".
-4. Fractional Kelly staking (Quarter-Kelly, 0.5% - 2.5% bankroll allocation) for proper risk management.
+4. Fractional Kelly staking (Quarter-Kelly, 0.5% - 2.5% bankroll allocation), shown only when the
+   model has passed the pre-registered test against the market. Until then a gap between model and
+   market is reported as unverified and carries no stake.
 """
 
 from __future__ import annotations
@@ -35,6 +37,36 @@ from train_goal_model import calibrated_score_probabilities, outcome_index
 
 ISTANBUL = ZoneInfo("Europe/Istanbul")
 LATEST_ODDS_DIR = ROOT / "data" / "market_odds" / "latest"
+EDGE_EVIDENCE_PATH = ROOT / "reports" / "large_sample_evaluation" / "tipsaudit_summary.json"
+
+
+def load_edge_evidence(path: Path = EDGE_EVIDENCE_PATH) -> dict[str, Any]:
+    """Apply PRE_REGISTRATION_DECISION_RULE.md section 5 before any stake is shown.
+
+    Stakes need a supported retrospective test (CI upper bound < 0) and a supported
+    prospective replication. Missing or unreadable evidence counts as unsupported.
+    """
+    try:
+        summary = json.loads(path.read_text(encoding="utf-8"))
+        test = summary["paired_615"]["v1_vs_shin_ll"]
+        delta, low, high = (float(test[key]) for key in ("delta", "ci_low", "ci_high"))
+        matches = int(test["n"])
+        prospective = float(summary.get("prospective_replication", {}).get("ci_high", math.inf))
+        price_clv = summary.get("clv_open_to_close", {}).get("v1_all_615", {}).get("mean_price_clv_pos_edge")
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return {"stake_allowed": False, "ci_high": None,
+                "reason": "Modelin piyasaya karşı ön kayıtlı test sonucu okunamadı; kasa payı gösterilmez."}
+    measured = (f"{matches} maçlık ön kayıtlı testte v1 kulüp modeli eksi piyasa log-loss farkı {delta:+.5f} "
+                f"(%95 GA [{low:+.5f}, {high:+.5f}]; modelin üstünlüğü için üst sınır sıfırın altında olmalı)")
+    if price_clv is not None:
+        measured += f"; modelin en az 3 puan yüksek gördüğü seçimlerde ortalama fiyat CLV'si %{price_clv * 100:+.1f}"
+    if not high < 0:
+        reason = f"{measured}. Model testi geçemedi; kasa payı gösterilmez."
+    elif not prospective < 0:
+        reason = f"{measured}. İleriye dönük tekrar testi henüz geçilmedi; kasa payı gösterilmez."
+    else:
+        reason = f"{measured}. Geriye ve ileriye dönük testler geçildi."
+    return {"stake_allowed": high < 0 and prospective < 0, "ci_high": high, "reason": reason}
 
 
 def calculate_devigged_fair_probs(offered_odds: dict[str, float], method: str = "proportional") -> tuple[dict[str, float], float]:
@@ -125,8 +157,12 @@ def evaluate_market_selection(
     market_name: str = "",
     opposite_model_prob: float | None = None,
     total_expected_goals: float | None = None,
+    stake_allowed: bool = False,
 ) -> dict[str, Any]:
-    """Mathematically audit a single betting selection for value, trap status, or pass."""
+    """Mathematically audit a single betting selection for value, trap status, or pass.
+
+    Without stake_allowed (see load_edge_evidence) a large gap is UNVERIFIED_EDGE, never VALUE.
+    """
     break_even_prob = round(1.0 / odds, 4)
     edge = round(model_prob - fair_market_prob, 4)
     expected_value = round((model_prob * odds) - 1.0, 4)
@@ -166,6 +202,12 @@ def evaluate_market_selection(
         stake_pct = 0.0
         reason = minority_trap_reason
     # 2. High value edge: Edge >= +3.5% and EV >= +4%
+    elif edge >= 0.035 and expected_value >= 0.04 and not stake_allowed:
+        verdict = "UNVERIFIED_EDGE"
+        verdict_badge = "🔬 DOĞRULANMAMIŞ MODEL FARKI"
+        stake_pct = 0.0
+        reason = (f"Model piyasa adil olasılığından (%{fair_market_prob*100:.1f}) {edge*100:.1f} puan yüksek hesaplıyor; "
+                  f"modelin bu farklarda haklı çıktığı doğrulanmadı.")
     elif edge >= 0.035 and expected_value >= 0.04:
         verdict = "VALUE"
         verdict_badge = "💎 +EV DEĞERLİ BAHİS"
@@ -276,6 +318,7 @@ def analyze_fixture_institutional(
 
     # 5. Ingest live market odds
     odds_data = find_odds_snapshot(comp, home, away, match_date, kickoff_dt)
+    evidence = load_edge_evidence()
 
     audited_markets = {}
     value_opportunities = []
@@ -312,10 +355,11 @@ def analyze_fixture_institutional(
                     market_name=m_name,
                     opposite_model_prob=p_opp,
                     total_expected_goals=tx,
+                    stake_allowed=evidence["stake_allowed"],
                 )
                 selections_eval[sel] = sel_audit
 
-                if sel_audit["verdict"] == "VALUE":
+                if sel_audit["verdict"] in ("VALUE", "UNVERIFIED_EDGE"):
                     value_opportunities.append({
                         "market": m_name,
                         "selection": sel,
@@ -430,13 +474,14 @@ def run_institutional_bulletin(target_date: str) -> Path:
             })
 
     if all_values:
+        lines.extend([f"> **Kanıt durumu:** {load_edge_evidence()['reason']}", ""])
         lines.append("| Maç | Lig | Bahis / Seçim | Oran | Model % | Piyasa Adil % | Edge (+Fark) | EV (Beklenen Değer) | Kasa Payı (Kelly) |")
         lines.append("| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |")
         for v in all_values:
             lines.append(
                 f"| **{v['match']}** | {v['comp']} | `{v['market']}: {v['selection']}` | **{v['odds']:.2f}** | "
                 f"%{v['model_prob']*100:.1f} | %{v['fair_prob']*100:.1f} | **+%{v['edge']*100:.1f}** | "
-                f"**+%{v['ev']*100:.1f}** | **%{v['stake']:.1f}** |"
+                f"**+%{v['ev']*100:.1f}** | {'**%' + format(v['stake'], '.1f') + '**' if v['stake'] else '—'} |"
             )
         lines.append("")
         lines.append("> [!TIP]")

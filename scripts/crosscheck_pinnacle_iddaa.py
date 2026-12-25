@@ -2,12 +2,17 @@
 
 import csv
 import json
+import sys
 from pathlib import Path
+
+from market_odds import is_model_derived
 
 local_odds = {}
 for p in Path("data/market_odds").glob("*.json"):
     try:
         d = json.loads(p.read_text(encoding="utf-8"))
+        if is_model_derived(d):
+            continue
         h = d["home"].strip().lower()
         a = d["away"].strip().lower()
         dt = d["date"]
@@ -18,6 +23,9 @@ for p in Path("data/market_odds").glob("*.json"):
         pass
 
 print(f"Yüklü yerel İddaa maç sayısı: {len(local_odds)}")
+
+if not local_odds:
+    sys.exit("Gerçek İddaa kaydı yok (modelden türetilmiş kayıtlar hariç tutulur).")
 
 tips_path = Path("data/validation/tipsaudit_predictions_all.csv")
 matched = []

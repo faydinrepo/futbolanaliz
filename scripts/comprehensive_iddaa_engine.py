@@ -8,7 +8,7 @@ Outputs:
 - Calibrated xG projections
 - True Probabilities & Fair Odds (1/P)
 - Market Reference Odds & Expected Value (EV = P * Odds - 1)
-- Market Tags: [BANKO], [DEĞERLİ / VALUE], [SÜRPRİZ], [VETO / TUZAK]
+- Market Tags: [BANKO], [DEĞERLİ / VALUE], [SÜRPRİZ], [TUZAK] (likely but negative EV), [VETO]
 - High-probability and high-EV slip recommendations
 """
 
@@ -424,8 +424,8 @@ def extract_betting_markets(grid: np.ndarray, ref_odds: dict[str, float] = None)
                 
                 # Tagging logic
                 tag = "NÖTR"
-                if prob >= 0.70 and ev > -0.05:
-                    tag = "BANKO"
+                if prob >= 0.70:
+                    tag = "BANKO" if ev >= 0.0 else "TUZAK"
                 elif ev >= 0.08:
                     if ref_price >= 2.50:
                         tag = "SÜRPRİZ"

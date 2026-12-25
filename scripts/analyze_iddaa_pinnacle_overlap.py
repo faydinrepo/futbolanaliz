@@ -7,9 +7,12 @@ from __future__ import annotations
 
 import csv
 import json
+import sys
 from pathlib import Path
 import numpy as np
 import scipy.optimize as opt
+
+from market_odds import is_model_derived
 
 def shin_devig(o_home: float, o_draw: float, o_away: float) -> tuple[np.ndarray, float]:
     odds = np.array([o_home, o_draw, o_away], dtype=float)
@@ -32,6 +35,8 @@ def main():
     for p in Path("data/market_odds").glob("*.json"):
         try:
             d = json.loads(p.read_text(encoding="utf-8"))
+            if is_model_derived(d):
+                continue
             h = d["home"].strip().lower()
             a = d["away"].strip().lower()
             dt = d["date"]
@@ -40,6 +45,9 @@ def main():
                 local_odds[(dt, h, a)] = (m, p.name)
         except Exception:
             pass
+
+    if not local_odds:
+        sys.exit("data/market_odds içinde gerçek İddaa kaydı yok (modelden türetilmiş kayıtlar hariç tutulur).")
 
     GENERIC = {
         'fc', 'fk', 'sc', 'cf', 'as', 'ss', 'ac', 'sk', 'afc', '1.', '2.', 'cd',

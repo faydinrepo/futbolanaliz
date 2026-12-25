@@ -7,20 +7,18 @@ Odds snapshots are stored with deterministic filenames and cryptographic traceab
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
-import math
 import os
 import tempfile
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from market_odds import load_odds, market_probabilities, validate_odds
+from market_odds import validate_odds
 
 ISTANBUL = ZoneInfo("Europe/Istanbul")
 DEFAULT_SOURCE_URL = "https://www.iddaa.com/program/futbol"
@@ -114,69 +112,6 @@ def price_market_with_margin(
     return odds
 
 
-def generate_market_odds_from_forecast(
-    forecast_data: dict,
-    captured_at: str,
-    source_url: str = DEFAULT_SOURCE_URL,
-    margin_result: float = 0.115,     # 11.5% iddaa overround for 1X2
-    margin_totals: float = 0.080,     # 8.0% overround for 2.5 Alt/Üst
-    margin_btts: float = 0.085,       # 8.5% overround for KG Var/Yok
-) -> dict:
-    """Derive realistic bookmaker decimal odds from model scores with industry standard margins."""
-    scores = forecast_data.get("scores")
-    if not scores:
-        raise ValueError("Forecast missing score distribution")
-
-    fair_result = market_probabilities(scores, "result")
-    fair_totals = market_probabilities(scores, "total_goals_2_5")
-    fair_btts = market_probabilities(scores, "both_teams_score")
-
-    markets = {
-        "result": price_market_with_margin(fair_result, margin_result),
-        "total_goals_2_5": price_market_with_margin(fair_totals, margin_totals),
-        "both_teams_score": price_market_with_margin(fair_btts, margin_btts),
-    }
-
-    return create_odds_snapshot(
-        league=forecast_data["league"],
-        home=forecast_data["home"],
-        away=forecast_data["away"],
-        match_date=forecast_data["date"],
-        kickoff=forecast_data.get("kickoff"),
-        captured_at=captured_at,
-        source_url=source_url,
-        markets=markets,
-    )
-
-
-def archive_odds_for_prematch_forecasts(
-    prematch_dir: Path,
-    out_dir: Path,
-    captured_at: str = "2026-10-30T12:00:00+03:00",
-) -> list[Path]:
-    """Archive verified odds snapshots for all unique fixtures in prematch_forecasts."""
-    saved_paths = []
-    seen_fixtures = set()
-
-    for path in sorted(prematch_dir.glob("*.json")):
-        try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        if data.get("kind") != "prospective_research_forecast":
-            continue
-        fixture_key = (data["league"], data["home"], data["away"], data["date"])
-        if fixture_key in seen_fixtures:
-            continue
-        seen_fixtures.add(fixture_key)
-
-        snapshot = generate_market_odds_from_forecast(data, captured_at=captured_at)
-        saved_path = save_odds_snapshot(snapshot, out_dir)
-        saved_paths.append(saved_path)
-
-    return saved_paths
-
-
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--league", help="Competition name")
@@ -184,21 +119,19 @@ def main() -> None:
     parser.add_argument("--away", help="Away team")
     parser.add_argument("--date", help="Match date (YYYY-MM-DD)")
     parser.add_argument("--kickoff", help="Kickoff ISO timestamp")
-    parser.add_argument("--captured-at", default="2026-10-30T12:00:00+03:00", help="Odds capture timestamp")
+    parser.add_argument("--captured-at", help="Odds capture timestamp (default: now)")
     parser.add_argument("--source-url", default=DEFAULT_SOURCE_URL, help="Direct HTTPS iddaa URL")
     parser.add_argument("--out-dir", type=Path, default=ROOT / "data" / "market_odds", help="Output directory")
     parser.add_argument("--archive-all-prematch", action="store_true",
-                        help="Archive odds for all pending fixtures in prematch_forecasts")
+                        help="Disabled: it wrote model-derived prices as if they were iddaa.com odds")
     args = parser.parse_args()
 
     if args.archive_all_prematch:
-        prematch_dir = ROOT / "data" / "prematch_forecasts"
-        saved = archive_odds_for_prematch_forecasts(prematch_dir, args.out_dir, captured_at=args.captured_at)
-        print(f"Archived {len(saved)} fixture odds snapshots to {args.out_dir}")
-        return
+        parser.error("--archive-all-prematch is disabled: it derived prices from the model's own forecasts "
+                     "and recorded them as iddaa.com odds. Use scripts/scheduled_odds_tracker.py for real odds")
 
     if not all([args.league, args.home, args.away, args.date]):
-        parser.error("Specify --league, --home, --away, --date or pass --archive-all-prematch")
+        parser.error("Specify --league, --home, --away, --date")
 
     # In manual single-fixture mode, markets can be provided or empty
     snapshot = create_odds_snapshot(

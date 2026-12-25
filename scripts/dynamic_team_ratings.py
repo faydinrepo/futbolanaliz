@@ -85,7 +85,9 @@ def _clean_tokens(name: str) -> set[str]:
     s = normalize_text(name)
     s = re.sub(r"\(.*?\)", "", s)
     tokens = [re.sub(r"[^a-z0-9]", "", w) for w in s.split()]
-    return {t for t in tokens if len(t) >= 2 and t not in _STOPWORDS}
+    words = {t for t in tokens if len(t) >= 2}
+    # "Athletic Club" consists only of stopwords; keep them rather than lose the club.
+    return (words - _STOPWORDS) or words
 
 
 # Explicit aliases only; generic words such as City never identify a club.
@@ -111,6 +113,7 @@ _ALIAS_GROUPS = (
     ("Batman Petrolspor", "Batman Petrol Spor A.Ş."),
     ("Bodø/Glimt", "Bodo Glimt"),
     ("FC Bayern München", "Bayern Munich", "Bayern München"),
+    ("Athletic Club", "Athletic Bilbao", "Athletic Club Bilbao"),
 )
 
 

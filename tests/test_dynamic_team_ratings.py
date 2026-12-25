@@ -83,15 +83,13 @@ class DynamicTeamRatingsTest(unittest.TestCase):
 
     def test_man_city_and_real_madrid_sample_cleanliness(self):
         repo = TeamDatasetRepository.get_instance()
-        mc_cur = repo.filter_team_matches("Manchester City FC", repo.cur_df)
-        # Should be exactly the current season match count for City (~9), definitely NOT 119
-        self.assertGreaterEqual(len(mc_cur), 7)
-        self.assertLessEqual(len(mc_cur), 15)
-
-        rm_cur = repo.filter_team_matches("Real Madrid CF", repo.cur_df)
-        # Should be exactly the current season match count for Real (~10), definitely NOT 52
-        self.assertGreaterEqual(len(rm_cur), 8)
-        self.assertLessEqual(len(rm_cur), 15)
+        for club in ("Manchester City FC", "Real Madrid CF"):
+            current = repo.filter_team_matches(club, repo.cur_df)
+            # The count grows every week, so check the clubs themselves, not a dated limit.
+            self.assertGreaterEqual(len(current), 7)
+            self.assertLessEqual(len(current), 38)
+            self.assertTrue(((current["home"] == club) | (current["away"] == club)).all())
+            self.assertFalse(current.duplicated(["home", "away"]).any())
 
     def test_turkish_teams_empirical_coverage(self):
         gs_prof = get_team_dynamic_profile("Galatasaray")

@@ -6,6 +6,7 @@ import sys
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
+from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -70,7 +71,9 @@ class MatchLiveContextTest(unittest.TestCase):
 
     def test_get_match_live_context_synthesis(self):
         match_time = datetime.now(ISTANBUL) + timedelta(minutes=45)
-        ctx = get_match_live_context("Real Madrid", "Barcelona", match_time, referee_name="Clement Turpin")
+        weather = {"status": "weather_unavailable", "weather_key": "unknown"}
+        with patch("match_live_context.fetch_live_weather", return_value=weather):
+            ctx = get_match_live_context("Real Madrid", "Barcelona", match_time, referee_name="Clement Turpin")
         
         self.assertEqual(ctx["home"], "Real Madrid")
         self.assertIn("Santiago Bernabéu", ctx["venue"]["stadium"])

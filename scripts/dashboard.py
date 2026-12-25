@@ -19,7 +19,7 @@ import shutil
 import sys
 import uuid
 from collections import Counter, defaultdict
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -190,12 +190,14 @@ def load_validation_benchmarks(root: Path = ROOT) -> dict:
 
 
 def load_market_odds_summary(root: Path = ROOT) -> dict | None:
-    """Load latest market odds evaluation summary if available."""
+    """Load the latest market odds summary, only when it was built from real bookmaker prices."""
     odds_report_path = root / "reports/market_odds/odds_comparison_report.json"
     if not odds_report_path.exists():
         return None
     try:
         data = json.loads(odds_report_path.read_text(encoding="utf-8"))
+        if data.get("odds_provenance") != "bookmaker":
+            return None
         return {
             "evaluated_at": data.get("evaluated_at"),
             "matched_fixtures": data.get("matched_fixtures", 0),
@@ -607,7 +609,7 @@ def analyze_performance(prematch_eval_report: dict, benchmarks: dict) -> dict:
             "total_records": len(records),
             "counts": counts,
             "metrics": overall_metrics,
-            "status_text": "257 prospektif tahmin sonuçlanmayı bekliyor (0 hata, 0 ertelenen)." if counts.get("pending", 0) > 0 and counts.get("scored", 0) == 0 else f"{counts.get('scored', 0)} maç sonuçlandı ve ölçüldü.",
+            "status_text": f"{counts['pending']} prospektif tahmin sonuçlanmayı bekliyor ({counts.get('data_error', 0)} hata, {counts.get('postponed', 0)} ertelenen)." if counts.get("pending", 0) > 0 and counts.get("scored", 0) == 0 else f"{counts.get('scored', 0)} maç sonuçlandı ve ölçüldü.",
         },
         "model_families": model_family_outputs,
         "leagues": league_outputs,
@@ -776,7 +778,7 @@ def generate_calibration_plots(benchmarks: dict, output_dir: Path) -> list[str]:
 
 def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
                              league_matrix: list[dict], benchmarks: dict,
-                             market_odds: dict | None = None) -> str:
+                             market_odds: dict | None = None, window_label: str = "") -> str:
     """Build a clean, concise, publication-grade Markdown dashboard."""
     summary = performance["summary"]
     counts = summary["counts"]
@@ -786,7 +788,7 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
         "# Tahmin Performansı ve Veri Kalitesi Paneli",
         "",
         f"Raporlama Zamanı: {now_str}  ",
-        f"Kapsanan Ligler: 8 Lig • 79 Hafta Sonu Fikstürü (30 Ekim – 2 Kasım 2026)",
+        f"Kapsanan Ligler: 8 Lig • {len(quality_fixtures)} Oynanmamış Fikstür ({window_label})",
         "",
         "## 1. Yürütme ve Arşiv Özeti",
         "",
@@ -797,7 +799,7 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
         f"| Dışlanan (Excluded) | {counts.get('excluded', 0)} | %{round(counts.get('excluded', 0)/max(1, summary['total_records'])*100, 1)} | Hash eşleşmeli geçersizlik veya mükerrer grup kayıtları |",
         f"| Ertelenen (Postponed) | {counts.get('postponed', 0)} | %0.0 | Resmî erteleme |",
         f"| Veri Hatası (Data Error) | {counts.get('data_error', 0)} | %0.0 | Şema veya olasılık toplamı hatası |",
-        f"| **Toplam Arşiv Dosyası** | **{summary['total_records']}** | **%100.0** | 8 ligdeki 79 maç için üretilmiş tüm arşiv kayıtları |",
+        f"| **Toplam Arşiv Dosyası** | **{summary['total_records']}** | **%100.0** | 8 lig için üretilmiş tüm arşiv kayıtları |",
         "",
         "## 2. Model Aileleri ve Performans Benchmark'ları",
         "",
@@ -869,7 +871,7 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
     for row in league_matrix:
         lines.append(
             f"| {row['league']} | {row['fixture_count']} | {row['lineup_summary']} | {row['xg_status']} | "
-            f"{row['corner_method']} | {row['latest_match_date']} | {row['freshness_lag_days']} gün önce | Doğrulandı (SHA-256 Eşleşti) |"
+            f"{row['corner_method']} | {row['latest_match_date']} | {row['freshness_lag_days']} gün önce | {row['integrity_status']} |"
         )
 
     lines += [
@@ -891,7 +893,8 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
             f"{c_str} | {over_str} | {fix['freshness']['badge']} | {caveat_str} |"
         )
 
-    if market_odds and market_odds.get("matched_fixtures", 0) > 0:
+    has_market_odds = bool(market_odds and market_odds.get("matched_fixtures", 0) > 0)
+    if has_market_odds:
         ov = market_odds.get("overround_summary_by_market", {})
         res_ov = f"+%{ov.get('result', {}).get('mean', 0)*100:.1f}" if 'result' in ov else "-"
         tot_ov = f"+%{ov.get('total_goals_2_5', {}).get('mean', 0)*100:.1f}" if 'total_goals_2_5' in ov else "-"
@@ -908,7 +911,7 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
 
     lines += [
         "",
-        "## 7. Kalibrasyon Grafikleri",
+        f"## {7 if has_market_odds else 6}. Kalibrasyon Grafikleri",
         "",
         "- Tüm Modeller Kalibrasyonu: `reports/dashboard/calibration_plots/all_models_calibration.png`",
         "- Lig Kalibrasyon Grafikleri: `reports/dashboard/calibration_plots/league_calibration_<slug>.png`",
@@ -920,13 +923,17 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
 
 
 def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
-                         league_matrix: list[dict], benchmarks: dict) -> str:
+                         league_matrix: list[dict], benchmarks: dict, window_label: str = "") -> str:
     """Build a clean, minimalist, editorial HTML dashboard using natural, muted tones."""
     summary = performance["summary"]
     counts = summary["counts"]
     now_str = now_istanbul().strftime("%d.%m.%Y %H:%M TSİ")
 
     fixtures_json = json.dumps(quality_fixtures, ensure_ascii=False)
+    fixture_total, pending = len(quality_fixtures), counts.get("pending", 0)
+    all_verified = all(row["integrity_status"].startswith("Doğrulandı") for row in league_matrix)
+    hash_badge = "SHA-256 Doğrulandı" if all_verified else "SHA-256 Sorunlu"
+    hash_tone = "sage" if all_verified else "sand"
 
     html = f"""<!DOCTYPE html>
 <html lang="tr">
@@ -976,11 +983,11 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
         <span class="w-2 h-2 rounded-full bg-[var(--sage-text)] inline-block"></span>
         <h1 class="text-lg font-semibold text-[var(--foreground)] tracking-tight">Tahmin Performansı ve Veri Kalitesi Paneli</h1>
       </div>
-      <p class="text-xs text-[var(--muted-foreground)] mt-0.5">8 Lig • 79 Maç • 257 Bekleyen Tahmin • {now_str}</p>
+      <p class="text-xs text-[var(--muted-foreground)] mt-0.5">8 Lig • {fixture_total} Oynanmamış Maç ({window_label}) • {pending} Bekleyen Tahmin • {now_str}</p>
     </div>
     <div class="flex items-center gap-2">
-      <span class="text-xs px-2.5 py-1 rounded bg-[var(--sand-bg)] border border-[var(--sand-border)] text-[var(--sand-text)] font-normal">257 Bekleyen</span>
-      <span class="text-xs px-2.5 py-1 rounded bg-[var(--sage-bg)] border border-[var(--sage-border)] text-[var(--sage-text)] font-normal">SHA-256 Doğrulandı</span>
+      <span class="text-xs px-2.5 py-1 rounded bg-[var(--sand-bg)] border border-[var(--sand-border)] text-[var(--sand-text)] font-normal">{pending} Bekleyen</span>
+      <span class="text-xs px-2.5 py-1 rounded bg-[var(--{hash_tone}-bg)] border border-[var(--{hash_tone}-border)] text-[var(--{hash_tone}-text)] font-normal">{hash_badge}</span>
     </div>
   </header>
 
@@ -1014,7 +1021,7 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
     <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-leagues')">Ligler & Benchmark</button>
     <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-quality')">Veri Kalitesi</button>
     <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-calibration')">Kalibrasyon</button>
-    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-fixtures')">Fikstürler (79)</button>
+    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-fixtures')">Fikstürler ({fixture_total})</button>
   </nav>
 
   <!-- TAB 1: Model Comparison -->
@@ -1265,7 +1272,7 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
     </div>
   </div>
 
-  <!-- TAB 5: 79 Fixtures Audit -->
+  <!-- TAB 5: Fixtures Audit -->
   <div id="tab-fixtures" class="tab-pane hidden space-y-3">
     <!-- Filter Bar -->
     <div class="flex flex-col sm:flex-row gap-2.5 items-center justify-between p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
@@ -1286,7 +1293,7 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
         </select>
       </div>
       <div class="text-xs text-[var(--muted-foreground)] self-end sm:self-auto font-mono">
-        <span id="matchCount">79</span> / 79 Maç
+        <span id="matchCount">{fixture_total}</span> / {fixture_total} Maç
       </div>
     </div>
 
@@ -1391,9 +1398,10 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
     # 3. Analyze performance
     performance = analyze_performance(eval_report, benchmarks)
 
-    # 4. Gather 79 weekend fixtures (30 Oct - 2 Nov)
-    start_d = date(2026, 10, 30)
-    end_d = date(2026, 11, 2)
+    # 4. Gather unplayed fixtures for the evaluation day and the following three days
+    start_d = as_of.astimezone(ISTANBUL).date()
+    end_d = start_d + timedelta(days=3)
+    window_label = f"{start_d:%d.%m.%Y} – {end_d:%d.%m.%Y}"
     raw_fixtures = load_fixtures(start_d, end_d)
 
     # Load helper data for audits
@@ -1429,8 +1437,9 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
     market_odds = load_market_odds_summary(root)
 
     # 7. Build Reports
-    markdown_content = build_markdown_dashboard(performance, quality_fixtures, league_matrix, benchmarks, market_odds=market_odds)
-    html_content = build_html_dashboard(performance, quality_fixtures, league_matrix, benchmarks)
+    markdown_content = build_markdown_dashboard(performance, quality_fixtures, league_matrix, benchmarks, market_odds=market_odds,
+                                                window_label=window_label)
+    html_content = build_html_dashboard(performance, quality_fixtures, league_matrix, benchmarks, window_label)
 
     dashboard_json = {
         "schema_version": 1,
@@ -1447,7 +1456,8 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
                 "corner_calibrated_count": sum(1 for f in quality_fixtures if f["corners"]["status"] == "EMPIRICALLY_CALIBRATED"),
                 "corner_prior_count": sum(1 for f in quality_fixtures if f["corners"]["status"] == "CROSS_LEAGUE_PRIOR"),
                 "corner_heuristic_count": sum(1 for f in quality_fixtures if f["corners"]["status"] in ("TEAM_LEAGUE_HEURISTIC", "CROSS_LEAGUE_PRIOR")),
-                "freshness_all_verified": True,
+                "freshness_all_verified": all(league_freshness.get(name, {}).get("verification") == "VERIFIED_HASH_MATCH"
+                                              for name in ALL_LEAGUES),
             },
             "league_matrix": league_matrix,
             "fixtures": quality_fixtures,

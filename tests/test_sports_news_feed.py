@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -47,10 +49,11 @@ class SportsNewsFeedTest(unittest.TestCase):
                 "is_critical": True
             }
         ]
-        json_path, report_path = save_news_digest(sample_news, "2026-11-04")
-        self.assertTrue(json_path.exists())
-        self.assertTrue(report_path.exists())
-        text = report_path.read_text(encoding="utf-8")
+        # Write to a temporary folder; the real news archive must survive a test run.
+        with tempfile.TemporaryDirectory() as folder, patch("sports_news_feed.ROOT", Path(folder)):
+            json_path, report_path = save_news_digest(sample_news, "2026-11-04")
+            self.assertTrue(json_path.exists())
+            text = report_path.read_text(encoding="utf-8")
         self.assertIn("Emre Belözoğlu", text)
         self.assertIn("Fenerbahçe", text)
 
