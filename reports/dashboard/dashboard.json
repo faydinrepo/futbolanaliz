@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dashboard_id": "1afce915607a47fb8be9c93997a69a59",
-  "generated_at": "2026-11-30T23:42:11.783116+03:00",
-  "as_of": "2026-11-30T23:42:08.651226+03:00",
+  "dashboard_id": "01de130b082d4d0da408c03ce11835cb",
+  "generated_at": "2026-12-25T11:04:45.900519+03:00",
+  "as_of": "2026-12-25T11:04:37.559317+03:00",
   "performance": {
     "summary": {
       "total_records": 259,
@@ -12366,27 +12366,27 @@
   },
   "data_quality": {
     "summary": {
-      "total_fixtures": 0,
+      "total_fixtures": 22,
       "lineups_confirmed_count": 0,
-      "lineups_unannounced_count": 0,
+      "lineups_unannounced_count": 22,
       "xg_provider_count": 0,
-      "corner_calibrated_count": 0,
-      "corner_prior_count": 0,
-      "corner_heuristic_count": 0,
+      "corner_calibrated_count": 10,
+      "corner_prior_count": 12,
+      "corner_heuristic_count": 12,
       "freshness_all_verified": true
     },
     "league_matrix": [
       {
         "league": "Premier League",
         "slug": "premier_league",
-        "fixture_count": 0,
-        "lineup_readiness_pct": 0,
-        "lineup_summary": "TFF resmî esame listesi teyitli",
+        "fixture_count": 10,
+        "lineup_readiness_pct": 0.0,
+        "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-29",
+        "latest_match_date": "2026-12-21",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: d0bafab5...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12395,14 +12395,14 @@
       {
         "league": "Championship",
         "slug": "championship",
-        "fixture_count": 0,
-        "lineup_readiness_pct": 0,
-        "lineup_summary": "TFF resmî esame listesi teyitli",
+        "fixture_count": 12,
+        "lineup_readiness_pct": 0.0,
+        "lineup_summary": "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-11-29",
+        "latest_match_date": "2026-12-19",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: d0bafab5...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12416,9 +12416,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-29",
+        "latest_match_date": "2026-12-21",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: d0bafab5...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12432,9 +12432,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-29",
+        "latest_match_date": "2026-12-20",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: d0bafab5...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12448,9 +12448,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-29",
+        "latest_match_date": "2026-12-20",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: d0bafab5...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12464,9 +12464,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Kalibre Negatif Binom (Wyscout 908 eğitim maçı)",
-        "latest_match_date": "2026-11-29",
+        "latest_match_date": "2026-12-13",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9db26670...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: d0bafab5...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12480,9 +12480,9 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-11-30",
+        "latest_match_date": "2026-12-21",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: e5e00a81...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 73bec3ba...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
@@ -12496,16 +12496,931 @@
         "lineup_summary": "TFF resmî esame listesi teyitli",
         "xg_status": "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)",
         "corner_method": "Avrupa çapraz öncülü (Cross-league prior)",
-        "latest_match_date": "2026-11-29",
+        "latest_match_date": "2026-12-21",
         "freshness_lag_days": 4,
-        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: e68e025b...)",
+        "integrity_status": "Doğrulandı (SHA-256 Eşleşti: 9a693780...)",
         "limitations": [
           "Resmî kadrolar maç saatinde girilir.",
           "Canlı korner ve xG akışı bağlı değildir."
         ]
       }
     ],
-    "fixtures": []
+    "fixtures": [
+      {
+        "fixture_id": "Championship_2026-12-26_Bolton_Wanderers_FC_Burnley_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "12:30",
+        "kickoff": "2026-12-26T12:30:00+03:00",
+        "home": "Bolton Wanderers FC",
+        "away": "Burnley FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.01,
+          "expected_away": 4.85,
+          "expected_total": 9.86,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5168,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Sheffield_United_FC_Middlesbrough_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "12:30",
+        "kickoff": "2026-12-26T12:30:00+03:00",
+        "home": "Sheffield United FC",
+        "away": "Middlesbrough FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.48,
+          "expected_away": 4.85,
+          "expected_total": 10.33,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5709,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-26_Aston_Villa_FC_Leeds_United_FC",
+        "league": "Premier League",
+        "date": "2026-12-26",
+        "time": "12:30",
+        "kickoff": "2026-12-26T12:30:00+03:00",
+        "home": "Aston Villa FC",
+        "away": "Leeds United FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 6.7,
+          "expected_away": 4.56,
+          "expected_total": 11.26,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.6686,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Blackburn_Rovers_FC_Birmingham_City_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Blackburn Rovers FC",
+        "away": "Birmingham City FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.32,
+          "expected_away": 4.63,
+          "expected_total": 9.95,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5274,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Cardiff_City_FC_Millwall_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Cardiff City FC",
+        "away": "Millwall FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.53,
+          "expected_away": 4.26,
+          "expected_total": 9.79,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5085,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Charlton_Athletic_FC_Southampton_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Charlton Athletic FC",
+        "away": "Southampton FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 4.85,
+          "expected_away": 5.13,
+          "expected_total": 9.98,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5309,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Lincoln_City_FC_West_Bromwich_Albion_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Lincoln City FC",
+        "away": "West Bromwich Albion FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 4.69,
+          "expected_away": 5.13,
+          "expected_total": 9.82,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5121,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Portsmouth_FC_Watford_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Portsmouth FC",
+        "away": "Watford FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.21,
+          "expected_away": 4.71,
+          "expected_total": 9.92,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5238,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Preston_North_End_FC_Derby_County_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Preston North End FC",
+        "away": "Derby County FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.34,
+          "expected_away": 4.29,
+          "expected_total": 9.63,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.4894,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Queens_Park_Rangers_FC_Bristol_City_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Queens Park Rangers FC",
+        "away": "Bristol City FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.23,
+          "expected_away": 5.0,
+          "expected_total": 10.23,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5597,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Stoke_City_FC_Wrexham_AFC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Stoke City FC",
+        "away": "Wrexham AFC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.16,
+          "expected_away": 4.72,
+          "expected_total": 9.88,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5191,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_West_Ham_United_FC_Norwich_City_FC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "West Ham United FC",
+        "away": "Norwich City FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.54,
+          "expected_away": 5.08,
+          "expected_total": 10.62,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.6029,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Championship_2026-12-26_Wolverhampton_Wanderers_FC_Swansea_City_AFC",
+        "league": "Championship",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Swansea City AFC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "CROSS_LEAGUE_PRIOR",
+          "badge": "Çapraz Öncül",
+          "expected_home": 5.32,
+          "expected_away": 4.76,
+          "expected_total": 10.08,
+          "rounded_estimate": 10,
+          "over_9_5_prob": 0.5425,
+          "detail": "Resmî maç içi korner akışı olmadığından 1.825 maçlık Avrupa ligleri çapraz öncülü ve negatif binom modeli uygulanmıştır."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "6 gün önce güncellendi",
+          "latest_completed_date": "2026-12-19",
+          "lag_days": 6,
+          "detail": "Son lig maçı 2026-12-19; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.",
+          "Korner beklentisi doğrudan lig verisi yerine Avrupa çapraz öncülüdür."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-26_Everton_FC_Sunderland_AFC",
+        "league": "Premier League",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Everton FC",
+        "away": "Sunderland AFC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 6.02,
+          "expected_away": 4.84,
+          "expected_total": 10.86,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.6283,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-26_Fulham_FC_Brighton_&_Hove_Albion_FC",
+        "league": "Premier League",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Fulham FC",
+        "away": "Brighton & Hove Albion FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 7.11,
+          "expected_away": 3.95,
+          "expected_total": 11.06,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.6488,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-26_Ipswich_Town_FC_Brentford_FC",
+        "league": "Premier League",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Ipswich Town FC",
+        "away": "Brentford FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 5.9,
+          "expected_away": 4.61,
+          "expected_total": 10.51,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.5909,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-26_Tottenham_Hotspur_FC_AFC_Bournemouth",
+        "league": "Premier League",
+        "date": "2026-12-26",
+        "time": "15:00",
+        "kickoff": "2026-12-26T15:00:00+03:00",
+        "home": "Tottenham Hotspur FC",
+        "away": "AFC Bournemouth",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 8.56,
+          "expected_away": 4.48,
+          "expected_total": 13.04,
+          "rounded_estimate": 13,
+          "over_9_5_prob": 0.8123,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-26_Hull_City_AFC_Liverpool_FC",
+        "league": "Premier League",
+        "date": "2026-12-26",
+        "time": "17:30",
+        "kickoff": "2026-12-26T17:30:00+03:00",
+        "home": "Hull City AFC",
+        "away": "Liverpool FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 3.88,
+          "expected_away": 5.6,
+          "expected_total": 9.48,
+          "rounded_estimate": 9,
+          "over_9_5_prob": 0.4713,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-26_Newcastle_United_FC_Manchester_City_FC",
+        "league": "Premier League",
+        "date": "2026-12-26",
+        "time": "20:00",
+        "kickoff": "2026-12-26T20:00:00+03:00",
+        "home": "Newcastle United FC",
+        "away": "Manchester City FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 2.82,
+          "expected_away": 8.15,
+          "expected_total": 10.97,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.6397,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-27_Coventry_City_FC_Chelsea_FC",
+        "league": "Premier League",
+        "date": "2026-12-27",
+        "time": "14:00",
+        "kickoff": "2026-12-27T14:00:00+03:00",
+        "home": "Coventry City FC",
+        "away": "Chelsea FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 5.49,
+          "expected_away": 5.33,
+          "expected_total": 10.82,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.6241,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-27_Manchester_United_FC_Nottingham_Forest_FC",
+        "league": "Premier League",
+        "date": "2026-12-27",
+        "time": "16:30",
+        "kickoff": "2026-12-27T16:30:00+03:00",
+        "home": "Manchester United FC",
+        "away": "Nottingham Forest FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 6.74,
+          "expected_away": 4.24,
+          "expected_total": 10.98,
+          "rounded_estimate": 11,
+          "over_9_5_prob": 0.6407,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      },
+      {
+        "fixture_id": "Premier_League_2026-12-27_Crystal_Palace_FC_Arsenal_FC",
+        "league": "Premier League",
+        "date": "2026-12-27",
+        "time": "19:00",
+        "kickoff": "2026-12-27T19:00:00+03:00",
+        "home": "Crystal Palace FC",
+        "away": "Arsenal FC",
+        "tff_match_id": null,
+        "lineup": {
+          "status": "UNANNOUNCED",
+          "badge": "Resmî 11 Bekleniyor",
+          "detail": "Maç başlamadan ~60-75 dk önce açıklanması bekleniyor; model temel kadro rotasyonu varsayımıyla çalışır."
+        },
+        "xg": {
+          "status": "NOT_AVAILABLE",
+          "badge": "Cari Akışta Yok",
+          "detail": "Cari 2026-27 lig maçlarında canlı xG akışı bağlı değildir. Tahminler gerçekleşen goller ve regularize güç modeline dayanır."
+        },
+        "corners": {
+          "status": "EMPIRICALLY_CALIBRATED",
+          "badge": "Kalibre Negatif Binom",
+          "expected_home": 6.19,
+          "expected_away": 5.94,
+          "expected_total": 12.13,
+          "rounded_estimate": 12,
+          "over_9_5_prob": 0.7461,
+          "detail": "1.825 maçlık Wyscout veri kümesiyle (208 gözlem) kalibre negatif binom modeli (r=65.0, alpha=0.35)."
+        },
+        "freshness": {
+          "status": "VERIFIED_HASH_MATCH",
+          "badge": "4 gün önce güncellendi",
+          "latest_completed_date": "2026-12-21",
+          "lag_days": 4,
+          "detail": "Son lig maçı 2026-12-21; kaynak ve denetim SHA-256 hash'leri doğrulandı (d0bafab5...)."
+        },
+        "caveats": [
+          "Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.",
+          "Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır."
+        ]
+      }
+    ]
   },
   "benchmarks": {
     "baseline": {
@@ -12538,35 +13453,5 @@
     "calibration_plots\\league_calibration_tff_superlig.png",
     "calibration_plots\\league_calibration_tff_1lig.png"
   ],
-  "market_odds": {
-    "evaluated_at": "2026-11-13T12:57:45.236441+03:00",
-    "matched_fixtures": 79,
-    "total_odds_files": 79,
-    "preferred_model": "joint_regularized_poisson_laplace_selected_v1",
-    "overround_summary_by_market": {
-      "result": {
-        "mean": 0.1152,
-        "min": 0.1107,
-        "max": 0.1175,
-        "count": 79
-      },
-      "total_goals_2_5": {
-        "mean": 0.0799,
-        "min": 0.077,
-        "max": 0.0831,
-        "count": 79
-      },
-      "both_teams_score": {
-        "mean": 0.0852,
-        "min": 0.082,
-        "max": 0.0876,
-        "count": 79
-      }
-    },
-    "edge_distribution": {
-      "strong_positive_above_5pct": 2,
-      "positive_0_to_5pct": 17,
-      "negative_under_margin": 534
-    }
-  }
+  "market_odds": null
 }

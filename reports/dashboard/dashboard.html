@@ -46,10 +46,10 @@
         <span class="w-2 h-2 rounded-full bg-[var(--sage-text)] inline-block"></span>
         <h1 class="text-lg font-semibold text-[var(--foreground)] tracking-tight">Tahmin Performansı ve Veri Kalitesi Paneli</h1>
       </div>
-      <p class="text-xs text-[var(--muted-foreground)] mt-0.5">8 Lig • 79 Maç • 257 Bekleyen Tahmin • 30.11.2026 23:42 TSİ</p>
+      <p class="text-xs text-[var(--muted-foreground)] mt-0.5">8 Lig • 22 Oynanmamış Maç (25.12.2026 – 28.12.2026) • 0 Bekleyen Tahmin • 25.12.2026 11:04 TSİ</p>
     </div>
     <div class="flex items-center gap-2">
-      <span class="text-xs px-2.5 py-1 rounded bg-[var(--sand-bg)] border border-[var(--sand-border)] text-[var(--sand-text)] font-normal">257 Bekleyen</span>
+      <span class="text-xs px-2.5 py-1 rounded bg-[var(--sand-bg)] border border-[var(--sand-border)] text-[var(--sand-text)] font-normal">0 Bekleyen</span>
       <span class="text-xs px-2.5 py-1 rounded bg-[var(--sage-bg)] border border-[var(--sage-border)] text-[var(--sage-text)] font-normal">SHA-256 Doğrulandı</span>
     </div>
   </header>
@@ -84,7 +84,7 @@
     <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-leagues')">Ligler & Benchmark</button>
     <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-quality')">Veri Kalitesi</button>
     <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-calibration')">Kalibrasyon</button>
-    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-fixtures')">Fikstürler (79)</button>
+    <button class="tab-btn pb-2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors" onclick="switchTab('tab-fixtures')">Fikstürler (22)</button>
   </nav>
 
   <!-- TAB 1: Model Comparison -->
@@ -184,7 +184,7 @@
           <tbody class="divide-y divide-[var(--border-subtle)] text-[var(--foreground)]">
             <tr class="hover:bg-[#1a1c24]">
               <td class="p-2.5 font-medium">Premier League</td>
-              <td class="p-2.5 text-[var(--muted-foreground)]">0</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
               <td class="p-2.5 font-mono">0</td>
               <td class="p-2.5 font-mono">0.9941</td>
               <td class="p-2.5 font-mono">0.9937</td>
@@ -194,7 +194,7 @@
             </tr>
             <tr class="hover:bg-[#1a1c24]">
               <td class="p-2.5 font-medium">Championship</td>
-              <td class="p-2.5 text-[var(--muted-foreground)]">0</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">12</td>
               <td class="p-2.5 font-mono">0</td>
               <td class="p-2.5 font-mono">1.0485</td>
               <td class="p-2.5 font-mono">1.0485</td>
@@ -292,21 +292,21 @@
           <tbody class="divide-y divide-[var(--border-subtle)] text-[var(--foreground)]">
             <tr class="hover:bg-[#1a1c24]">
               <td class="p-2.5 font-medium">Premier League</td>
-              <td class="p-2.5 text-[var(--muted-foreground)]">0</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">10</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Kalibre Negatif Binom (Wyscout 908 eğitim maçı)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-29</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-21</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
             <tr class="hover:bg-[#1a1c24]">
               <td class="p-2.5 font-medium">Championship</td>
-              <td class="p-2.5 text-[var(--muted-foreground)]">0</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">12</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Avrupa çapraz öncülü (Cross-league prior)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-29</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-19</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
@@ -316,7 +316,7 @@
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Kalibre Negatif Binom (Wyscout 908 eğitim maçı)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-29</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-21</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
@@ -326,7 +326,7 @@
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Kalibre Negatif Binom (Wyscout 908 eğitim maçı)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-29</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-20</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
@@ -336,7 +336,7 @@
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">28 Ekim 2 maçta pilot TheSportsDB xG mevcut; genel ligde akış yok</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Kalibre Negatif Binom (Wyscout 908 eğitim maçı)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-29</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-20</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
@@ -346,7 +346,7 @@
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Kalibre Negatif Binom (Wyscout 908 eğitim maçı)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-29</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-13</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
@@ -356,7 +356,7 @@
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Avrupa çapraz öncülü (Cross-league prior)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-30</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-21</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
@@ -366,7 +366,7 @@
               <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">Avrupa çapraz öncülü (Cross-league prior)</td>
-              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-11-29</td>
+              <td class="p-2.5 font-mono text-[var(--muted-foreground)]">2026-12-21</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">4 gün önce</td>
               <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
             </tr>
@@ -460,7 +460,7 @@
     </div>
   </div>
 
-  <!-- TAB 5: 79 Fixtures Audit -->
+  <!-- TAB 5: Fixtures Audit -->
   <div id="tab-fixtures" class="tab-pane hidden space-y-3">
     <!-- Filter Bar -->
     <div class="flex flex-col sm:flex-row gap-2.5 items-center justify-between p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
@@ -481,7 +481,7 @@
         </select>
       </div>
       <div class="text-xs text-[var(--muted-foreground)] self-end sm:self-auto font-mono">
-        <span id="matchCount">79</span> / 79 Maç
+        <span id="matchCount">{fixture_total}</span> / {fixture_total} Maç
       </div>
     </div>
 

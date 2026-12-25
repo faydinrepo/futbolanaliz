@@ -1,7 +1,7 @@
 {
   "model": "league_schedule_context_v1",
   "league": "Serie A",
-  "source_data_sha256": "9db26670cf6f2f38f75bf08903841374041806fda1a6c735ccf698f741f8ce0c",
+  "source_data_sha256": "d0bafab56675fb5eeaef9dcda09e9bdc5828934fcc6b9c18e5c99030b38dab68",
   "base_model": "time_ordered_shrunk_poisson_v1",
   "selected_on_validation": {
     "rest_weight": -0.15,

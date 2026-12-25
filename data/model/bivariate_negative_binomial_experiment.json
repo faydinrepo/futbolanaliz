@@ -1,6 +1,6 @@
 {
   "model": "shared_gamma_bivariate_negative_binomial_experiment",
-  "data_sha256": "9db26670cf6f2f38f75bf08903841374041806fda1a6c735ccf698f741f8ce0c",
+  "data_sha256": "d0bafab56675fb5eeaef9dcda09e9bdc5828934fcc6b9c18e5c99030b38dab68",
   "selected_on": "2024-25",
   "tested_on": "2025-26",
   "dispersion_candidates": {

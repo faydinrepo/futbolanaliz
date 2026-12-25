@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-25",
   "competition": "Süper Lig",
   "source": "TFF official weekly fixture pages",
   "source_terms": "https://www.tff.org/Default.aspx?pageID=179",
@@ -7,12 +7,12 @@
   "independent_score_checks": 0,
   "quality_policy": "Hashes, parser reconstruction, IDs, rounds, pairings, dates and score shape checked; verified postponed, no-time and known 2022-23 withdrawal fixtures excluded from modelling",
   "fixtures": 2056,
-  "scored": 1867,
-  "prediction_eligible": 1838,
+  "scored": 1894,
+  "prediction_eligible": 1865,
   "officially_postponed": 0,
   "excluded": {
     "no_kickoff_time_possible_award": 29,
-    "unscored": 189
+    "unscored": 162
   },
   "coverage": [
     {
@@ -64,11 +64,11 @@
       "season": "2026-27",
       "rounds": 34,
       "fixtures": 306,
-      "scored": 117,
-      "prediction_eligible": 117,
-      "no_kickoff_time": 162,
+      "scored": 144,
+      "prediction_eligible": 144,
+      "no_kickoff_time": 153,
       "unique_clubs": 18
     }
   ],
-  "verified_csv_sha256": "e5e00a8188731851129b4f410967a3a2d821fa6b90ad4bc6e866d41dc40e5524"
+  "verified_csv_sha256": "73bec3bafd9a1199eef9922bf45f10478457946c3e281a5954348058c627d02d"
 }

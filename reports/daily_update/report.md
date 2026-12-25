@@ -1,33 +1,36 @@
 # Sekiz lig günlük işletim raporu
 
-Çalışma: `402b76f811024c2b90ba208aac9ee7ed`
-Zaman: 2026-11-30T23:42:11.799428+03:00
-Eksik sonuç kontrol tarihi: 2026-11-29
+Çalışma: `035d731d61304f479f6e6204344fccdf`
+Zaman: 2026-12-25T11:04:45.937808+03:00
+Eksik sonuç kontrol tarihi: 2026-12-24
 Çevrimdışı: False
 
 | Lig | Durum | Son skor | Eksik geçmiş sonuç | Erteleme |
 |---|---|---|---:|---:|
-| Premier League | updated | 2026-11-29 | 0 | 0 |
-| Championship | updated | 2026-11-29 | 0 | 0 |
-| La Liga | incomplete | 2026-11-29 | 7 | 0 |
-| Bundesliga | updated | 2026-11-29 | 0 | 0 |
-| Serie A | incomplete | 2026-11-29 | 7 | 0 |
-| Ligue 1 | updated | 2026-11-29 | 0 | 0 |
-| Süper Lig | updated | 2026-11-30 | 0 | 0 |
-| Türkiye 1. Lig | updated | 2026-11-29 | 0 | 1 |
+| Premier League | unchanged | 2026-12-21 | 0 | 0 |
+| Championship | unchanged | 2026-12-19 | 0 | 0 |
+| La Liga | unchanged | 2026-12-21 | 0 | 0 |
+| Bundesliga | unchanged | 2026-12-20 | 0 | 0 |
+| Serie A | unchanged | 2026-12-20 | 0 | 0 |
+| Ligue 1 | unchanged | 2026-12-13 | 0 | 0 |
+| Süper Lig | updated | 2026-12-21 | 0 | 0 |
+| Türkiye 1. Lig | updated | 2026-12-21 | 0 | 1 |
 
 ## İşlem ayrıntıları
 
-- europe: updated; yeniden eğitilen: goals, schedule_premier_league, schedule_championship, schedule_la_liga, schedule_bundesliga, schedule_serie_a, schedule_ligue_1, bivariate; yayımlanan dosya: 11
+- europe: unchanged; yeniden eğitilen: yok; yayımlanan dosya: 0
 - tff_superlig: updated; yeniden eğitilen: goals, schedule_tff_superlig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 13
+  Sıradaki hafta denetimi: 17; tarihi/saati değişen: 17; okunamayan: yok
 - tff_1lig: updated; yeniden eğitilen: goals, schedule_tff_1lig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 13
+  Sıradaki hafta denetimi: 20; tarihi/saati değişen: 20; okunamayan: yok
 
 Pazar raporu: updated
 Tahmin arşivi değerlendirmesi: completed
 
 Mevcut ana gol ve bağlam modelleri güncellenir. Olay/kadro verileri indirilmez; bunların kapsamı ayrıca sınırlıdır. Uyarlamalı ve ortak araştırma modelleri otomatik yeniden eğitilmez veya etkinleştirilmez; eski veri sürümünde kalanlar JSON raporunda listelenir.
+Avrupa liglerinde listedeki gününde bulunamayan maç tarihsiz de aranır; lig, sezon ve iki takım aynıysa en fazla 3 gün kaymış bitmiş maçın sonucu ve gerçek tarihi alınır.
 Yalnız eksik geçmiş sonuçlar sorgulanır; daha önce yayımlanmış skorlara gelen düzeltmeler ve bilinen ertelemelerin yeni durumu otomatik taranmaz.
-Zamanlanmış görev kurulmadı. Hatalı bir grup mevcut dosyalarını değiştirmeden raporlanır; diğer gruplar işlenir.
+Hatalı bir grup mevcut dosyalarını değiştirmeden raporlanır; diğer gruplar işlenir.
 
 ```powershell
 python scripts/daily_update.py

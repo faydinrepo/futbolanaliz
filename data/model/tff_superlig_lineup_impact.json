@@ -1,7 +1,7 @@
 {
   "model": "tff_starting_lineup_goal_contribution_v1",
   "league": "Süper Lig",
-  "score_data_sha256": "e5e00a8188731851129b4f410967a3a2d821fa6b90ad4bc6e866d41dc40e5524",
+  "score_data_sha256": "73bec3bafd9a1199eef9922bf45f10478457946c3e281a5954348058c627d02d",
   "lineup_hashes": {
     "2025-26": "66a46d3e79daded39bea35ab3db9d470623632f0761d2422bcb4625bfa307412",
     "2026-27": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1"

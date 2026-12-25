@@ -1,8 +1,8 @@
 # Maç öncesi tahminlerin sonuç değerlendirmesi
 
-Değerlendirme zamanı: 2026-11-30T23:42:06.674205+03:00
-Kayıt sınırı: 2026-11-30T23:42:06.079680+03:00
-Değerlendirme kimliği: `0049fb175db042f0af380c4b8fe2e457`
+Değerlendirme zamanı: 2026-12-25T11:04:35.085352+03:00
+Kayıt sınırı: 2026-12-25T11:04:34.189653+03:00
+Değerlendirme kimliği: `2feb36801ab74807a979d65f87986065`
 
 Yalnız maç başlamadan kaydedilmiş geçerli dağılımlar değerlendirilir. Eski tahminler yeniden hesaplanmaz.
 

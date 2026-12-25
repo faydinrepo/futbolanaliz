@@ -1,6 +1,6 @@
 # Korner Beklenti Modellerinin Gerçek Gözlemlerle Test ve Kalibrasyon Raporu
 
-- **Değerlendirme Zamanı:** 2026-11-30T23:42:07.922956+03:00
+- **Değerlendirme Zamanı:** 2026-12-25T11:04:36.571368+03:00
 - **Toplam Gözlem Kümeleri:** 1825 maç (Wyscout 2017/18 tam etkinlik veri tabanı)
 - **Bölümleme Protokolü:** 3 Aşamalı Zamansal Bölümleme (Sıfır Veri Sızıntısı):
   1. Eğitim Kümesi (date < 2018-01-01): 908 maç (Lig tabanları fit edildi)

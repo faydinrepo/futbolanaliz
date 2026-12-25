@@ -6,7 +6,7 @@
   "use": "attributed personal/non-commercial research; no raw HTML redistribution",
   "rounds": 34,
   "fixtures": 306,
-  "scored": 117,
+  "scored": 144,
   "sources": [
     {
       "round": 1,
@@ -108,39 +108,39 @@
       "round": 13,
       "url": "https://www.tff.org/Default.aspx?pageID=198&hafta=13",
       "sha256": "f43cb9ba78a89d67307be24a2a9fe8ebd5eab3193ae4e866d75dbd75b50621ce",
-      "retrieved_utc": "2026-11-30T20:38:24.670853+00:00",
+      "retrieved_utc": "2026-11-30T20:39:43.112755+00:00",
       "matches": 9,
       "scored": 9
     },
     {
       "round": 14,
       "url": "https://www.tff.org/Default.aspx?pageID=198&hafta=14",
-      "sha256": "979b6c74f091955002c5228a0086610363b632bb945b053e147ec9fb60559bb0",
-      "retrieved_utc": "2026-10-26T05:06:05.936626+00:00",
+      "sha256": "e26c0ed5197e26723675b118439965f0127dd8d2cf83e1ab35ef70b41a6a4036",
+      "retrieved_utc": "2026-12-25T06:47:34.422982+00:00",
       "matches": 9,
-      "scored": 0
+      "scored": 9
     },
     {
       "round": 15,
       "url": "https://www.tff.org/Default.aspx?pageID=198&hafta=15",
-      "sha256": "57882aaaa996f9b4db937a2986ba2040e989cb1bb80650cddac5dd952045fd83",
-      "retrieved_utc": "2026-10-26T05:06:07.162547+00:00",
+      "sha256": "0ac88fecb2a4b746fb5635d7eddcae6da898ad0fb5addaab150d4db78727ae89",
+      "retrieved_utc": "2026-12-25T06:47:34.424983+00:00",
       "matches": 9,
-      "scored": 0
+      "scored": 9
     },
     {
       "round": 16,
       "url": "https://www.tff.org/Default.aspx?pageID=198&hafta=16",
-      "sha256": "9ccdf89258771f495e0da82e9fbec944f29bdca35db851996b13f4b35057e26d",
-      "retrieved_utc": "2026-10-26T05:06:08.381383+00:00",
+      "sha256": "22aa5907a52b943ae836340bdbfec0ff7de52bb0a2735aedaebcd9e34aa88dc1",
+      "retrieved_utc": "2026-12-25T06:47:34.427274+00:00",
       "matches": 9,
-      "scored": 0
+      "scored": 9
     },
     {
       "round": 17,
       "url": "https://www.tff.org/Default.aspx?pageID=198&hafta=17",
-      "sha256": "59d104648232e2f4792facb2a2070efa9cc15471a069130e0faeeb2aea68addc",
-      "retrieved_utc": "2026-10-26T05:06:09.617762+00:00",
+      "sha256": "547c8f5dd7650c754bbbddf5a339c0bcc637f695b8af765421c9f730e4cb321a",
+      "retrieved_utc": "2026-12-25T08:02:20.924079+00:00",
       "matches": 9,
       "scored": 0
     },
