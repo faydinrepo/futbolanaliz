@@ -1,0 +1,469 @@
+{
+  "source": "https://www.xgtables.io/understat-data/",
+  "attribution": "Historical xG and shot data sourced from Understat via xGTables.io",
+  "retrieved_utc": "2026-12-17T12:27:44.809826+00:00",
+  "files": [
+    {
+      "league": "epl",
+      "season": "2022",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/epl/2022/fixtures.csv",
+      "sha256": "44cb34d57f535d67cee74988b416dfd2d74b72166efb97a3c1ff9e9ab2af0757"
+    },
+    {
+      "league": "epl",
+      "season": "2022",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/epl/2022/shots.csv",
+      "sha256": "bbc0441d17ef513129851ee595a6a2c4011431ef69080b99a645e6c7a3a5e722"
+    },
+    {
+      "league": "epl",
+      "season": "2023",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/epl/2023/fixtures.csv",
+      "sha256": "3712b2b1b2fd119836e027487eccbba5ad261b942d7ce883837e0fe481dc11c3"
+    },
+    {
+      "league": "epl",
+      "season": "2023",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/epl/2023/shots.csv",
+      "sha256": "5821d4f07e637749964c206b000892c93e1ffee6576d452acc5e8860f4f25024"
+    },
+    {
+      "league": "epl",
+      "season": "2024",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/epl/2024/fixtures.csv",
+      "sha256": "a8b81da53d3260d5465fc920afa57c2f3f8f5c3e9ac5936183b420d42d677ca9"
+    },
+    {
+      "league": "epl",
+      "season": "2024",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/epl/2024/shots.csv",
+      "sha256": "7325d5a88712af303bdbed4721bfcb86b805706e32be17e041c4301ac178bf9a"
+    },
+    {
+      "league": "epl",
+      "season": "2025",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/epl/2025/fixtures.csv",
+      "sha256": "e5f5ff3fc28667791f5bc8bc3e18699fd229ec6743219f21f29ba15ce2f7f37f"
+    },
+    {
+      "league": "epl",
+      "season": "2025",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/epl/2025/shots.csv",
+      "sha256": "d92fb9cedc4aa48590ae4a97dd7cf83ee66f51b974b68801fd3e6f15c87c2d08"
+    },
+    {
+      "league": "la-liga",
+      "season": "2022",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2022/fixtures.csv",
+      "sha256": "1516a78b741dac329565007e9da179a5813b747861f722d374831cbe0a9e8024"
+    },
+    {
+      "league": "la-liga",
+      "season": "2022",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2022/shots.csv",
+      "sha256": "e9ac46cf108fd9117a5edb390dacea2f1e5d2f91586fed1dca7a3e0c57d33479"
+    },
+    {
+      "league": "la-liga",
+      "season": "2023",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2023/fixtures.csv",
+      "sha256": "4e299928cf1da4995a1a2cdd718caf362fbc61bd356f394b21678b0df82dc1ed"
+    },
+    {
+      "league": "la-liga",
+      "season": "2023",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2023/shots.csv",
+      "sha256": "8b106758cb5d6294d63d24d12768984ab0fe86aac998ebf903e5bf691d5b40cf"
+    },
+    {
+      "league": "la-liga",
+      "season": "2024",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2024/fixtures.csv",
+      "sha256": "15399ae278437025e7c176f9541cee4e6bee0b02f8fdb8b735a6caf2b4e298ac"
+    },
+    {
+      "league": "la-liga",
+      "season": "2024",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2024/shots.csv",
+      "sha256": "eef1548ff058c93de2335e20a93fd55ef71c433a8060ef1073cfac3fc681da17"
+    },
+    {
+      "league": "la-liga",
+      "season": "2025",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2025/fixtures.csv",
+      "sha256": "cf00d4a4298c756303d3f916fd16fa9eded16bd2dd49e24577a8c1141f4805e8"
+    },
+    {
+      "league": "la-liga",
+      "season": "2025",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/la-liga/2025/shots.csv",
+      "sha256": "84ffc98f9400191f6ae313d8f7cdeb975aa1ab2477a5e952f50aaf71d1be3192"
+    },
+    {
+      "league": "serie-a",
+      "season": "2022",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2022/fixtures.csv",
+      "sha256": "b114b524cfd38241978862cd627c8686cf5ea8832becdb3c1e6d633031659088"
+    },
+    {
+      "league": "serie-a",
+      "season": "2022",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2022/shots.csv",
+      "sha256": "4dcab1fd4fbe3dfd1c357de4e9bcb9fe5fac1d54c3826a23bb50b221ec16a96c"
+    },
+    {
+      "league": "serie-a",
+      "season": "2023",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2023/fixtures.csv",
+      "sha256": "c2864861596f28e431a1bb354f35bc944fb7900324e9f2e7781193ab8fb9180e"
+    },
+    {
+      "league": "serie-a",
+      "season": "2023",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2023/shots.csv",
+      "sha256": "dc790aaf6294bd3d81c1095a1980b150fc38e306b0ee6836f836d515afa22f8f"
+    },
+    {
+      "league": "serie-a",
+      "season": "2024",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2024/fixtures.csv",
+      "sha256": "1b1a8258610dc30a164621dcb0f96a0e5541a9b185dbdcdd2ce5a16c6f56cef2"
+    },
+    {
+      "league": "serie-a",
+      "season": "2024",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2024/shots.csv",
+      "sha256": "c6b2f8da83fb4557a5058e1113ad578769d5b599cdb4aef6f200f900b44b9afd"
+    },
+    {
+      "league": "serie-a",
+      "season": "2025",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2025/fixtures.csv",
+      "sha256": "4dd056f19b29585764b26498e468a36a366073d4c562104771574cad834e1373"
+    },
+    {
+      "league": "serie-a",
+      "season": "2025",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/serie-a/2025/shots.csv",
+      "sha256": "35cfa73e461a9fb9aa05306ee2b568402969af5775c1b5c75a63c6750744daf0"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2022",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2022/fixtures.csv",
+      "sha256": "8b3dc0a920049885ac42aa8c19dbb4145e082ca1ccf034411ebaed325d74132a"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2022",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2022/shots.csv",
+      "sha256": "a991c97d8e0854a21e263696d3445461572484768ec590bba31d1d38cdecf9b1"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2023",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2023/fixtures.csv",
+      "sha256": "2e1944d3e84a97c0128fdb29b2ddb1b956dc20aff2751cdb2b55cc56fa58b080"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2023",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2023/shots.csv",
+      "sha256": "e458a7cda0858a1acccf475291691b32d176c2b06de4ee0c9c6fb4a3140b38fa"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2024",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2024/fixtures.csv",
+      "sha256": "245c4be8e65cd7461323faa064b59e23bf0bef4ccb30cd03a3426f36330c4b11"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2024",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2024/shots.csv",
+      "sha256": "35a8f1c37bb16b2d471dc682a9f5d61451c226e7869fb5c72958b2861f51e5ef"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2025",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2025/fixtures.csv",
+      "sha256": "75a4bc902324ca5cb9fa7f209117da8c084e20fd636debe298a70ba71fa40ea2"
+    },
+    {
+      "league": "bundesliga",
+      "season": "2025",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/bundesliga/2025/shots.csv",
+      "sha256": "879d10fdc94c747e58272f6ac2d9e7e338f0c2b2fcaa11d285566e7e8485af85"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2022",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2022/fixtures.csv",
+      "sha256": "fdb982ca99c953e699c3d8fa29b0db27f59885c82fffefee41bbbcf41edff708"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2022",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2022/shots.csv",
+      "sha256": "5991f85b46a599041a7ec7ab49a670349a9017b6c5a0b244b72b324c4d0a982c"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2023",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2023/fixtures.csv",
+      "sha256": "2ea628da808a67143354db59f6b20762eece55a9bc348f76699a241e1e8214d2"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2023",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2023/shots.csv",
+      "sha256": "268dc046fe9dc06787a907000ebf92491c91291cf0d8ef587daf211631d6fe07"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2024",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2024/fixtures.csv",
+      "sha256": "3b3919b796bb8bcec884fccada63fa65d3181fb8027a6daffe96c57844688962"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2024",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2024/shots.csv",
+      "sha256": "4ae2a295c2ba52631680fb59581e1eaabeb28b0d5aa2ea6ee54f13d2dc53ca70"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2025",
+      "file": "fixtures.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2025/fixtures.csv",
+      "sha256": "6cd4d898ef71412db7b3341489b4463443d2b6aaf73df7f7630edded344a7c90"
+    },
+    {
+      "league": "ligue-1",
+      "season": "2025",
+      "file": "shots.csv",
+      "url": "https://www.xgtables.io/history/ligue-1/2025/shots.csv",
+      "sha256": "ed302361e608ad8eb69005b848687fd3b8312cb4c0d7e4f7a8d1f070c4fca6ea"
+    }
+  ],
+  "audit": [
+    {
+      "league": "epl",
+      "season": "2022-23",
+      "fixtures": 380,
+      "shots": 9644,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "epl",
+      "season": "2023-24",
+      "fixtures": 380,
+      "shots": 10524,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "epl",
+      "season": "2024-25",
+      "fixtures": 380,
+      "shots": 9878,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "epl",
+      "season": "2025-26",
+      "fixtures": 380,
+      "shots": 9524,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "la-liga",
+      "season": "2022-23",
+      "fixtures": 380,
+      "shots": 9374,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "la-liga",
+      "season": "2023-24",
+      "fixtures": 380,
+      "shots": 9311,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "la-liga",
+      "season": "2024-25",
+      "fixtures": 380,
+      "shots": 9056,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "la-liga",
+      "season": "2025-26",
+      "fixtures": 380,
+      "shots": 9500,
+      "totals_unreliable": 1,
+      "missing_xg": 2,
+      "notes_count": 1
+    },
+    {
+      "league": "serie-a",
+      "season": "2022-23",
+      "fixtures": 380,
+      "shots": 9675,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "serie-a",
+      "season": "2023-24",
+      "fixtures": 380,
+      "shots": 9728,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "serie-a",
+      "season": "2024-25",
+      "fixtures": 380,
+      "shots": 9242,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "serie-a",
+      "season": "2025-26",
+      "fixtures": 380,
+      "shots": 9373,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "bundesliga",
+      "season": "2022-23",
+      "fixtures": 306,
+      "shots": 7815,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "bundesliga",
+      "season": "2023-24",
+      "fixtures": 306,
+      "shots": 8506,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "bundesliga",
+      "season": "2024-25",
+      "fixtures": 306,
+      "shots": 7944,
+      "totals_unreliable": 0,
+      "missing_xg": 2,
+      "notes_count": 2
+    },
+    {
+      "league": "bundesliga",
+      "season": "2025-26",
+      "fixtures": 306,
+      "shots": 8124,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "ligue-1",
+      "season": "2022-23",
+      "fixtures": 380,
+      "shots": 9345,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "ligue-1",
+      "season": "2023-24",
+      "fixtures": 306,
+      "shots": 7827,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "ligue-1",
+      "season": "2024-25",
+      "fixtures": 306,
+      "shots": 7647,
+      "totals_unreliable": 0,
+      "missing_xg": 0,
+      "notes_count": 0
+    },
+    {
+      "league": "ligue-1",
+      "season": "2025-26",
+      "fixtures": 306,
+      "shots": 7617,
+      "totals_unreliable": 1,
+      "missing_xg": 2,
+      "notes_count": 1
+    }
+  ]
+}
