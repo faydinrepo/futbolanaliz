@@ -13,10 +13,14 @@ data/wyscout/raw/
 
 # Local update workspaces contain raw source copies and recovery backups.
 reports/daily_update/runs/
+reports/daily_update/eski_surumler/
 reports/daily_update/update.lock
 reports/daily_update/publishing.json
 reports/daily_update/state.json
 reports/daily_update/generation.json
+
+# Third-party xGTables/Understat CSV archives (~30 MB); keep manifest.json pinned.
+data/validation/xgtables/*/*/*.csv
 
 # SportScore permits local caching; no bulk feed redistribution.
 data/validation/sportscore/*-*.json
