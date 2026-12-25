@@ -1,0 +1,89 @@
+{
+ "started_at": "2026-12-25T09:53:54.327516+03:00",
+ "hours": 48,
+ "status": "completed",
+ "update": {
+  "status": "not_requested"
+ },
+ "provider_events": 2116,
+ "records": [],
+ "errors": [
+  {
+   "event": "Championship: Bolton - Burnley",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Sheffield United - Middlesbrough",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Premier League: Aston Villa - Leeds United",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Blackburn Rovers - Birmingham",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Cardiff City - Millwall",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Charlton - Southampton",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Lincoln City - West Bromwich",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Portsmouth - Watford",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Preston - Derby County",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Queens Park Rangers - Bristol City",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Stoke City - Wrexham",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: West Ham - Norwich City",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Championship: Wolverhampton - Swansea City",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Premier League: Everton - Sunderland",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Premier League: Fulham - Brighton & Hove Albion",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Premier League: Ipswich Town - Brentford",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Premier League: Tottenham  - Bournemouth",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Premier League: Hull City - Liverpool",
+   "error": "Event detail does not match index identity"
+  },
+  {
+   "event": "Premier League: Newcastle United - Manchester City",
+   "error": "Event detail does not match index identity"
+  }
+ ],
+ "finished_at": "2026-12-25T09:54:11.186664+03:00"
+}

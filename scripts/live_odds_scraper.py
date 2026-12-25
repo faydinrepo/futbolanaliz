@@ -101,8 +101,12 @@ def fetch_iddaa_competitions() -> dict:
 
 
 def fetch_iddaa_events() -> list[dict]:
-    """Fetch live events list from sportsbookv2.iddaa.com."""
-    url = "https://sportsbookv2.iddaa.com/sportsbook/events?type=1"
+    """Fetch the pre-match bulletin from sportsbookv2.iddaa.com.
+
+    type=0 is the pre-match list. type=1 is the in-play list: it carries no prices
+    before kickoff and its event ids differ from the ids of the event details.
+    """
+    url = "https://sportsbookv2.iddaa.com/sportsbook/events?st=1&type=0"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
         "Accept": "application/json, text/plain, */*",
