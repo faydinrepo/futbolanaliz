@@ -1,4 +1,6 @@
 {
+  "odds_provenance": "model_derived",
+  "correction_note": "2026-12-25: Bu rapordaki oranlar gerçek İddaa oranı değildir; modelin kendi tahminine sabit marj eklenerek üretilmiştir. Marj, sapma ve beklenen getiri değerleri piyasayı ölçmez.",
   "schema_version": 1,
   "evaluated_at": "2026-11-13T12:57:45.236441+03:00",
   "total_odds_files": 79,

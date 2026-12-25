@@ -1,5 +1,12 @@
 # Piyasa Oranları ve Model Karşılaştırma Raporu
 
+> [!CAUTION]
+> **Düzeltme (25 Aralık 2026): Bu rapor geçersizdir.** Aşağıdaki 79 maçın oranları iddaa.com'dan çekilmemiştir;
+> `record_market_odds.py --archive-all-prematch` komutu bunları modelin kendi tahminine sabit marj ekleyerek üretmiştir
+> (1X2 %11,5; 2.5 Alt/Üst %8,0; KG %8,5). 79 dosyadaki oranların tamamı kayıtlı tahminlerden birebir yeniden hesaplanabilmektedir.
+> Bu yüzden marj değerleri ölçüm değil girdidir; model-piyasa sapması ve beklenen getiri de modeli kendisiyle karşılaştırır.
+> Rapor, kayıt için aşağıda değiştirilmeden bırakılmıştır.
+
 - **Değerlendirme Zamanı:** 2026-11-13T12:57:45.236441+03:00
 - **Eşleşen Fikstür Sayısı:** 79 / 79 oran anlık görüntüsü
 - **Kullanılan Model:** `joint_regularized_poisson_laplace_selected_v1`

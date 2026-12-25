@@ -3,6 +3,13 @@
 **Tarih:** 14 Kasım 2026, 01:50 TSİ  
 **Amaç:** Veri eşleştirme bütünlüğünün denetlenmesi, İddaa–Pinnacle örtüşmesinin düzeltilmesi, no-vig duyarlılığının ölçülmesi ve projenin sınırlarını belirleyen resmi durma kriterinin kayda geçirilmesi.
 
+> [!CAUTION]
+> **Düzeltme (25 Aralık 2026):** Bu rapordaki "yerel İddaa arşivi" gerçek İddaa oranı içermemektedir; fiyatlar modelin kendi
+> tahminine %11,5 marj eklenerek üretilmiştir. Bu nedenle:
+> - **1.B ve 2. bölüm geçersizdir:** 55 maçlık CLV değerleri İddaa'yı değil, marj eklenmiş modeli Pinnacle ile karşılaştırır. Ortalama CLV'nin marj tabanına oturması da bundandır.
+> - **4. bölümdeki durma kararının 1. ve 2. gerekçesi dayanaksızdır** (%11,52 marj ve -%10,34 CLV). Canlı çekilmiş ve maç başlamadan kaydedilmiş 19 kulüp maçında (4–7 Kasım) gerçek İddaa 1X2 marjı ortalama %16,6'dır (en düşük %14,7, en yüksek %19,1). Bu, 1. gerekçeyi zayıflatmaz, güçlendirir; 2. gerekçenin yerine geçecek bir ölçüm yoktur. Kararın geçerliliği proje sahibinin değerlendirmesindedir.
+> - 1.A bölümü (615 maçlık Pinnacle testi) etkilenmez.
+
 ---
 
 ## 1. Veri ve Takım Eşleştirme Denetimi

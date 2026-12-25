@@ -67,3 +67,10 @@ $$\Delta LL = LL_{\text{model}} - LL_{\text{pinnacle\_shin}}$$
 > **BAĞLAYICI KARAR KURALI:**
 > 1. **$\text{CI}_{\text{upper}} \ge 0$ ise:** Modelin Pinnacle kapanış çizgisine karşı istatistiksel olarak anlamlı bir bilgi üstünlüğü olduğu hipotezi **DESTEKLENMEZ**. Model gerçek para bahis kararlarında bağımsız karar verici olarak **KULLANILMAZ**.
 > 2. **$\text{CI}_{\text{upper}} < 0$ ise:** Modelin üstünlüğü ön bulgu olarak kaydedilir ancak model doğrudan kontrolsüz üretime alınmaz. Bulgunun kalıcılığını teyit etmek amacıyla 5 Kasım 2026 sonrası ileriye dönük (prospektif) maçlarda kilitlenerek tekrarlanması **ZORUNLUDUR**.
+
+---
+
+## Düzeltme Notu — 25 Aralık 2026 (kural metni değiştirilmemiştir)
+
+* 1. bölümdeki "86 maçlık yerel çapraz kontrol" ve "yerel İddaa perakende marjı (%11.4 - %11.7)" ifadeleri geçersizdir. Karşılaştırılan yerel kayıtlar gerçek İddaa oranı değil, modelin kendi tahminine %11,5 marj eklenerek üretilmiş fiyatlardır. Canlı çekilmiş ve maç başlamadan kaydedilmiş 19 kulüp maçında (4–7 Kasım) gerçek İddaa 1X2 marjı ortalama %16,6'dır (en düşük %14,7, en yüksek %19,1).
+* Karar kuralı ve 615 maçlık test etkilenmez: ikisi de yalnızca TipsAudit'teki Pinnacle oranlarını kullanır.

@@ -227,6 +227,11 @@ tamamlanmış gibi sunulmamalı.
 2. **Orantısal Marj Arındırma ve Karşılaştırma:** `scripts/evaluate_market_odds.py` geliştirilerek 79 fikstürün kilitli ortak model tahminleri (`joint_regularized_poisson_laplace_selected_v1`) ile oranlar karşılaştırıldı. 1X2 pazarında ortalama +%11.52, 2.5 Alt/Üst pazarında +%7.99, KG Var/Yok pazarında +%8.52 kitapçı marjı tespit edildi. Orantısal marjsız (no-vig) piyasa olasılıkları ile model arasındaki Ortalama Mutlak Sapma (MAD) %0.90 – %1.24 aralığında ölçüldü. 553 fiyatlanan seçimin %96.6'sının marj altında kaldığı [piyasa raporunda](reports/market_odds/odds_comparison_report.md) belgelendi.
 3. **Panel Entegrasyonu ve Testler:** `scripts/dashboard.py` özet görünümüne piyasa oranları ve marj tablosu entegre edildi. `tests/test_evaluate_market_odds.py` eklenerek toplam birim test sayısı **201'e çıktı ve tümü başarıyla geçti**.
 
+> **Düzeltme — 25 Aralık 2026:** Yukarıdaki ilk iki madde yanlıştır. 79 fikstürün oranları iddaa.com'dan çekilmemiş, modelin kendi
+> tahminine sabit marj eklenerek üretilmiştir; %11,52, %7,99 ve %8,52 marjları ölçüm değil, koda yazılmış girdilerdir.
+> Kayıtlar `provenance: model_derived` olarak etiketlendi, panelden ve Pinnacle karşılaştırmasından çıkarıldı, üreten komut kapatıldı.
+> Canlı çekilmiş ve maç başlamadan kaydedilmiş 19 kulüp maçında (4–7 Kasım) gerçek İddaa 1X2 marjı ortalama %16,6'dır (en düşük %14,7, en yüksek %19,1).
+
 
 
 ## İlk teslimat — tamamlandı

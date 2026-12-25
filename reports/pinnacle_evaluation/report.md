@@ -38,6 +38,7 @@ Her iki kümede de (%95 GA tamamen pozitif) karar kuralı aynı sonucu vermekted
 - **Eşleşmeyen Maç:** 0 maç (Tüm 615 maç model takımlarıyla birebir eşleştirilmiştir).
 - **Düzeltme:** TipsAudit veri setinde `teams_reversed_after_logging = 1` olan 1 maç (2026-08-23 Rennes vs PSG) ev sahibi/deplasman düzeltmesi yapılarak doğru takımlarla hizalanmıştır.
 - **Pinnacle Kapanış Doğrulaması:** 86 maçlık yerel İddaa arşiviyle yapılan çapraz kontrolde Pinnacle marjının ortalama %2.39 – %3.55 aralığında olduğu teyit edilmiştir.
+  - *Düzeltme (25 Aralık 2026):* Bu çapraz kontroldeki yerel kayıtlar gerçek İddaa oranı değil, modelden türetilmiş fiyatlardır; kontrol bağımsız bir doğrulama sayılmaz. Pinnacle oranları ve 615 maçlık sonuç etkilenmez.
 
 ### C. Kapsam ve Sınırlılıklar
 - **Test Edilen Model Sınırı:** Bu test yalnızca kulüp ligleri modelini (`joint_poisson`) test etmiştir. Taktiksel çarpanlar (`def_absence_penalty`, `motivation_factor`) içeren milli maç motoru (`comprehensive_iddaa_engine.py`) bu test kapsamında değildir.
