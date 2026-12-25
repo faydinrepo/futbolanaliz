@@ -21,6 +21,8 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from content_hash import matches_pin
+
 ROOT = Path(__file__).resolve().parents[1]
 ISTANBUL = ZoneInfo("Europe/Istanbul")
 TFF = {"Süper Lig": "tff_superlig", "Türkiye 1. Lig": "tff_1lig"}
@@ -62,7 +64,7 @@ def read_archive(directory: Path, as_of: datetime | None = None) -> tuple[list[d
         record = item["snapshot"]
         if record.get("kind") == "forecast_invalidation":
             target = record.get("forecast_path")
-            if (target not in files or files[target]["sha256"] != record.get("forecast_sha256")
+            if (target not in files or not matches_pin(files[target]["path"].read_bytes(), record.get("forecast_sha256"))
                     or files[target]["snapshot"].get("kind") != "prospective_research_forecast"):
                 raise ValueError(f"Invalidation does not match an original forecast: {name}")
             if not record.get("recorded_at"):

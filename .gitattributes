@@ -1,0 +1,3 @@
+# Data, model and archive files are pinned by SHA-256. Converting line endings on
+# checkout breaks those pins, so text is LF in the repository and on disk.
+* text=auto eol=lf

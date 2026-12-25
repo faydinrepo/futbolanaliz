@@ -27,6 +27,7 @@ from player_context import load_experiment, player_lineup_scenario
 from market_odds import compare_odds, load_odds, market_probabilities
 from fixture_kickoffs import verified_kickoff
 from event_data_context import event_model_context
+from content_hash import matches_pin
 from update_guard import generation_token, verify_generation
 from corner_stats import calculate_corner_expectation
 
@@ -56,10 +57,10 @@ def market_test_evidence(league: str, model_path: Path) -> dict:
     model_name = model_path.relative_to(ROOT).as_posix()
     source = next((item for item in report["sources"]
                    if item["model_file"] == model_name), None)
-    if source is None or hashlib.sha256(model_path.read_bytes()).hexdigest() != source["model_sha256"]:
+    if source is None or not matches_pin(model_path.read_bytes(), source["model_sha256"]):
         return {"status": "unavailable", "reason": "Market backtest model version differs"}
     backtest = ROOT / source["backtest_file"]
-    if hashlib.sha256(backtest.read_bytes()).hexdigest() != source["backtest_sha256"]:
+    if not matches_pin(backtest.read_bytes(), source["backtest_sha256"]):
         return {"status": "unavailable", "reason": "Market backtest prediction source differs"}
     return {"status": "held_out_2025_26", "markets": report["markets"][league],
             "baseline": report["baseline"]}
