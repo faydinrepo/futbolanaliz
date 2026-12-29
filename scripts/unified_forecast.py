@@ -99,7 +99,7 @@ def run_adaptive(league: str, home: str, away: str, match_date: date, baseline: 
     latest_result = str(model.last_date)
     if model.last_date > datetime.now(ISTANBUL).date():
         raise ValueError("Research training results postdate forecast generation")
-    if match_date <= model.last_date or (match_date - model.last_date).days > 14:
+    if match_date <= model.last_date or ((match_date - model.last_date).days > 14 and not baseline.get("scheduled_break")):
         return {"status": "unavailable", "reason": "Research strength state is stale"}
 
     with source.open(encoding="utf-8", newline="") as file:
@@ -182,7 +182,7 @@ def run_joint(league: str, home: str, away: str, match_date: date, baseline: dic
     model = JointGoalModel.restore(artifact["state"])
     if model.latest_training_result > datetime.now(ISTANBUL).date():
         raise ValueError("Joint training results postdate forecast generation")
-    if (match_date - model.latest_training_result).days > 35:
+    if (match_date - model.latest_training_result).days > 35 and not baseline.get("scheduled_break"):
         return {"status": "unavailable", "reason": "Joint training state is stale (>35 days from scheduled refit)"}
     is_tff = league in ("Süper Lig", "Türkiye 1. Lig")
 

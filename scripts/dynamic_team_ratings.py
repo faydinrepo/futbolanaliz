@@ -24,7 +24,10 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-import pandas as pd
+try:
+    import pandas as pd
+except ImportError:  # pragma: no cover - stdlib callers only need name matching
+    pd = None  # type: ignore[assignment]
 
 ROOT = Path(__file__).resolve().parents[1]
 CURRENT_MATCHES_PATH = ROOT / "data" / "current" / "matches.csv"
@@ -106,14 +109,25 @@ _ALIAS_GROUPS = (
     ("Kayserispor", "Metro Holding Kayserispor"),
     ("Fatih Karagümrük", "Misirlicomtr Fatih Karagümrük A.Ş."),
     ("Pendikspor", "Orfa Yapı Pendikspor Futbol A.Ş."), ("Sarıyer", "SMS Grup Sarıyer"),
-    ("Van Spor FK", "Artı Değer Van Spor Futbol Kulübü"),
+    ("Van Spor FK", "Vanspor", "Vanspor FK", "Van Spor", "Van Spor Futbol Kulübü", "Artı Değer Van Spor Futbol Kulübü"),
     ("Esenler Erokspor", "Turka Esenler Erokspor"),
     ("Ankara Keçiörengücü", "Keçtaş Ankara Keçiörengücü"),
     ("Rizespor", "Çaykur Rizespor"), ("Bandırmaspor", "Bandırma Spor"),
     ("Batman Petrolspor", "Batman Petrol Spor A.Ş."),
     ("Bodø/Glimt", "Bodo Glimt"),
     ("FC Bayern München", "Bayern Munich", "Bayern München"),
-    ("Athletic Club", "Athletic Bilbao", "Athletic Club Bilbao"),
+    ("Athletic Club", "Athletic Bilbao", "Athletic Club Bilbao", "Ath. Bilbao", "Ath Bilbao"),
+    ("Club Atlético de Madrid", "Atletico Madrid", "Atl. Madrid", "Atl Madrid"),
+    ("Deportivo Alavés", "Dep. Alaves", "Dep Alaves", "Alaves"),
+    ("RC Deportivo La Coruña", "Dep. La Coruna", "Dep La Coruna", "Deportivo La Coruna", "Deportivo de A Coruña"),
+    ("Borussia Mönchengladbach", "B. Mönchengladbach", "B. Monchengladbach", "M. Gladbach", "Mönchengladbach", "Monchengladbach", "Gladbach"),
+    ("Bayer 04 Leverkusen", "B. Leverkusen", "Bayer Leverkusen", "Leverkusen"),
+    ("Eintracht Frankfurt", "E. Frankfurt"),
+    ("Real Sociedad de Fútbol", "Real Sociedad", "R. Sociedad"),
+    ("Wolverhampton Wanderers FC", "Wolverhampton", "Wolves"),
+    ("West Bromwich Albion FC", "West Bromwich", "West Brom", "WBA"),
+    ("Queens Park Rangers FC", "Queens Park Rangers", "QPR"),
+    ("Nottingham Forest FC", "Nottingham Forest", "Nottm Forest", "Nott. Forest"),
 )
 
 
@@ -138,6 +152,8 @@ class TeamDatasetRepository:
     _instance: TeamDatasetRepository | None = None
 
     def __init__(self) -> None:
+        if pd is None:
+            raise ImportError("pandas is required for TeamDatasetRepository; install requirements-joint-model.txt")
         self.cur_df = pd.DataFrame()
         self.uefa_df = pd.DataFrame()
         self.all_df = pd.DataFrame()

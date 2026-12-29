@@ -25,7 +25,7 @@ from match_environment import load_environment
 from team_news import availability_scenario, load_team_news
 from player_context import load_experiment, player_lineup_scenario
 from market_odds import compare_odds, load_odds, market_probabilities
-from fixture_kickoffs import verified_kickoff
+from fixture_kickoffs import verified_kickoff, verified_odds_log_kickoff, verified_provider_kickoff
 from event_data_context import event_model_context
 from content_hash import matches_pin
 from update_guard import generation_token, verify_generation
@@ -34,6 +34,7 @@ from corner_stats import calculate_corner_expectation
 
 ROOT = Path(__file__).resolve().parents[1]
 SCORER_MANIFEST = ROOT / "data/tff_scorer_leaders_2026-10-26.json"
+LATEST_SCORER_MANIFEST = ROOT / "data/tff_scorer_leaders_latest.json"
 MARKET_BACKTEST = ROOT / "data/model/market_backtest.json"
 
 
@@ -154,17 +155,30 @@ def apply_validated_player_forecast(output: dict, home_rate: float, away_rate: f
     output["player_adjustment_status"] = "validated_confirmed_lineups_applied"
 
 
-def scorer_candidates(league: str, home: str, away: str, match_date: date) -> dict:
+def scorer_candidates(league: str, home: str, away: str, match_date: date,
+                      on_scheduled_break: bool = False) -> dict:
     """Show source-backed candidate names without inventing player probabilities."""
-    if league not in ("Süper Lig", "Türkiye 1. Lig") or not SCORER_MANIFEST.exists():
+    if league not in ("Süper Lig", "Türkiye 1. Lig"):
         return {"status": "unavailable", "reason": "No current player scoring source for this league"}
-    manifest = json.loads(SCORER_MANIFEST.read_text(encoding="utf-8"))
-    snapshot_date = date.fromisoformat(manifest["snapshot_utc"][:10])
-    age = (match_date - snapshot_date).days
-    if not 0 <= age <= 7:
-        return {"status": "unavailable", "reason": "Player leaderboard is outside its seven-day window"}
-    source = SCORER_MANIFEST.parent / manifest["csv"]
-    if hashlib.sha256(source.read_bytes()).hexdigest() != manifest["sha256"]:
+    max_age = 28 if on_scheduled_break else 7
+    chosen: tuple[int, Path, dict] | None = None
+    any_manifest = False
+    for manifest_path in (LATEST_SCORER_MANIFEST, SCORER_MANIFEST):
+        if not manifest_path.exists():
+            continue
+        any_manifest = True
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        snapshot_date = date.fromisoformat(manifest["snapshot_utc"][:10])
+        age = (match_date - snapshot_date).days
+        if 0 <= age <= max_age and (chosen is None or age < chosen[0]):
+            chosen = (age, manifest_path, manifest)
+    if not any_manifest:
+        return {"status": "unavailable", "reason": "No current player scoring source for this league"}
+    if chosen is None:
+        return {"status": "unavailable", "reason": f"Player leaderboard is outside its {max_age}-day window"}
+    _, manifest_path, manifest = chosen
+    source = manifest_path.parent / manifest["csv"]
+    if not matches_pin(source.read_bytes(), manifest["sha256"]):
         raise ValueError("TFF scorer snapshot differs from its pinned manifest")
     with source.open(encoding="utf-8", newline="") as file:
         rows = [row for row in csv.DictReader(file)
@@ -184,7 +198,8 @@ def scorer_candidates(league: str, home: str, away: str, match_date: date) -> di
             "caveat": "Lineups and availability unverified; no player scoring probabilities or backtest"}
 
 
-def card_forecast(league: str, home_id: str, away_id: str, match_date: date) -> dict:
+def card_forecast(league: str, home_id: str, away_id: str, match_date: date,
+                  on_scheduled_break: bool = False) -> dict:
     """Use only a fresh, source-pinned, held-out-tested card artifact."""
     slug = {"Süper Lig": "tff_superlig", "Türkiye 1. Lig": "tff_1lig"}.get(league)
     if not slug:
@@ -196,14 +211,15 @@ def card_forecast(league: str, home_id: str, away_id: str, match_date: date) -> 
     folder = ROOT / "data" / slug
     for season, key in (("2025-26", "historical_event_sha256"),
                         ("2026-27", "current_event_sha256")):
-        if hashlib.sha256((folder / f"events_{season}.csv").read_bytes()).hexdigest() != artifact[key]:
+        if not matches_pin((folder / f"events_{season}.csv").read_bytes(), artifact[key]):
             raise ValueError("Card model and event source versions differ; rebuild the card model")
     players_path = folder / "events_2026-27_players.csv"
-    if hashlib.sha256(players_path.read_bytes()).hexdigest() != artifact["current_player_event_sha256"]:
+    if not matches_pin(players_path.read_bytes(), artifact["current_player_event_sha256"]):
         raise ValueError("Card player events differ from the pinned card model")
     model = RunningCards.restore(artifact["state"])
     age = (match_date - model.last_date).days
-    if not 1 <= age <= 14:
+    max_age = 35 if on_scheduled_break else 14
+    if not 1 <= age <= max_age:
         return {"status": "unavailable", "reason": "Card result data are too old or not before kickoff"}
     test = artifact["test"]
     if test["matches"] < 50:
@@ -642,7 +658,7 @@ def format_forecast_markdown(output: dict) -> str:
 
 
 def prior_fixture_gaps(fixtures: list[dict], forecast_date: date,
-                       today: date) -> tuple[int, int, int]:
+                       today: date, target: dict | None = None) -> tuple[int, int, int]:
     """Separate overdue score gaps from games still pending at forecast creation.
 
     A forecast made today cannot contain the results of intervening future
@@ -651,6 +667,9 @@ def prior_fixture_gaps(fixtures: list[dict], forecast_date: date,
     """
     missing = pending = postponed = 0
     for row in fixtures:
+        if target is not None and (row.get("date"), row.get("home"), row.get("away")) == (
+                target.get("date"), target.get("home"), target.get("away")):
+            continue
         if row["date"] >= str(forecast_date):
             continue
         if row.get("quality_flag") == "postponed":
@@ -661,6 +680,27 @@ def prior_fixture_gaps(fixtures: list[dict], forecast_date: date,
             else:
                 pending += 1
     return missing, pending, postponed
+
+
+def is_scheduled_break(fixtures: list[dict], target: dict | None, latest: date,
+                       forecast_date: date, today: date, missing_prior: int) -> bool:
+    """Allow >14-day gaps only across official calendar breaks when no earlier scores are missing."""
+    if target is None or missing_prior > 0:
+        return False
+    unplayed = [
+        date.fromisoformat(row["date"])
+        for row in fixtures
+        if not row["ft_home"] and row.get("quality_flag") != "postponed"
+    ]
+    if not unplayed:
+        return False
+    first_unplayed = min(unplayed)
+    target_listed_date = date.fromisoformat(target["date"])
+    if first_unplayed <= latest:
+        return False
+    if first_unplayed < today and first_unplayed != target_listed_date:
+        return False
+    return 0 <= (forecast_date - first_unplayed).days <= 14
 
 
 def main() -> None:
@@ -683,6 +723,8 @@ def main() -> None:
                         help="Fresh fixture-bound iddaa.com decimal odds snapshot JSON")
     parser.add_argument("--include-distribution", action="store_true",
                         help="Include exact score probabilities and provenance for archiving")
+    parser.add_argument("--kickoff-evidence", type=Path,
+                        help="Validated pre-match provider snapshot JSON proving future kickoff")
     args = parser.parse_args()
     try:
         data_generation = generation_token(ROOT)
@@ -726,9 +768,21 @@ def main() -> None:
     kickoff_passed = False
     scheduled = None
     kickoff_evidence = None
-    if fixture and not is_tff and args.date <= datetime.now(ZoneInfo("Europe/Istanbul")).date():
+    if args.kickoff_evidence is not None and fixture:
+        try:
+            raw_ev = json.loads(args.kickoff_evidence.read_text(encoding="utf-8"))
+            kickoff_evidence = verified_provider_kickoff(raw_ev, fixture[0])
+        except (ValueError, KeyError, OSError) as error:
+            parser.error(f"Invalid kickoff evidence: {error}")
+        scheduled = datetime.fromisoformat(kickoff_evidence["kickoff_utc"])
+        kickoff_passed = scheduled <= datetime.now(ZoneInfo("UTC"))
+        if kickoff_passed and not args.allow_stale:
+            parser.error("Fixture kickoff has passed or its timezone is unverified")
+    elif fixture and not is_tff and args.date <= datetime.now(ZoneInfo("Europe/Istanbul")).date():
         try:
             kickoff_evidence = verified_kickoff(fixture[0])
+            if kickoff_evidence is None:
+                kickoff_evidence = verified_odds_log_kickoff(fixture[0])
         except ValueError as error:
             parser.error(str(error))
         if kickoff_evidence:
@@ -757,17 +811,23 @@ def main() -> None:
     if is_tff and fixture and not fixture[0]["home_id"]:
         parser.error("TFF fixture lacks a stable club ID")
     latest = date.fromisoformat(state["last_date"])
-    if args.date <= latest:
+    effective_date = (scheduled.astimezone(ZoneInfo("Europe/Istanbul")).date()
+                      if (scheduled and not is_tff) else args.date)
+    if effective_date <= latest:
         parser.error(f"Forecast date must follow the model's latest result date ({latest}); "
                      "same-day kickoff order is not verified")
-    age = (args.date - latest).days
+    age = (effective_date - latest).days
     generated_at = datetime.now(ZoneInfo("Europe/Istanbul"))
+    target_row = fixture[0] if fixture else None
     missing_prior, pending_prior, postponed_prior = prior_fixture_gaps(
-        league_fixtures, args.date, generated_at.date())
+        league_fixtures, effective_date, generated_at.date(), target=target_row)
     if missing_prior and not args.allow_stale:
         parser.error(f"{missing_prior} earlier 2026/27 fixtures have no scores in the source; update data first. "
                      "Use --allow-stale only for a research demonstration")
-    if age > 14 and not args.allow_stale:
+    on_scheduled_break = is_scheduled_break(
+        league_fixtures, target_row, latest, effective_date, generated_at.date(), missing_prior)
+    stale_gap = age > 14 and not on_scheduled_break
+    if stale_gap and not args.allow_stale:
         parser.error(f"Latest result is {age} days old ({latest}); update current-season data first. "
                      "Use --allow-stale only for a research demonstration")
     model = restore_state(state)
@@ -777,7 +837,7 @@ def main() -> None:
                if key not in model.teams]
     if unknown and not args.allow_stale:
         parser.error(f"No historical team state for {unknown}; research mode is required")
-    row = {"match_date": args.date, "home": model_home, "away": model_away}
+    row = {"match_date": effective_date, "home": model_home, "away": model_away}
     probabilities, _, expected_home, expected_away = model.predict(row)
     probabilities, scores = calibrated_score_probabilities(expected_home, expected_away,
                                                             artifact["temperature"])
@@ -811,9 +871,11 @@ def main() -> None:
                              for home, away, prob in sorted(scores, key=lambda item: item[2], reverse=True)
                              [:10 if full else 5]],
               "warning": ("Current-season data are incomplete, stale or kickoff has passed; research demonstration only"
-                          if age > 14 or missing_prior or not fixture or kickoff_passed or unknown
+                          if stale_gap or missing_prior or not fixture or kickoff_passed or unknown
                           or (is_tff and fixture and not fixture[0].get("time"))
                           else "Research baseline; team news, injuries and corners are absent")}
+    if on_scheduled_break and age > 14:
+        output["scheduled_break"] = True
     if kickoff_evidence:
         output["kickoff_verification"] = kickoff_evidence
     if is_tff:
@@ -844,12 +906,14 @@ def main() -> None:
             args.league, model_path)
         try:
             output["scorer_candidates"] = scorer_candidates(
-                args.league, args.home, args.away, args.date)
+                args.league, args.home, args.away, args.date,
+                on_scheduled_break=on_scheduled_break)
         except ValueError as error:
             parser.error(str(error))
         try:
             output["yellow_cards"] = card_forecast(
-                args.league, model_home, model_away, args.date)
+                args.league, model_home, model_away, args.date,
+                on_scheduled_break=on_scheduled_break)
         except ValueError as error:
             parser.error(str(error))
         try:

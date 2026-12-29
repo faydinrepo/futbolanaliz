@@ -154,6 +154,36 @@ class LogIddaaOddsTest(unittest.TestCase):
                   mock.patch("daily_update.process_alive", return_value=True)):
                 self.assertEqual(logger.update_data()["status"], "skipped")
 
+    def test_winter_break_and_tff_aliases_and_non_collisions(self):
+        for provider, local in (
+            ("Vanspor", "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ"),
+            ("Bandırmaspor", "BANDIRMA SPOR"),
+            ("Atl. Madrid", "Club Atlético de Madrid"),
+            ("Ath. Bilbao", "Athletic Club"),
+            ("Dep. Alaves", "Deportivo Alavés"),
+            ("M. Gladbach", "Borussia Mönchengladbach"),
+            ("Wolves", "Wolverhampton Wanderers FC"),
+            ("WBA", "West Bromwich Albion FC"),
+            ("QPR", "Queens Park Rangers FC"),
+            ("Barcelona", "FC Barcelona"),
+            ("Paris FC", "Paris FC"),
+        ):
+            self.assertTrue(logger.same_club(provider, local), f"{provider} != {local}")
+        self.assertFalse(logger.same_club("Barcelona", "RCD Espanyol de Barcelona"))
+        self.assertFalse(logger.same_club("Paris FC", "Paris Saint-Germain FC"))
+
+    def test_club_matching_works_without_pandas(self):
+        import subprocess
+        code = (
+            "import sys; sys.modules['pandas'] = None; "
+            f"sys.path.insert(0, {str(Path(__file__).resolve().parents[1] / 'scripts')!r}); "
+            "import dynamic_team_ratings, log_iddaa_odds; "
+            "assert dynamic_team_ratings.teams_match('Wolves', 'Wolverhampton Wanderers FC'); "
+            "assert log_iddaa_odds.same_club('Atl. Madrid', 'Club Atlético de Madrid')"
+        )
+        proc = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()

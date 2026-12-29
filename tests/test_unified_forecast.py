@@ -358,6 +358,61 @@ class UnifiedForecastTest(unittest.TestCase):
         self.assertIn("## 4. Kadro ve Eksik Oyuncu Haberleri", md)
         self.assertIn("Key Striker", md)
 
+    def test_research_models_allow_verified_scheduled_break_gap(self):
+        with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as temporary:
+            root = Path(temporary)
+            day = date(2027, 1, 15)
+            source_dir = root / "data/tff_superlig"
+            source_dir.mkdir(parents=True)
+            source_csv = source_dir / "matches_verified.csv"
+            source_csv.write_text(
+                "competition,season,date,home,away,home_id,away_id\n"
+                "Süper Lig,2026-27,2027-01-15,Home,Away,1,2\n", encoding="utf-8")
+            digest = hashlib.sha256(source_csv.read_bytes()).hexdigest()
+
+            class AdState:
+                last_date = date(2026, 12, 1)
+                teams = {"1": {}, "2": {}}
+
+                def predict(self, row):
+                    return None, None, 1.4, 1.1
+
+            class JtState:
+                latest_training_result = date(2026, 11, 15)
+                teams = {"1": {}, "2": {}}
+
+                def forecast(self, h, a, d, uncertainty=False):
+                    import numpy as np
+                    mat = np.zeros((13, 13))
+                    mat[1, 0], mat[1, 1], mat[0, 1] = 0.5, 0.25, 0.25
+                    return {"matrix": mat, "expected_goals": [1.4, 1.1]}
+
+            ad_dir = root / "reports/adaptive_score_model"
+            ad_dir.mkdir(parents=True)
+            (ad_dir / "tff_superlig_model.json").write_text(json.dumps({
+                "league": "Süper Lig", "research_only": True, "as_of": "2026-12-29",
+                "source": {"path": "data/tff_superlig/matches_verified.csv", "sha256": digest},
+                "code_sha256": {}, "state": {}, "mixture": AdaptiveScoreMixture().export(),
+                "temperature": 1.0, "model": "daily_shrunk_score_mixture_v1",
+            }), encoding="utf-8")
+            jt_dir = root / "reports/joint_goal_model"
+            jt_dir.mkdir(parents=True)
+            (jt_dir / "tff_superlig_model.json").write_text(json.dumps({
+                "league": "Süper Lig", "research_only": True, "as_of": "2026-12-29",
+                "source": {"path": "data/tff_superlig/matches_verified.csv", "sha256": digest},
+                "code_sha256": {}, "state": {}, "model": "joint_regularized_poisson_laplace_v1",
+                "selected": {"half_life_days": 365.0, "team_precision": 15.0, "uncertainty": False, "temperature": 1.0, "blend": 0.5},
+            }), encoding="utf-8")
+            base = {"latest_result": "2026-12-01", "score_distribution": [[1, 0, 0.5], [1, 1, 0.25], [0, 1, 0.25]]}
+            with patch.object(unified_forecast, "ROOT", root), \
+                 patch.object(unified_forecast, "restore_state", return_value=AdState()), \
+                 patch.object(unified_forecast.JointGoalModel, "restore", return_value=JtState()):
+                self.assertEqual(unified_forecast.run_adaptive("Süper Lig", "Home", "Away", day, base)["status"], "unavailable")
+                self.assertEqual(unified_forecast.run_joint("Süper Lig", "Home", "Away", day, base)["status"], "unavailable")
+                brk_base = {**base, "scheduled_break": True}
+                self.assertEqual(unified_forecast.run_adaptive("Süper Lig", "Home", "Away", day, brk_base)["status"], "ready")
+                self.assertEqual(unified_forecast.run_joint("Süper Lig", "Home", "Away", day, brk_base)["status"], "ready")
+
 
 if __name__ == "__main__":
     unittest.main()

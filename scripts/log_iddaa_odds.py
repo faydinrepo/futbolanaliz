@@ -15,6 +15,7 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 import time
 import traceback
 from datetime import date, datetime, timedelta
@@ -42,9 +43,10 @@ LEAGUES = {league for leagues in SOURCES.values() for league in leagues}
 # Short names that share no word with the full local name. Leagues on winter break when
 # this was written could not be checked against the live bulletin; `--status` lists misses.
 CLUB_NAMES = {
-    "bayern munih": "FC Bayern München", "brest": "Stade Brestois 29", "lyon": "Olympique Lyonnais",
-    "marsilya": "Olympique de Marseille", "paris saint germain": "Paris Saint-Germain FC",
-    "paris sg": "Paris Saint-Germain FC", "psg": "Paris Saint-Germain FC", "rennes": "Stade Rennais FC 1901",
+    "barcelona": "FC Barcelona", "bayern munih": "FC Bayern München", "brest": "Stade Brestois 29",
+    "lyon": "Olympique Lyonnais", "marsilya": "Olympique de Marseille", "paris fc": "Paris FC",
+    "paris saint germain": "Paris Saint-Germain FC", "paris sg": "Paris Saint-Germain FC",
+    "psg": "Paris Saint-Germain FC", "rennes": "Stade Rennais FC 1901",
 }
 FORECAST_FIELDS = ("model", "latest_result", "forecast_generated_at", "pending_prior_fixtures",
                    "expected_goals", "probabilities", "total_goals", "both_teams_score")
@@ -69,6 +71,9 @@ def same_club(provider: str, local: str) -> bool:
         return team_key(known) == team_key(local)
     if _norm_key(provider) == _norm_key(local):
         return True
+    prov_key = team_key(provider)
+    if prov_key and prov_key == team_key(local):
+        return True
     short, full = _clean_tokens(provider), _clean_tokens(local)
     return bool(short and full) and (short <= full or full <= short)
 
@@ -86,12 +91,22 @@ def match_fixture(event: dict, fixtures: list[dict]) -> dict | None:
     return found[0] if len(found) == 1 else None
 
 
-def model_forecast(fixture: dict) -> dict:
+def model_forecast(fixture: dict, record: dict | None = None) -> dict:
     """Ask the production command; its own freshness and kickoff checks stay in force."""
-    process = subprocess.run(
-        [sys.executable, str(ROOT / "scripts/predict_goal.py"), "--league", fixture["league"],
-         "--home", fixture["home"], "--away", fixture["away"], "--date", fixture["date"]],
-        capture_output=True, text=True, encoding="utf-8", cwd=ROOT, env=CHILD_ENV, timeout=300)
+    command = [sys.executable, str(ROOT / "scripts/predict_goal.py"), "--league", fixture["league"],
+               "--home", fixture["home"], "--away", fixture["away"], "--date", fixture["date"]]
+    temp_path: Path | None = None
+    try:
+        if record is not None:
+            with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", suffix=".json", delete=False) as handle:
+                temp_path = Path(handle.name)
+                json.dump(record, handle, ensure_ascii=False)
+            command.extend(["--kickoff-evidence", str(temp_path)])
+        process = subprocess.run(command, capture_output=True, text=True, encoding="utf-8",
+                                 cwd=ROOT, env=CHILD_ENV, timeout=300)
+    finally:
+        if temp_path is not None:
+            temp_path.unlink(missing_ok=True)
     if process.returncode:
         lines = process.stderr.strip().splitlines()
         return {"status": "unavailable", "reason": lines[-1] if lines else f"exit code {process.returncode}"}
@@ -158,7 +173,7 @@ def collect(hours: float, pause: float = 1.0) -> dict:
             continue
         record["fixture"] = match_fixture(event, fixtures)
         try:
-            record["forecast"] = (model_forecast(record["fixture"]) if record["fixture"] else
+            record["forecast"] = (model_forecast(record["fixture"], record) if record["fixture"] else
                                   {"status": "unavailable", "reason": "No single matching local fixture"})
         except Exception as error:
             record["forecast"] = {"status": "unavailable", "reason": str(error)}
