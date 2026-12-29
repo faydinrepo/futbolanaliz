@@ -169,6 +169,42 @@ class BatchPrematchArchiveTest(unittest.TestCase):
             self.assertEqual(result["archived_ensemble"], 1)
             self.assertEqual(result["research_errors_count"], 0)
 
+    def test_load_fixtures_excludes_postponed_and_supports_root_override(self):
+        rows = [
+            dict(competition="Süper Lig", season="2026-27", date="2026-12-30", home="A", away="B", ft_home="", ft_away="", quality_flag=""),
+            dict(competition="Süper Lig", season="2026-27", date="2026-12-30", home="C", away="D", ft_home="", ft_away="", quality_flag="postponed"),
+        ]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for rel in ("data/matches_curated.csv", "data/tff_superlig/matches_verified.csv", "data/tff_1lig/matches_verified.csv"):
+                p = root / rel
+                p.parent.mkdir(parents=True, exist_ok=True)
+                with p.open("w", encoding="utf-8", newline="") as handle:
+                    writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+                    writer.writeheader()
+                    if rel == "data/tff_superlig/matches_verified.csv":
+                        writer.writerows(rows)
+            found = load_fixtures(date(2026, 12, 29), date(2027, 1, 1), root=root)
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0]["home"], "A")
+
+    def test_cli_defaults_to_rolling_window_from_today(self):
+        today = datetime.now(ZoneInfo("Europe/Istanbul")).date()
+        summary = {
+            "generated_at": datetime.now(ZoneInfo("Europe/Istanbul")).isoformat(),
+            "dry_run": True, "date_range": {"start": str(today), "end": str(today + timedelta(days=3))},
+            "total_fixtures_scanned": 0, "archived_baseline": 0, "archived_adaptive": 0, "archived_joint": 0, "archived_ensemble": 0,
+            "planned_baseline": 0, "planned_adaptive": 0, "planned_joint": 0, "planned_ensemble": 0,
+            "already_archived_count": 0, "skipped_fixtures_count": 0, "research_errors_count": 0,
+            "by_league": {}, "archived_records": [], "skipped_fixtures": [], "research_outcomes": [],
+        }
+        with patch.object(sys, "argv", ["batch_prematch_archive.py", "--dry-run"]), \
+                patch.object(batch, "batch_archive", return_value=summary) as mocked, \
+                redirect_stdout(io.StringIO()):
+            batch.main()
+        self.assertEqual(mocked.call_args.kwargs["start_date"], today)
+        self.assertEqual(mocked.call_args.kwargs["end_date"], today + timedelta(days=3))
+
 
 if __name__ == "__main__":
     unittest.main()

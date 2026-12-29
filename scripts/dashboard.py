@@ -66,6 +66,11 @@ MODEL_FAMILIES = {
         "models": {"joint_regularized_poisson_laplace_v1"},
         "description": "Bağımsızlık varsayımını esneten ham araştırma modeli (seçim karışımı uygulanmamış prospektif kayıtlar).",
     },
+    "ensemble": {
+        "name": "Harmanlanmış Topluluk Modeli (Uyarlamalı + Ortak)",
+        "models": {"blended_ensemble_score_mixture_joint_v1"},
+        "description": "%50 uyarlamalı skor karışımı ve %50 seçilmiş ortak Poisson-Laplace dağılımının harmanlanmış topluluğu.",
+    },
 }
 
 SCORE_FIELDS = ("result_log_loss", "result_brier", "score_log_loss", "over_2_5_brier", "btts_brier", "accuracy")
@@ -79,6 +84,8 @@ def classify_model_family(model_name: str) -> str:
     for family_key, family_info in MODEL_FAMILIES.items():
         if model_name in family_info["models"]:
             return family_key
+    if "ensemble" in model_name or "blended" in model_name:
+        return "ensemble"
     if "selected" in model_name:
         return "joint_selected"
     if "joint" in model_name:
@@ -228,9 +235,10 @@ def verify_source_integrity(source_path: Path, audit_path: Path, hash_key: str) 
         return "AUDIT_ERROR", "", ""
 
 
-def get_league_latest_match_dates(root: Path = ROOT) -> dict[str, dict]:
+def get_league_latest_match_dates(root: Path = ROOT, as_of: datetime | None = None) -> dict[str, dict]:
     """Retrieve the latest completed match date and cryptographically verify data file SHA-256."""
     results = {}
+    today = (as_of or now_istanbul()).astimezone(ISTANBUL).date()
     curated_path = root / "data/matches_curated.csv"
     curated_audit = root / "data/validation/openligadb/enrichment_report.json"
     c_verif, c_actual, c_expected = verify_source_integrity(curated_path, curated_audit, "curated_sha256")
@@ -269,11 +277,18 @@ def get_league_latest_match_dates(root: Path = ROOT) -> dict[str, dict]:
                         "actual_sha256": tff_actual,
                         "expected_sha256": tff_expected,
                     }
+
+    for entry in results.values():
+        try:
+            entry["lag_days"] = max(0, (today - date.fromisoformat(entry["latest_date"])).days)
+        except (TypeError, ValueError):
+            entry["lag_days"] = 0
     return results
 
 
 def audit_fixture(fixture: dict, root: Path = ROOT, tff_lineup_matches: dict[str, set[str]] = None,
-                  free_event_stats: dict[str, dict] = None, league_freshness: dict[str, dict] = None) -> dict:
+                  free_event_stats: dict[str, dict] = None, league_freshness: dict[str, dict] = None,
+                  as_of: datetime | None = None, expected_goals: tuple[float, float] | None = None) -> dict:
     """Audit the 4 data quality dimensions for a single fixture: lineup, xG, corners, and freshness."""
     league = fixture.get("competition") or fixture.get("league", "")
     match_date = fixture.get("date", "")
@@ -313,7 +328,8 @@ def audit_fixture(fixture: dict, root: Path = ROOT, tff_lineup_matches: dict[str
     corners_info = fixture.get("corners")
     if not corners_info:
         from corner_stats import calculate_corner_expectation
-        corners_info = calculate_corner_expectation(league, home, away, 1.35, 1.35)
+        eh, ea = expected_goals if expected_goals else (1.35, 1.35)
+        corners_info = calculate_corner_expectation(league, home, away, eh, ea)
 
     sample_size = corners_info.get("observed_corner_matches", 0)
     method_name = corners_info.get("method", "")
@@ -336,9 +352,9 @@ def audit_fixture(fixture: dict, root: Path = ROOT, tff_lineup_matches: dict[str
     # 4. Freshness & Source Cryptographic Audit
     freshness_info = (league_freshness or {}).get(league, {})
     latest_date_str = freshness_info.get("latest_date", "2026-10-26")
-    today = now_istanbul().date()
+    today = (as_of or now_istanbul()).astimezone(ISTANBUL).date()
     try:
-        lag_days = (today - date.fromisoformat(latest_date_str)).days
+        lag_days = max(0, (today - date.fromisoformat(latest_date_str)).days)
     except ValueError:
         lag_days = 0
 
@@ -349,7 +365,10 @@ def audit_fixture(fixture: dict, root: Path = ROOT, tff_lineup_matches: dict[str
     # Explicit Caveats / Gaps
     caveats = []
     if lineup_status == "UNANNOUNCED":
-        caveats.append("Resmî ilk 11 henüz açıklanmadı; maçtan 1 saat önce TFF/kulüp bülteni bekleniyor.")
+        if league in TFF:
+            caveats.append("Resmî ilk 11 henüz açıklanmadı; maçtan ~1 saat önce TFF resmî esame listesi bekleniyor.")
+        else:
+            caveats.append("Resmî ilk 11 henüz açıklanmadı; maçtan ~1 saat önce kulüp/organizasyon kadro bülteni bekleniyor.")
     if xg_status == "NOT_AVAILABLE":
         caveats.append("Cari sezonda xG akışı bağlı değildir; modeller gerçek gol ve takım güçlerine dayanır.")
     if corner_status == "CROSS_LEAGUE_PRIOR":
@@ -439,26 +458,42 @@ def load_free_event_stats(root: Path = ROOT) -> dict[tuple, dict]:
     return stats
 
 
-def build_data_quality_matrix(fixtures: list[dict], league_freshness: dict[str, dict]) -> list[dict]:
+def build_data_quality_matrix(fixtures: list[dict], league_freshness: dict[str, dict],
+                              as_of: datetime | None = None) -> list[dict]:
     """Create league-level data quality scorecard matrix."""
     by_league = defaultdict(list)
     for fix in fixtures:
         by_league[fix["league"]].append(fix)
+    today = (as_of or now_istanbul()).astimezone(ISTANBUL).date()
 
     matrix = []
     for league in ALL_LEAGUES:
         items = by_league.get(league, [])
         count = len(items)
         freshness = league_freshness.get(league, {})
-        lag = freshness.get("lag_days", 4)
+        if "lag_days" in freshness:
+            lag = freshness["lag_days"]
+        elif "latest_date" in freshness:
+            try:
+                lag = max(0, (today - date.fromisoformat(freshness["latest_date"])).days)
+            except (TypeError, ValueError):
+                lag = 0
+        else:
+            lag = 0
         latest = freshness.get("latest_date", "2026-10-26")
 
         confirmed_lineups = sum(1 for it in items if it["lineup"]["status"] == "CONFIRMED_OFFICIAL")
-        lineup_str = f"%0 ({confirmed_lineups}/{count} Açıklandı)" if count else "Fikstür Yok"
-        if confirmed_lineups == 0 and count > 0:
-            lineup_desc = "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)"
+        if count == 0:
+            lineup_desc = ("Yakın pencerede fikstür yok (TFF esame protokolü)"
+                           if league in TFF else "Yakın pencerede fikstür yok (Maç önü kadro protokolü)")
+        elif confirmed_lineups == 0:
+            lineup_desc = ("Maç saatine 60 dk kala TFF esamesi bekleniyor"
+                           if league in TFF else "Maç saatine 60 dk kala bekleniyor (Temel kadro rotasyonu)")
+        elif confirmed_lineups == count:
+            lineup_desc = ("TFF resmî esame listesi teyitli"
+                           if league in TFF else f"Resmî ilk 11 teyitli ({confirmed_lineups}/{count})")
         else:
-            lineup_desc = "TFF resmî esame listesi teyitli"
+            lineup_desc = f"Kısmi resmî ilk 11 teyitli ({confirmed_lineups}/{count})"
 
         xg_desc = "Cari sezonda xG akışı bağlı değil (Gol ve güç parametreleri)"
         if league == "Serie A":
@@ -553,7 +588,9 @@ def analyze_performance(prematch_eval_report: dict, benchmarks: dict) -> dict:
             }
 
         # Benchmark
-        bench = benchmarks.get("overall", {}).get(family_key if family_key in benchmarks.get("overall", {}) else "baseline", {})
+        bench = benchmarks.get("overall", {}).get(
+            family_key, {} if family_key == "ensemble" else benchmarks.get("overall", {}).get("baseline", {})
+        )
 
         model_family_outputs[family_key] = {
             "family_id": family_key,
@@ -818,10 +855,12 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
         l_br = f"{live['result_brier']:.4f}" if live and live.get("result_brier") is not None else "Bekliyor"
         l_acc = f"%{live['accuracy']*100:.1f}" if live and live.get("accuracy") is not None else "Bekliyor"
 
-        selection_desc = "Sabit yarılanma ömrü & baz sıcaklık" if family_key == "baseline" else (
-            "Dinamik uzman ağırlığı karışımı" if family_key == "adaptive" else (
-                "Doğrulama karışım katsayısı + sıcaklık" if family_key == "joint_selected" else "Ham araştırma (karışımsız)"
-            )
+        selection_desc = (
+            "Sabit yarılanma ömrü & baz sıcaklık" if family_key == "baseline" else
+            "Dinamik uzman ağırlığı karışımı" if family_key == "adaptive" else
+            "Doğrulama karışım katsayısı + sıcaklık" if family_key == "joint_selected" else
+            "%50 Uyarlamalı + %50 Seçilmiş Ortak" if family_key == "ensemble" else
+            "Ham araştırma (karışımsız)"
         )
 
         lines.append(
@@ -922,6 +961,77 @@ def build_markdown_dashboard(performance: dict, quality_fixtures: list[dict],
     return "\n".join(lines) + "\n"
 
 
+def _calibration_card_svg(benchmarks: dict, outcome: str, stroke: str) -> tuple[str, str]:
+    """Aggregate walk-forward baseline reliability bins across leagues into SVG geometry and ECE."""
+    buckets = [[0, 0.0, 0.0] for _ in range(10)]
+    for league_data in benchmarks.get("by_league", {}).values():
+        bins = league_data.get("baseline", {}).get("calibration", {}).get(outcome, {}).get("bins", [])
+        for idx, item in enumerate(bins):
+            n = item.get("matches") or 0
+            mp = item.get("mean_probability")
+            obs = item.get("observed_rate")
+            if idx < 10 and n > 0 and mp is not None and obs is not None:
+                buckets[idx][0] += n
+                buckets[idx][1] += mp * n
+                buckets[idx][2] += obs * n
+    points = []
+    circles = []
+    total_n = 0
+    abs_gap_sum = 0.0
+    for n, mp_sum, obs_sum in buckets:
+        if n <= 0:
+            continue
+        mp = mp_sum / n
+        obs = obs_sum / n
+        total_n += n
+        abs_gap_sum += n * abs(obs - mp)
+        x = 20.0 + 160.0 * mp
+        y = 180.0 - 160.0 * obs
+        points.append(f"{x:.1f},{y:.1f}")
+        circles.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.5" fill="{stroke}"/>')
+    ece_text = f"ECE: {abs_gap_sum / total_n:.3f}" if total_n else "ECE: -"
+    polyline = (f'<polyline fill="none" stroke="{stroke}" stroke-width="2" points="{" ".join(points)}"/>'
+                if points else "")
+    return ece_text, polyline + "\n            " + "\n            ".join(circles)
+
+
+def _estimate_fixture_expected_goals(root: Path, fixtures: list[dict]) -> dict[tuple, tuple[float, float]]:
+    """Compute baseline expected goals for fixtures so fallback corner estimates use model λ."""
+    estimates: dict[tuple, tuple[float, float]] = {}
+    if not fixtures:
+        return estimates
+    try:
+        from predict_goal import restore_state
+        loaded_models: dict[str, tuple[object, dict]] = {}
+        europe_path = root / "data/model/goal_model.json"
+        if europe_path.exists():
+            artifact = json.loads(europe_path.read_text(encoding="utf-8"))
+            for lg, st in artifact.get("leagues", {}).items():
+                loaded_models[lg] = (restore_state(st), {})
+        for lg, slug in TFF.items():
+            tff_path = root / "data/model" / f"{slug}_model.json"
+            if tff_path.exists():
+                artifact = json.loads(tff_path.read_text(encoding="utf-8"))
+                loaded_models[lg] = (restore_state(artifact["state"]), artifact)
+    except Exception:
+        return estimates
+    for fix in fixtures:
+        lg = fix.get("competition") or fix.get("league", "")
+        if lg not in loaded_models:
+            continue
+        model, _ = loaded_models[lg]
+        home_key = fix.get("home_id") if lg in TFF and fix.get("home_id") else fix.get("home", "")
+        away_key = fix.get("away_id") if lg in TFF and fix.get("away_id") else fix.get("away", "")
+        if home_key not in model.teams or away_key not in model.teams:
+            continue
+        try:
+            _, _, eh, ea = model.predict({"match_date": date.fromisoformat(fix["date"]), "home": home_key, "away": away_key})
+            estimates[(lg, fix["date"], fix["home"], fix["away"])] = (eh, ea)
+        except Exception:
+            continue
+    return estimates
+
+
 def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
                          league_matrix: list[dict], benchmarks: dict, window_label: str = "") -> str:
     """Build a clean, minimalist, editorial HTML dashboard using natural, muted tones."""
@@ -971,6 +1081,16 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
       border-bottom: 2px solid var(--foreground);
       color: var(--foreground);
       font-weight: 500;
+    }}
+    .hidden {{
+      display: none !important;
+    }}
+    table {{
+      border-collapse: collapse;
+      width: 100%;
+    }}
+    th, td {{
+      padding: 0.5rem 0.625rem;
     }}
   </style>
 </head>
@@ -1058,16 +1178,21 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
         l_ll = f"{live['result_log_loss']:.4f}" if live and live.get("result_log_loss") is not None else '<span class="text-[var(--sand-text)]">Bekliyor</span>'
         l_acc = f"%{live['accuracy']*100:.1f}" if live and live.get("accuracy") is not None else '<span class="text-[var(--sand-text)]">Bekliyor</span>'
 
-        selection_desc = "Sabit yarılanma ömrü & baz sıcaklık" if fam_key == "baseline" else (
-            "Dinamik uzman ağırlığı karışımı" if fam_key == "adaptive" else (
-                "Doğrulama karışım katsayısı + sıcaklık" if fam_key == "joint_selected" else "Ham araştırma (karışımsız)"
-            )
+        selection_desc = (
+            "Sabit yarılanma ömrü & baz sıcaklık" if fam_key == "baseline" else
+            "Dinamik uzman ağırlığı karışımı" if fam_key == "adaptive" else
+            "Doğrulama karışım katsayısı + sıcaklık" if fam_key == "joint_selected" else
+            "%50 Uyarlamalı + %50 Seçilmiş Ortak" if fam_key == "ensemble" else
+            "Ham araştırma (karışımsız)"
         )
 
+        archive_badge = (f"{mod['counts']['scored']} sonuçlandı · {mod['counts']['pending']} bekleyen"
+                         if mod["counts"]["scored"] > 0 else f"{mod['counts']['pending']} bekleyen")
+        archive_tone = "sage" if mod["counts"]["scored"] > 0 and mod["counts"]["pending"] == 0 else "sand"
         html += f"""
             <tr class="hover:bg-[#1a1c24]">
               <td class="p-2.5 font-medium">{mod['name']}</td>
-              <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-[var(--sand-bg)] text-[var(--sand-text)] border border-[var(--sand-border)]">{mod['counts']['pending']} bekleyen</span></td>
+              <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-[var(--{archive_tone}-bg)] text-[var(--{archive_tone}-text)] border border-[var(--{archive_tone}-border)]">{archive_badge}</span></td>
               <td class="p-2.5 text-[var(--muted-foreground)]">{len(mod['leagues_covered'])} Lig</td>
               <td class="p-2.5 font-mono">{b_ll}</td>
               <td class="p-2.5 font-mono">{b_br}</td>
@@ -1125,6 +1250,7 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
         best_str = min(valid_candidates, key=lambda x: x[0])[1] if valid_candidates else "-"
 
         fixtures_count = len([f for f in quality_fixtures if f["league"] == league])
+        live_status = f"{counts_l.get('scored', 0)} sonuçlandı / {counts_l.get('pending', 0)} bekliyor"
 
         html += f"""
             <tr class="hover:bg-[#1a1c24]">
@@ -1135,7 +1261,7 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
               <td class="p-2.5 font-mono">{a_str}</td>
               <td class="p-2.5 font-mono">{j_str}</td>
               <td class="p-2.5 text-[var(--sage-text)]">{best_str}</td>
-              <td class="p-2.5 text-[var(--muted-foreground)]">Bekliyor</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">{live_status}</td>
             </tr>"""
 
     html += """
@@ -1169,19 +1295,24 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
           <tbody class="divide-y divide-[var(--border-subtle)] text-[var(--foreground)]">"""
 
     for row in league_matrix:
+        integrity_tone = "sage" if row["integrity_status"].startswith("Doğrulandı") else "sand"
         html += f"""
             <tr class="hover:bg-[#1a1c24]">
               <td class="p-2.5 font-medium">{row['league']}</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">{row['fixture_count']}</td>
-              <td class="p-2.5 text-[var(--muted-foreground)]">Maç saatine 60 dk kala</td>
+              <td class="p-2.5 text-[var(--muted-foreground)]">{row['lineup_summary']}</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">{row['xg_status']}</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">{row['corner_method']}</td>
               <td class="p-2.5 font-mono text-[var(--muted-foreground)]">{row['latest_match_date']}</td>
               <td class="p-2.5 text-[var(--muted-foreground)]">{row['freshness_lag_days']} gün önce</td>
-              <td class="p-2.5 text-[var(--sage-text)] font-mono">Teyitli</td>
+              <td class="p-2.5 text-[var(--{integrity_tone}-text)] font-mono">{row['integrity_status']}</td>
             </tr>"""
 
-    html += """
+    home_ece, home_svg = _calibration_card_svg(benchmarks, "home", "#7a96a8")
+    draw_ece, draw_svg = _calibration_card_svg(benchmarks, "draw", "#7ea586")
+    away_ece, away_svg = _calibration_card_svg(benchmarks, "away", "#bfa77e")
+
+    html += f"""
           </tbody>
         </table>
       </div>
@@ -1193,7 +1324,7 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
     <div class="rounded-lg bg-[var(--card)] border border-[var(--border)] p-4 space-y-3">
       <div class="flex justify-between items-center border-b border-[var(--border)] pb-2.5">
         <h2 class="text-xs uppercase tracking-wider text-[var(--muted-foreground)] font-medium">Kalibrasyon Güvenilirlik Eğrileri</h2>
-        <span class="text-xs text-[var(--muted-foreground)]">9.731 maç walk-forward doğrulama</span>
+        <span class="text-xs text-[var(--muted-foreground)]">Walk-forward doğrulama (8 lig ortalaması)</span>
       </div>
 
       <!-- Curves SVG -->
@@ -1202,19 +1333,13 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
         <div class="p-3 rounded bg-[var(--card-muted)] border border-[var(--border-subtle)]">
           <div class="text-xs text-[var(--foreground)] mb-2 flex justify-between">
             <span>Ev Sahibi (1)</span>
-            <span class="text-[var(--sage-text)] font-mono">ECE: 0.028</span>
+            <span class="text-[var(--sage-text)] font-mono">{home_ece}</span>
           </div>
           <svg viewBox="0 0 200 200" class="w-full h-40 overflow-visible">
             <line x1="20" y1="180" x2="180" y2="180" stroke="#262832" stroke-width="1"/>
             <line x1="20" y1="20" x2="20" y2="180" stroke="#262832" stroke-width="1"/>
             <line x1="20" y1="180" x2="180" y2="20" stroke="#4c5261" stroke-dasharray="3,3" stroke-width="1"/>
-            <polyline fill="none" stroke="#7a96a8" stroke-width="2"
-              points="20,180 36,165 52,148 68,131 84,115 100,99 116,83 132,67 148,51 164,35 180,20"/>
-            <circle cx="36" cy="165" r="2.5" fill="#7a96a8"/>
-            <circle cx="68" cy="131" r="2.5" fill="#7a96a8"/>
-            <circle cx="100" cy="99" r="2.5" fill="#7a96a8"/>
-            <circle cx="132" cy="67" r="2.5" fill="#7a96a8"/>
-            <circle cx="164" cy="35" r="2.5" fill="#7a96a8"/>
+            {home_svg}
           </svg>
           <div class="flex justify-between text-[11px] text-[var(--muted-foreground)] mt-1 font-mono">
             <span>0.0</span><span>Olasılık</span><span>1.0</span>
@@ -1225,18 +1350,13 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
         <div class="p-3 rounded bg-[var(--card-muted)] border border-[var(--border-subtle)]">
           <div class="text-xs text-[var(--foreground)] mb-2 flex justify-between">
             <span>Beraberlik (X)</span>
-            <span class="text-[var(--sage-text)] font-mono">ECE: 0.027</span>
+            <span class="text-[var(--sage-text)] font-mono">{draw_ece}</span>
           </div>
           <svg viewBox="0 0 200 200" class="w-full h-40 overflow-visible">
             <line x1="20" y1="180" x2="180" y2="180" stroke="#262832" stroke-width="1"/>
             <line x1="20" y1="20" x2="20" y2="180" stroke="#262832" stroke-width="1"/>
             <line x1="20" y1="180" x2="180" y2="20" stroke="#4c5261" stroke-dasharray="3,3" stroke-width="1"/>
-            <polyline fill="none" stroke="#7ea586" stroke-width="2"
-              points="20,180 36,166 52,150 68,133 84,118 100,101 116,84 132,68 148,52 164,36 180,20"/>
-            <circle cx="36" cy="166" r="2.5" fill="#7ea586"/>
-            <circle cx="68" cy="133" r="2.5" fill="#7ea586"/>
-            <circle cx="100" cy="101" r="2.5" fill="#7ea586"/>
-            <circle cx="132" cy="68" r="2.5" fill="#7ea586"/>
+            {draw_svg}
           </svg>
           <div class="flex justify-between text-[11px] text-[var(--muted-foreground)] mt-1 font-mono">
             <span>0.0</span><span>Olasılık</span><span>1.0</span>
@@ -1247,18 +1367,13 @@ def build_html_dashboard(performance: dict, quality_fixtures: list[dict],
         <div class="p-3 rounded bg-[var(--card-muted)] border border-[var(--border-subtle)]">
           <div class="text-xs text-[var(--foreground)] mb-2 flex justify-between">
             <span>Deplasman (2)</span>
-            <span class="text-[var(--sage-text)] font-mono">ECE: 0.025</span>
+            <span class="text-[var(--sage-text)] font-mono">{away_ece}</span>
           </div>
           <svg viewBox="0 0 200 200" class="w-full h-40 overflow-visible">
             <line x1="20" y1="180" x2="180" y2="180" stroke="#262832" stroke-width="1"/>
             <line x1="20" y1="20" x2="20" y2="180" stroke="#262832" stroke-width="1"/>
             <line x1="20" y1="180" x2="180" y2="20" stroke="#4c5261" stroke-dasharray="3,3" stroke-width="1"/>
-            <polyline fill="none" stroke="#bfa77e" stroke-width="2"
-              points="20,180 36,164 52,147 68,130 84,114 100,98 116,82 132,66 148,50 164,34 180,20"/>
-            <circle cx="36" cy="164" r="2.5" fill="#bfa77e"/>
-            <circle cx="68" cy="130" r="2.5" fill="#bfa77e"/>
-            <circle cx="100" cy="98" r="2.5" fill="#bfa77e"/>
-            <circle cx="132" cy="66" r="2.5" fill="#bfa77e"/>
+            {away_svg}
           </svg>
           <div class="flex justify-between text-[11px] text-[var(--muted-foreground)] mt-1 font-mono">
             <span>0.0</span><span>Olasılık</span><span>1.0</span>
@@ -1407,7 +1522,8 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
     # Load helper data for audits
     tff_lineup_matches = load_tff_lineup_matches(root)
     free_event_stats = load_free_event_stats(root)
-    league_freshness = get_league_latest_match_dates(root)
+    league_freshness = get_league_latest_match_dates(root, as_of=as_of)
+    expected_goals_lookup = _estimate_fixture_expected_goals(root, raw_fixtures)
 
     # Cross-reference with existing archived forecast files to extract precalculated corners if available
     archive_records, _ = read_archive(archive_dir, as_of)
@@ -1423,10 +1539,32 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
         key = (fix["competition"], fix["date"], fix["home"], fix["away"])
         if key in corners_lookup:
             fix["corners"] = corners_lookup[key]
-        quality_fixtures.append(audit_fixture(fix, root, tff_lineup_matches, free_event_stats, league_freshness))
+        quality_fixtures.append(audit_fixture(
+            fix, root, tff_lineup_matches, free_event_stats, league_freshness,
+            as_of=as_of, expected_goals=expected_goals_lookup.get(key)))
 
     # Build league matrix
-    league_matrix = build_data_quality_matrix(quality_fixtures, league_freshness)
+    league_matrix = build_data_quality_matrix(quality_fixtures, league_freshness, as_of=as_of)
+    archive_by_file = {item["file"]: item["snapshot"] for item in archive_records}
+    enriched_for_cal = []
+    for rec in eval_report.get("records", []):
+        if rec.get("status") != "scored":
+            continue
+        snap = archive_by_file.get(rec.get("file"), {})
+        scores = snap.get("scores") or []
+        over_2_5 = snap.get("over_2_5")
+        if over_2_5 is None and scores:
+            over_2_5 = sum(p for h, a, p in scores if h + a >= 3)
+        btts = snap.get("btts")
+        if btts is None and scores:
+            btts = sum(p for h, a, p in scores if h > 0 and a > 0)
+        enriched_for_cal.append({
+            **rec,
+            "probabilities": rec.get("probabilities") or snap.get("probabilities", {}),
+            "over_2_5": rec.get("over_2_5") if rec.get("over_2_5") is not None else (over_2_5 or 0.0),
+            "btts": rec.get("btts") if rec.get("btts") is not None else (btts or 0.0),
+        })
+    live_calibration = compute_reliability_bins(enriched_for_cal)
 
     # 5. Generate Calibration Plots
     plot_paths = []
@@ -1463,6 +1601,7 @@ def generate_dashboard(root: Path = ROOT, archive_dir: Path = ROOT / "data/prema
             "fixtures": quality_fixtures,
         },
         "benchmarks": benchmarks["overall"],
+        "live_calibration": live_calibration,
         "calibration_plots": plot_paths,
         "market_odds": market_odds,
     }

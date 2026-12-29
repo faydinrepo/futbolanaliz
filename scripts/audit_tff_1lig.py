@@ -23,6 +23,7 @@ def audit(output_dir: Path = OUT, seasons: dict = SEASONS,
     coverage = []
     excluded = Counter()
     postponed = set()
+    resolved_postponed = set()
     status_path = output_dir / "status_report.json"
     if status_path.exists():
         status = json.loads(status_path.read_text(encoding="utf-8"))
@@ -87,9 +88,14 @@ def audit(output_dir: Path = OUT, seasons: dict = SEASONS,
                 raise ValueError(f"Future result: {season} {match_id}")
             reason = ""
             if (season, match_id) in postponed:
-                if row["ft_home"]:
-                    raise ValueError(f"Postponed match now has a score: {season} {match_id}")
-                reason = "postponed"
+                if not row["ft_home"]:
+                    reason = "postponed"
+                elif not row["time"]:
+                    reason = "no_kickoff_time_possible_award"
+                elif day > as_of:
+                    reason = "future_fixture"
+                else:
+                    resolved_postponed.add((season, match_id))
             elif not row["ft_home"]:
                 reason = "unscored"
             elif not row["time"]:
@@ -114,8 +120,12 @@ def audit(output_dir: Path = OUT, seasons: dict = SEASONS,
                                                     for row in all_rows),
                          "no_kickoff_time": sum(not row["time"] for row in rebuilt),
                          "unique_clubs": len(set().union(*teams_in_round.values()))})
-    if postponed - {(row["season"], row["tff_match_id"]) for row in all_rows}:
-        raise ValueError("Pinned postponed match is absent from the weekly fixture table")
+    present_pairs = {(row["season"], row["tff_match_id"]) for row in all_rows}
+    present_seasons = {row["season"] for row in all_rows}
+    for p_season, p_match_id in postponed - present_pairs:
+        if p_season not in present_seasons:
+            raise ValueError("Pinned postponed match season is absent from the weekly fixture table")
+        resolved_postponed.add((p_season, p_match_id))
     with (output_dir / "matches_verified.csv").open("w", encoding="utf-8", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=OUTPUT_FIELDS, lineterminator="\n")
         writer.writeheader()
@@ -128,9 +138,13 @@ def audit(output_dir: Path = OUT, seasons: dict = SEASONS,
               "quality_policy": "Hashes, parser reconstruction, IDs, rounds, pairings, dates and score shape checked; verified postponed, no-time and known 2022-23 withdrawal fixtures excluded from modelling",
               "fixtures": len(all_rows), "scored": sum(bool(row["ft_home"]) for row in all_rows),
               "prediction_eligible": sum(row["prediction_eligible"] == "1" for row in all_rows),
-              "officially_postponed": len(postponed),
+              "officially_postponed": sum(row["quality_flag"] == "postponed" for row in all_rows),
               "excluded": dict(sorted(excluded.items())), "coverage": coverage,
               "verified_csv_sha256": hashlib.sha256((output_dir / "matches_verified.csv").read_bytes()).hexdigest()}
+    if resolved_postponed:
+        report["resolved_postponements"] = [
+            {"season": s, "original_match_id": mid} for s, mid in sorted(resolved_postponed)
+        ]
     (output_dir / "quality_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
                                                   encoding="utf-8")
     return report

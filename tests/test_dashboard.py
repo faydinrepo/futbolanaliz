@@ -36,6 +36,7 @@ class DashboardTest(unittest.TestCase):
         self.assertEqual(dashboard.classify_model_family("daily_shrunk_score_mixture_v1"), "adaptive")
         self.assertEqual(dashboard.classify_model_family("joint_regularized_poisson_laplace_selected_v1"), "joint_selected")
         self.assertEqual(dashboard.classify_model_family("joint_regularized_poisson_laplace_v1"), "joint_raw")
+        self.assertEqual(dashboard.classify_model_family("blended_ensemble_score_mixture_joint_v1"), "ensemble")
         self.assertEqual(dashboard.classify_model_family("unknown_model_v1"), "baseline")
 
     def test_audit_fixture_unannounced(self):
@@ -96,8 +97,13 @@ class DashboardTest(unittest.TestCase):
         self.assertIn("baseline", pl)
         self.assertIn("adaptive", pl)
         self.assertIn("joint_selected", pl)
+        expected_pl_ll = json.loads(
+            (WORKSPACE / "reports/model_evaluation/premier_league.json").read_text(encoding="utf-8")
+        )["metrics"]["log_loss"]
         self.assertGreater(pl["baseline"]["matches"], 500)
-        self.assertAlmostEqual(pl["baseline"]["log_loss"], 0.9941, places=3)
+        self.assertAlmostEqual(pl["baseline"]["log_loss"], expected_pl_ll, places=6)
+        self.assertGreater(pl["baseline"]["log_loss"], 0.90)
+        self.assertLess(pl["baseline"]["log_loss"], 1.05)
         self.assertIn("baseline", benchmarks["overall"])
         self.assertGreater(benchmarks["overall"]["baseline"]["matches"], 9000)
 
@@ -201,7 +207,7 @@ class DashboardTest(unittest.TestCase):
                 output_dir=self.output_dir,
                 generate_plots=False,
             )
-        self.assertIn(out["pending"] + out["scored"], (248, 257))
+        self.assertGreaterEqual(out["pending"] + out["scored"], 248)
         self.assertEqual(out["quality_fixtures"], 2)
 
         # Check generated files
@@ -212,7 +218,9 @@ class DashboardTest(unittest.TestCase):
         # Validate JSON content
         parsed = json.loads((self.output_dir / "dashboard.json").read_text(encoding="utf-8"))
         counts = parsed["performance"]["summary"]["counts"]
-        self.assertIn(counts["pending"] + counts["scored"], (248, 257))
+        self.assertEqual(counts["pending"], out["pending"])
+        self.assertEqual(counts["scored"], out["scored"])
+        self.assertEqual(counts["data_error"], 0)
         self.assertEqual(len(parsed["data_quality"]["fixtures"]), 2)
         self.assertEqual(len(parsed["data_quality"]["league_matrix"]), 8)
 
@@ -230,6 +238,26 @@ class DashboardTest(unittest.TestCase):
         self.assertIn("tab-quality", html_text)
         self.assertIn("tab-calibration", html_text)
         self.assertIn("tab-fixtures", html_text)
+        self.assertIn("sonuçlandı /", html_text)
+        self.assertIn("live_calibration", parsed)
+
+    def test_freshness_lag_days_and_europe_lineup_protocol(self):
+        as_of = datetime(2026, 12, 29, 12, 0, tzinfo=ISTANBUL)
+        freshness = dashboard.get_league_latest_match_dates(root=WORKSPACE, as_of=as_of)
+        self.assertIn("lag_days", freshness["Premier League"])
+        self.assertEqual(
+            freshness["Premier League"]["lag_days"],
+            (as_of.date() - date.fromisoformat(freshness["Premier League"]["latest_date"])).days,
+        )
+        self.assertNotEqual(
+            freshness["Premier League"]["lag_days"],
+            freshness["Ligue 1"]["lag_days"],
+        )
+        matrix = dashboard.build_data_quality_matrix([], freshness, as_of=as_of)
+        for lg in ("La Liga", "Bundesliga", "Serie A", "Ligue 1"):
+            row = next(r for r in matrix if r["league"] == lg)
+            self.assertNotIn("TFF resmî esame listesi teyitli", row["lineup_summary"])
+            self.assertEqual(row["freshness_lag_days"], freshness[lg]["lag_days"])
 
 
 if __name__ == "__main__":

@@ -312,18 +312,26 @@ def upcoming_rounds(root: Path, group: str, through: date) -> list[int]:
     return sorted({number for day, number in waiting if day <= horizon} or {number for _, number in waiting[:1]})
 
 
+def postponed_rounds(root: Path, group: str) -> list[int]:
+    """TFF rounds in the current season that still carry an unresolved postponement."""
+    return sorted({int(row["round"]) for row in rows(source_path(root, group))
+                   if row["season"] == "2026-27" and row.get("quality_flag") == "postponed"})
+
+
 def check_tff_schedule(root: Path, group: str, through: date) -> dict:
-    """Compare official dates and kickoff times of the coming rounds with the table.
+    """Compare official dates, kickoff times and scores of coming and postponed rounds.
 
     TFF announces kickoff times shortly before a round, and a forecast needs them.
+    Checking unresolved postponed rounds also detects rescheduled matches once played.
     Reading the page first keeps unchanged days free of a rebuild. A failed check is
     reported but never holds back finished results.
     """
     from fetch_tff_1lig import SEASONS, SUPER_SEASONS, fetch, parse_week
     page = (SUPER_SEASONS if group == "tff_superlig" else SEASONS)["2026-27"][0]
-    schedule = lambda items: {row["tff_match_id"]: tuple(row[field] for field in ("date", "time", "home_id", "away_id")) for row in items}
+    schedule = lambda items: {row["tff_match_id"]: tuple(row[field] for field in ("date", "time", "home_id", "away_id", "ft_home", "ft_away")) for row in items}
     table = [row for row in rows(source_path(root, group)) if row["season"] == "2026-27"]
-    result = {"rounds": upcoming_rounds(root, group, through), "changed": [], "errors": []}
+    rounds_to_inspect = sorted(set(upcoming_rounds(root, group, through)) | set(postponed_rounds(root, group)))
+    result = {"rounds": rounds_to_inspect, "changed": [], "errors": []}
     for number, week in enumerate(result["rounds"]):
         if number:
             time.sleep(1.05)
@@ -577,6 +585,8 @@ def main() -> None:
     parser.add_argument("--through", type=date.fromisoformat)
     parser.add_argument("--offline", action="store_true")
     parser.add_argument("--force-models", action="store_true")
+    parser.add_argument("--with-research", action="store_true",
+                        help="Also rebuild stale research evaluation/model artifacts")
     parser.add_argument("--resume", help="Run ID from a previous report; preserve its cutoff and offline mode")
     args = parser.parse_args()
     folder = ROOT / "reports/daily_update"
@@ -632,6 +642,30 @@ def main() -> None:
             write_json(folder / "state.json", managed)
         except Exception as error:
             report["markets"] = {"status": "failed", "error": str(error)}
+        if args.with_research:
+            try:
+                from refresh_research_models import refresh_research_models
+                report["research_models"] = refresh_research_models(as_of=through, root=ROOT)
+            except Exception as error:
+                report["research_models"] = {"status": "failed", "error": str(error)}
+        if not offline and ROOT.resolve() == Path(__file__).resolve().parents[1] and all(
+            (ROOT / rel).exists() for rel in ("data/matches_curated.csv", "data/tff_superlig/matches_verified.csv", "data/tff_1lig/matches_verified.csv")
+        ):
+            try:
+                from batch_prematch_archive import batch_archive, write_reports as write_archive_reports
+                today_ist = datetime.now(ISTANBUL).date()
+                arch = batch_archive(today_ist, today_ist + timedelta(days=3),
+                                     include_research=True, archive_dir=ROOT / "data/prematch_forecasts", root=ROOT)
+                write_archive_reports(arch, ROOT / "reports/prematch_evaluation")
+                report["prematch_archive"] = {
+                    "status": "completed",
+                    "scanned": arch["total_fixtures_scanned"],
+                    "archived": {k: arch[f"archived_{k}"] for k in ("baseline", "adaptive", "joint", "ensemble")},
+                    "already_archived": arch["already_archived_count"],
+                    "skipped": arch["skipped_fixtures_count"],
+                }
+            except Exception as error:
+                report["prematch_archive"] = {"status": "failed", "error": str(error)}
         try:
             settlement = evaluate(ROOT / "data/prematch_forecasts", datetime.now(ISTANBUL))
             write_settlement(settlement, ROOT / "reports/prematch_evaluation")

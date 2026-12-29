@@ -12,7 +12,7 @@ import argparse
 import csv
 import json
 from collections import defaultdict
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -41,10 +41,17 @@ LEAGUES = {
 }
 
 
-def load_fixtures(start_date: date, end_date: date, league_filter: str | None = None) -> list[dict]:
+def load_fixtures(start_date: date, end_date: date, league_filter: str | None = None,
+                  root: Path | None = None) -> list[dict]:
     """Gather non-completed league fixtures in the specified date range."""
+    sources = (
+        (root / "data/matches_curated.csv",
+         root / "data/tff_superlig/matches_verified.csv",
+         root / "data/tff_1lig/matches_verified.csv")
+        if root is not None else SOURCES
+    )
     fixtures = []
-    for source in SOURCES:
+    for source in sources:
         if not source.exists():
             raise ValueError(f"Required fixture source is missing: {source}")
         with source.open(encoding="utf-8", newline="") as file:
@@ -53,6 +60,8 @@ def load_fixtures(start_date: date, end_date: date, league_filter: str | None = 
                 if comp not in LEAGUES or (league_filter and comp != league_filter):
                     continue
                 if row["season"] != "2026-27":
+                    continue
+                if row.get("quality_flag") == "postponed":
                     continue
                 if row.get("ft_home") and str(row["ft_home"]).strip() != "":
                     continue
@@ -98,12 +107,15 @@ def is_already_archived(fixture: dict, model_name: str, existing_keys: set[tuple
 
 def batch_archive(start_date: date, end_date: date, league_filter: str | None = None,
                   include_research: bool = True, dry_run: bool = False,
-                  archive_dir: Path = ROOT / "data/prematch_forecasts") -> dict:
+                  archive_dir: Path = ROOT / "data/prematch_forecasts",
+                  root: Path | None = None) -> dict:
     """Archive each fixture/model once and expose every skipped model's reason."""
     if start_date > end_date:
         raise ValueError("Start date must not follow end date")
-    generation = generation_token(ROOT)
-    fixtures = load_fixtures(start_date, end_date, league_filter)
+    base_root = root if root is not None else ROOT
+    generation = generation_token(base_root)
+    fixtures = (load_fixtures(start_date, end_date, league_filter, root=root)
+                if root is not None else load_fixtures(start_date, end_date, league_filter))
     existing_keys = get_existing_archive_keys(archive_dir)
     results = {
         "generated_at": datetime.now(ISTANBUL).isoformat(), "dry_run": dry_run,
@@ -184,7 +196,7 @@ def batch_archive(start_date: date, end_date: date, league_filter: str | None = 
             outcome.update({"status": "error", "reason": str(error)})
             results["research_errors_count"] += 1
         results["research_outcomes"].append(outcome)
-    verify_generation(ROOT, generation)
+    verify_generation(base_root, generation)
     return results
 
 
@@ -238,19 +250,29 @@ def write_reports(summary: dict, output_dir: Path = ROOT / "reports/prematch_eva
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--start-date", type=date.fromisoformat, default=date(2026, 10, 30))
-    parser.add_argument("--end-date", type=date.fromisoformat, default=date(2026, 11, 2))
+    parser.add_argument("--start-date", type=date.fromisoformat, default=None,
+                        help="Window start date (default: today in Europe/Istanbul)")
+    parser.add_argument("--end-date", type=date.fromisoformat, default=None,
+                        help="Window end date (default: start-date + --days)")
+    parser.add_argument("--days", type=int, default=3,
+                        help="Rolling days ahead when --end-date is omitted (default: 3)")
     parser.add_argument("--league", choices=tuple(LEAGUES), default=None)
     parser.add_argument("--no-research", action="store_true", help="Skip research models")
     parser.add_argument("--dry-run", action="store_true", help="Simulate without writing files")
+    parser.add_argument("--allow-skips", action="store_true",
+                        help="Exit 0 when fixtures are skipped (e.g. started same-day games)")
     args = parser.parse_args()
 
-    print(f"Toplu arşivleme başlıyor: {args.start_date} — {args.end_date}...")
-    if args.start_date > args.end_date:
+    if args.days < 0:
+        parser.error("--days must be non-negative")
+    start_date = args.start_date or datetime.now(ISTANBUL).date()
+    end_date = args.end_date or (start_date + timedelta(days=args.days))
+    print(f"Toplu arşivleme başlıyor: {start_date} — {end_date}...")
+    if start_date > end_date:
         parser.error("Start date must not follow end date")
     summary = batch_archive(
-        start_date=args.start_date,
-        end_date=args.end_date,
+        start_date=start_date,
+        end_date=end_date,
         league_filter=args.league,
         include_research=not args.no_research,
         dry_run=args.dry_run,
@@ -273,7 +295,7 @@ def main() -> None:
     for league, stats in sorted(summary["by_league"].items()):
         print(f"{league:18}: {stats['scanned']} taranan | {stats['baseline']} ref | {stats['adaptive']} adap | {stats['joint']} joint | {stats.get('ensemble', 0)} ens | {stats['skipped']} atlanan")
     print("=" * 60)
-    if summary["skipped_fixtures_count"] or summary["research_errors_count"]:
+    if summary["research_errors_count"] or (summary["skipped_fixtures_count"] and not args.allow_skips):
         raise SystemExit(1)
 
 

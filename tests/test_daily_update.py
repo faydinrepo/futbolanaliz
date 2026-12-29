@@ -345,6 +345,61 @@ class DailyUpdateTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "being published"):
             verify_generation(self.root, token)
 
+    def test_postponed_rounds_and_score_change_detected_without_changing_upcoming_rounds(self):
+        self.table("tff_1lig", [
+            self.tff_row(1, competition="Türkiye 1. Lig", round="10", date="2026-10-14", quality_flag="postponed"),
+            self.tff_row(2, competition="Türkiye 1. Lig", round="20", date="2027-01-10", quality_flag=""),
+        ])
+        self.assertEqual(update.upcoming_rounds(self.root, "tff_1lig", date(2026, 12, 28)), [20])
+        self.assertEqual(update.postponed_rounds(self.root, "tff_1lig"), [10])
+        with patch("fetch_tff_1lig.fetch", return_value=b"page"), \
+                patch("fetch_tff_1lig.parse_week", side_effect=[
+                    [self.tff_row(99, competition="Türkiye 1. Lig", round="10", date="2026-12-10", time="15:30", ft_home="3", ft_away="2")],
+                    [self.tff_row(2, competition="Türkiye 1. Lig", round="20", date="2027-01-10")],
+                ]), patch.object(update.time, "sleep"):
+            checked = update.check_tff_schedule(self.root, "tff_1lig", date(2026, 12, 28))
+        self.assertEqual(checked["rounds"], [10, 20])
+        self.assertEqual(checked["changed"], [10])
+
+    def test_audit_tff_1lig_resolves_replaced_or_scored_postponed_match(self):
+        import audit_tff_1lig
+        import hashlib
+
+        out = self.base / "tff_audit"
+        raw_dir = out / "raw" / "2026-27"
+        detail_dir = out / "raw" / "detail"
+        raw_dir.mkdir(parents=True)
+        detail_dir.mkdir(parents=True)
+        detail_bytes = "(ERTELENDİ)".encode("windows-1254")
+        (detail_dir / "318185.html").write_bytes(detail_bytes)
+        (out / "status_report.json").write_text(json.dumps({
+            "match_id": "318185", "season": "2026-27", "status": "postponed",
+            "sha256": hashlib.sha256(detail_bytes).hexdigest(),
+        }), encoding="utf-8")
+        week_bytes = b"<html>week10</html>"
+        (raw_dir / "week10.html").write_bytes(week_bytes)
+        row = {
+            "competition": "Türkiye 1. Lig", "season": "2026-27", "round": "10",
+            "date": "2026-12-10", "time": "15:30", "home_id": "1", "away_id": "2",
+            "home": "ÜMRANİYESPOR", "away": "BOLUSPOR", "ft_home": "3", "ft_away": "2",
+            "score_basis": "tff_display_regular_league", "tff_match_id": "375078",
+            "source_url": "https://www.tff.org/Default.aspx?pageID=142&hafta=10",
+        }
+        with (out / "matches_2026-27.csv").open("w", encoding="utf-8", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=audit_tff_1lig.FIELDS)
+            writer.writeheader()
+            writer.writerow(row)
+        (out / "manifest_2026-27.json").write_text(json.dumps({
+            "competition": "Türkiye 1. Lig", "rounds": 1, "fixtures": 1, "scored": 1,
+            "sources": [{"round": 10, "url": row["source_url"], "sha256": hashlib.sha256(week_bytes).hexdigest(),
+                         "matches": 1, "scored": 1}],
+        }), encoding="utf-8")
+        with patch.object(audit_tff_1lig, "parse_week", return_value=[row]):
+            report = audit_tff_1lig.audit(out, seasons={"2026-27": (142, 1)}, as_of=date(2026, 12, 29))
+        self.assertEqual(report["officially_postponed"], 0)
+        self.assertEqual(report["prediction_eligible"], 1)
+        self.assertEqual(report["resolved_postponements"], [{"season": "2026-27", "original_match_id": "318185"}])
+
 
 if __name__ == "__main__":
     unittest.main()
