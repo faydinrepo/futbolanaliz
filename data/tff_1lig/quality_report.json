@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-29",
   "competition": "Türkiye 1. Lig",
   "source": "TFF official weekly fixture pages",
   "source_terms": "https://www.tff.org/Default.aspx?pageID=179",
@@ -7,12 +7,11 @@
   "independent_score_checks": 0,
   "quality_policy": "Hashes, parser reconstruction, IDs, rounds, pairings, dates and score shape checked; verified postponed, no-time and known 2022-23 withdrawal fixtures excluded from modelling",
   "fixtures": 2130,
-  "scored": 1938,
-  "prediction_eligible": 1910,
-  "officially_postponed": 1,
+  "scored": 1939,
+  "prediction_eligible": 1911,
+  "officially_postponed": 0,
   "excluded": {
     "no_kickoff_time_possible_award": 28,
-    "postponed": 1,
     "unscored": 191
   },
   "coverage": [
@@ -65,11 +64,17 @@
       "season": "2026-27",
       "rounds": 38,
       "fixtures": 380,
-      "scored": 189,
-      "prediction_eligible": 189,
+      "scored": 190,
+      "prediction_eligible": 190,
       "no_kickoff_time": 180,
       "unique_clubs": 20
     }
   ],
-  "verified_csv_sha256": "9a693780bb5d827dc7f93bae1dd8eef9b4f1b9b4f3269ebab3faab65bbd50ff7"
+  "verified_csv_sha256": "3d1b31858f38a52a85dca7c78101a966542e9974854850de5973c9c810b53a1f",
+  "resolved_postponements": [
+    {
+      "season": "2026-27",
+      "original_match_id": "318185"
+    }
+  ]
 }

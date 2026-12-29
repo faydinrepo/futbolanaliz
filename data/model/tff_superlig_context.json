@@ -1,7 +1,7 @@
 {
   "model": "tff_context_residual_v1",
   "league": "Süper Lig",
-  "score_data_sha256": "73bec3bafd9a1199eef9922bf45f10478457946c3e281a5954348058c627d02d",
+  "score_data_sha256": "ee0c19c9e19be232d5f54508a8a52a7026c584adfad123ab18fa7ac3026df175",
   "base_model": "tff_superlig_time_ordered_poisson_v1",
   "half_life_days": 180.0,
   "context_prior": 12.0,

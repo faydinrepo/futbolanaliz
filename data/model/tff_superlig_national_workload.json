@@ -1,10 +1,10 @@
 {
   "model": "observed_turkey_national_minutes_association_v1",
-  "score_data_sha256": "73bec3bafd9a1199eef9922bf45f10478457946c3e281a5954348058c627d02d",
+  "score_data_sha256": "ee0c19c9e19be232d5f54508a8a52a7026c584adfad123ab18fa7ac3026df175",
   "national_minutes_sha256": "19454673f9bcf8da997ce2aacbbafb6f944f36c9ce7928f9e5bb200fdab16ef3",
   "lineup_hashes": {
     "2025-26": "66a46d3e79daded39bea35ab3db9d470623632f0761d2422bcb4625bfa307412",
-    "2026-27": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1"
+    "2026-27": "0294f265528c0ba7da7c9dcb4e727cdeab09b2fa354bd5a28f1dabcb2f006067"
   },
   "validation_season": "2025-26",
   "test_season": "2026-27",
@@ -47,15 +47,15 @@
   ],
   "selected_weight": 0.0,
   "test_baseline": {
-    "matches": 81,
-    "one_x_two_log_loss": 0.9696373199148673,
-    "exact_score_log_loss": 3.0656297806702595,
+    "matches": 144,
+    "one_x_two_log_loss": 0.9372989434284639,
+    "exact_score_log_loss": 3.0338735585319094,
     "matches_with_observed_minutes": 7
   },
   "test_workload": {
-    "matches": 81,
-    "one_x_two_log_loss": 0.9696373199148673,
-    "exact_score_log_loss": 3.0656297806702595,
+    "matches": 144,
+    "one_x_two_log_loss": 0.9372989434284639,
+    "exact_score_log_loss": 3.0338735585319094,
     "matches_with_observed_minutes": 7
   },
   "active_in_score_forecast": false,

@@ -1,7 +1,7 @@
 {
   "model": "tff_league_cup_uefa_schedule_experiment_v1",
   "league": "Süper Lig",
-  "source_data_sha256": "73bec3bafd9a1199eef9922bf45f10478457946c3e281a5954348058c627d02d",
+  "source_data_sha256": "ee0c19c9e19be232d5f54508a8a52a7026c584adfad123ab18fa7ac3026df175",
   "selected_on_validation": {
     "rest_weight": 0.0,
     "congestion_weight": 0.075,

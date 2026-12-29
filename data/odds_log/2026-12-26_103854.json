@@ -1,0 +1,1085 @@
+{
+ "started_at": "2026-12-26T10:38:54.089590+03:00",
+ "hours": 48,
+ "status": "completed",
+ "update": {
+  "status": "completed",
+  "exit_codes": [
+   0
+  ]
+ },
+ "provider_events": 322,
+ "records": [
+  {
+   "league": "Championship",
+   "home": "Bolton",
+   "away": "Burnley",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "captured_at": "2026-12-26T10:39:17.921959+03:00",
+   "event_id": 3407265,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407265",
+   "source_fixture": {
+    "event_id": 3407265,
+    "home": "Bolton",
+    "away": "Burnley",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T12:30:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 2.12,
+     "X": 3.32,
+     "2": 2.52
+    },
+    "total_goals_2_5": {
+     "under": 2.14,
+     "over": 1.43
+    },
+    "both_teams_score": {
+     "yes": 1.36,
+     "no": 2.31
+    }
+   },
+   "result_margin": 0.16973,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Bolton Wanderers FC",
+    "away": "Burnley FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Sheffield United",
+   "away": "Middlesbrough",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "captured_at": "2026-12-26T10:39:19.404981+03:00",
+   "event_id": 3407268,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407268",
+   "source_fixture": {
+    "event_id": 3407268,
+    "home": "Sheffield United",
+    "away": "Middlesbrough",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T12:30:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 2.97,
+     "X": 3.13,
+     "2": 1.94
+    },
+    "total_goals_2_5": {
+     "under": 1.7,
+     "over": 1.72
+    },
+    "both_teams_score": {
+     "yes": 1.58,
+     "no": 1.87
+    }
+   },
+   "result_margin": 0.17165,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Sheffield United FC",
+    "away": "Middlesbrough FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "captured_at": "2026-12-26T10:39:20.870532+03:00",
+   "event_id": 3407303,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407303",
+   "source_fixture": {
+    "event_id": 3407303,
+    "home": "Aston Villa",
+    "away": "Leeds United",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T12:30:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.91,
+     "X": 3.14,
+     "2": 3.04
+    },
+    "total_goals_2_5": {
+     "under": 1.8,
+     "over": 1.62
+    },
+    "both_teams_score": {
+     "yes": 1.5,
+     "no": 1.97
+    }
+   },
+   "result_margin": 0.17098,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "home": "Aston Villa FC",
+    "away": "Leeds United FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Cardiff City",
+   "away": "Millwall",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:22.368209+03:00",
+   "event_id": 3407266,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407266",
+   "source_fixture": {
+    "event_id": 3407266,
+    "home": "Cardiff City",
+    "away": "Millwall",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.85,
+     "X": 3.56,
+     "2": 2.89
+    },
+    "total_goals_2_5": {
+     "under": 2.56,
+     "over": 1.28
+    },
+    "both_teams_score": {
+     "yes": 1.27,
+     "no": 2.61
+    }
+   },
+   "result_margin": 0.16746,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Cardiff City FC",
+    "away": "Millwall FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Blackburn Rovers",
+   "away": "Birmingham",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:23.785271+03:00",
+   "event_id": 3407267,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407267",
+   "source_fixture": {
+    "event_id": 3407267,
+    "home": "Blackburn Rovers",
+    "away": "Birmingham",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 3.04,
+     "X": 3.15,
+     "2": 1.91
+    },
+    "total_goals_2_5": {
+     "under": 1.74,
+     "over": 1.67
+    },
+    "both_teams_score": {
+     "yes": 1.55,
+     "no": 1.9
+    }
+   },
+   "result_margin": 0.16997,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Blackburn Rovers FC",
+    "away": "Birmingham City FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Stoke City",
+   "away": "Wrexham",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:25.262180+03:00",
+   "event_id": 3407269,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407269",
+   "source_fixture": {
+    "event_id": 3407269,
+    "home": "Stoke City",
+    "away": "Wrexham",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 2.02,
+     "X": 2.82,
+     "2": 3.15
+    },
+    "total_goals_2_5": {
+     "under": 1.36,
+     "over": 2.31
+    },
+    "both_teams_score": {
+     "yes": 1.95,
+     "no": 1.51
+    }
+   },
+   "result_margin": 0.16712,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Stoke City FC",
+    "away": "Wrexham AFC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Queens Park Rangers",
+   "away": "Bristol City",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:26.714712+03:00",
+   "event_id": 3407270,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407270",
+   "source_fixture": {
+    "event_id": 3407270,
+    "home": "Queens Park Rangers",
+    "away": "Bristol City",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.49,
+     "X": 3.67,
+     "2": 4.47
+    },
+    "total_goals_2_5": {
+     "under": 1.94,
+     "over": 1.52
+    },
+    "both_teams_score": {
+     "yes": 1.56,
+     "no": 1.89
+    }
+   },
+   "result_margin": 0.16733,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Queens Park Rangers FC",
+    "away": "Bristol City FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Lincoln City",
+   "away": "West Bromwich",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:28.178728+03:00",
+   "event_id": 3407271,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407271",
+   "source_fixture": {
+    "event_id": 3407271,
+    "home": "Lincoln City",
+    "away": "West Bromwich",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 3.54,
+     "X": 3.02,
+     "2": 1.8
+    },
+    "total_goals_2_5": {
+     "under": 1.5,
+     "over": 1.97
+    },
+    "both_teams_score": {
+     "yes": 1.79,
+     "no": 1.64
+    }
+   },
+   "result_margin": 0.16917,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Lincoln City FC",
+    "away": "West Bromwich Albion FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Charlton",
+   "away": "Southampton",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:29.646803+03:00",
+   "event_id": 3407272,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407272",
+   "source_fixture": {
+    "event_id": 3407272,
+    "home": "Charlton",
+    "away": "Southampton",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 3.41,
+     "X": 3.42,
+     "2": 1.71
+    },
+    "total_goals_2_5": {
+     "under": 2.04,
+     "over": 1.47
+    },
+    "both_teams_score": {
+     "yes": 1.43,
+     "no": 2.11
+    }
+   },
+   "result_margin": 0.17045,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Charlton Athletic FC",
+    "away": "Southampton FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "West Ham",
+   "away": "Norwich City",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:31.114633+03:00",
+   "event_id": 3407273,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407273",
+   "source_fixture": {
+    "event_id": 3407273,
+    "home": "West Ham",
+    "away": "Norwich City",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.56,
+     "X": 3.65,
+     "2": 3.94
+    },
+    "total_goals_2_5": {
+     "under": 2.09,
+     "over": 1.44
+    },
+    "both_teams_score": {
+     "yes": 1.46,
+     "no": 2.07
+    }
+   },
+   "result_margin": 0.16881,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "West Ham United FC",
+    "away": "Norwich City FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Preston",
+   "away": "Derby County",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:32.578819+03:00",
+   "event_id": 3407274,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407274",
+   "source_fixture": {
+    "event_id": 3407274,
+    "home": "Preston",
+    "away": "Derby County",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 2.37,
+     "X": 2.96,
+     "2": 2.44
+    },
+    "total_goals_2_5": {
+     "under": 1.61,
+     "over": 1.82
+    },
+    "both_teams_score": {
+     "yes": 1.61,
+     "no": 1.81
+    }
+   },
+   "result_margin": 0.16961,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Preston North End FC",
+    "away": "Derby County FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:34.032820+03:00",
+   "event_id": 3407275,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407275",
+   "source_fixture": {
+    "event_id": 3407275,
+    "home": "Portsmouth",
+    "away": "Watford",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.75,
+     "X": 3.12,
+     "2": 3.58
+    },
+    "total_goals_2_5": {
+     "under": 1.6,
+     "over": 1.83
+    },
+    "both_teams_score": {
+     "yes": 1.69,
+     "no": 1.72
+    }
+   },
+   "result_margin": 0.17127,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Portsmouth FC",
+    "away": "Watford FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Championship",
+   "home": "Wolverhampton",
+   "away": "Swansea City",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:35.484928+03:00",
+   "event_id": 3407276,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407276",
+   "source_fixture": {
+    "event_id": 3407276,
+    "home": "Wolverhampton",
+    "away": "Swansea City",
+    "competition_id": 52,
+    "competition_name": "İngiltere Championship",
+    "league": "Championship",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.41,
+     "X": 3.98,
+     "2": 4.81
+    },
+    "total_goals_2_5": {
+     "under": 2.09,
+     "over": 1.44
+    },
+    "both_teams_score": {
+     "yes": 1.53,
+     "no": 1.94
+    }
+   },
+   "result_margin": 0.16838,
+   "fixture": {
+    "league": "Championship",
+    "date": "2026-12-26",
+    "home": "Wolverhampton Wanderers FC",
+    "away": "Swansea City AFC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:36.721808+03:00",
+   "event_id": 3407301,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407301",
+   "source_fixture": {
+    "event_id": 3407301,
+    "home": "Ipswich Town",
+    "away": "Brentford",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 4.03,
+     "X": 3.7,
+     "2": 1.53
+    },
+    "total_goals_2_5": {
+     "under": 2.19,
+     "over": 1.4
+    },
+    "both_teams_score": {
+     "yes": 1.43,
+     "no": 2.13
+    }
+   },
+   "result_margin": 0.172,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "home": "Ipswich Town FC",
+    "away": "Brentford FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Everton",
+   "away": "Sunderland",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:38.200845+03:00",
+   "event_id": 3407302,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407302",
+   "source_fixture": {
+    "event_id": 3407302,
+    "home": "Everton",
+    "away": "Sunderland",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.78,
+     "X": 3.0,
+     "2": 3.65
+    },
+    "total_goals_2_5": {
+     "under": 1.49,
+     "over": 2.01
+    },
+    "both_teams_score": {
+     "yes": 1.81,
+     "no": 1.62
+    }
+   },
+   "result_margin": 0.1691,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "home": "Everton FC",
+    "away": "Sunderland AFC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Fulham",
+   "away": "Brighton",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:39.675698+03:00",
+   "event_id": 3407305,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407305",
+   "source_fixture": {
+    "event_id": 3407305,
+    "home": "Fulham",
+    "away": "Brighton",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 3.89,
+     "X": 3.34,
+     "2": 1.63
+    },
+    "total_goals_2_5": {
+     "under": 1.8,
+     "over": 1.63
+    },
+    "both_teams_score": {
+     "yes": 1.58,
+     "no": 1.87
+    }
+   },
+   "result_margin": 0.16997,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "home": "Fulham FC",
+    "away": "Brighton & Hove Albion FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:41.110062+03:00",
+   "event_id": 3407306,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407306",
+   "source_fixture": {
+    "event_id": 3407306,
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 2.03,
+     "X": 3.16,
+     "2": 2.76
+    },
+    "total_goals_2_5": {
+     "under": 1.89,
+     "over": 1.56
+    },
+    "both_teams_score": {
+     "yes": 1.45,
+     "no": 2.08
+    }
+   },
+   "result_margin": 0.17139,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "home": "Tottenham Hotspur FC",
+    "away": "AFC Bournemouth"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T17:30:00+00:00",
+   "captured_at": "2026-12-26T10:39:42.597006+03:00",
+   "event_id": 3407307,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407307",
+   "source_fixture": {
+    "event_id": 3407307,
+    "home": "Hull City",
+    "away": "Liverpool",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T17:30:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 4.74,
+     "X": 4.29,
+     "2": 1.37
+    },
+    "total_goals_2_5": {
+     "under": 2.55,
+     "over": 1.28
+    },
+    "both_teams_score": {
+     "yes": 1.39,
+     "no": 2.22
+    }
+   },
+   "result_margin": 0.174,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "home": "Hull City AFC",
+    "away": "Liverpool FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T20:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:44.081458+03:00",
+   "event_id": 3407304,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3407304",
+   "source_fixture": {
+    "event_id": 3407304,
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T20:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 3.22,
+     "X": 3.48,
+     "2": 1.74
+    },
+    "total_goals_2_5": {
+     "under": 2.23,
+     "over": 1.39
+    },
+    "both_teams_score": {
+     "yes": 1.36,
+     "no": 2.29
+    }
+   },
+   "result_margin": 0.17263,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-26",
+    "home": "Newcastle United FC",
+    "away": "Manchester City FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:45.535508+03:00",
+   "event_id": 3409995,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3409995",
+   "source_fixture": {
+    "event_id": 3409995,
+    "home": "Coventry",
+    "away": "Chelsea",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 4.22,
+     "X": 3.85,
+     "2": 1.49
+    },
+    "total_goals_2_5": {
+     "under": 2.17,
+     "over": 1.41
+    },
+    "both_teams_score": {
+     "yes": 1.46,
+     "no": 2.06
+    }
+   },
+   "result_margin": 0.16785,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC"
+   },
+   "forecast": {
+    "status": "ready",
+    "model": "time_ordered_shrunk_poisson_v1",
+    "latest_result": "2026-12-21",
+    "forecast_generated_at": "2026-12-26T10:39:45.743845+03:00",
+    "pending_prior_fixtures": 7,
+    "expected_goals": {
+     "home": 1.279,
+     "away": 2.032
+    },
+    "probabilities": {
+     "home_win": 0.2381,
+     "draw": 0.2139,
+     "away_win": 0.548
+    },
+    "total_goals": {
+     "over_0_5": 0.9635,
+     "over_1_5": 0.8427,
+     "over_2_5": 0.6428,
+     "over_3_5": 0.4221
+    },
+    "both_teams_score": 0.6271
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T16:30:00+00:00",
+   "captured_at": "2026-12-26T10:39:47.050141+03:00",
+   "event_id": 3409993,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3409993",
+   "source_fixture": {
+    "event_id": 3409993,
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T16:30:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.86,
+     "X": 3.37,
+     "2": 2.99
+    },
+    "total_goals_2_5": {
+     "under": 2.09,
+     "over": 1.44
+    },
+    "both_teams_score": {
+     "yes": 1.39,
+     "no": 2.21
+    }
+   },
+   "result_margin": 0.16882,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC"
+   },
+   "forecast": {
+    "status": "ready",
+    "model": "time_ordered_shrunk_poisson_v1",
+    "latest_result": "2026-12-21",
+    "forecast_generated_at": "2026-12-26T10:39:47.231548+03:00",
+    "pending_prior_fixtures": 7,
+    "expected_goals": {
+     "home": 1.525,
+     "away": 1.235
+    },
+    "probabilities": {
+     "home_win": 0.44,
+     "draw": 0.2519,
+     "away_win": 0.3081
+    },
+    "total_goals": {
+     "over_0_5": 0.9367,
+     "over_1_5": 0.762,
+     "over_2_5": 0.521,
+     "over_3_5": 0.2992
+    },
+    "both_teams_score": 0.5548
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "captured_at": "2026-12-26T10:39:48.532112+03:00",
+   "event_id": 3409994,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3409994",
+   "source_fixture": {
+    "event_id": 3409994,
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T19:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 6.36,
+     "X": 4.59,
+     "2": 1.26
+    },
+    "total_goals_2_5": {
+     "under": 2.15,
+     "over": 1.42
+    },
+    "both_teams_score": {
+     "yes": 1.65,
+     "no": 1.78
+    }
+   },
+   "result_margin": 0.16875,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC"
+   },
+   "forecast": {
+    "status": "ready",
+    "model": "time_ordered_shrunk_poisson_v1",
+    "latest_result": "2026-12-21",
+    "forecast_generated_at": "2026-12-26T10:39:48.683803+03:00",
+    "pending_prior_fixtures": 7,
+    "expected_goals": {
+     "home": 0.832,
+     "away": 1.852
+    },
+    "probabilities": {
+     "home_win": 0.1636,
+     "draw": 0.2217,
+     "away_win": 0.6147
+    },
+    "total_goals": {
+     "over_0_5": 0.9317,
+     "over_1_5": 0.7484,
+     "over_2_5": 0.5025,
+     "over_3_5": 0.2824
+    },
+    "both_teams_score": 0.4763
+   }
+  }
+ ],
+ "errors": [],
+ "finished_at": "2026-12-26T10:39:49.704509+03:00"
+}

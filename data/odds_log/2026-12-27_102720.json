@@ -1,0 +1,154 @@
+{
+ "started_at": "2026-12-27T10:27:20.943490+03:00",
+ "hours": 48,
+ "status": "completed",
+ "update": {
+  "status": "completed",
+  "exit_codes": [
+   0
+  ]
+ },
+ "provider_events": 118,
+ "records": [
+  {
+   "league": "Premier League",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "captured_at": "2026-12-27T10:32:43.489339+03:00",
+   "event_id": 3409995,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3409995",
+   "source_fixture": {
+    "event_id": 3409995,
+    "home": "Coventry",
+    "away": "Chelsea",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T14:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 4.51,
+     "X": 3.71,
+     "2": 1.47
+    },
+    "total_goals_2_5": {
+     "under": 1.98,
+     "over": 1.5
+    },
+    "both_teams_score": {
+     "yes": 1.55,
+     "no": 1.91
+    }
+   },
+   "result_margin": 0.17154,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T16:30:00+00:00",
+   "captured_at": "2026-12-27T10:32:45.201780+03:00",
+   "event_id": 3409993,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3409993",
+   "source_fixture": {
+    "event_id": 3409993,
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T16:30:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 1.85,
+     "X": 3.36,
+     "2": 3.03
+    },
+    "total_goals_2_5": {
+     "under": 2.04,
+     "over": 1.47
+    },
+    "both_teams_score": {
+     "yes": 1.42,
+     "no": 2.16
+    }
+   },
+   "result_margin": 0.16819,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  },
+  {
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "date": "2026-12-27",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "captured_at": "2026-12-27T10:32:46.702112+03:00",
+   "event_id": 3409994,
+   "source_url": "https://sportsbookv2.iddaa.com/sportsbook/event/3409994",
+   "source_fixture": {
+    "event_id": 3409994,
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "competition_id": 43,
+    "competition_name": "İngiltere Premier Lig",
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T19:00:00+00:00"
+   },
+   "markets": {
+    "result": {
+     "1": 6.39,
+     "X": 4.57,
+     "2": 1.26
+    },
+    "total_goals_2_5": {
+     "under": 2.1,
+     "over": 1.44
+    },
+    "both_teams_score": {
+     "yes": 1.66,
+     "no": 1.75
+    }
+   },
+   "result_margin": 0.16896,
+   "fixture": {
+    "league": "Premier League",
+    "date": "2026-12-27",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC"
+   },
+   "forecast": {
+    "status": "unavailable",
+    "reason": "predict_goal.py: error: Fixture kickoff has passed or its timezone is unverified"
+   }
+  }
+ ],
+ "errors": [],
+ "finished_at": "2026-12-27T10:32:47.863505+03:00"
+}

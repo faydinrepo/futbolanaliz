@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "competition": "tff_superlig",
-  "matches": 81,
+  "matches": 144,
   "coverage": {
-    "complete": 81
+    "complete": 144
   },
-  "starter_rows": 1782,
-  "event_csv_sha256": "18ca67dd3ee20aa2360dfd407d343d2e76d791c8e3c37fa68bac5aea29ab8bf6",
-  "lineup_csv_sha256": "9b5c591035b044f29a73c083da7f2fdaa06adcc5096ec3d948c959d668d254b1",
+  "starter_rows": 3168,
+  "event_csv_sha256": "85c7fa6eae9e3d15cb2bee6fe0da76ef62b80377ab14689e0dd203046096bec9",
+  "lineup_csv_sha256": "0294f265528c0ba7da7c9dcb4e727cdeab09b2fa354bd5a28f1dabcb2f006067",
   "source": "TFF match details, attributed non-commercial research"
 }

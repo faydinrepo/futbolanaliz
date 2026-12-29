@@ -14,71 +14,71 @@
     "baseline_over_4_5_brier": 0.2420040522848932
   },
   "historical_event_sha256": "d75ff321f57ff4bbf804afd3e76db33708d97b1090b06a241871e4c1bb9ee3b0",
-  "current_event_sha256": "09410a7fdd84b1f9050eb8713f05a36dbadd1a0bbf32da292bd7c697c0397047",
-  "current_player_event_sha256": "b73b00e01637a378a47818e5409cd83ef6751d69a550d14fe9a8edcd692bc4ba",
+  "current_event_sha256": "f57763453495a0802a0146be86efc419bdb0c416084fb9b5302da44f5fa5d979",
+  "current_player_event_sha256": "05c424e7a042dbfa8b4f8e083aaee4fb13793599af7ed5fd6c9d3baad7e7cef4",
   "historical_coverage": {
     "complete": 379,
     "missing_event_timeline": 1
   },
   "current_coverage": {
-    "complete": 119
+    "complete": 190
   },
   "state": {
-    "last_date": "2026-10-26",
-    "yellow": 2154.0,
-    "team_games": 996.0,
+    "last_date": "2026-12-21",
+    "yellow": 2462.0,
+    "team_games": 1138.0,
     "teams": {
       "3661": {
-        "yellow": 90.0,
-        "games": 49.0
+        "yellow": 104.0,
+        "games": 57.0
       },
       "2861": {
-        "yellow": 113.0,
-        "games": 50.0
+        "yellow": 129.0,
+        "games": 57.0
       },
       "4123": {
         "yellow": 66.0,
         "games": 38.0
       },
       "74": {
-        "yellow": 104.0,
-        "games": 49.0
+        "yellow": 121.0,
+        "games": 56.0
       },
       "121": {
         "yellow": 105.0,
         "games": 38.0
       },
       "6": {
-        "yellow": 120.0,
-        "games": 50.0
+        "yellow": 132.0,
+        "games": 57.0
       },
       "3617": {
-        "yellow": 94.0,
-        "games": 50.0
+        "yellow": 109.0,
+        "games": 57.0
       },
       "4167": {
         "yellow": 92.0,
         "games": 38.0
       },
       "9387": {
-        "yellow": 117.0,
-        "games": 50.0
+        "yellow": 137.0,
+        "games": 57.0
       },
       "3602": {
-        "yellow": 113.0,
-        "games": 50.0
+        "yellow": 125.0,
+        "games": 57.0
       },
       "3593": {
-        "yellow": 115.0,
-        "games": 49.0
+        "yellow": 128.0,
+        "games": 57.0
       },
       "2020": {
-        "yellow": 111.0,
-        "games": 50.0
+        "yellow": 129.0,
+        "games": 57.0
       },
       "130": {
-        "yellow": 104.0,
-        "games": 50.0
+        "yellow": 120.0,
+        "games": 57.0
       },
       "3594": {
         "yellow": 97.0,
@@ -93,48 +93,48 @@
         "games": 38.0
       },
       "4824": {
-        "yellow": 88.0,
-        "games": 50.0
+        "yellow": 105.0,
+        "games": 57.0
       },
       "3623": {
-        "yellow": 118.0,
-        "games": 50.0
+        "yellow": 140.0,
+        "games": 57.0
       },
       "964": {
-        "yellow": 110.0,
-        "games": 50.0
+        "yellow": 123.0,
+        "games": 57.0
       },
       "3603": {
         "yellow": 46.0,
         "games": 38.0
       },
       "52": {
-        "yellow": 22.0,
-        "games": 12.0
+        "yellow": 38.0,
+        "games": 19.0
       },
       "8758": {
-        "yellow": 29.0,
-        "games": 12.0
+        "yellow": 44.0,
+        "games": 19.0
       },
       "3611": {
-        "yellow": 20.0,
-        "games": 12.0
+        "yellow": 38.0,
+        "games": 19.0
       },
       "82": {
-        "yellow": 34.0,
-        "games": 12.0
+        "yellow": 49.0,
+        "games": 19.0
       },
       "72": {
-        "yellow": 27.0,
-        "games": 12.0
+        "yellow": 42.0,
+        "games": 19.0
       },
       "3601": {
-        "yellow": 24.0,
-        "games": 12.0
+        "yellow": 34.0,
+        "games": 19.0
       },
       "34": {
-        "yellow": 31.0,
-        "games": 12.0
+        "yellow": 45.0,
+        "games": 19.0
       }
     }
   },

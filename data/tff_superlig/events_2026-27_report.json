@@ -1,11 +1,11 @@
 {
-  "created_utc": "2026-10-29T09:06:10.937762+00:00",
+  "created_utc": "2026-12-29T11:37:49.903919+00:00",
   "source": "TFF match detail, attributed non-commercial research",
-  "fixture_data_sha256": "1e6011279105b4bfbb4e91377f4eb0c833ce495b59b0b68fed11712b03734f57",
-  "fixtures": 81,
+  "fixture_data_sha256": "ee0c19c9e19be232d5f54508a8a52a7026c584adfad123ab18fa7ac3026df175",
+  "fixtures": 144,
   "status": {
-    "complete": 81
+    "complete": 144
   },
-  "match_csv_sha256": "18ca67dd3ee20aa2360dfd407d343d2e76d791c8e3c37fa68bac5aea29ab8bf6",
-  "player_csv_sha256": "91ffb0e97724d674991ac09371971dfbd7217e598e4994fb36e876eb3bd459dc"
+  "match_csv_sha256": "85c7fa6eae9e3d15cb2bee6fe0da76ef62b80377ab14689e0dd203046096bec9",
+  "player_csv_sha256": "aa7fe46f4c408879215adb2f86f0409c95c0d37a800ef00d4a0acd7d189e0efa"
 }
