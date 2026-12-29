@@ -1,60 +1,60 @@
 {
-  "run_id": "035d731d61304f479f6e6204344fccdf",
-  "started_at": "2026-12-25T11:02:16.715281+03:00",
-  "through": "2026-12-24",
-  "offline": false,
+  "run_id": "98e9d763b47f40b38769910976c829c2",
+  "started_at": "2026-12-29T14:47:54.029657+03:00",
+  "through": "2026-12-28",
+  "offline": true,
   "groups": {
     "europe": {
       "status": "unchanged",
       "components": {
         "goals": {
-          "fingerprint": "dfae402393b1c879acebd9d9428bf51b757d239b74914612a38b749c201c51ae",
+          "fingerprint": "23ec008ea14a59ea18324c5a30451c0b318af9c62baa5a09bdb4615d67182b16",
           "outputs": {
-            "data/model/goal_model.json": "de5ad40bca7f248e997fc4f1dcc2e2927d7246498b2bf832fbe7e7a7cb8b54ea",
+            "data/model/goal_model.json": "593ef7da0a12b091f364661d0d1f73ebc97e364cb88b7ab001d9ed89d8bbe6fa",
             "data/model/metrics.json": "f8ddcbaa3cc4bfaa96a208ac0d04b694cec430b7ffdb9bbd4d2979589db6a44d",
             "data/model/backtest_predictions.csv": "8bb2ac345716e77ed7cfde118e7fbeca13a4a37a604f52538bb3b6aa973b29a2"
           }
         },
         "schedule_premier_league": {
-          "fingerprint": "fe84f0c9bda261b331be6fa00c6e4f60e97f6a9393c25e38a3d2acd197850d73",
+          "fingerprint": "67a2d007819b378bc87360b4bbba6ee7fda7bb8146ac74eb7e93b59e20a1887f",
           "outputs": {
-            "data/model/premier_league_schedule.json": "2b0e6afddb9f7e6b7dc04176752fe994e5e872ab9dbb807d474f27ad74d41769"
+            "data/model/premier_league_schedule.json": "cfcf79f698643676f56f4c5b58b135ad75d5718d48ddb7759e54185dc5c29217"
           }
         },
         "schedule_championship": {
-          "fingerprint": "c0526b154e078cdb591b0c2944c95a60568b3e6ffe413e771f2282ff16f4f087",
+          "fingerprint": "8ad3e2a494855283bfb46b0461ff81681e6db7ad794f52bcaeb78fada5bfa7cf",
           "outputs": {
-            "data/model/championship_schedule.json": "427839a09f8481e7e66685077475cae23963b417bb06e02087c636b02ca2664f"
+            "data/model/championship_schedule.json": "0ac26bad08c5f898fc51e06af81263e13150c21096e5e07b7904d96da10c4672"
           }
         },
         "schedule_la_liga": {
-          "fingerprint": "23183a6b58ff981975ffd724855ec3d26664a950c17262893676d58bf76f23a2",
+          "fingerprint": "fff6e164cc71b5f2f26801d525845632d7b61691dc7ab6749a6569e13d4425e6",
           "outputs": {
-            "data/model/la_liga_schedule.json": "d3464443a376d42ad1cd7fd09baa845b0040494d85679371989f9b3fbcb69c89"
+            "data/model/la_liga_schedule.json": "673bd1bb0761008f25fec111114a8369dbd02fe034ae9a6446a45d44535d39c8"
           }
         },
         "schedule_bundesliga": {
-          "fingerprint": "73174edbefb622ff602c24fb295d4ac942fedde47bed090670deb1c8aa234e90",
+          "fingerprint": "2f20b559d282d332f7fb1fd844d5630ca28a037336a891d6b81fab8c802b53a2",
           "outputs": {
-            "data/model/bundesliga_schedule.json": "a0eb294025a993fcb207b0b41bf0ba171c5ecb9630823b1497d4355fd9a3bb70"
+            "data/model/bundesliga_schedule.json": "5867a006682b96153cefd398a51abc73c5fef35605a844fd33bf2c5695cee86a"
           }
         },
         "schedule_serie_a": {
-          "fingerprint": "08733c2810fe952264208258b03635dc23406edc3e82a876613f82dfadc7af77",
+          "fingerprint": "623e58424c777b6ec0ba0f902bfcc1c0afe347a4158587c2a352f5d3d345945d",
           "outputs": {
-            "data/model/serie_a_schedule.json": "53010e1839343bc13194a39fc3a01f8fdf8545ba9771f684e03b9d5bf706c70b"
+            "data/model/serie_a_schedule.json": "b56f4a6255f7cfebe0841dccd55191c5919cd10de5ef4d63776473b778c4968d"
           }
         },
         "schedule_ligue_1": {
-          "fingerprint": "e79b3fcd2c5eccc9c7085f9dfa1ad81f847c5c69213915e46fd14cab77ce308f",
+          "fingerprint": "adade557cb491409fa37d0416bf8aa9381192e2f97eeb894f02b268c4ab4c2e7",
           "outputs": {
-            "data/model/ligue_1_schedule.json": "387d324564eb12c64e7e521acf26cb9f546082532c59633994f36d45031f86a7"
+            "data/model/ligue_1_schedule.json": "06523e2a0e21c65978203fbfb1f220c4dae0403eda919babd9055bb68e831d5c"
           }
         },
         "bivariate": {
-          "fingerprint": "905658933be246776344377d145909973da8792c725cd8807248fd0e176eb046",
+          "fingerprint": "86ec8ba23eaebac009f45d921996caf023e51449b91ac0796a20e0c34606166a",
           "outputs": {
-            "data/model/bivariate_negative_binomial_experiment.json": "04750d46f5a20860f13e46fffee9c26b8ad4395915bb1166221a32c8eb0fad96"
+            "data/model/bivariate_negative_binomial_experiment.json": "e9dc7cc5b71a9d2152fbd9f030c609b53b8f23a676c9ca73edefa45cb591de84"
           }
         }
       },
@@ -62,163 +62,127 @@
       "published_files": 0,
       "refresh": {
         "checked": 0,
-        "offline": false,
+        "offline": true,
         "upcoming": null
       },
-      "source_sha256": "d0bafab56675fb5eeaef9dcda09e9bdc5828934fcc6b9c18e5c99030b38dab68",
-      "model_sha256": "de5ad40bca7f248e997fc4f1dcc2e2927d7246498b2bf832fbe7e7a7cb8b54ea"
+      "source_sha256": "a3c97d53c39c842d89508f623ead64c34177646a265cf8d9d0690aec2def5442",
+      "model_sha256": "593ef7da0a12b091f364661d0d1f73ebc97e364cb88b7ab001d9ed89d8bbe6fa"
     },
     "tff_superlig": {
-      "status": "updated",
+      "status": "unchanged",
       "components": {
         "goals": {
-          "fingerprint": "b284d84eea615cc5a56cb02761af8f5b80b355a32918c11b13604f3533d2ee07",
+          "fingerprint": "4b7b6307d5b22f0429d53642c717156814d67a686cfc9833b1d9576ef3154ccf",
           "outputs": {
-            "data/model/tff_superlig_model.json": "a69ae06d226b0b1a74e4fcee0312306c328ae784857579c7a0c06757f882859d",
+            "data/model/tff_superlig_model.json": "dc7ab86066fff7550e5d7ba43535c9fb498b5342d0dea3c3592d4483dff07266",
             "data/model/tff_superlig_metrics.json": "65845ddc629f06de31ffe8c7722f60b8e6ae3643b963f8ac00be2715c66e0bb9",
             "data/model/tff_superlig_backtest.csv": "91dbc4dacecc0c85c64f972a8f6a63c256f0341b5c596cdbf222b6b5a8d72f12"
           }
         },
         "schedule_tff_superlig": {
-          "fingerprint": "eafdb0564eceef8205f95ff3c1d0c20bc632454b488ffccdcc85bc54062ff5e4",
+          "fingerprint": "be392cc53e83481e5a37c4af71c03c8cd8a2e72de62724edac702b0adbf8ca86",
           "outputs": {
-            "data/model/tff_superlig_schedule.json": "056e99c085169199c0eca3d0d3833d6d5bf2dac0951b021a967d03b78233edfb"
+            "data/model/tff_superlig_schedule.json": "dafd1248888ece52f4f19bc6618696d1ad581776e5d9c5ddc3a05fa08387d2e8"
           }
         },
         "context": {
-          "fingerprint": "37c346b14703c29b43aaef1e9ae3ede1038906520e8a17c6d322f0f8a03e487c",
+          "fingerprint": "307c33f03e1755c9f2304f5919befa3383af0bfc008a4b89a6b1a8120865acd4",
           "outputs": {
-            "data/model/tff_superlig_context.json": "07aa07666fe3de42814b37bf8bc78be69bd0aa03f6ee951750671248e5a03c9a"
+            "data/model/tff_superlig_context.json": "0b95f2d6b333d5efb401755ff7d27b45fb7e559bc956eb08c971e8b879f169ac"
           }
         },
         "multi_comp_schedule": {
-          "fingerprint": "d241fd32e7d8c9db5a0dbb0d0d7c01d1050212b0ff59fee304b7fcabc8cc02e2",
+          "fingerprint": "3df8f3bb5602fef89c63d9dc8c964f7869df10fe032fbb3abf779f1917ee2513",
           "outputs": {
-            "data/model/tff_superlig_multi_comp_schedule.json": "0c908ff61d077dc07211be2f6909c8c5c3a6e09792d5e3cd35a91ca2d8fee2ba"
+            "data/model/tff_superlig_multi_comp_schedule.json": "2adc68b9cc6829d8024be760218999a07216700fef8006595e8fe4716eb892cb"
           }
         },
         "lineup_impact": {
-          "fingerprint": "e83b27b538d593c033cf2bef2a76caf2a8793dd2671163a56a9ca1f89f9948bf",
+          "fingerprint": "96995d67c853ed9d01eb267edfbb2b3e6fee47044b248e43653691dc67637e0a",
           "outputs": {
-            "data/model/tff_superlig_lineup_impact.json": "ab4da67b9901c8258dd03424078ec910b96e1a896471dff469a6910c24823f58"
+            "data/model/tff_superlig_lineup_impact.json": "0f4fc3eed0250c2644d15eaeb87f7845a5b2afd582437c907fa1f7a5b2f63960"
           }
         },
         "player_context": {
-          "fingerprint": "c168d1da8789e888bbef8563f91ce04d198dd2447bbe42adc10b7488a71e9895",
+          "fingerprint": "f1105677763a9906d94c063c98a43fe6581241804b5d3471722ed89a2476a846",
           "outputs": {
-            "data/model/tff_superlig_player_context.json": "eea804b904af44be92132f529fb1f58bb987d8af12979fd83eb9e9a0bb4c85a4"
+            "data/model/tff_superlig_player_context.json": "f7c21aca2144f064e2928ea27949148cc1e2beeeee8e8f9cbc1135438014706d"
           }
         },
         "national_workload": {
-          "fingerprint": "3cd5465c06c60e572c3b77c386f0c8887247978f9677649bc0a093741efa35aa",
+          "fingerprint": "a1823a3390c1c3fdafcdb23e41057981d0ecdec14ad877159f7ba2d22964a9e8",
           "outputs": {
-            "data/model/tff_superlig_national_workload.json": "e455ebff5befe36ba173ca01ba60c3f443364489d67a6d3af95d2463975f4c80"
+            "data/model/tff_superlig_national_workload.json": "1789b61c91b147f1f4cf86ef8a7e904e76a1f4238ea6d6b11d4137d195fa016c"
           }
         }
       },
-      "rebuilt": [
-        "goals",
-        "schedule_tff_superlig",
-        "context",
-        "multi_comp_schedule",
-        "lineup_impact",
-        "player_context",
-        "national_workload"
-      ],
-      "published_files": 13,
+      "rebuilt": [],
+      "published_files": 0,
       "refresh": {
-        "rounds_to_check": [
-          17
-        ],
-        "offline": false,
-        "upcoming": {
-          "rounds": [
-            17
-          ],
-          "changed": [
-            17
-          ],
-          "errors": []
-        }
+        "checked": 0,
+        "offline": true,
+        "upcoming": null
       },
-      "source_sha256": "73bec3bafd9a1199eef9922bf45f10478457946c3e281a5954348058c627d02d",
-      "model_sha256": "a69ae06d226b0b1a74e4fcee0312306c328ae784857579c7a0c06757f882859d"
+      "source_sha256": "ee0c19c9e19be232d5f54508a8a52a7026c584adfad123ab18fa7ac3026df175",
+      "model_sha256": "dc7ab86066fff7550e5d7ba43535c9fb498b5342d0dea3c3592d4483dff07266"
     },
     "tff_1lig": {
-      "status": "updated",
+      "status": "unchanged",
       "components": {
         "goals": {
-          "fingerprint": "c6ede1c06f0259a4813ea35e35e38d5161bf8d31f6d52c801539e4c364fddc29",
+          "fingerprint": "224b9b5932aae21ffe8192fb544be0a80cec25e8f330f647703ec86ac7f74555",
           "outputs": {
-            "data/model/tff_1lig_model.json": "9e480d210d7e461fba9134972f851cbed575ecc13b3e332ad4bade73d4a8ac4a",
+            "data/model/tff_1lig_model.json": "dfb2fcd46eeaeda544b14318fcaafbb48c874e53d4904bcbfedc7ae99d91b6c6",
             "data/model/tff_1lig_metrics.json": "616eaf31048f312f4cdc27d7a87954c02602ac9a83e8021770c5a16e204b235b",
             "data/model/tff_1lig_backtest.csv": "5f2863a9329cb8c52e8807afc1d15071a47809b53f09077cd61e3a6a63347dc3"
           }
         },
         "schedule_tff_1lig": {
-          "fingerprint": "90009c6ba516ddf20fb417fbf1ff9b11de2bad436d4a1249d2647c5676ba5e56",
+          "fingerprint": "cd5d90b0d4a904ccea623286a88c9a1df016cd130150c849c32085c094938933",
           "outputs": {
-            "data/model/tff_1lig_schedule.json": "ca9435adfde7f127f740a3fc62ec6f3a44e683bad7fbd5e911231aba833275aa"
+            "data/model/tff_1lig_schedule.json": "f1bed8b526dd7abab5204aa3af600aa2b9321ed93417ea4a5d4a293908f5cdea"
           }
         },
         "context": {
-          "fingerprint": "c56f6e0be75c8c7c343433f3d290aed8445f909cd0b1218c507400544610dff9",
+          "fingerprint": "8915f2dfef75c082dc77adef2d7a630df26345289718eb29a2ae401227708c5e",
           "outputs": {
-            "data/model/tff_1lig_context.json": "690dfb37d928e4e66c4854f8aada4666dbd2432f8a3c3a8939c64be4ae456442"
+            "data/model/tff_1lig_context.json": "b3351970dcfd198953aa78f6cd869cb0166bb6f3ce9ce98852e1d69c15ee60a2"
           }
         },
         "multi_comp_schedule": {
-          "fingerprint": "8339e80971fb5eed41f1f1a567c636bf56449bba9e7f50ce49bdb6cd1dd9e058",
+          "fingerprint": "dbebf8dc60dd8bcccc70ce61e5bad2cc48845120acf25df66dee27b7c2ba0935",
           "outputs": {
-            "data/model/tff_1lig_multi_comp_schedule.json": "ba23156629552c6688b5430b0984dbd16e4a16fc3218afde1b10fd98ce303f41"
+            "data/model/tff_1lig_multi_comp_schedule.json": "b7854bd4b9255e9dca94fb80adc117b8e1910ea24aaf6032630a235a29f8d9bb"
           }
         },
         "lineup_impact": {
-          "fingerprint": "011ae79feeeb2a3e7ab73502be318dbb81c8b884cad4db544fd9ca863b0c0c33",
+          "fingerprint": "df6754203fe5dea37663f85f9ef8878ef05a92564f798a7b06e2b4f26c5d9f50",
           "outputs": {
-            "data/model/tff_1lig_lineup_impact.json": "42f3a217671c6a4c4d33023b0f6f89fecb46eb2498550c089260b469feff87a6"
+            "data/model/tff_1lig_lineup_impact.json": "bb3821486d0996c46c5cb6cd609e41225a0222b78b8097ac57ee0f7ee283aef7"
           }
         },
         "player_context": {
-          "fingerprint": "14b9447619d2769b46a66384dee46a1427d61514e9395412e0f211aa2c1a6ac7",
+          "fingerprint": "a41bef78d3fccdf51c349313a063d792cd6ee8d3ccd2e3dca9b9995a804771bb",
           "outputs": {
-            "data/model/tff_1lig_player_context.json": "0b1c7c5f36b812dd482379232b7e43108f3ba52ef401cefd57a3cec5f92c2f37"
+            "data/model/tff_1lig_player_context.json": "6b4dc1824bbf22476fb4bdd8b68ea39fee0cecb2155010016724108b7141333b"
           }
         },
         "national_workload": {
-          "fingerprint": "59cc880a5ce7dd07053d18948d46cac70bcada95bf5192103b2e91bd91cc01a9",
+          "fingerprint": "684f0e615366d76678aeca8f9b7e65328339876be4bbe028962d8cd77a7c48a2",
           "outputs": {
-            "data/model/tff_1lig_national_workload.json": "76e0ede3ef7d4ed32308172d534f2e32937ea05b066b65066570d8f95a963c75"
+            "data/model/tff_1lig_national_workload.json": "b546c4ad855501e6e7dc06a19946b96efe07844892fb5633df3f9eedbd576c14"
           }
         }
       },
-      "rebuilt": [
-        "goals",
-        "schedule_tff_1lig",
-        "context",
-        "multi_comp_schedule",
-        "lineup_impact",
-        "player_context",
-        "national_workload"
-      ],
-      "published_files": 13,
+      "rebuilt": [],
+      "published_files": 0,
       "refresh": {
-        "rounds_to_check": [
-          20
-        ],
-        "offline": false,
-        "upcoming": {
-          "rounds": [
-            20
-          ],
-          "changed": [
-            20
-          ],
-          "errors": []
-        }
+        "checked": 0,
+        "offline": true,
+        "upcoming": null
       },
-      "source_sha256": "9a693780bb5d827dc7f93bae1dd8eef9b4f1b9b4f3269ebab3faab65bbd50ff7",
-      "model_sha256": "9e480d210d7e461fba9134972f851cbed575ecc13b3e332ad4bade73d4a8ac4a"
+      "source_sha256": "3d1b31858f38a52a85dca7c78101a966542e9974854850de5973c9c810b53a1f",
+      "model_sha256": "dfb2fcd46eeaeda544b14318fcaafbb48c874e53d4904bcbfedc7ae99d91b6c6"
     }
   },
   "leagues": [
@@ -227,26 +191,20 @@
       "status": "unchanged",
       "overdue_missing_results": 0,
       "postponed": 0,
-      "latest_result": "2026-12-21",
+      "latest_result": "2026-12-27",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     },
     {
       "league": "Championship",
       "status": "unchanged",
       "overdue_missing_results": 0,
       "postponed": 0,
-      "latest_result": "2026-12-19",
+      "latest_result": "2026-12-26",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     },
     {
       "league": "La Liga",
@@ -256,10 +214,7 @@
       "latest_result": "2026-12-21",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     },
     {
       "league": "Bundesliga",
@@ -269,10 +224,7 @@
       "latest_result": "2026-12-20",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     },
     {
       "league": "Serie A",
@@ -282,10 +234,7 @@
       "latest_result": "2026-12-20",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     },
     {
       "league": "Ligue 1",
@@ -295,53 +244,44 @@
       "latest_result": "2026-12-13",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     },
     {
       "league": "Süper Lig",
-      "status": "updated",
+      "status": "unchanged",
       "overdue_missing_results": 0,
       "postponed": 0,
       "latest_result": "2026-12-21",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     },
     {
       "league": "Türkiye 1. Lig",
-      "status": "updated",
+      "status": "unchanged",
       "overdue_missing_results": 0,
-      "postponed": 1,
+      "postponed": 0,
       "latest_result": "2026-12-21",
       "production_model_matches_source": true,
       "production_model_ready": true,
-      "research_models_requiring_separate_rebuild": [
-        "reports/adaptive_score_model",
-        "reports/joint_goal_model"
-      ]
+      "research_models_requiring_separate_rebuild": []
     }
   ],
   "markets": {
-    "status": "updated",
+    "status": "unchanged",
     "stamp": {
-      "fingerprint": "7cc29a481e2edcf0ac340524d27db6040ecf1a05c1897a3cd75c434e84441e2a",
+      "fingerprint": "990f097d3cb5511fe0a3f16c131e6b4013ca624dbd6eab32e978b76492104288",
       "outputs": {
-        "data/model/market_backtest.json": "41f75b50660a4dd0c81c24b22c7659e0631e455e2dddb126b846417ddcb6ac15"
+        "data/model/market_backtest.json": "524d9bcfc64b8ecb0af325c8e21d77b6cb4dd77ea1aed3f47d65eb689f5ed06c"
       }
     }
   },
   "settlement": {
     "status": "completed",
-    "forecasts": 259,
+    "forecasts": 399,
     "counts": {
       "scored": 248,
-      "pending": 0,
+      "pending": 140,
       "postponed": 0,
       "excluded": 11,
       "data_error": 0
@@ -363,5 +303,5 @@
     "status": "completed",
     "output": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\reports\\dashboard"
   },
-  "finished_at": "2026-12-25T11:04:45.937808+03:00"
+  "finished_at": "2026-12-29T14:48:01.707224+03:00"
 }

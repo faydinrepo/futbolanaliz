@@ -1,503 +1,318 @@
 {
-  "generated_at": "2026-10-29T19:22:43.780731+03:00",
+  "generated_at": "2026-12-29T14:47:36.006119+03:00",
   "dry_run": false,
   "date_range": {
-    "start": "2026-10-30",
-    "end": "2026-11-02"
+    "start": "2026-12-29",
+    "end": "2027-01-01"
   },
-  "total_fixtures_scanned": 79,
+  "total_fixtures_scanned": 35,
   "archived_baseline": 0,
   "archived_adaptive": 0,
-  "archived_joint": 0,
+  "archived_joint": 15,
+  "archived_ensemble": 15,
   "planned_baseline": 0,
   "planned_adaptive": 0,
   "planned_joint": 0,
-  "already_archived_count": 79,
+  "planned_ensemble": 0,
+  "already_archived_count": 35,
   "skipped_fixtures_count": 0,
   "research_errors_count": 0,
   "by_league": {
-    "La Liga": {
-      "scanned": 10,
-      "baseline": 0,
-      "adaptive": 0,
-      "joint": 0,
-      "skipped": 0
-    },
-    "Ligue 1": {
-      "scanned": 9,
-      "baseline": 0,
-      "adaptive": 0,
-      "joint": 0,
-      "skipped": 0
-    },
     "Championship": {
-      "scanned": 12,
+      "scanned": 24,
       "baseline": 0,
       "adaptive": 0,
-      "joint": 0,
-      "skipped": 0
-    },
-    "Süper Lig": {
-      "scanned": 9,
-      "baseline": 0,
-      "adaptive": 0,
-      "joint": 0,
-      "skipped": 0
-    },
-    "Türkiye 1. Lig": {
-      "scanned": 10,
-      "baseline": 0,
-      "adaptive": 0,
-      "joint": 0,
-      "skipped": 0
-    },
-    "Bundesliga": {
-      "scanned": 9,
-      "baseline": 0,
-      "adaptive": 0,
-      "joint": 0,
+      "joint": 12,
+      "ensemble": 12,
       "skipped": 0
     },
     "Premier League": {
-      "scanned": 10,
+      "scanned": 11,
       "baseline": 0,
       "adaptive": 0,
-      "joint": 0,
-      "skipped": 0
-    },
-    "Serie A": {
-      "scanned": 10,
-      "baseline": 0,
-      "adaptive": 0,
-      "joint": 0,
+      "joint": 3,
+      "ensemble": 3,
       "skipped": 0
     }
   },
-  "archived_records": [],
+  "archived_records": [
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Wrexham AFC",
+      "away": "Blackburn Rovers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\a51e60ad527544a799db0f2b9b87043f.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Wrexham AFC",
+      "away": "Blackburn Rovers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\d74860c4cb774483a325fe0cf0a4750e.json"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\abeacd0973054316aac0d713e90bb5a4.json"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\33815e2ccb724fa380b68ceb467ad7f3.json"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\a1dce5168dc44876be3dd3c6ccd8fd65.json"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\389a416c2174404d94ec75e04de15d11.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Birmingham City FC",
+      "away": "Cardiff City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\b96bca0d8fe6456697aacc60c14ac2d5.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Birmingham City FC",
+      "away": "Cardiff City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\0ef7a09461fe4a6880f0de8978026bc1.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Bristol City FC",
+      "away": "Stoke City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\c974f2223f5c41f3a3e2cdd0c8c3b7ea.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Bristol City FC",
+      "away": "Stoke City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\958e8038470c4e40964c11de38a9fe00.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Burnley FC",
+      "away": "Lincoln City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\f7f7efc7be7042d6aa504118f629a3ce.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Burnley FC",
+      "away": "Lincoln City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\062015c7ea1e45c1b852af9f1656b511.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Derby County FC",
+      "away": "Sheffield United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\1e83fe6c5a204f2594f3670329f4ff24.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Derby County FC",
+      "away": "Sheffield United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\d3eafe8bcc8d40d2b9bd42b2ebef2f29.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Middlesbrough FC",
+      "away": "Bolton Wanderers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\bba2df8cee474d5081726a3b1614a463.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Middlesbrough FC",
+      "away": "Bolton Wanderers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\d386eebf3c4a4b0e96a9328636bfc377.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Millwall FC",
+      "away": "Portsmouth FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\3b29e58a617841b29b654817a55995d2.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Millwall FC",
+      "away": "Portsmouth FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\cb1b65d78e7c43b1a07498c7c3eb0b56.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Norwich City FC",
+      "away": "Charlton Athletic FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\71221958eeff452e8ed47ed2934a8260.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Norwich City FC",
+      "away": "Charlton Athletic FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\d1862ee21d5a4812bee4dd6ba5c48f8a.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\193aa391a6eb478687a24dde7b81b8b1.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\8efac7d5b26b44aea5a21df9c574550d.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Watford FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\c3f389a9030d4e1bbc445ab02956ed9f.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Watford FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\a52d4d49a31b431b8df244c0f32cb3a6.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "West Bromwich Albion FC",
+      "away": "Preston North End FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\30d481e5a47a43e59ba2c944961bbeb0.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "West Bromwich Albion FC",
+      "away": "Preston North End FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\6d2bba8f3eb0479f86db0d450bcf85f6.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\1ef60ba29179471f95526424f8330ea3.json"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\c2de28e93a0a45e4a8eb9d4c791feb1c.json"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\82333840ef6c43b9a94c1fd95316246a.json"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "archive_path": "C:\\Users\\Furkan\\Documents\\ChatGPT\\idd\\data\\prematch_forecasts\\4ac06b266c4b4f6b8f45a17a1f3647cc.json"
+    }
+  ],
   "skipped_fixtures": [],
   "research_outcomes": [
     {
-      "league": "La Liga",
-      "date": "2026-10-30",
-      "home": "Villarreal CF",
-      "away": "RCD Espanyol de Barcelona",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-30",
-      "home": "Villarreal CF",
-      "away": "RCD Espanyol de Barcelona",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-30",
-      "home": "Le Havre AC",
-      "away": "Paris Saint-Germain FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-30",
-      "home": "Le Havre AC",
-      "away": "Paris Saint-Germain FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
       "league": "Championship",
-      "date": "2026-10-30",
-      "home": "Sheffield United FC",
-      "away": "Wrexham AFC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-30",
-      "home": "Sheffield United FC",
-      "away": "Wrexham AFC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-30",
-      "home": "TÜMOSAN KONYASPOR",
-      "away": "GALATASARAY A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-30",
-      "home": "TÜMOSAN KONYASPOR",
-      "away": "GALATASARAY A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-30",
-      "home": "TURKA ESENLER EROKSPOR",
-      "away": "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-30",
-      "home": "TURKA ESENLER EROKSPOR",
-      "away": "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-30",
-      "home": "SV 07 Elversberg",
-      "away": "1. FSV Mainz 05",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-30",
-      "home": "SV 07 Elversberg",
-      "away": "1. FSV Mainz 05",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-30",
-      "home": "Lille OSC",
-      "away": "Racing Club de Lens",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-30",
-      "home": "Lille OSC",
-      "away": "Racing Club de Lens",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "FC Barcelona",
-      "away": "Deportivo Alavés",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "FC Barcelona",
-      "away": "Deportivo Alavés",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "Levante UD",
-      "away": "Club Atlético de Madrid",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "Levante UD",
-      "away": "Club Atlético de Madrid",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "RC Celta de Vigo",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "RC Celta de Vigo",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "Real Betis Balompié",
-      "away": "Málaga CF",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-10-31",
-      "home": "Real Betis Balompié",
-      "away": "Málaga CF",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Lincoln City FC",
-      "away": "Birmingham City FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Lincoln City FC",
-      "away": "Birmingham City FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Norwich City FC",
-      "away": "Watford FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Norwich City FC",
-      "away": "Watford FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Stoke City FC",
-      "away": "Preston North End FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Stoke City FC",
-      "away": "Preston North End FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Chelsea FC",
-      "away": "Manchester United FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Chelsea FC",
-      "away": "Manchester United FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-31",
-      "home": "ERZURUMSPOR FK",
-      "away": "ARCA ÇORUM FK",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-31",
-      "home": "ERZURUMSPOR FK",
-      "away": "ARCA ÇORUM FK",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
-      "away": "SMS GRUP SARIYER",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
-      "away": "SMS GRUP SARIYER",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Bolton Wanderers FC",
-      "away": "Bristol City FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Bolton Wanderers FC",
-      "away": "Bristol City FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Burnley FC",
-      "away": "Portsmouth FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Burnley FC",
-      "away": "Portsmouth FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Middlesbrough FC",
-      "away": "Charlton Athletic FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Middlesbrough FC",
-      "away": "Charlton Athletic FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Millwall FC",
-      "away": "Derby County FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Millwall FC",
-      "away": "Derby County FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Southampton FC",
-      "away": "Queens Park Rangers FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Southampton FC",
-      "away": "Queens Park Rangers FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Swansea City AFC",
+      "date": "2026-12-29",
+      "home": "Wrexham AFC",
       "away": "Blackburn Rovers FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
@@ -505,8 +320,733 @@
     },
     {
       "league": "Championship",
-      "date": "2026-10-31",
+      "date": "2026-12-29",
+      "home": "Wrexham AFC",
+      "away": "Blackburn Rovers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Wrexham AFC",
+      "away": "Blackburn Rovers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Birmingham City FC",
+      "away": "Cardiff City FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Birmingham City FC",
+      "away": "Cardiff City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Birmingham City FC",
+      "away": "Cardiff City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Bristol City FC",
+      "away": "Stoke City FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Bristol City FC",
+      "away": "Stoke City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Bristol City FC",
+      "away": "Stoke City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Burnley FC",
+      "away": "Lincoln City FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Burnley FC",
+      "away": "Lincoln City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Burnley FC",
+      "away": "Lincoln City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Derby County FC",
+      "away": "Sheffield United FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Derby County FC",
+      "away": "Sheffield United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Derby County FC",
+      "away": "Sheffield United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Middlesbrough FC",
+      "away": "Bolton Wanderers FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Middlesbrough FC",
+      "away": "Bolton Wanderers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Middlesbrough FC",
+      "away": "Bolton Wanderers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Millwall FC",
+      "away": "Portsmouth FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Millwall FC",
+      "away": "Portsmouth FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Millwall FC",
+      "away": "Portsmouth FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Norwich City FC",
+      "away": "Charlton Athletic FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Norwich City FC",
+      "away": "Charlton Athletic FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Norwich City FC",
+      "away": "Charlton Athletic FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
       "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Watford FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Watford FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Watford FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "West Bromwich Albion FC",
+      "away": "Preston North End FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "West Bromwich Albion FC",
+      "away": "Preston North End FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "West Bromwich Albion FC",
+      "away": "Preston North End FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2026-12-29",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-29",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+    },
+    {
+      "league": "Premier League",
+      "date": "2026-12-30",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Birmingham City FC",
+      "away": "Portsmouth FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Birmingham City FC",
+      "away": "Portsmouth FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Birmingham City FC",
+      "away": "Portsmouth FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Bristol City FC",
+      "away": "West Ham United FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Bristol City FC",
+      "away": "West Ham United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Bristol City FC",
+      "away": "West Ham United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Burnley FC",
+      "away": "Sheffield United FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Burnley FC",
+      "away": "Sheffield United FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Burnley FC",
+      "away": "Sheffield United FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Derby County FC",
+      "away": "Blackburn Rovers FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Derby County FC",
       "away": "Blackburn Rovers FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
@@ -515,18 +1055,28 @@
     },
     {
       "league": "Championship",
-      "date": "2026-10-31",
-      "home": "West Ham United FC",
-      "away": "West Bromwich Albion FC",
+      "date": "2027-01-01",
+      "home": "Derby County FC",
+      "away": "Blackburn Rovers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
       "status": "already_archived"
     },
     {
       "league": "Championship",
-      "date": "2026-10-31",
-      "home": "West Ham United FC",
-      "away": "West Bromwich Albion FC",
+      "date": "2027-01-01",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
       "status": "already_archived",
@@ -534,8 +1084,76 @@
     },
     {
       "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Wolverhampton Wanderers FC",
+      "date": "2027-01-01",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Millwall FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Millwall FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Millwall FC",
+      "away": "Wolverhampton Wanderers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Norwich City FC",
+      "away": "Lincoln City FC",
+      "model": "adaptive",
+      "model_name": "daily_shrunk_score_mixture_v1",
+      "status": "already_archived"
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Norwich City FC",
+      "away": "Lincoln City FC",
+      "model": "joint",
+      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Norwich City FC",
+      "away": "Lincoln City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Southampton FC",
       "away": "Cardiff City FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
@@ -543,8 +1161,8 @@
     },
     {
       "league": "Championship",
-      "date": "2026-10-31",
-      "home": "Wolverhampton Wanderers FC",
+      "date": "2027-01-01",
+      "home": "Southampton FC",
       "away": "Cardiff City FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
@@ -552,959 +1170,135 @@
       "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "AFC Bournemouth",
-      "away": "Leeds United FC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Southampton FC",
+      "away": "Cardiff City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Swansea City AFC",
+      "away": "Charlton Athletic FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
       "status": "already_archived"
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "AFC Bournemouth",
-      "away": "Leeds United FC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Swansea City AFC",
+      "away": "Charlton Athletic FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
       "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Brentford FC",
-      "away": "Nottingham Forest FC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Swansea City AFC",
+      "away": "Charlton Athletic FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Watford FC",
+      "away": "Queens Park Rangers FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
       "status": "already_archived"
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Brentford FC",
-      "away": "Nottingham Forest FC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Watford FC",
+      "away": "Queens Park Rangers FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
       "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Coventry City FC",
-      "away": "Sunderland AFC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Watford FC",
+      "away": "Queens Park Rangers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "West Bromwich Albion FC",
+      "away": "Stoke City FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
       "status": "already_archived"
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Coventry City FC",
-      "away": "Sunderland AFC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "West Bromwich Albion FC",
+      "away": "Stoke City FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
       "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Hull City AFC",
-      "away": "Ipswich Town FC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "West Bromwich Albion FC",
+      "away": "Stoke City FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
+      "status": "already_archived",
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
+    },
+    {
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Wrexham AFC",
+      "away": "Bolton Wanderers FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
       "status": "already_archived"
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Hull City AFC",
-      "away": "Ipswich Town FC",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Wrexham AFC",
+      "away": "Bolton Wanderers FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
       "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
+      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (1.00) ve aylık eğitim takvimi protokolü uygulanmıştır."
     },
     {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Manchester City FC",
-      "away": "Brighton & Hove Albion FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Manchester City FC",
-      "away": "Brighton & Hove Albion FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "league": "Championship",
+      "date": "2027-01-01",
+      "home": "Wrexham AFC",
+      "away": "Bolton Wanderers FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
       "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-10-31",
-      "home": "Bologna FC 1909",
-      "away": "AC Monza",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-10-31",
-      "home": "Bologna FC 1909",
-      "away": "AC Monza",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "Bayer 04 Leverkusen",
-      "away": "VfB Stuttgart",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "Bayer 04 Leverkusen",
-      "away": "VfB Stuttgart",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "Borussia Mönchengladbach",
-      "away": "SC Paderborn 07",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "Borussia Mönchengladbach",
-      "away": "SC Paderborn 07",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "FC Augsburg",
-      "away": "SC Freiburg",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "FC Augsburg",
-      "away": "SC Freiburg",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "FC Schalke 04",
-      "away": "RB Leipzig",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "FC Schalke 04",
-      "away": "RB Leipzig",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "SV Werder Bremen",
-      "away": "TSG 1899 Hoffenheim",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "SV Werder Bremen",
-      "away": "TSG 1899 Hoffenheim",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-31",
-      "home": "KOCAELİSPOR",
-      "away": "ÇAYKUR RİZESPOR A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-31",
-      "home": "KOCAELİSPOR",
-      "away": "ÇAYKUR RİZESPOR A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "BURSASPOR",
-      "away": "BANDIRMA SPOR",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "BURSASPOR",
-      "away": "BANDIRMA SPOR",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
-      "away": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
-      "away": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "OGC Nice",
-      "away": "Stade Rennais FC 1901",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "OGC Nice",
-      "away": "Stade Rennais FC 1901",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
     },
     {
       "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Tottenham Hotspur FC",
-      "away": "Crystal Palace FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Tottenham Hotspur FC",
-      "away": "Crystal Palace FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-10-31",
-      "home": "Udinese Calcio",
-      "away": "AS Roma",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-10-31",
-      "home": "Udinese Calcio",
-      "away": "AS Roma",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "FC Bayern München",
-      "away": "Borussia Dortmund",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-10-31",
-      "home": "FC Bayern München",
-      "away": "Borussia Dortmund",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-31",
-      "home": "FENERBAHÇE A.Ş.",
-      "away": "GÖZTEPE A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-10-31",
-      "home": "FENERBAHÇE A.Ş.",
-      "away": "GÖZTEPE A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "MANİSA FUTBOL KULÜBÜ",
-      "away": "BATMAN PETROL SPOR A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-10-31",
-      "home": "MANİSA FUTBOL KULÜBÜ",
-      "away": "BATMAN PETROL SPOR A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Aston Villa FC",
-      "away": "Fulham FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-10-31",
-      "home": "Aston Villa FC",
-      "away": "Fulham FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "ES Troyes AC",
-      "away": "Le Mans FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "ES Troyes AC",
-      "away": "Le Mans FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "FC Lorient",
-      "away": "Stade Brestois 29",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "FC Lorient",
-      "away": "Stade Brestois 29",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "Olympique Lyonnais",
-      "away": "Angers SCO",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-10-31",
-      "home": "Olympique Lyonnais",
-      "away": "Angers SCO",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-10-31",
-      "home": "AC Milan",
-      "away": "FC Internazionale Milano",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-10-31",
-      "home": "AC Milan",
-      "away": "FC Internazionale Milano",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Athletic Club",
-      "away": "Real Sociedad de Fútbol",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Athletic Club",
-      "away": "Real Sociedad de Fútbol",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Elche CF",
-      "away": "Valencia CF",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Elche CF",
-      "away": "Valencia CF",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Getafe CF",
-      "away": "Sevilla FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Getafe CF",
-      "away": "Sevilla FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Real Racing Club de Santander",
-      "away": "Real Madrid CF",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-01",
-      "home": "Real Racing Club de Santander",
-      "away": "Real Madrid CF",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "Como 1907",
-      "away": "Venezia FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "Como 1907",
-      "away": "Venezia FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "AMED SPORTİF FAALİYETLER",
-      "away": "EYÜPSPOR",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "AMED SPORTİF FAALİYETLER",
-      "away": "EYÜPSPOR",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "EKENLER BETON SİVASSPOR",
-      "away": "BOLUSPOR",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "EKENLER BETON SİVASSPOR",
-      "away": "BOLUSPOR",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-11-01",
-      "home": "RC Strasbourg Alsace",
-      "away": "AJ Auxerre",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-11-01",
-      "home": "RC Strasbourg Alsace",
-      "away": "AJ Auxerre",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "Frosinone Calcio",
-      "away": "Torino FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "Frosinone Calcio",
-      "away": "Torino FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "SS Lazio",
-      "away": "Cagliari Calcio",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "SS Lazio",
-      "away": "Cagliari Calcio",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-11-01",
-      "home": "1. FC Union Berlin",
-      "away": "1. FC Köln",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-11-01",
-      "home": "1. FC Union Berlin",
-      "away": "1. FC Köln",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "TRABZONSPOR A.Ş.",
-      "away": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "TRABZONSPOR A.Ş.",
-      "away": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "İSTANBUL BAŞAKŞEHİR FK",
-      "away": "SAMSUNSPOR A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "İSTANBUL BAŞAKŞEHİR FK",
-      "away": "SAMSUNSPOR A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ",
-      "away": "ANTALYASPOR A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ",
-      "away": "ANTALYASPOR A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "İSTANBULSPOR A.Ş.",
-      "away": "MARDİN 1969 SPOR",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "İSTANBULSPOR A.Ş.",
-      "away": "MARDİN 1969 SPOR",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-11-01",
-      "home": "Liverpool FC",
-      "away": "Arsenal FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-11-01",
-      "home": "Liverpool FC",
-      "away": "Arsenal FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-11-01",
-      "home": "Paris FC",
-      "away": "AS Monaco FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-11-01",
-      "home": "Paris FC",
-      "away": "AS Monaco FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-11-01",
-      "home": "Eintracht Frankfurt",
-      "away": "Hamburger SV",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Bundesliga",
-      "date": "2026-11-01",
-      "home": "Eintracht Frankfurt",
-      "away": "Hamburger SV",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "US Lecce",
-      "away": "Genoa CFC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "US Lecce",
-      "away": "Genoa CFC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "KASIMPAŞA A.Ş.",
-      "away": "BEŞİKTAŞ A.Ş.",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-01",
-      "home": "KASIMPAŞA A.Ş.",
-      "away": "BEŞİKTAŞ A.Ş.",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "BODRUM FK",
-      "away": "EMİNEVİM ÜMRANİYESPOR",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-01",
-      "home": "BODRUM FK",
-      "away": "EMİNEVİM ÜMRANİYESPOR",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-11-01",
-      "home": "Olympique de Marseille",
-      "away": "Toulouse FC",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Ligue 1",
-      "date": "2026-11-01",
-      "home": "Olympique de Marseille",
-      "away": "Toulouse FC",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.75), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "Juventus FC",
-      "away": "SSC Napoli",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-01",
-      "home": "Juventus FC",
-      "away": "SSC Napoli",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-02",
-      "home": "RC Deportivo La Coruña",
-      "away": "CA Osasuna",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "La Liga",
-      "date": "2026-11-02",
-      "home": "RC Deportivo La Coruña",
-      "away": "CA Osasuna",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.50), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-02",
-      "home": "US Sassuolo Calcio",
-      "away": "ACF Fiorentina",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-02",
-      "home": "US Sassuolo Calcio",
-      "away": "ACF Fiorentina",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
-    },
-    {
-      "league": "Premier League",
-      "date": "2026-11-02",
-      "home": "Newcastle United FC",
+      "date": "2027-01-01",
+      "home": "Leeds United FC",
       "away": "Everton FC",
       "model": "adaptive",
       "model_name": "daily_shrunk_score_mixture_v1",
@@ -1512,8 +1306,8 @@
     },
     {
       "league": "Premier League",
-      "date": "2026-11-02",
-      "home": "Newcastle United FC",
+      "date": "2027-01-01",
+      "home": "Leeds United FC",
       "away": "Everton FC",
       "model": "joint",
       "model_name": "joint_regularized_poisson_laplace_selected_v1",
@@ -1521,61 +1315,14 @@
       "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
     },
     {
-      "league": "Süper Lig",
-      "date": "2026-11-02",
-      "home": "GENÇLERBİRLİĞİ",
-      "away": "CORENDON ALANYASPOR",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Süper Lig",
-      "date": "2026-11-02",
-      "home": "GENÇLERBİRLİĞİ",
-      "away": "CORENDON ALANYASPOR",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
+      "league": "Premier League",
+      "date": "2027-01-01",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "model": "ensemble",
+      "model_name": "blended_ensemble_score_mixture_joint_v1",
       "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-02",
-      "home": "METRO HOLDİNG KAYSERİSPOR",
-      "away": "MUĞLASPOR KULÜBÜ",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Türkiye 1. Lig",
-      "date": "2026-11-02",
-      "home": "METRO HOLDİNG KAYSERİSPOR",
-      "away": "MUĞLASPOR KULÜBÜ",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur."
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-02",
-      "home": "Atalanta BC",
-      "away": "Parma Calcio 1913",
-      "model": "adaptive",
-      "model_name": "daily_shrunk_score_mixture_v1",
-      "status": "already_archived"
-    },
-    {
-      "league": "Serie A",
-      "date": "2026-11-02",
-      "home": "Atalanta BC",
-      "away": "Parma Calcio 1913",
-      "model": "joint",
-      "model_name": "joint_regularized_poisson_laplace_selected_v1",
-      "status": "already_archived",
-      "scope_note": "Doğrulama sezonunda seçilen karışım (ağırlık: 0.25), sıcaklık (0.85) ve aylık eğitim takvimi protokolü uygulanmıştır."
+      "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir."
     }
   ]
 }

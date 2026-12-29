@@ -1,0 +1,1276 @@
+{
+  "kind": "prospective_research_forecast",
+  "model": "blended_ensemble_score_mixture_joint_v1",
+  "league": "Premier League",
+  "home": "Tottenham Hotspur FC",
+  "away": "Brighton & Hove Albion FC",
+  "date": "2026-12-29",
+  "season": "2026-27",
+  "fixture": {
+    "competition": "Premier League",
+    "season": "2026-27",
+    "date": "2026-12-29",
+    "time": "19:30",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC"
+  },
+  "kickoff": "2026-12-29T19:30:00+00:00",
+  "kickoff_basis": "verified_timestamp",
+  "model_sha256": "fb6e09e3d63526a200bbc29df8bdf627e44baf15bbddabe05abccfe894c7d492",
+  "model_path": "reports/adaptive_score_model/premier_league_model.json",
+  "model_snapshot": {
+    "model": "daily_shrunk_score_mixture_v1",
+    "league": "Premier League",
+    "as_of": "2026-12-28",
+    "source": {
+      "path": "data/matches_curated.csv",
+      "sha256": "a3c97d53c39c842d89508f623ead64c34177646a265cf8d9d0690aec2def5442"
+    },
+    "code_sha256": {
+      "adaptive_score_model.py": "d76b79a7e658653c25a6d0e9ac41bc9b87fb1133137e8f61808ae257c36e1778",
+      "train_adaptive_score_model.py": "af1ec499b2b9fce7bbe69ab653921f3f5b8a049aa81617063e5981b683523db2",
+      "low_score_model.py": "6271735d857abab6a6db241971c5122403fe155e55ffedd525fa54b71a849474",
+      "train_low_score_model.py": "c393a5d886d5b003cf103aec8b4fcc7dc1887695662ebf0f5238db4215ce3c78",
+      "evaluate_goal_model.py": "fab73b05517e6aaf376e6e66e9db3031c4e1e4d5f7cd5d5353471a1ce193e918",
+      "train_goal_model.py": "1a8624137d62138e710ac8c27d4901feb034808eff4743fdd8ae26da7b1984d7"
+    },
+    "temperature": 1.15,
+    "state": {
+      "last_date": "2026-12-27",
+      "prior_goals": 5.0,
+      "half_life_days": 365.0,
+      "home_goals": 828.1143428872128,
+      "away_goals": 688.5837874948562,
+      "games": 531.6159188793248,
+      "results": [
+        227.23578682419227,
+        141.8180923281045,
+        162.562039727028
+      ],
+      "teams": {
+        "Brentford FC": {
+          "last_date": "2026-12-26",
+          "gf": 83.40635840576398,
+          "ga": 69.35238802966346,
+          "expected_gf": 77.60736097262046,
+          "expected_ga": 77.44978346439007,
+          "games": 53.24018930127445
+        },
+        "Arsenal FC": {
+          "last_date": "2026-12-27",
+          "gf": 99.50967563011653,
+          "ga": 44.72180760370334,
+          "expected_gf": 77.23314223345656,
+          "expected_ga": 77.5079388527099,
+          "games": 53.131292867661735
+        },
+        "Burnley FC": {
+          "last_date": "2026-05-24",
+          "gf": 38.76414175541985,
+          "ga": 75.64188983117867,
+          "expected_gf": 56.46278627324474,
+          "expected_ga": 56.37542744644058,
+          "games": 38.72173997701196
+        },
+        "Brighton & Hove Albion FC": {
+          "last_date": "2026-12-26",
+          "gf": 88.46369387403286,
+          "ga": 61.43151815494209,
+          "expected_gf": 77.4832170972926,
+          "expected_ga": 77.74905445132643,
+          "games": 53.29048732002228
+        },
+        "Chelsea FC": {
+          "last_date": "2026-12-27",
+          "gf": 89.33855404255947,
+          "ga": 77.72657418275875,
+          "expected_gf": 77.55851762888295,
+          "expected_ga": 77.33877314924948,
+          "games": 53.17978700662445
+        },
+        "Crystal Palace FC": {
+          "last_date": "2026-12-27",
+          "gf": 67.52463756149352,
+          "ga": 87.502845112381,
+          "expected_gf": 77.42247864370935,
+          "expected_ga": 77.63844913411548,
+          "games": 53.24279519791131
+        },
+        "Everton FC": {
+          "last_date": "2026-12-26",
+          "gf": 60.53076009483048,
+          "ga": 73.04117339630659,
+          "expected_gf": 77.43847559026914,
+          "expected_ga": 77.78405323506091,
+          "games": 53.28947455672575
+        },
+        "Southampton FC": {
+          "last_date": "2025-05-25",
+          "gf": 31.53528939039979,
+          "ga": 88.18136305834834,
+          "expected_gf": 60.38373558970658,
+          "expected_ga": 60.269259403812605,
+          "games": 40.681315754956465
+        },
+        "Leicester City FC": {
+          "last_date": "2025-05-25",
+          "gf": 40.629390781554115,
+          "ga": 80.72834751263343,
+          "expected_gf": 60.44312948997634,
+          "expected_ga": 60.35455840396261,
+          "games": 40.76085970313805
+        },
+        "Wolverhampton Wanderers FC": {
+          "last_date": "2026-05-24",
+          "gf": 56.68617317699527,
+          "ga": 98.33767902176277,
+          "expected_gf": 84.03658309178918,
+          "expected_ga": 83.99611848382203,
+          "games": 57.18545933270198
+        },
+        "Manchester United FC": {
+          "last_date": "2026-12-27",
+          "gf": 80.95806578393912,
+          "ga": 82.91706012715275,
+          "expected_gf": 77.32918239750411,
+          "expected_ga": 77.56475667983996,
+          "games": 53.19071187923216
+        },
+        "Leeds United FC": {
+          "last_date": "2026-12-26",
+          "gf": 49.67707386366251,
+          "ga": 48.46869747035194,
+          "expected_gf": 55.18391562225583,
+          "expected_ga": 55.49709399906361,
+          "games": 38.51450973013967
+        },
+        "Norwich City FC": {
+          "last_date": "2022-05-22",
+          "gf": 18.346649775543526,
+          "ga": 66.35567602083947,
+          "expected_gf": 41.11464490550513,
+          "expected_ga": 40.85207640210845,
+          "games": 29.789120819298304
+        },
+        "Liverpool FC": {
+          "last_date": "2026-12-26",
+          "gf": 95.21543372442534,
+          "ga": 63.17447609939983,
+          "expected_gf": 77.72505280460813,
+          "expected_ga": 77.46487053940874,
+          "games": 53.29062430387226
+        },
+        "Watford FC": {
+          "last_date": "2022-05-22",
+          "gf": 25.601021830985605,
+          "ga": 61.575763662798096,
+          "expected_gf": 41.10569546800329,
+          "expected_ga": 41.202527068375545,
+          "games": 29.940152584918064
+        },
+        "Aston Villa FC": {
+          "last_date": "2026-12-26",
+          "gf": 87.93937978673269,
+          "ga": 71.61758335676319,
+          "expected_gf": 77.62114641398352,
+          "expected_ga": 77.3780631622971,
+          "games": 53.2208410638279
+        },
+        "Newcastle United FC": {
+          "last_date": "2026-12-26",
+          "gf": 85.9005845819621,
+          "ga": 73.45668171566892,
+          "expected_gf": 77.67616985283375,
+          "expected_ga": 77.4751700795539,
+          "games": 53.283973505322436
+        },
+        "West Ham United FC": {
+          "last_date": "2026-05-24",
+          "gf": 72.84311582588225,
+          "ga": 95.34976978239659,
+          "expected_gf": 84.10905111373538,
+          "expected_ga": 84.03764076686831,
+          "games": 57.2381848772168
+        },
+        "Tottenham Hotspur FC": {
+          "last_date": "2026-12-26",
+          "gf": 72.47096946867227,
+          "ga": 75.83540336521538,
+          "expected_gf": 77.6889463654086,
+          "expected_ga": 77.43881777135535,
+          "games": 53.27396615435821
+        },
+        "Manchester City FC": {
+          "last_date": "2026-12-26",
+          "gf": 110.08116222583308,
+          "ga": 56.26175885529714,
+          "expected_gf": 77.75199874115776,
+          "expected_ga": 77.55094457034707,
+          "games": 53.32838730223485
+        },
+        "AFC Bournemouth": {
+          "last_date": "2026-12-26",
+          "gf": 73.54562007604692,
+          "ga": 72.11807300342585,
+          "expected_gf": 75.95382214997977,
+          "expected_ga": 75.7792556294766,
+          "games": 52.02401329773916
+        },
+        "Fulham FC": {
+          "last_date": "2026-12-26",
+          "gf": 61.581706551878646,
+          "ga": 75.7477832263382,
+          "expected_gf": 75.73068121893789,
+          "expected_ga": 75.92745426386901,
+          "games": 51.99156942287733
+        },
+        "Nottingham Forest FC": {
+          "last_date": "2026-12-27",
+          "gf": 65.33683638675285,
+          "ga": 71.32532983378829,
+          "expected_gf": 75.59621135978644,
+          "expected_ga": 75.76239196188897,
+          "games": 51.904268520063255
+        },
+        "Luton Town FC": {
+          "last_date": "2024-05-19",
+          "gf": 41.60971248304865,
+          "ga": 68.37835884486807,
+          "expected_gf": 44.26400513918136,
+          "expected_ga": 44.19049659747692,
+          "games": 29.898622057293718
+        },
+        "Sheffield United FC": {
+          "last_date": "2024-05-19",
+          "gf": 27.893331457321505,
+          "ga": 82.63846251729728,
+          "expected_gf": 44.06067598062775,
+          "expected_ga": 44.112520526979495,
+          "games": 29.807563808016976
+        },
+        "Ipswich Town FC": {
+          "last_date": "2026-12-26",
+          "gf": 24.85537427548164,
+          "ga": 52.87164319209388,
+          "expected_gf": 36.56387777922749,
+          "expected_ga": 36.74375722889012,
+          "games": 25.07827053243828
+        },
+        "Sunderland AFC": {
+          "last_date": "2026-12-26",
+          "gf": 36.341927940437614,
+          "ga": 47.51476041313682,
+          "expected_gf": 50.11098648561426,
+          "expected_ga": 50.34492340956395,
+          "games": 34.81632371523969
+        },
+        "Coventry City FC": {
+          "last_date": "2026-12-27",
+          "gf": 16.417545853949953,
+          "ga": 33.466891740805835,
+          "expected_gf": 21.799363160411804,
+          "expected_ga": 21.544978236097503,
+          "games": 15.218513577281522
+        },
+        "Hull City AFC": {
+          "last_date": "2026-12-26",
+          "gf": 20.803110355911137,
+          "ga": 15.332925945926076,
+          "expected_gf": 21.85925799371519,
+          "expected_ga": 21.602560797420967,
+          "games": 15.25116329856244
+        }
+      }
+    },
+    "mixture": {
+      "version": 1,
+      "rho_grid": [
+        -0.2,
+        -0.15,
+        -0.1,
+        -0.05,
+        0.0,
+        0.025,
+        0.05
+      ],
+      "half_life_days": 90,
+      "shrinkage_games": 30,
+      "null_prior": 0.8,
+      "evidence": [
+        0.5499044617658985,
+        0.6145634523351451,
+        0.5384160837770124,
+        0.3320646470564843,
+        0.0,
+        -0.21320640932989426,
+        -0.4585141860333171
+      ],
+      "effective_games": 112.48256538794263,
+      "last_date": "2026-12-27",
+      "observed_through": "2026-12-27"
+    },
+    "research_only": true,
+    "evaluation": "premier_league.json"
+  },
+  "source": {
+    "path": "data/matches_curated.csv",
+    "sha256": "a3c97d53c39c842d89508f623ead64c34177646a265cf8d9d0690aec2def5442"
+  },
+  "model_code_sha256": {
+    "adaptive_score_model.py": "d76b79a7e658653c25a6d0e9ac41bc9b87fb1133137e8f61808ae257c36e1778",
+    "train_adaptive_score_model.py": "af1ec499b2b9fce7bbe69ab653921f3f5b8a049aa81617063e5981b683523db2",
+    "low_score_model.py": "6271735d857abab6a6db241971c5122403fe155e55ffedd525fa54b71a849474",
+    "train_low_score_model.py": "c393a5d886d5b003cf103aec8b4fcc7dc1887695662ebf0f5238db4215ce3c78",
+    "evaluate_goal_model.py": "fab73b05517e6aaf376e6e66e9db3031c4e1e4d5f7cd5d5353471a1ce193e918",
+    "train_goal_model.py": "1a8624137d62138e710ac8c27d4901feb034808eff4743fdd8ae26da7b1984d7"
+  },
+  "model_source_code": {
+    "adaptive_score_model.py": "\"\"\"Daily Bayesian score mixture with forgetting and shrinkage to rho=0.\n\nProtocol constants are fixed before retrospective evaluation, not selected on\nthe current season: 80% prior mass at zero correction, 90-day evidence half-life,\nand 30 effective games of shrinkage. These are design choices, not proven optima.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport math\nfrom datetime import date\n\nfrom low_score_model import low_score_probabilities\nfrom train_goal_model import outcome_index\n\nRHO_GRID = (-0.20, -0.15, -0.10, -0.05, 0.0, 0.025, 0.05)\n\n\nclass AdaptiveScoreMixture:\n    def __init__(self, half_life_days: float = 90, shrinkage_games: float = 30,\n                 null_prior: float = 0.8) -> None:\n        if not all(math.isfinite(x) and x > 0 for x in (half_life_days, shrinkage_games)):\n            raise ValueError(\"Half-life and shrinkage must be finite and positive\")\n        if not 0 < null_prior < 1:\n            raise ValueError(\"Null prior must be strictly between zero and one\")\n        self.half_life_days = half_life_days\n        self.shrinkage_games = shrinkage_games\n        self.null_prior = null_prior\n        self.null_index = RHO_GRID.index(0)\n        self.prior = [null_prior if rho == 0 else (1 - null_prior) / (len(RHO_GRID) - 1)\n                      for rho in RHO_GRID]\n        self.evidence = [0.0] * len(RHO_GRID)\n        self.effective_games = 0.0\n        self.last_date: date | None = None\n        self.observed_through: date | None = None\n\n    def prepare(self, day: date) -> None:\n        if self.last_date is not None and day < self.last_date:\n            raise ValueError(\"Dates must be chronological\")\n        if self.last_date is not None and day > self.last_date:\n            decay = 0.5 ** ((day - self.last_date).days / self.half_life_days)\n            self.evidence = [value * decay for value in self.evidence]\n            self.effective_games *= decay\n        self.last_date = day\n\n    def weights(self, day: date) -> list[float]:\n        if self.observed_through is not None and day <= self.observed_through:\n            raise ValueError(\"Cannot forecast a date whose results have been observed\")\n        self.prepare(day)\n        logs = [math.log(prior) + evidence for prior, evidence in zip(self.prior, self.evidence)]\n        peak = max(logs)\n        posterior = [math.exp(value - peak) for value in logs]\n        total = sum(posterior)\n        fraction = self.effective_games / (self.shrinkage_games + self.effective_games)\n        return [fraction * value / total + ((1 - fraction) if i == self.null_index else 0)\n                for i, value in enumerate(posterior)]\n\n    def forecast(self, day: date, home_rate: float, away_rate: float, temperature: float) -> dict:\n        experts = [low_score_probabilities(home_rate, away_rate, temperature, rho)[1] for rho in RHO_GRID]\n        weights = self.weights(day)\n        scores = [(h, a, sum(weight * expert[index][2] for weight, expert in zip(weights, experts)))\n                  for index, (h, a, _) in enumerate(experts[0])]\n        outcomes = [sum(p for h, a, p in scores if outcome_index(h, a) == result) for result in range(3)]\n        return {\"probabilities\": outcomes, \"scores\": scores, \"weights\": weights,\n                \"experts\": experts, \"effective_games\": self.effective_games}\n\n    def observe_day(self, day: date, likelihoods: list[list[float]]) -> None:\n        if self.observed_through is not None and day <= self.observed_through:\n            raise ValueError(\"A date can be observed only once, after its forecasts\")\n        if not likelihoods or any(len(row) != len(RHO_GRID) for row in likelihoods):\n            raise ValueError(\"A complete vector of expert likelihoods is required\")\n        if any(not math.isfinite(p) or not 0 <= p <= 1 for row in likelihoods for p in row):\n            raise ValueError(\"Expert likelihoods must be finite probabilities\")\n        self.prepare(day)\n        increments = [sum(math.log(max(row[i], 1e-12)) - math.log(max(row[self.null_index], 1e-12))\n                          for row in likelihoods) for i in range(len(RHO_GRID))]\n        self.evidence = [previous + increment for previous, increment in zip(self.evidence, increments)]\n        self.effective_games += len(likelihoods)\n        self.observed_through = day\n\n    def export(self) -> dict:\n        return {\"version\": 1, \"rho_grid\": list(RHO_GRID), \"half_life_days\": self.half_life_days,\n                \"shrinkage_games\": self.shrinkage_games, \"null_prior\": self.null_prior,\n                \"evidence\": list(self.evidence), \"effective_games\": self.effective_games,\n                \"last_date\": str(self.last_date) if self.last_date else None,\n                \"observed_through\": str(self.observed_through) if self.observed_through else None}\n\n    @classmethod\n    def restore(cls, state: dict) -> AdaptiveScoreMixture:\n        if state.get(\"version\") != 1 or state.get(\"rho_grid\") != list(RHO_GRID):\n            raise ValueError(\"Unsupported adaptive mixture state\")\n        model = cls(state[\"half_life_days\"], state[\"shrinkage_games\"], state[\"null_prior\"])\n        if len(state[\"evidence\"]) != len(RHO_GRID) or not all(math.isfinite(x) for x in state[\"evidence\"]):\n            raise ValueError(\"Invalid expert evidence\")\n        if not math.isfinite(state[\"effective_games\"]) or state[\"effective_games\"] < 0:\n            raise ValueError(\"Invalid effective game count\")\n        model.evidence = list(state[\"evidence\"])\n        model.effective_games = state[\"effective_games\"]\n        model.last_date = date.fromisoformat(state[\"last_date\"]) if state[\"last_date\"] else None\n        model.observed_through = date.fromisoformat(state[\"observed_through\"]) if state[\"observed_through\"] else None\n        if model.observed_through and (not model.last_date or model.observed_through > model.last_date):\n            raise ValueError(\"Inconsistent mixture observation dates\")\n        return model\n",
+    "train_adaptive_score_model.py": "\"\"\"Three-way chronological comparison of baseline, fixed rho and daily mixture.\n\nEach test season starts with an unobserved mixture; it only learns from earlier\ntest dates. Design constants are not optimized using any test results.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport hashlib\nimport json\nimport math\nfrom collections import defaultdict\nfrom datetime import date, datetime\nfrom pathlib import Path\nfrom zoneinfo import ZoneInfo\n\nfrom adaptive_score_model import AdaptiveScoreMixture, RHO_GRID\nfrom evaluate_goal_model import (ROOT, SLUGS, TEST_SEASONS, CURRENT_SEASON, block_interval,\n    error_slices, load_matches, metrics, plot_calibration, reliability, replay,\n    season_before, select_parameters, write_csv)\nfrom train_goal_model import brier, log_loss, run\nfrom train_low_score_model import PRIMARY_FIELDS, correct, select_rho\n\n\ndef enrich_mixture(row: dict, temperature: float, forecast: dict) -> dict:\n    base = correct(row, temperature, 0)\n    base.pop(\"rho\")  # A mixture has expert weights, not a single fixed rho.\n    probabilities, scores = forecast[\"probabilities\"], forecast[\"scores\"]\n    actual = next((p for h, a, p in scores if h == row[\"goals_home\"] and a == row[\"goals_away\"]), 0)\n    over = sum(p for h, a, p in scores if h + a >= 3)\n    btts = sum(p for h, a, p in scores if h > 0 and a > 0)\n    maximum = max(probabilities)\n    return {**base, \"probabilities\": probabilities, \"over_2_5\": over, \"btts\": btts,\n        \"log_loss\": log_loss(probabilities, row[\"outcome\"]), \"brier\": brier(probabilities, row[\"outcome\"]),\n        \"score_log_loss\": -math.log(max(actual, 1e-12)),\n        \"over_2_5_brier\": (over - int(row[\"goals_home\"] + row[\"goals_away\"] >= 3)) ** 2,\n        \"btts_brier\": (btts - int(row[\"goals_home\"] > 0 and row[\"goals_away\"] > 0)) ** 2,\n        \"favorite_correct\": int(max(range(3), key=lambda i: probabilities[i]) == row[\"outcome\"]),\n        \"favorite_confidence\": maximum, \"surprise\": probabilities[row[\"outcome\"]] < 0.2,\n        \"confidence_group\": \"below_45\" if maximum < 0.45 else \"45_to_60\" if maximum < 0.6 else \"60_plus\",\n        \"expert_weights\": forecast[\"weights\"], \"effective_games_before_match\": forecast[\"effective_games\"],\n        \"mean_rho\": sum(w * rho for w, rho in zip(forecast[\"weights\"], RHO_GRID))}\n\n\ndef replay_mixture(predictions: list[dict], temperature: float) -> tuple[list[dict], AdaptiveScoreMixture]:\n    model = AdaptiveScoreMixture()\n    groups = defaultdict(list)\n    for row in predictions:\n        groups[row[\"date\"]].append(row)\n    results = []\n    for day_string in sorted(groups):\n        day = date.fromisoformat(day_string)\n        likelihoods = []\n        for row in sorted(groups[day_string], key=lambda item: (item[\"home\"], item[\"away\"])):\n            forecast = model.forecast(day, row[\"expected_goals_home\"], row[\"expected_goals_away\"], temperature)\n            results.append(enrich_mixture(row, temperature, forecast))\n            likelihoods.append([next((p for h, a, p in scores\n                                if h == row[\"goals_home\"] and a == row[\"goals_away\"]), 0)\n                                for scores in forecast[\"experts\"]])\n        model.observe_day(day, likelihoods)\n    return results, model\n\n\ndef compare_fold(matches: list[dict], season: str, as_of: date, bootstrap: int = 1000) -> tuple[dict, list[dict], dict]:\n    matches = [row for row in matches if row[\"match_date\"] <= as_of]\n    validation_season = season_before(season)\n    development = [row for row in matches if row[\"season\"] <= validation_season]\n    testing = [row for row in matches if row[\"season\"] == season]\n    if not development or not testing:\n        raise ValueError(\"Development and test matches are required\")\n    if max(row[\"match_date\"] for row in development) >= min(row[\"match_date\"] for row in testing):\n        raise ValueError(\"Development and test dates overlap\")\n    selected = select_parameters(development, validation_season)\n    validation = replay(development, selected[\"prior_goals\"], selected[\"half_life_days\"], validation_season)\n    rho, _ = select_rho(validation, selected[\"temperature\"])\n    predictions = replay(development + testing, selected[\"prior_goals\"], selected[\"half_life_days\"], season)\n    baseline = [correct(row, selected[\"temperature\"], 0) for row in predictions]\n    fixed = [correct(row, selected[\"temperature\"], rho) for row in predictions]\n    adaptive, mixture = replay_mixture(predictions, selected[\"temperature\"])\n    # Every comparator uses the identical fixture order.\n    key = lambda row: (row[\"date\"], row[\"home\"], row[\"away\"])\n    if list(map(key, adaptive)) != list(map(key, baseline)):\n        raise ValueError(\"Comparator fixtures differ\")\n    intervals = {}\n    for name, comparator in ((\"baseline\", baseline), (\"fixed\", fixed)):\n        intervals[name] = {field: block_interval(\n            [{\"date\": a[\"date\"], \"log_loss\": a[field], \"comparator\": b[field]}\n             for a, b in zip(adaptive, comparator)], \"comparator\", bootstrap) for field in PRIMARY_FIELDS}\n    for row, old, constant in zip(adaptive, baseline, fixed):\n        row[\"baseline_log_loss\"] = old[\"log_loss\"]\n        row[\"fixed_log_loss\"] = constant[\"log_loss\"]\n        row[\"baseline_score_log_loss\"] = old[\"score_log_loss\"]\n        row[\"fixed_score_log_loss\"] = constant[\"score_log_loss\"]\n    fold = {\"test_season\": season, \"validation_season\": validation_season,\n        \"partial_season\": season == CURRENT_SEASON, \"selected\": {**selected, \"fixed_rho\": rho},\n        \"development_through\": str(max(row[\"match_date\"] for row in development)),\n        \"test_from\": predictions[0][\"date\"], \"test_through\": predictions[-1][\"date\"],\n        \"baseline\": metrics(baseline), \"fixed\": metrics(fixed), \"adaptive\": metrics(adaptive),\n        \"paired_intervals\": intervals, \"calibration\": reliability(adaptive),\n        \"slices\": error_slices(adaptive), \"final_mixture_state\": mixture.export(),\n        \"baseline_calibration\": reliability(baseline), \"fixed_calibration\": reliability(fixed)}\n    return fold, adaptive, mixture.export()\n\n\ndef write_report(reports: list[dict], output: Path) -> None:\n    lines = [\"# Güncellenen düşük skor birleşimi\", \"\",\n        \"Sıfır düzeltme dahil yedi skor dağılımı birleştirildi. Her günün ağırlıkları o günün bütün maçlarından önce sabitlenir; \"\n        \"gün tamamlandıktan sonra gerçekleşen tam skorların olasılıklarıyla güncellenir.\", \"\",\n        \"Kurallar testler çalıştırılmadan sabitlendi: önsel ağırlığın %80'i mevcut modelde, kalanı diğer altı katsayıda; \"\n        \"kanıtın yarı ömrü 90 gün; 30 etkili maçlık küçültme. Sezon başlangıcında birleşim mevcut modelle aynıdır. \"\n        \"Bunlar tasarım tercihleridir; en iyi ayarlar oldukları gösterilmedi.\", \"\",\n        \"Takım gücü, sıcaklık ve karşılaştırmadaki sabit katsayı yalnız önceki doğrulama sezonunda seçilir. \"\n        \"Birleşim test sezonunda yalnız önceki günlerin sonuçlarından öğrenir. Her test sezonu sıfır gözlemle başlar.\", \"\",\n        \"| Lig | Sezon | Maç | Mevcut sonuç kaybı | Sabit düzeltme | Güncellenen birleşim | Mevcut tam skor kaybı | Birleşim tam skor kaybı |\",\n        \"|---|---|---:|---:|---:|---:|---:|---:|\"]\n    for report in reports:\n        for fold in report[\"folds\"]:\n            base, fixed, new = fold[\"baseline\"], fold[\"fixed\"], fold[\"adaptive\"]\n            label = fold[\"test_season\"] + (\" (ara)\" if fold[\"partial_season\"] else \"\")\n            lines.append(f\"| {report['league']} | {label} | {base['matches']} | {base['log_loss']:.4f} | \"\n                f\"{fixed['log_loss']:.4f} | {new['log_loss']:.4f} | {base['score_log_loss']:.4f} | {new['score_log_loss']:.4f} |\")\n    for report in reports:\n        lines += [\"\", f\"## {report['league']}\", \"\",\n            \"| Sezon | Sonuç farkı: birleşim − mevcut [%95 aralık] | Birleşim − sabit [%95 aralık] |\",\n            \"|---|---|---|\"]\n        for fold in report[\"folds\"]:\n            cells = []\n            for name in (\"baseline\", \"fixed\"):\n                interval = fold[\"paired_intervals\"][name][\"log_loss\"]\n                lo, hi = interval[\"ci_95\"]\n                cells.append(f\"{interval['mean_delta']:+.5f} [{lo:+.5f}, {hi:+.5f}]\")\n            lines.append(f\"| {fold['test_season']} | {cells[0]} | {cells[1]} |\")\n        graph = f\"{SLUGS[report['league']]}_current_calibration.png\"\n        if (output / graph).exists():\n            lines += [\"\", f\"![Birleşim kalibrasyonu]({graph})\"]\n    lines += [\"\", \"## Kapsam\", \"\",\n        \"Negatif fark daha iyidir. Aralıklar dört haftalık bloklarla hesaplanan yaklaşık belirsizlik ölçüleridir. \"\n        \"2026/27 ara değerlendirmesi geriye dönüktür; daha önce incelenmiş sonuçlar yeni ileriye dönük kanıt sayılmaz.\",\n        \"Ana model otomatik değiştirilmez. Gelecek tahminler için model ve veri sürümüyle maç öncesi arşivleme ayrıca desteklenir.\", \"\",\n        \"```powershell\", \"python scripts/train_adaptive_score_model.py --league all --as-of 2026-10-28 --plots\",\n        \"python -m unittest discover -s tests\", \"```\", \"\"]\n    (output / \"report.md\").write_text(\"\\n\".join(lines), encoding=\"utf-8\")\n\n\ndef main() -> None:\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument(\"--league\", choices=(*SLUGS, \"all\"), default=\"Süper Lig\")\n    parser.add_argument(\"--as-of\", type=date.fromisoformat, default=datetime.now(ZoneInfo(\"Europe/Istanbul\")).date())\n    parser.add_argument(\"--output\", type=Path, default=ROOT / \"reports/adaptive_score_model\")\n    parser.add_argument(\"--bootstrap\", type=int, default=1000)\n    parser.add_argument(\"--plots\", action=\"store_true\")\n    args = parser.parse_args()\n    if args.bootstrap < 1:\n        parser.error(\"--bootstrap must be positive\")\n    args.output.mkdir(parents=True, exist_ok=True)\n    reports = []\n    for league in SLUGS if args.league == \"all\" else (args.league,):\n        matches, source = load_matches(league)\n        folds, predictions, final_state = [], [], None\n        for season in TEST_SEASONS:\n            if not any(row[\"season\"] == season and row[\"match_date\"] <= args.as_of for row in matches):\n                continue\n            fold, rows, final_state = compare_fold(matches, season, args.as_of, args.bootstrap)\n            folds.append(fold)\n            predictions.extend(rows)\n        if not folds:\n            parser.error(\"No evaluated matches before requested date\")\n        code = {name: hashlib.sha256((ROOT / \"scripts\" / name).read_bytes()).hexdigest() for name in (\n            \"adaptive_score_model.py\", \"train_adaptive_score_model.py\", \"low_score_model.py\", \"train_low_score_model.py\",\n            \"evaluate_goal_model.py\", \"train_goal_model.py\")}\n        report = {\"model\": \"daily_shrunk_score_mixture_v1\", \"league\": league, \"as_of\": str(args.as_of),\n            \"source\": source, \"code_sha256\": code, \"folds\": folds, \"metrics\": metrics(predictions),\n            \"active_in_score_forecast\": False, \"interpretation\": \"Retrospective prequential comparison; constants not tuned on test outcomes.\"}\n        slug = SLUGS[league]\n        (args.output / f\"{slug}.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n        write_csv(args.output / f\"{slug}_predictions.csv\", predictions)\n        # Export a reproducible research state only when the current season was evaluated.\n        if folds[-1][\"test_season\"] == CURRENT_SEASON:\n            chosen = folds[-1][\"selected\"]\n            history = [row for row in matches if row[\"match_date\"] <= args.as_of and row[\"season\"] <= CURRENT_SEASON]\n            _, leagues = run(history, chosen[\"prior_goals\"], chosen[\"half_life_days\"], (league,))\n            artifact = {\"model\": report[\"model\"], \"league\": league, \"as_of\": str(args.as_of), \"source\": source,\n                \"code_sha256\": code, \"temperature\": chosen[\"temperature\"], \"state\": leagues[league].export(),\n                \"mixture\": final_state, \"research_only\": True, \"evaluation\": f\"{slug}.json\"}\n            (args.output / f\"{slug}_model.json\").write_text(json.dumps(artifact, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n        if args.plots:\n            plot_calibration({\"league\": f\"{league} · birleşim · {folds[-1]['test_season']}\",\n                              \"calibration\": folds[-1][\"calibration\"]}, args.output / f\"{slug}_current_calibration.png\")\n        reports.append(report)\n        print(json.dumps({\"league\": league, \"folds\": [{\"season\": fold[\"test_season\"],\n            \"baseline\": fold[\"baseline\"][\"log_loss\"], \"fixed\": fold[\"fixed\"][\"log_loss\"],\n            \"adaptive\": fold[\"adaptive\"][\"log_loss\"]} for fold in folds]}, ensure_ascii=True), flush=True)\n    write_report(reports, args.output)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+    "low_score_model.py": "\"\"\"Dixon–Coles low-score correction followed by coherent outcome calibration.\n\nOnly 0–0, 0–1, 1–0 and 1–1 receive a dependence correction. This extends the\nexisting running-strength model; it is not a refit of the original regression.\nReference: Dixon & Coles (1997), doi:10.1111/1467-9876.00065, equation 4.2.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport math\n\nfrom train_goal_model import (calibrated_score_probabilities, outcome_index,\n                              score_probabilities, temperature_scale)\n\n\ndef low_score_probabilities(home_rate: float, away_rate: float,\n                            temperature: float, rho: float = 0.0\n                            ) -> tuple[list[float], list[tuple[int, int, float]]]:\n    if not all(math.isfinite(value) for value in (home_rate, away_rate, temperature, rho)):\n        raise ValueError(\"Score parameters must be finite\")\n    if min(home_rate, away_rate, temperature) <= 0:\n        raise ValueError(\"Goal rates and temperature must be positive\")\n    factors = {(0, 0): 1 - home_rate * away_rate * rho,\n               (0, 1): 1 + home_rate * rho,\n               (1, 0): 1 + away_rate * rho,\n               (1, 1): 1 - rho}\n    if min(factors.values()) <= 0:\n        raise ValueError(\"Rho produces a non-positive low-score probability\")\n    if rho == 0:\n        return calibrated_score_probabilities(home_rate, away_rate, temperature)\n    _, raw = score_probabilities(home_rate, away_rate)\n    corrected = [(home, away, probability * factors.get((home, away), 1.0))\n                 for home, away, probability in raw]\n    total = sum(p for _, _, p in corrected)\n    corrected = [(h, a, p / total) for h, a, p in corrected]\n    outcomes = [sum(p for h, a, p in corrected if outcome_index(h, a) == result)\n                for result in range(3)]\n    calibrated = temperature_scale(outcomes, temperature)\n    scores = [(h, a, p * calibrated[outcome_index(h, a)] / outcomes[outcome_index(h, a)])\n              for h, a, p in corrected]\n    return calibrated, scores\n",
+    "train_low_score_model.py": "\"\"\"Chronologically compare a low-score dependence correction with the baseline.\n\nStrength/temperature settings are selected on the preceding validation season.\nThen rho is selected on that same validation season, minimizing outcome loss\nsubject to not worsening full-score loss. Rho=0 is always available. All test\nseasons, including the ongoing 2026/27 season, remain outside parameter selection.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport hashlib\nimport json\nimport math\nfrom datetime import date, datetime\nfrom pathlib import Path\nfrom zoneinfo import ZoneInfo\n\nfrom evaluate_goal_model import (CURRENT_SEASON, ROOT, SLUGS, TEST_SEASONS,\n    block_interval, enrich, error_slices, load_matches, metrics, plot_calibration,\n    reliability, replay, season_before, select_parameters, write_csv)\nfrom low_score_model import low_score_probabilities\nfrom train_goal_model import brier, log_loss\n\nRHO_GRID = (-0.20, -0.15, -0.10, -0.05, 0.0, 0.025, 0.05)\nPRIMARY_FIELDS = (\"log_loss\", \"score_log_loss\", \"over_2_5_brier\", \"btts_brier\")\n\n\ndef correct(row: dict, temperature: float, rho: float) -> dict:\n    base = enrich(row, temperature)\n    if rho == 0:\n        return {**base, \"rho\": rho}\n    probabilities, scores = low_score_probabilities(\n        row[\"expected_goals_home\"], row[\"expected_goals_away\"], temperature, rho)\n    outcome = row[\"outcome\"]\n    observed_score = next((p for h, a, p in scores\n                           if h == row[\"goals_home\"] and a == row[\"goals_away\"]), 0.0)\n    over = sum(p for h, a, p in scores if h + a >= 3)\n    btts = sum(p for h, a, p in scores if h > 0 and a > 0)\n    maximum = max(probabilities)\n    favorite = max(range(3), key=lambda index: probabilities[index])\n    return {**base, \"rho\": rho, \"probabilities\": probabilities, \"over_2_5\": over, \"btts\": btts,\n            \"log_loss\": log_loss(probabilities, outcome), \"brier\": brier(probabilities, outcome),\n            \"score_log_loss\": -math.log(max(observed_score, 1e-12)),\n            \"over_2_5_brier\": (over - int(row[\"goals_home\"] + row[\"goals_away\"] >= 3)) ** 2,\n            \"btts_brier\": (btts - int(row[\"goals_home\"] > 0 and row[\"goals_away\"] > 0)) ** 2,\n            \"favorite_correct\": int(favorite == outcome), \"favorite_confidence\": maximum,\n            \"surprise\": probabilities[outcome] < 0.2,\n            \"confidence_group\": \"below_45\" if maximum < 0.45 else \"45_to_60\" if maximum < 0.6 else \"60_plus\"}\n\n\ndef select_rho(validation: list[dict], temperature: float) -> tuple[float, list[dict]]:\n    if not validation:\n        raise ValueError(\"Validation predictions are required\")\n    seasons = {row[\"season\"] for row in validation}\n    if len(seasons) != 1:\n        raise ValueError(\"Rho selection must receive exactly one validation season\")\n    candidates = []\n    for rho in RHO_GRID:\n        measured = metrics([correct(row, temperature, rho) for row in validation])\n        candidates.append({\"rho\": rho, **measured})\n    baseline = next(item for item in candidates if item[\"rho\"] == 0)\n    eligible = [item for item in candidates if item[\"score_log_loss\"] <= baseline[\"score_log_loss\"] + 1e-12\n                and item[\"log_loss\"] <= baseline[\"log_loss\"] + 1e-12]\n    selected = min(eligible, key=lambda item: (item[\"log_loss\"], abs(item[\"rho\"]), item[\"rho\"]))\n    return selected[\"rho\"], candidates\n\n\ndef compare_fold(matches: list[dict], test_season: str, as_of: date,\n                 bootstrap: int = 1000) -> tuple[dict, list[dict], list[dict]]:\n    matches = [row for row in matches if row[\"match_date\"] <= as_of]\n    validation_season = season_before(test_season)\n    development = [row for row in matches if row[\"season\"] <= validation_season]\n    testing = [row for row in matches if row[\"season\"] == test_season]\n    if not development or not testing:\n        raise ValueError(\"Fold has no development or test matches\")\n    if max(row[\"match_date\"] for row in development) >= min(row[\"match_date\"] for row in testing):\n        raise ValueError(\"Development and test dates overlap\")\n    selected = select_parameters(development, validation_season)\n    validation = replay(development, selected[\"prior_goals\"], selected[\"half_life_days\"], validation_season)\n    rho, candidates = select_rho(validation, selected[\"temperature\"])\n    predictions = replay(development + testing, selected[\"prior_goals\"], selected[\"half_life_days\"], test_season)\n    baseline = [correct(row, selected[\"temperature\"], 0) for row in predictions]\n    alternative = [correct(row, selected[\"temperature\"], rho) for row in predictions]\n    before, after = metrics(baseline), metrics(alternative)\n    comparisons = {}\n    for field in PRIMARY_FIELDS:\n        paired = [{\"date\": a[\"date\"], \"log_loss\": a[field], \"baseline_loss\": b[field]}\n                  for a, b in zip(alternative, baseline)]\n        comparisons[field] = block_interval(paired, \"baseline_loss\", repetitions=bootstrap)\n    for old, new in zip(baseline, alternative):\n        new[\"baseline_log_loss\"] = old[\"log_loss\"]\n        new[\"baseline_score_log_loss\"] = old[\"score_log_loss\"]\n        new[\"baseline_draw_probability\"] = old[\"probabilities\"][1]\n    return {\"test_season\": test_season, \"validation_season\": validation_season,\n            \"partial_season\": test_season == CURRENT_SEASON,\n            \"development_through\": str(max(row[\"match_date\"] for row in development)),\n            \"test_from\": str(min(row[\"match_date\"] for row in testing)),\n            \"test_through\": str(max(row[\"match_date\"] for row in testing)),\n            \"selected\": {**selected, \"rho\": rho}, \"validation_candidates\": candidates,\n            \"baseline\": before, \"low_score\": after,\n            \"paired_intervals\": comparisons,\n            \"all_four_metrics_improve\": all(after[field] < before[field] - 1e-6 for field in PRIMARY_FIELDS),\n            \"baseline_calibration\": reliability(baseline), \"calibration\": reliability(alternative),\n            \"baseline_slices\": error_slices(baseline), \"slices\": error_slices(alternative)}, baseline, alternative\n\n\ndef write_report(reports: list[dict], output: Path) -> None:\n    lines = [\"# Beraberlik ve düşük skor modeli\", \"\",\n        \"Dixon–Coles düzeltmesi 0–0, 0–1, 1–0 ve 1–1 skorlarının bağımlılığını modeller. \"\n        \"Bütün gol ve maç sonucu olasılıkları aynı normalize edilmiş skor dağılımından türetilir.\", \"\",\n        \"Takım gücü ve sıcaklık önceki doğrulama sezonunda seçilir. Ardından düşük skor katsayısı \"\n        \"aynı doğrulama sezonunda, maç sonucu kaybını en aza indirirken tam skor kaybını kötüleştirmeme koşuluyla seçilir. \"\n        \"Sıfır düzeltme her zaman adaydır. Test sonuçları seçimde kullanılmaz.\", \"\",\n        \"Bu, mevcut takım gücü modeline bir dağılım eklentisidir; özgün makaledeki tüm regresyonun yeniden eğitimi değildir. \"\n        \"[Yöntem: Dixon ve Coles (1997), denklem 4.2](https://doi.org/10.1111/1467-9876.00065).\", \"\",\n        \"| Lig | Sezon | Maç | Katsayı | Mevcut maç sonucu kaybı | Yeni kayıp | Mevcut tam skor kaybı | Yeni kayıp |\",\n        \"|---|---|---:|---:|---:|---:|---:|---:|\"]\n    for report in reports:\n        for fold in report[\"folds\"]:\n            a, b = fold[\"baseline\"], fold[\"low_score\"]\n            label = fold[\"test_season\"] + (\" (ara)\" if fold[\"partial_season\"] else \"\")\n            lines.append(f\"| {report['league']} | {label} | {a['matches']} | {fold['selected']['rho']:+.3f} | \"\n                         f\"{a['log_loss']:.4f} | {b['log_loss']:.4f} | {a['score_log_loss']:.4f} | {b['score_log_loss']:.4f} |\")\n    for report in reports:\n        lines += [\"\", f\"## {report['league']}\", \"\",\n                  \"| Sezon | Maç sonucu farkı [%95 aralık] | Tam skor farkı [%95 aralık] | Üst Brier farkı | KG Brier farkı |\",\n                  \"|---|---|---|---:|---:|\"]\n        for fold in report[\"folds\"]:\n            intervals = fold[\"paired_intervals\"]\n            formatted = []\n            for field in PRIMARY_FIELDS[:2]:\n                interval = intervals[field]\n                lo, hi = interval[\"ci_95\"]\n                formatted.append(f\"{interval['mean_delta']:+.4f} [{lo:+.4f}, {hi:+.4f}]\")\n            lines.append(f\"| {fold['test_season']} | {formatted[0]} | {formatted[1]} | \"\n                         f\"{intervals['over_2_5_brier']['mean_delta']:+.5f} | {intervals['btts_brier']['mean_delta']:+.5f} |\")\n        current = report[\"folds\"][-1]\n        old, new = current[\"baseline_calibration\"][\"draw\"], current[\"calibration\"][\"draw\"]\n        lines += [\"\", f\"Son dönemde ortalama beraberlik olasılığı: mevcut %{100 * old['mean_probability']:.1f}, \"\n                  f\"yeni %{100 * new['mean_probability']:.1f}; gerçekleşen %{100 * new['observed_rate']:.1f}.\", \"\"]\n        graph = f\"{SLUGS[report['league']]}_current_calibration.png\"\n        if (output / graph).exists():\n            lines += [f\"![Yeni model kalibrasyonu]({graph})\", \"\"]\n    lines += [\"\", \"## Kapsam ve yeniden üretim\", \"\",\n        \"Negatif fark daha iyidir. Güven aralıkları aynı maçlardaki kayıp farklarını dört haftalık hareketli bloklarla yeniden örnekler.\",\n        \"2026/27 devam eden sezonun ara değerlendirmesidir. Önceden incelenmiş geçmiş sonuçlarla yapılan bu karşılaştırma geriye dönüktür; \"\n        \"yeni maçlar başlamadan kaydedilen tahminlerle ayrıca sınanmalıdır. Ana tahminlerde otomatik etkinleştirme yapılmaz.\", \"\",\n        \"```powershell\", \"python scripts/train_low_score_model.py --league all --as-of 2026-10-28 --plots\",\n        \"python -m unittest discover -s tests\", \"```\", \"\"]\n    (output / \"report.md\").write_text(\"\\n\".join(lines), encoding=\"utf-8\")\n\n\ndef main() -> None:\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument(\"--league\", choices=(*SLUGS, \"all\"), default=\"Süper Lig\")\n    parser.add_argument(\"--as-of\", type=date.fromisoformat, default=datetime.now(ZoneInfo(\"Europe/Istanbul\")).date())\n    parser.add_argument(\"--output\", type=Path, default=ROOT / \"reports/low_score_model\")\n    parser.add_argument(\"--bootstrap\", type=int, default=1000)\n    parser.add_argument(\"--plots\", action=\"store_true\")\n    args = parser.parse_args()\n    if args.bootstrap < 1:\n        parser.error(\"--bootstrap must be positive\")\n    args.output.mkdir(parents=True, exist_ok=True)\n    reports = []\n    for league in SLUGS if args.league == \"all\" else (args.league,):\n        matches, source = load_matches(league)\n        folds, baseline, alternative = [], [], []\n        for season in TEST_SEASONS:\n            if not any(row[\"season\"] == season and row[\"match_date\"] <= args.as_of for row in matches):\n                continue\n            fold, old, new = compare_fold(matches, season, args.as_of, args.bootstrap)\n            folds.append(fold)\n            baseline.extend(old)\n            alternative.extend(new)\n        if not folds:\n            parser.error(\"No evaluation matches before the requested date\")\n        report = {\"model\": \"running_poisson_with_dixon_coles_v1\", \"league\": league,\n                  \"as_of\": str(args.as_of), \"source\": source, \"rho_grid\": RHO_GRID,\n                  \"code_sha256\": {name: hashlib.sha256((ROOT / \"scripts\" / name).read_bytes()).hexdigest()\n                      for name in (\"train_low_score_model.py\", \"low_score_model.py\", \"evaluate_goal_model.py\", \"train_goal_model.py\")},\n                  \"selection_rule\": \"Minimize validation outcome loss without worsening validation score loss; prefer rho=0 on ties\",\n                  \"folds\": folds, \"baseline\": metrics(baseline), \"low_score\": metrics(alternative),\n                  \"active_in_score_forecast\": False,\n                  \"limitations\": [\"Retrospective comparison on already researched seasons.\",\n                      \"No prospective accuracy or profitability claim; no player or xG features added.\"]}\n        slug = SLUGS[league]\n        (args.output / f\"{slug}.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n        write_csv(args.output / f\"{slug}_predictions.csv\", alternative)\n        if args.plots:\n            plot_calibration({\"league\": f\"{league} · düşük skor · {folds[-1]['test_season']}\",\n                              \"calibration\": folds[-1][\"calibration\"]}, args.output / f\"{slug}_current_calibration.png\")\n        reports.append(report)\n        print(json.dumps({\"league\": league, \"folds\": [{\"season\": f[\"test_season\"], \"rho\": f[\"selected\"][\"rho\"],\n            \"baseline\": f[\"baseline\"][\"log_loss\"], \"low_score\": f[\"low_score\"][\"log_loss\"],\n            \"score_before\": f[\"baseline\"][\"score_log_loss\"], \"score_after\": f[\"low_score\"][\"score_log_loss\"]}\n            for f in folds]}, ensure_ascii=True), flush=True)\n    write_report(reports, args.output)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+    "evaluate_goal_model.py": "\"\"\"Nested chronological evaluation, error slices and probability reliability.\n\nUses the existing RunningLeague score model. Parameters are reselected per\nleague using only the season preceding each test season. Production artifacts\nare not inputs to model selection and are never overwritten.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport csv\nimport hashlib\nimport json\nimport math\nimport random\nfrom collections import Counter, defaultdict\nfrom datetime import date, datetime, timedelta\nfrom pathlib import Path\nfrom zoneinfo import ZoneInfo\n\nfrom train_goal_model import (ROOT, CURATED, LEAGUES, RunningLeague, brier,\n                              calibrated_score_probabilities, log_loss,\n                              outcome_index, read_matches, temperature_scale)\n\nSLUGS = {\"Süper Lig\": \"tff_superlig\", \"Türkiye 1. Lig\": \"tff_1lig\",\n         **{name: name.lower().replace(\" \", \"_\") for name in LEAGUES}}\nPRIOR_GRID = (5.0, 10.0, 20.0, 40.0)\nHALF_LIFE_GRID = (180.0, 365.0, 730.0)\nTEMPERATURE_GRID = (0.85, 0.95, 1.0, 1.05, 1.15, 1.30)\nRESULTS = (\"home\", \"draw\", \"away\")\nTEST_SEASONS = (\"2023-24\", \"2024-25\", \"2025-26\", \"2026-27\")\nCURRENT_SEASON = \"2026-27\"\n\n\ndef load_matches(league: str) -> tuple[list[dict], dict]:\n    slug = SLUGS[league]\n    if not slug.startswith(\"tff_\"):\n        matches = [row for row in read_matches() if row[\"competition\"] == league]\n        source = CURATED\n    else:\n        source = ROOT / \"data\" / slug / \"matches_verified.csv\"\n        audit = json.loads((source.parent / \"quality_report.json\").read_text(encoding=\"utf-8\"))\n        if hashlib.sha256(source.read_bytes()).hexdigest() != audit[\"verified_csv_sha256\"]:\n            raise ValueError(\"TFF table differs from its audit\")\n        with source.open(encoding=\"utf-8\", newline=\"\") as file:\n            matches = [{**raw, \"home_name\": raw[\"home\"], \"away_name\": raw[\"away\"],\n                        \"home\": raw[\"home_id\"], \"away\": raw[\"away_id\"],\n                        \"match_date\": date.fromisoformat(raw[\"date\"]),\n                        \"goals_home\": int(raw[\"ft_home\"]), \"goals_away\": int(raw[\"ft_away\"]),\n                        \"source_id\": f\"tff-{raw['tff_match_id']}\", \"source_line\": raw[\"source_url\"]}\n                       for raw in csv.DictReader(file) if raw[\"prediction_eligible\"] == \"1\"]\n    keys = [(row[\"date\"], row[\"home\"], row[\"away\"]) for row in matches]\n    if len(keys) != len(set(keys)):\n        raise ValueError(\"Duplicate eligible fixture\")\n    return sorted(matches, key=lambda row: (row[\"date\"], row[\"home\"], row[\"away\"])), {\n        \"path\": source.relative_to(ROOT).as_posix(),\n        \"sha256\": hashlib.sha256(source.read_bytes()).hexdigest()}\n\n\ndef season_before(season: str) -> str:\n    year = int(season[:4]) - 1\n    return f\"{year}-{(year + 1) % 100:02}\"\n\n\ndef replay(matches: list[dict], prior: float, half_life: float,\n           record_season: str) -> list[dict]:\n    \"\"\"Predict a whole date before updating, preserving the baseline's updates.\"\"\"\n    model = RunningLeague(prior, half_life)\n    by_day = defaultdict(list)\n    season_teams = defaultdict(set)\n    for row in matches:\n        by_day[row[\"match_date\"]].append(row)\n        season_teams[row[\"season\"]].update((row[\"home\"], row[\"away\"]))\n    appearances = Counter()\n    season_appearances = Counter()\n    predictions = []\n    for day in sorted(by_day):\n        daily = sorted(by_day[day], key=lambda row: (row[\"home\"], row[\"away\"]))\n        for row in daily:\n            probabilities, reference, home, away = model.predict(row)\n            if row[\"season\"] != record_season:\n                continue\n            previous_teams = season_teams[season_before(row[\"season\"])]\n            predictions.append({\"competition\": row[\"competition\"], \"season\": row[\"season\"],\n                \"date\": row[\"date\"], \"home\": row[\"home\"], \"away\": row[\"away\"],\n                \"home_name\": row.get(\"home_name\", row[\"home\"]),\n                \"away_name\": row.get(\"away_name\", row[\"away\"]),\n                \"goals_home\": row[\"goals_home\"], \"goals_away\": row[\"goals_away\"],\n                \"outcome\": outcome_index(row[\"goals_home\"], row[\"goals_away\"]),\n                \"raw_probabilities\": probabilities, \"reference_probabilities\": reference,\n                \"expected_goals_home\": home, \"expected_goals_away\": away,\n                \"prior_team_matches_min\": min(appearances[row[\"home\"]], appearances[row[\"away\"]]),\n                \"season_team_matches_min\": min(season_appearances[(row[\"season\"], row[\"home\"])],\n                                                season_appearances[(row[\"season\"], row[\"away\"])]),\n                \"no_previous_season_history\": row[\"home\"] not in previous_teams or row[\"away\"] not in previous_teams,\n                \"source_id\": row[\"source_id\"], \"source_line\": row[\"source_line\"]})\n        for row in daily:\n            model.update(row)\n            for team in (row[\"home\"], row[\"away\"]):\n                appearances[team] += 1\n                season_appearances[(row[\"season\"], team)] += 1\n    return predictions\n\n\ndef select_parameters(development: list[dict], validation_season: str) -> dict:\n    if any(row[\"season\"] > validation_season for row in development):\n        raise ValueError(\"Parameter selection received a future season\")\n    if not any(row[\"season\"] < validation_season for row in development):\n        raise ValueError(\"At least one training season is required\")\n    candidates = []\n    for prior in PRIOR_GRID:\n        for half_life in HALF_LIFE_GRID:\n            rows = replay(development, prior, half_life, validation_season)\n            if not rows:\n                raise ValueError(\"Validation season has no matches\")\n            for temperature in TEMPERATURE_GRID:\n                loss = sum(log_loss(temperature_scale(row[\"raw_probabilities\"], temperature),\n                                    row[\"outcome\"]) for row in rows) / len(rows)\n                candidates.append((loss, prior, half_life, temperature))\n    loss, prior, half_life, temperature = min(candidates)\n    return {\"prior_goals\": prior, \"half_life_days\": half_life,\n            \"temperature\": temperature, \"validation_log_loss\": loss,\n            \"candidates\": len(candidates)}\n\n\ndef enrich(row: dict, temperature: float) -> dict:\n    probabilities, scores = calibrated_score_probabilities(\n        row[\"expected_goals_home\"], row[\"expected_goals_away\"], temperature)\n    outcome = row[\"outcome\"]\n    raw = row[\"raw_probabilities\"]\n    reference = row[\"reference_probabilities\"]\n    observed_score = next((p for h, a, p in scores\n                           if h == row[\"goals_home\"] and a == row[\"goals_away\"]), 0.0)\n    over = sum(p for h, a, p in scores if h + a >= 3)\n    btts = sum(p for h, a, p in scores if h > 0 and a > 0)\n    favorite = max(range(3), key=lambda index: probabilities[index])\n    total = row[\"goals_home\"] + row[\"goals_away\"]\n    return {**row, \"temperature\": temperature, \"probabilities\": probabilities,\n            \"over_2_5\": over, \"btts\": btts,\n            \"log_loss\": log_loss(probabilities, outcome),\n            # T=1 is the identical law; avoid machine-epsilon bootstrap effects.\n            \"raw_log_loss\": log_loss(probabilities if temperature == 1.0 else raw, outcome),\n            \"reference_log_loss\": log_loss(reference, outcome),\n            \"brier\": brier(probabilities, outcome), \"reference_brier\": brier(reference, outcome),\n            \"score_log_loss\": -math.log(max(observed_score, 1e-12)),\n            \"over_2_5_brier\": (over - int(total >= 3)) ** 2,\n            \"btts_brier\": (btts - int(row[\"goals_home\"] > 0 and row[\"goals_away\"] > 0)) ** 2,\n            \"favorite_correct\": int(favorite == outcome),\n            \"favorite_confidence\": max(probabilities),\n            \"actual_result\": RESULTS[outcome],\n            \"realized_total\": \"0-1\" if total <= 1 else \"2-3\" if total <= 3 else \"4+\",\n            \"surprise\": probabilities[outcome] < 0.2,\n            \"confidence_group\": \"below_45\" if max(probabilities) < 0.45 else (\n                \"45_to_60\" if max(probabilities) < 0.6 else \"60_plus\"),\n            \"history_group\": \"0-4\" if row[\"prior_team_matches_min\"] < 5 else (\n                \"5-19\" if row[\"prior_team_matches_min\"] < 20 else \"20+\"),\n            \"season_stage\": \"first_five_team_games\" if row[\"season_team_matches_min\"] < 5 else \"later\"}\n\n\ndef metrics(rows: list[dict]) -> dict:\n    if not rows:\n        return {\"matches\": 0}\n    fields = (\"log_loss\", \"raw_log_loss\", \"reference_log_loss\", \"brier\", \"reference_brier\",\n              \"score_log_loss\", \"over_2_5_brier\", \"btts_brier\", \"favorite_correct\")\n    return {\"matches\": len(rows), **{field: sum(row[field] for row in rows) / len(rows) for field in fields},\n            \"calibration_delta_log_loss\": sum(row[\"log_loss\"] - row[\"raw_log_loss\"] for row in rows) / len(rows)}\n\n\ndef reliability(rows: list[dict]) -> dict:\n    result = {}\n    for name in (*RESULTS, \"over_2_5\", \"btts\"):\n        bins = [[] for _ in range(10)]\n        for row in rows:\n            if name in RESULTS:\n                index = RESULTS.index(name)\n                probability, observed = row[\"probabilities\"][index], int(row[\"outcome\"] == index)\n            elif name == \"over_2_5\":\n                probability = row[name]\n                observed = int(row[\"goals_home\"] + row[\"goals_away\"] >= 3)\n            else:\n                probability = row[name]\n                observed = int(row[\"goals_home\"] > 0 and row[\"goals_away\"] > 0)\n            bins[min(9, int(probability * 10))].append((probability, observed))\n        summaries = []\n        for index, items in enumerate(bins):\n            count = len(items)\n            mean = sum(p for p, _ in items) / count if count else None\n            rate = sum(y for _, y in items) / count if count else None\n            summaries.append({\"lower\": index / 10, \"upper\": (index + 1) / 10,\n                              \"matches\": count, \"mean_probability\": mean, \"observed_rate\": rate,\n                              \"gap\": rate - mean if count else None, \"small_sample\": count < 30})\n        result[name] = {\"bins\": summaries,\n            \"mean_probability\": sum(item[\"matches\"] * item[\"mean_probability\"]\n                                    for item in summaries if item[\"matches\"]) / len(rows) if rows else None,\n            \"observed_rate\": sum(item[\"matches\"] * item[\"observed_rate\"]\n                                  for item in summaries if item[\"matches\"]) / len(rows) if rows else None,\n            \"ece\": sum(\n            item[\"matches\"] * abs(item[\"gap\"]) for item in summaries if item[\"matches\"]) / len(rows) if rows else None}\n    return result\n\n\ndef error_slices(rows: list[dict]) -> dict:\n    result = {}\n    for field in (\"confidence_group\", \"history_group\", \"season_stage\", \"no_previous_season_history\",\n                  \"actual_result\", \"realized_total\", \"surprise\"):\n        groups = defaultdict(list)\n        for row in rows:\n            groups[str(row[field])].append(row)\n        result[field] = {name: {**metrics(items), \"small_sample\": len(items) < 30,\n                               \"known_before_kickoff\": field not in (\"actual_result\", \"realized_total\", \"surprise\")}\n                         for name, items in sorted(groups.items())}\n    return result\n\n\ndef block_interval(rows: list[dict], comparator: str, repetitions: int = 1000,\n                   seed: int = 20261028, block_weeks: int = 4) -> dict:\n    \"\"\"Paired moving-week-block bootstrap; same fixtures in both models.\"\"\"\n    if not rows or repetitions < 1 or block_weeks < 1:\n        raise ValueError(\"Rows, repetitions and block length must be positive\")\n    weeks = defaultdict(lambda: [0.0, 0])\n    for row in rows:\n        day = date.fromisoformat(row[\"date\"])\n        week = day - timedelta(days=day.weekday())\n        weeks[week][0] += row[\"log_loss\"] - row[comparator]\n        weeks[week][1] += 1\n    start, end = min(weeks), max(weeks)\n    populated_weeks = len(weeks)\n    values = []\n    while start <= end:\n        values.append(weeks[start])\n        start += timedelta(days=7)\n    length = min(block_weeks, len(values))\n    rng = random.Random(seed)\n    samples = []\n    # Empty off-season blocks are legitimate; skip draws containing no matches.\n    attempts = 0\n    while len(samples) < repetitions and attempts < repetitions * 20:\n        sampled = []\n        while len(sampled) < len(values):\n            offset = rng.randrange(len(values) - length + 1)\n            sampled.extend(values[offset:offset + length])\n        sampled = sampled[:len(values)]\n        count = sum(item[1] for item in sampled)\n        if count:\n            samples.append(sum(item[0] for item in sampled) / count)\n        attempts += 1\n    if not samples:\n        raise ValueError(\"No populated bootstrap samples\")\n    samples.sort()\n    return {\"mean_delta\": sum(row[\"log_loss\"] - row[comparator] for row in rows) / len(rows),\n            \"ci_95\": [samples[int((len(samples) - 1) * q)] for q in (0.025, 0.975)],\n            \"method\": \"paired_moving_week_blocks\", \"block_weeks\": length,\n            \"populated_weeks\": populated_weeks,\n            \"repetitions\": len(samples), \"seed\": seed}\n\n\ndef evaluate_fold(matches: list[dict], test_season: str, bootstrap: int = 1000,\n                  as_of: date | None = None) -> tuple[dict, list[dict]]:\n    if as_of is not None:\n        matches = [row for row in matches if row[\"match_date\"] <= as_of]\n    validation_season = season_before(test_season)\n    development = [row for row in matches if row[\"season\"] <= validation_season]\n    testing = [row for row in matches if row[\"season\"] == test_season]\n    if not testing or not development:\n        raise ValueError(\"Fold has no development or test matches\")\n    if max(row[\"match_date\"] for row in development) >= min(row[\"match_date\"] for row in testing):\n        raise ValueError(\"Development and test dates overlap\")\n    selected = select_parameters(development, validation_season)\n    rows = replay(development + testing, selected[\"prior_goals\"], selected[\"half_life_days\"], test_season)\n    rows = [enrich(row, selected[\"temperature\"]) for row in rows]\n    return {\"test_season\": test_season, \"validation_season\": validation_season,\n            \"partial_season\": test_season == CURRENT_SEASON,\n            \"as_of\": str(as_of) if as_of is not None else None,\n            \"train_seasons\": sorted({row[\"season\"] for row in development if row[\"season\"] < validation_season}),\n            \"development_through\": str(max(row[\"match_date\"] for row in development)),\n            \"test_from\": str(min(row[\"match_date\"] for row in testing)),\n            \"test_through\": str(max(row[\"match_date\"] for row in testing)),\n            \"selected\": selected, \"metrics\": metrics(rows), \"calibration\": reliability(rows),\n            \"slices\": error_slices(rows),\n            \"model_minus_reference\": block_interval(rows, \"reference_log_loss\", bootstrap),\n            \"calibrated_minus_raw\": block_interval(rows, \"raw_log_loss\", bootstrap)}, rows\n\n\ndef plot_calibration(report: dict, output: Path) -> None:\n    import matplotlib\n    matplotlib.use(\"Agg\")\n    import matplotlib.pyplot as plt\n\n    fig, axes = plt.subplots(1, 5, figsize=(18, 4), constrained_layout=True)\n    titles = (\"Ev sahibi\", \"Beraberlik\", \"Deplasman\", \"2,5 üst\", \"Karşılıklı gol\")\n    for ax, name, title in zip(axes, (*RESULTS, \"over_2_5\", \"btts\"), titles):\n        bins = [item for item in report[\"calibration\"][name][\"bins\"] if item[\"matches\"]]\n        ax.plot([0, 1], [0, 1], \"--\", color=\"#8b98a8\", linewidth=1)\n        # Small groups remain visible but are marked with open circles.\n        ax.plot([item[\"mean_probability\"] for item in bins], [item[\"observed_rate\"] for item in bins],\n                color=\"#2264ac\", alpha=0.5)\n        for item in bins:\n            ax.scatter(item[\"mean_probability\"], item[\"observed_rate\"],\n                       s=20 + min(item[\"matches\"], 300) / 3,\n                       facecolors=\"none\" if item[\"small_sample\"] else \"#2264ac\", edgecolors=\"#2264ac\")\n        ax.set(title=title, xlim=(0, 1), ylim=(0, 1), xlabel=\"Model olasılığı\")\n        ax.grid(alpha=0.15)\n    axes[0].set_ylabel(\"Gerçekleşme oranı\")\n    fig.suptitle(f\"{report['league']} · dönem dışı tahminler · boş daire: 30'dan az maç\")\n    fig.savefig(output, dpi=160)\n    plt.close(fig)\n\n\ndef write_csv(path: Path, rows: list[dict]) -> None:\n    # JSON cells preserve probability vectors without losing precision.\n    with path.open(\"w\", encoding=\"utf-8\", newline=\"\") as file:\n        writer = csv.DictWriter(file, fieldnames=list(rows[0]), lineterminator=\"\\n\")\n        writer.writeheader()\n        writer.writerows({key: json.dumps(value) if isinstance(value, list) else value\n                          for key, value in row.items()} for row in rows)\n\n\ndef write_markdown(reports: list[dict], output: Path) -> None:\n    lines = [\"# Dönemsel test, hata analizi ve kalibrasyon\", \"\",\n        \"Her ligde parametreler her test sezonundan önce yeniden seçildi. Eğitim, doğrulama ve test tarih sırası korunur.\",\n        \"Avrupa liglerinde mevcut üretimin ortak parametreleri yerine lig bazında seçim yapılır; bu rapor yeniden eğitim yöntemini ölçer.\",\n        \"Değerlendirmeler geriye dönüktür. 2026/27 sezonu sürmekte olduğundan yalnız kayıtlı ve değerlendirme tarihine kadar tamamlanmış maçlarla ara değerlendirme yapılır.\",\n        \"Geçmişte incelenmiş maçlar yeni ileriye dönük kanıt sayılmaz. Güncel sezonun sonuçları, o sezonun parametrelerini seçmekte kullanılmaz.\", \"\",\n        \"Model log kaybı ve tam skor kaybında düşük değer daha iyidir. Referans, yalnız önceki sonuçlarla güncellenen lig sonucu sıklığıdır.\",\n        \"Kalibrasyon farkı = kalibre edilmiş model kaybı − ham model kaybı; pozitif fark kalibrasyonun bu dönemde kötüleştirdiğini gösterir.\", \"\",\n        \"| Lig | Test sezonu | Maç | Model kaybı | Referans kaybı | Tam skor kaybı | Kalibrasyon farkı |\",\n        \"|---|---|---:|---:|---:|---:|---:|\"]\n    total_matches = sum(report[\"metrics\"][\"matches\"] for report in reports)\n    current_matches = sum(report[\"current_season_metrics\"][\"matches\"] for report in reports)\n    lines[2:2] = [f\"{len(reports)} lig, {sum(len(report['folds']) for report in reports)} dönem ve {total_matches:,} ayrı test maçı değerlendirildi.\",\n                  f\"Değerlendirme tarihi: {reports[0]['as_of']} (Europe/Istanbul). 2026/27 ara değerlendirmesi: {current_matches:,} maç.\", \"\"]\n    for report in reports:\n        for fold in report[\"folds\"]:\n            m = fold[\"metrics\"]\n            season_label = fold['test_season'] + (\" (ara)\" if fold['partial_season'] else \"\")\n            lines.append(f\"| {report['league']} | {season_label} | {m['matches']} | {m['log_loss']:.4f} | \"\n                         f\"{m['reference_log_loss']:.4f} | {m['score_log_loss']:.4f} | {m['calibration_delta_log_loss']:+.4f} |\")\n    for report in reports:\n        lines += [\"\", f\"## {report['league']}\", \"\"]\n        latest = report[\"folds\"][-1]\n        draw = latest[\"calibration\"][\"draw\"]\n        lines += [f\"{latest['test_season']} döneminde ortalama beraberlik olasılığı %{100 * draw['mean_probability']:.1f}; \"\n                  f\"gerçekleşen beraberlik oranı %{100 * draw['observed_rate']:.1f}. \"\n                  \"Bu fark tanı amaçlıdır; tek başına yeni bir katsayı seçmek için kullanılmaz.\", \"\"]\n        plot_name = f\"{SLUGS[report['league']]}_calibration.png\"\n        if (output / plot_name).exists():\n            lines += [\"Tamamlanmış test sezonları (2023/24–2025/26):\", \"\", f\"![Geçmiş kalibrasyon]({plot_name})\", \"\"]\n        current_plot = f\"{SLUGS[report['league']]}_2026_27_calibration.png\"\n        if report[\"current_season_metrics\"][\"matches\"] and (output / current_plot).exists():\n            lines += [\"2026/27 ara değerlendirmesi:\", \"\", f\"![2026/27 kalibrasyon]({current_plot})\", \"\"]\n        lines += [\n                  \"| Test sezonu | Model − referans %95 aralığı | Kalibre − ham %95 aralığı |\",\n                  \"|---|---:|---:|\"]\n        for fold in report[\"folds\"]:\n            a, b = fold[\"model_minus_reference\"][\"ci_95\"], fold[\"calibrated_minus_raw\"][\"ci_95\"]\n            lines.append(f\"| {fold['test_season']} | [{a[0]:+.4f}, {a[1]:+.4f}] | [{b[0]:+.4f}, {b[1]:+.4f}] |\")\n        lines += [\"\", \"Beraberlik olasılıklarının dönemlere göre kontrolü:\", \"\",\n                  \"| Test sezonu | Ortalama model olasılığı | Gerçek beraberlik oranı |\", \"|---|---:|---:|\"]\n        for fold in report[\"folds\"]:\n            draw = fold[\"calibration\"][\"draw\"]\n            lines.append(f\"| {fold['test_season']} | %{100 * draw['mean_probability']:.1f} | %{100 * draw['observed_rate']:.1f} |\")\n        lines += [\"\", \"Son test sezonundaki hata grupları (30'dan az maç küçük örneklem olarak işaretlenir):\", \"\",\n                  \"| Grup | Değer | Maç | Model kaybı | Referans kaybı | Küçük örneklem |\", \"|---|---|---:|---:|---:|---|\"]\n        for field, groups in report[\"folds\"][-1][\"slices\"].items():\n            for value, m in groups.items():\n                label = {\"confidence_group\": \"Favori olasılığı\", \"history_group\": \"En az takım geçmişi (maç)\",\n                         \"season_stage\": \"Sezon aşaması\", \"no_previous_season_history\": \"Önceki sezon kaydı eksik takım\",\n                         \"actual_result\": \"Gerçekleşen sonuç\", \"realized_total\": \"Gerçekleşen toplam gol\",\n                         \"surprise\": \"Gerçek sonuca %20 altı olasılık\"}[field]\n                value_label = {\"below_45\": \"%45 altı\", \"45_to_60\": \"%45–60\", \"60_plus\": \"%60 ve üzeri\",\n                               \"first_five_team_games\": \"İlk 5 takım maçı\", \"later\": \"Sonraki maçlar\",\n                               \"True\": \"Evet\", \"False\": \"Hayır\", \"home\": \"Ev sahibi\", \"draw\": \"Beraberlik\", \"away\": \"Deplasman\"}.get(value, value)\n                lines.append(f\"| {label} | {value_label} | {m['matches']} | {m['log_loss']:.4f} | \"\n                             f\"{m['reference_log_loss']:.4f} | {'evet' if m['small_sample'] else 'hayır'} |\")\n    lines += [\"\", \"## Yorumlama ve yeniden üretim\", \"\",\n        \"- Güven aralıkları, aynı maçlardaki kayıp farklarını dört haftalık hareketli bloklarla yeniden örnekler; yaklaşık belirsizlik ölçüsüdür.\",\n        \"- Geçmiş kalibrasyon çizimleri üç tamamlanmış test sezonunu birleştirir; 2026/27 ayrı çizilir. Boş kutular sıfır başarı diye gösterilmez.\",\n        \"- Kaynak tabloda bulunmayan sonuçlar bu komutla indirilmez. Yeni sonuçlar kaynaklara eklendikten sonra aynı komut raporu günceller; otomatik zamanlama kurulmaz.\",\n        \"- actual_result, realized_total ve surprise maç sonrasında bilinir; yalnız teşhis içindir, tahmin özelliği değildir.\",\n        \"- no_previous_season_history, önceki sezon bu ligde kaydı olmayan takım göstergesidir; yükselme durumunun doğrulanmış etiketi değildir.\",\n        \"- Teknik direktör değişimi, maç öncesi sakatlık ve kadro değişimi etiketleri bu veri kapsamıyla ölçülmez.\",\n        \"- Aday modeli seçmek için bu hata dilimlerine tekrar tekrar uyum sağlamak yeni bir seçim yanlılığı oluşturabilir; sonuçlar keşif amaçlıdır.\",\n        \"- Ana model dosyaları ve tahmin katsayıları değiştirilmez. Yeni, maç öncesinde kilitlenmiş tahmin dönemi ayrıca gereklidir.\", \"\",\n        \"```powershell\", \"python scripts/evaluate_goal_model.py --league all --plots\", \"python -m unittest discover -s tests\", \"```\", \"\"]\n    (output / \"report.md\").write_text(\"\\n\".join(lines), encoding=\"utf-8\")\n\n\ndef main() -> None:\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument(\"--league\", choices=(*SLUGS, \"all\"), default=\"Süper Lig\")\n    parser.add_argument(\"--output\", type=Path, default=ROOT / \"reports/model_evaluation\")\n    parser.add_argument(\"--bootstrap\", type=int, default=1000)\n    parser.add_argument(\"--through-season\", choices=TEST_SEASONS, default=CURRENT_SEASON)\n    parser.add_argument(\"--as-of\", type=date.fromisoformat,\n                        default=datetime.now(ZoneInfo(\"Europe/Istanbul\")).date(),\n                        help=\"Exclude scored matches dated after this date (Istanbul calendar)\")\n    parser.add_argument(\"--plots\", action=\"store_true\", help=\"Requires matplotlib; numerical evaluation uses only the standard library\")\n    args = parser.parse_args()\n    if args.bootstrap < 1:\n        parser.error(\"--bootstrap must be positive\")\n    args.output.mkdir(parents=True, exist_ok=True)\n    reports = []\n    for league in SLUGS if args.league == \"all\" else (args.league,):\n        matches, source = load_matches(league)\n        folds, rows = [], []\n        for season in TEST_SEASONS:\n            if season > args.through_season:\n                continue\n            if not any(row[\"season\"] == season and row[\"match_date\"] <= args.as_of for row in matches):\n                continue\n            fold, predictions = evaluate_fold(matches, season, args.bootstrap, as_of=args.as_of)\n            folds.append(fold)\n            rows.extend(predictions)\n        if not rows:\n            parser.error(f\"No evaluation matches before {args.as_of} for {league}\")\n        historical_rows = [row for row in rows if row[\"season\"] < CURRENT_SEASON]\n        current_rows = [row for row in rows if row[\"season\"] == CURRENT_SEASON]\n        report = {\"protocol\": \"per_league_nested_season_evaluation_v2\", \"league\": league,\n                  \"as_of\": str(args.as_of), \"through_season\": args.through_season,\n                  \"source\": source, \"code_sha256\": {name: hashlib.sha256((ROOT / \"scripts\" / name).read_bytes()).hexdigest()\n                      for name in (\"evaluate_goal_model.py\", \"train_goal_model.py\")},\n                  \"grid\": {\"prior_goals\": PRIOR_GRID, \"half_life_days\": HALF_LIFE_GRID, \"temperature\": TEMPERATURE_GRID},\n                  \"folds\": folds, \"metrics\": metrics(rows), \"calibration\": reliability(rows),\n                  \"historical_metrics\": metrics(historical_rows), \"historical_calibration\": reliability(historical_rows),\n                  \"current_season_metrics\": metrics(current_rows), \"current_season_calibration\": reliability(current_rows),\n                  \"slices\": error_slices(rows), \"active_in_score_forecast\": False,\n                  \"interpretation\": \"Retrospective evaluation of a training procedure; not prospective validation or betting profitability.\"}\n        slug = SLUGS[league]\n        (args.output / f\"{slug}.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n        write_csv(args.output / f\"{slug}_predictions.csv\", rows)\n        if args.plots:\n            if historical_rows:\n                plot_calibration({\"league\": f\"{league} · 2023/24–2025/26\", \"calibration\": report[\"historical_calibration\"]},\n                                 args.output / f\"{slug}_calibration.png\")\n            if current_rows:\n                plot_calibration({\"league\": f\"{league} · 2026/27 ara\", \"calibration\": report[\"current_season_calibration\"]},\n                                 args.output / f\"{slug}_2026_27_calibration.png\")\n        reports.append(report)\n        print(json.dumps({\"league\": league, \"folds\": [\n            {\"season\": fold[\"test_season\"], **fold[\"metrics\"]} for fold in folds]}, ensure_ascii=True), flush=True)\n    write_markdown(reports, args.output)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+    "train_goal_model.py": "\"\"\"Train and backtest a time-ordered Poisson score model on verified-format league scores.\n\nUsage: python scripts/train_goal_model.py\nThe 2024/25 season selects parameters; 2025/26 is held out for reporting.\nNeither season is shuffled, and matches on the same calendar day are predicted\nbefore any of that day's results update the model.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport csv\nimport hashlib\nimport json\nimport math\nfrom collections import defaultdict\nfrom datetime import date\nfrom pathlib import Path\n\n\nROOT = Path(__file__).resolve().parents[1]\nCURATED = ROOT / \"data/matches_curated.csv\"\nLEAGUES = (\"Premier League\", \"Championship\", \"La Liga\", \"Bundesliga\", \"Serie A\", \"Ligue 1\")\nFIRST_SEASON = \"2021-22\"\nVALIDATION_SEASON = \"2024-25\"\nTEST_SEASON = \"2025-26\"\nGOAL_LIMIT = 12\n\n\ndef read_matches() -> list[dict]:\n    enrichment = json.loads((ROOT / \"data/validation/openligadb/enrichment_report.json\").read_text(\n        encoding=\"utf-8\"))\n    if hashlib.sha256(CURATED.read_bytes()).hexdigest() != enrichment[\"curated_sha256\"]:\n        raise ValueError(\"Curated table differs from the pinned enrichment report\")\n    rows = []\n    with CURATED.open(encoding=\"utf-8\", newline=\"\") as file:\n        for row in csv.DictReader(file):\n            if row[\"competition\"] not in LEAGUES or row[\"prediction_eligible\"] != \"1\":\n                continue\n            row[\"match_date\"] = date.fromisoformat(row[\"date\"])\n            row[\"goals_home\"] = int(row[\"ft_home\"])\n            row[\"goals_away\"] = int(row[\"ft_away\"])\n            rows.append(row)\n    return sorted(rows, key=lambda row: (row[\"competition\"], row[\"match_date\"], row[\"home\"], row[\"away\"]))\n\n\ndef poisson(goal_count: int, rate: float) -> float:\n    return math.exp(-rate + goal_count * math.log(rate) - math.lgamma(goal_count + 1))\n\n\ndef score_probabilities(home_rate: float, away_rate: float) -> tuple[list[float], list[tuple[int, int, float]]]:\n    home_probs = [poisson(goals, home_rate) for goals in range(GOAL_LIMIT + 1)]\n    away_probs = [poisson(goals, away_rate) for goals in range(GOAL_LIMIT + 1)]\n    scores = [(home, away, home_probs[home] * away_probs[away])\n              for home in range(GOAL_LIMIT + 1) for away in range(GOAL_LIMIT + 1)]\n    total = sum(prob for _, _, prob in scores)\n    scores = [(home, away, prob / total) for home, away, prob in scores]\n    outcome = [sum(prob for home, away, prob in scores if home > away),\n               sum(prob for home, away, prob in scores if home == away),\n               sum(prob for home, away, prob in scores if home < away)]\n    return outcome, scores\n\n\ndef temperature_scale(probabilities: list[float], temperature: float) -> list[float]:\n    adjusted = [max(prob, 1e-12) ** (1.0 / temperature) for prob in probabilities]\n    total = sum(adjusted)\n    return [prob / total for prob in adjusted]\n\n\ndef calibrated_score_probabilities(home_rate: float, away_rate: float, temperature: float) -> tuple[list[float], list[tuple[int, int, float]]]:\n    \"\"\"Preserve the score distribution while calibrating its 1-X-2 marginals.\"\"\"\n    raw_outcomes, raw_scores = score_probabilities(home_rate, away_rate)\n    outcomes = temperature_scale(raw_outcomes, temperature)\n    scores = [(home, away, probability * outcomes[outcome_index(home, away)]\n               / raw_outcomes[outcome_index(home, away)])\n              for home, away, probability in raw_scores]\n    return outcomes, scores\n\n\ndef outcome_index(home: int, away: int) -> int:\n    return 0 if home > away else 1 if home == away else 2\n\n\ndef log_loss(probabilities: list[float], outcome: int) -> float:\n    return -math.log(max(probabilities[outcome], 1e-12))\n\n\ndef brier(probabilities: list[float], outcome: int) -> float:\n    return sum((prob - int(index == outcome)) ** 2 for index, prob in enumerate(probabilities))\n\n\nclass RunningLeague:\n    def __init__(self, prior_goals: float, half_life_days: float) -> None:\n        self.prior_goals = prior_goals\n        self.half_life_days = half_life_days\n        self.last_date: date | None = None\n        self.home_goals = 0.0\n        self.away_goals = 0.0\n        self.games = 0.0\n        self.results = [0.0, 0.0, 0.0]\n        self.teams: dict[str, dict] = {}\n\n    def decay(self, day: date) -> None:\n        if self.last_date is not None and day > self.last_date:\n            factor = 0.5 ** ((day - self.last_date).days / self.half_life_days)\n            self.home_goals *= factor\n            self.away_goals *= factor\n            self.games *= factor\n            self.results = [value * factor for value in self.results]\n        self.last_date = day\n\n    def team(self, name: str, day: date) -> dict:\n        state = self.teams.setdefault(name, {\"last_date\": None, \"gf\": 0.0, \"ga\": 0.0,\n                                             \"expected_gf\": 0.0, \"expected_ga\": 0.0,\n                                             \"games\": 0.0})\n        previous = state[\"last_date\"]\n        if previous is not None and day > previous:\n            factor = 0.5 ** ((day - previous).days / self.half_life_days)\n            for field in (\"gf\", \"ga\", \"expected_gf\", \"expected_ga\", \"games\"):\n                state[field] *= factor\n        state[\"last_date\"] = day\n        return state\n\n    def league_means(self) -> tuple[float, float]:\n        # Priors stabilize promoted teams and the first matches of a season.\n        prior_games = 30.0\n        return ((1.45 * prior_games + self.home_goals) / (prior_games + self.games),\n                (1.15 * prior_games + self.away_goals) / (prior_games + self.games))\n\n    def predict(self, row: dict) -> tuple[list[float], list[float], float, float]:\n        day = row[\"match_date\"]\n        self.decay(day)\n        home = self.team(row[\"home\"], day)\n        away = self.team(row[\"away\"], day)\n        league_home, league_away = self.league_means()\n        prior = self.prior_goals\n        home_attack = (prior + home[\"gf\"]) / (prior + home[\"expected_gf\"])\n        home_defense = (prior + home[\"ga\"]) / (prior + home[\"expected_ga\"])\n        away_attack = (prior + away[\"gf\"]) / (prior + away[\"expected_gf\"])\n        away_defense = (prior + away[\"ga\"]) / (prior + away[\"expected_ga\"])\n        rate_home = min(4.0, max(0.2, league_home * home_attack * away_defense))\n        rate_away = min(4.0, max(0.2, league_away * away_attack * home_defense))\n        probabilities, _ = score_probabilities(rate_home, rate_away)\n        baseline = [(10.0 + value) / (30.0 + sum(self.results)) for value in self.results]\n        return probabilities, baseline, rate_home, rate_away\n\n    def update(self, row: dict) -> None:\n        day = row[\"match_date\"]\n        self.decay(day)\n        home = self.team(row[\"home\"], day)\n        away = self.team(row[\"away\"], day)\n        league_home, league_away = self.league_means()\n        goals_home, goals_away = row[\"goals_home\"], row[\"goals_away\"]\n        home[\"gf\"] += goals_home\n        home[\"ga\"] += goals_away\n        home[\"expected_gf\"] += league_home\n        home[\"expected_ga\"] += league_away\n        home[\"games\"] += 1\n        away[\"gf\"] += goals_away\n        away[\"ga\"] += goals_home\n        away[\"expected_gf\"] += league_away\n        away[\"expected_ga\"] += league_home\n        away[\"games\"] += 1\n        self.home_goals += goals_home\n        self.away_goals += goals_away\n        self.games += 1\n        self.results[outcome_index(goals_home, goals_away)] += 1\n\n    def export(self) -> dict:\n        return {\"last_date\": str(self.last_date), \"prior_goals\": self.prior_goals,\n                \"half_life_days\": self.half_life_days, \"home_goals\": self.home_goals,\n                \"away_goals\": self.away_goals, \"games\": self.games,\n                \"results\": self.results,\n                \"teams\": {name: {**state, \"last_date\": str(state[\"last_date\"])}\n                          for name, state in self.teams.items()}}\n\n\ndef run(matches: list[dict], prior: float, half_life: float,\n        league_names: tuple[str, ...] = LEAGUES) -> tuple[list[dict], dict[str, RunningLeague]]:\n    leagues = {name: RunningLeague(prior, half_life) for name in league_names}\n    predictions = []\n    groups: dict[tuple[str, date], list[dict]] = defaultdict(list)\n    for row in matches:\n        groups[(row[\"competition\"], row[\"match_date\"])].append(row)\n    for (league_name, _), day_matches in sorted(groups.items()):\n        model = leagues[league_name]\n        day_predictions = []\n        for row in day_matches:\n            probabilities, baseline, rate_home, rate_away = model.predict(row)\n            if row[\"season\"] in (VALIDATION_SEASON, TEST_SEASON):\n                day_predictions.append({\"competition\": league_name, \"season\": row[\"season\"],\n                                        \"date\": row[\"date\"], \"home\": row[\"home\"], \"away\": row[\"away\"],\n                                        \"goals_home\": row[\"goals_home\"], \"goals_away\": row[\"goals_away\"],\n                                        \"outcome\": outcome_index(row[\"goals_home\"], row[\"goals_away\"]),\n                                        \"p_home\": probabilities[0], \"p_draw\": probabilities[1],\n                                        \"p_away\": probabilities[2], \"base_home\": baseline[0],\n                                        \"base_draw\": baseline[1], \"base_away\": baseline[2],\n                                        \"expected_goals_home\": rate_home,\n                                        \"expected_goals_away\": rate_away,\n                                        \"source_id\": row[\"source_id\"], \"source_line\": row[\"source_line\"]})\n        predictions.extend(day_predictions)\n        for row in day_matches:\n            model.update(row)\n    return predictions, leagues\n\n\ndef summarize(predictions: list[dict], season: str, temperature: float) -> dict:\n    selected = [row for row in predictions if row[\"season\"] == season]\n    per_league = defaultdict(list)\n    for row in selected:\n        per_league[row[\"competition\"]].append(row)\n\n    def metrics(rows: list[dict]) -> dict:\n        model_log, base_log, model_brier, base_brier = [], [], [], []\n        score_log, total_goal_error, over_25_brier, btts_brier = [], [], [], []\n        calibration_bins = [[0.0, 0.0, 0] for _ in range(10)]\n        for row in rows:\n            probabilities = temperature_scale([row[\"p_home\"], row[\"p_draw\"], row[\"p_away\"]], temperature)\n            baseline = [row[\"base_home\"], row[\"base_draw\"], row[\"base_away\"]]\n            model_log.append(log_loss(probabilities, row[\"outcome\"]))\n            base_log.append(log_loss(baseline, row[\"outcome\"]))\n            model_brier.append(brier(probabilities, row[\"outcome\"]))\n            base_brier.append(brier(baseline, row[\"outcome\"]))\n            total_goal_error.append(abs(row[\"expected_goals_home\"] + row[\"expected_goals_away\"]\n                                        - row[\"goals_home\"] - row[\"goals_away\"]))\n            _, scores = calibrated_score_probabilities(row[\"expected_goals_home\"],\n                                                       row[\"expected_goals_away\"], temperature)\n            observed_score = next((prob for home, away, prob in scores\n                                   if home == row[\"goals_home\"] and away == row[\"goals_away\"]), 0.0)\n            score_log.append(-math.log(max(observed_score, 1e-12)))\n            over_25 = sum(prob for home, away, prob in scores if home + away >= 3)\n            btts = sum(prob for home, away, prob in scores if home and away)\n            over_25_brier.append((over_25 - int(row[\"goals_home\"] + row[\"goals_away\"] >= 3)) ** 2)\n            btts_brier.append((btts - int(bool(row[\"goals_home\"] and row[\"goals_away\"]))) ** 2)\n            for index, probability in enumerate(probabilities):\n                bin_index = min(9, int(probability * 10))\n                calibration_bins[bin_index][0] += probability\n                calibration_bins[bin_index][1] += int(index == row[\"outcome\"])\n                calibration_bins[bin_index][2] += 1\n        count = len(rows)\n        calibration_error = sum(abs(predicted - observed) for predicted, observed, _ in calibration_bins) / (count * 3)\n        return {\"matches\": count, \"log_loss\": sum(model_log) / count,\n                \"baseline_log_loss\": sum(base_log) / count,\n                \"brier\": sum(model_brier) / count,\n                \"baseline_brier\": sum(base_brier) / count,\n                \"score_log_loss\": sum(score_log) / count,\n                \"total_goals_mae\": sum(total_goal_error) / count,\n                \"over_2_5_brier\": sum(over_25_brier) / count,\n                \"both_teams_score_brier\": sum(btts_brier) / count,\n                \"pooled_calibration_error\": calibration_error}\n\n    return {\"all\": metrics(selected), \"leagues\": {name: metrics(rows) for name, rows in per_league.items()}}\n\n\ndef main() -> None:\n    matches = read_matches()\n    candidates = []\n    for prior in (5.0, 10.0, 20.0, 40.0):\n        for half_life in (180.0, 365.0, 730.0):\n            predictions, _ = run(matches, prior, half_life)\n            for temperature in (0.85, 0.95, 1.0, 1.05, 1.15, 1.30):\n                score = summarize(predictions, VALIDATION_SEASON, temperature)[\"all\"][\"log_loss\"]\n                candidates.append((score, prior, half_life, temperature))\n    validation_loss, prior, half_life, temperature = min(candidates)\n    predictions, leagues = run(matches, prior, half_life)\n    report = {\"model\": \"time_ordered_shrunk_poisson_v1\", \"train_seasons\": [\"2021-22\", \"2022-23\", \"2023-24\"],\n              \"validation_season\": VALIDATION_SEASON, \"test_season\": TEST_SEASON,\n              \"selected_on_validation\": {\"prior_goals\": prior, \"half_life_days\": half_life,\n                                         \"temperature\": temperature, \"log_loss\": validation_loss},\n              \"validation\": summarize(predictions, VALIDATION_SEASON, temperature),\n              \"test\": summarize(predictions, TEST_SEASON, temperature),\n              \"limitations\": [\"Only six domestic leagues have sufficient multi-season open results in this corpus.\",\n                              \"Club aliases across competitions and player/corner/event data are not included.\",\n                              \"This is a research baseline, not a validated betting or financial edge.\"]}\n    output = ROOT / \"data/model\"\n    output.mkdir(parents=True, exist_ok=True)\n    (output / \"metrics.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n    artifact = {\"model\": report[\"model\"], \"trained_through\": max(row[\"season\"] for row in matches),\n                \"data_sha256\": hashlib.sha256(CURATED.read_bytes()).hexdigest(),\n                \"prior_goals\": prior, \"half_life_days\": half_life,\n                \"temperature\": temperature,\n                \"leagues\": {name: model.export() for name, model in leagues.items()}}\n    (output / \"goal_model.json\").write_text(json.dumps(artifact, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n    with (output / \"backtest_predictions.csv\").open(\"w\", encoding=\"utf-8\", newline=\"\") as file:\n        writer = csv.DictWriter(file, fieldnames=list(predictions[0]), lineterminator=\"\\n\")\n        writer.writeheader()\n        writer.writerows(predictions)\n    print(json.dumps({\"selected\": report[\"selected_on_validation\"],\n                      \"validation\": report[\"validation\"][\"all\"],\n                      \"test\": report[\"test\"][\"all\"]}, indent=2))\n\n\nif __name__ == \"__main__\":\n    main()\n"
+  },
+  "latest_result": "2026-12-27",
+  "forecast_code_sha256": "20646f97a823334b037c23f49797df791d789a9f79696f6401f3d02e98ca671b",
+  "forecast_source_code": "\"\"\"Unified pre-match forecasting CLI and prospective archiver (Phase 3).\n\nUnifies the production baseline model, research models (adaptive score mixture\nand regularized joint attack/defense Poisson), descriptive corner expectations,\nand yellow-card models into a single pipeline. Enforces fixture validity,\nfreshness, and strict pre-match kickoff checks.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport csv\nimport hashlib\nimport json\nimport subprocess\nimport sys\nimport uuid\nfrom datetime import date, datetime\nfrom pathlib import Path\nfrom zoneinfo import ZoneInfo\n\nfrom adaptive_score_model import AdaptiveScoreMixture, RHO_GRID\nfrom corner_stats import calculate_corner_expectation\nfrom evaluate_goal_model import ROOT, SLUGS\nfrom evaluate_prematch_forecasts import fixture_identity, validate_forecast\nfrom joint_goal_model import JointGoalModel\nfrom predict_goal import restore_state\nfrom train_goal_model import temperature_scale\nfrom update_guard import generation_token, verify_generation\n\nISTANBUL = ZoneInfo(\"Europe/Istanbul\")\n\n\ndef validate_prematch_kickoff(fixture: dict, generated: datetime, kickoff: datetime | None) -> None:\n    if fixture.get(\"quality_flag\") in (\"postponed\", \"cancelled\", \"abandoned\"):\n        raise ValueError(\"Fixture is marked as postponed or cancelled\")\n    ft_h = fixture.get(\"ft_home\")\n    ft_a = fixture.get(\"ft_away\")\n    if ft_h is not None and str(ft_h).strip() != \"\":\n        raise ValueError(\"Completed matches cannot be archived as prospective forecasts\")\n    if ft_a is not None and str(ft_a).strip() != \"\":\n        raise ValueError(\"Completed matches cannot be archived as prospective forecasts\")\n    if kickoff is not None:\n        if kickoff.tzinfo is None or kickoff <= generated:\n            raise ValueError(\"Kickoff must be verified and strictly in the future\")\n        if kickoff.astimezone(ISTANBUL).date() != date.fromisoformat(fixture[\"date\"]):\n            raise ValueError(\"Kickoff contradicts fixture date\")\n    elif date.fromisoformat(fixture[\"date\"]) <= generated.date():\n        raise ValueError(\"Same-day forecasts require a verified future kickoff\")\n\n\ndef run_baseline(league: str, home: str, away: str, match_date: date,\n                 team_news: Path | None = None) -> dict:\n    \"\"\"Run baseline forecast with complete integrity and freshness checks.\"\"\"\n    cmd = [\n        sys.executable, str(ROOT / \"scripts/predict_goal.py\"),\n        \"--league\", league, \"--home\", home, \"--away\", away,\n        \"--date\", str(match_date), \"--mode\", \"comprehensive\", \"--format\", \"json\",\n        \"--include-distribution\"\n    ]\n    if team_news is not None:\n        cmd.extend([\"--team-news\", str(team_news)])\n    proc = subprocess.run(cmd, capture_output=True, text=True, encoding=\"utf-8\")\n    if proc.returncode != 0:\n        raise ValueError(f\"Baseline forecast rejected fixture: {proc.stderr.strip()}\")\n    return json.loads(proc.stdout)\n\n\ndef run_adaptive(league: str, home: str, away: str, match_date: date, baseline: dict) -> dict | None:\n    \"\"\"Compute adaptive score mixture if the research artifact exists for the league.\"\"\"\n    slug = SLUGS.get(league)\n    if not slug:\n        return None\n    model_path = ROOT / \"reports/adaptive_score_model\" / f\"{slug}_model.json\"\n    if not model_path.exists():\n        return {\"status\": \"unavailable\", \"reason\": \"Adaptive model artifact does not exist\"}\n\n    model_bytes = model_path.read_bytes()\n    artifact = json.loads(model_bytes)\n    if artifact.get(\"league\") != league or not artifact.get(\"research_only\"):\n        raise ValueError(\"Artifact is not a matching research model\")\n    if date.fromisoformat(artifact[\"as_of\"]) > datetime.now(ISTANBUL).date():\n        raise ValueError(\"Artifact was trained with a later data cutoff\")\n\n    source = (ROOT / artifact[\"source\"][\"path\"]).resolve()\n    if not source.is_relative_to(ROOT.resolve()):\n        raise ValueError(\"Research source must be inside this workspace\")\n    if not source.exists() or hashlib.sha256(source.read_bytes()).hexdigest() != artifact[\"source\"][\"sha256\"]:\n        return {\"status\": \"unavailable\", \"reason\": \"Research model source data version differs\"}\n\n    for name, digest in artifact[\"code_sha256\"].items():\n        code_file = (ROOT / \"scripts\" / name).resolve()\n        if code_file.parent != (ROOT / \"scripts\").resolve():\n            raise ValueError(\"Research code must be inside scripts\")\n        if not code_file.exists() or hashlib.sha256(code_file.read_bytes()).hexdigest() != digest:\n            return {\"status\": \"unavailable\", \"reason\": \"Research model code changed\"}\n\n    model = restore_state(artifact[\"state\"])\n    latest_result = str(model.last_date)\n    if model.last_date > datetime.now(ISTANBUL).date():\n        raise ValueError(\"Research training results postdate forecast generation\")\n    if match_date <= model.last_date or ((match_date - model.last_date).days > 14 and not baseline.get(\"scheduled_break\")):\n        return {\"status\": \"unavailable\", \"reason\": \"Research strength state is stale\"}\n\n    with source.open(encoding=\"utf-8\", newline=\"\") as file:\n        fixtures = [row for row in csv.DictReader(file) if row[\"competition\"] == league\n                    and row[\"season\"] == \"2026-27\" and row[\"date\"] == str(match_date)\n                    and row[\"home\"] == home and row[\"away\"] == away]\n    if len(fixtures) != 1:\n        return {\"status\": \"unavailable\", \"reason\": \"A unique research fixture is required\"}\n    fixture = fixtures[0]\n\n    h_id = fixture.get(\"home_id\") or home\n    a_id = fixture.get(\"away_id\") or away\n    if h_id not in model.teams or a_id not in model.teams:\n        return {\"status\": \"unavailable\", \"reason\": \"Research model lacks history for a team\"}\n\n    _, _, home_rate, away_rate = model.predict({\"match_date\": match_date, \"home\": h_id, \"away\": a_id})\n    mixture = AdaptiveScoreMixture.restore(artifact[\"mixture\"])\n    if mixture.observed_through and mixture.observed_through > datetime.now(ISTANBUL).date():\n        raise ValueError(\"Research mixture contains future observations\")\n    forecast = mixture.forecast(match_date, home_rate, away_rate, artifact[\"temperature\"])\n    scores = forecast[\"scores\"]\n\n    return {\n        \"status\": \"ready\",\n        \"model\": artifact[\"model\"],\n        \"model_path\": f\"reports/adaptive_score_model/{slug}_model.json\",\n        \"model_sha256\": hashlib.sha256(model_bytes).hexdigest(),\n        \"latest_result\": latest_result,\n        \"mixture_observed_through\": str(mixture.observed_through) if mixture.observed_through else None,\n        \"goal_rate_inputs\": {\"home\": home_rate, \"away\": away_rate},\n        \"expected_goals\": {\"home\": round(home_rate, 3), \"away\": round(away_rate, 3)},\n        \"probabilities\": dict(zip((\"home_win\", \"draw\", \"away_win\"),\n                                  [round(p, 4) for p in forecast[\"probabilities\"]])),\n        \"over_2_5\": round(sum(p for h, a, p in scores if h + a >= 3), 4),\n        \"btts\": round(sum(p for h, a, p in scores if h > 0 and a > 0), 4),\n        \"top_scores\": [{\"home\": h, \"away\": a, \"probability\": round(p, 4)}\n                       for h, a, p in sorted(scores, key=lambda item: item[2], reverse=True)[:5]],\n        \"weights\": forecast[\"weights\"],\n        \"effective_games\": forecast[\"effective_games\"],\n        \"raw_scores\": scores,\n        \"artifact\": artifact,\n        \"fixture\": fixture,\n    }\n\n\ndef run_joint(league: str, home: str, away: str, match_date: date, baseline: dict,\n              apply_selection: bool = True) -> dict | None:\n    \"\"\"Compute regularized joint attack/defense Poisson forecast if artifact exists.\n\n    When apply_selection=True (default), applies the validation-selected mixture\n    weight (blend with baseline), temperature scaling, and monthly retraining\n    protocol. When False, produces the raw joint model output.\n    \"\"\"\n    slug = SLUGS.get(league)\n    if not slug:\n        return None\n    model_path = ROOT / \"reports/joint_goal_model\" / f\"{slug}_model.json\"\n    if not model_path.exists():\n        return {\"status\": \"unavailable\", \"reason\": \"Joint model artifact does not exist\"}\n\n    model_bytes = model_path.read_bytes()\n    artifact = json.loads(model_bytes)\n    if artifact.get(\"league\") != league or not artifact.get(\"research_only\"):\n        raise ValueError(\"Artifact is not a matching research model\")\n    if date.fromisoformat(artifact[\"as_of\"]) > datetime.now(ISTANBUL).date():\n        raise ValueError(\"Joint artifact has a future training cutoff\")\n    source = (ROOT / artifact[\"source\"][\"path\"]).resolve()\n    if not source.is_relative_to(ROOT.resolve()):\n        raise ValueError(\"Research source must be inside this workspace\")\n    if not source.exists() or hashlib.sha256(source.read_bytes()).hexdigest() != artifact[\"source\"][\"sha256\"]:\n        return {\"status\": \"unavailable\", \"reason\": \"Joint model source data version differs\"}\n\n    for name, digest in artifact[\"code_sha256\"].items():\n        code_file = (ROOT / \"scripts\" / name).resolve()\n        if code_file.parent != (ROOT / \"scripts\").resolve():\n            raise ValueError(\"Research code must be inside scripts\")\n        if not code_file.exists() or hashlib.sha256(code_file.read_bytes()).hexdigest() != digest:\n            return {\"status\": \"unavailable\", \"reason\": \"Joint model code changed\"}\n\n    model = JointGoalModel.restore(artifact[\"state\"])\n    if model.latest_training_result > datetime.now(ISTANBUL).date():\n        raise ValueError(\"Joint training results postdate forecast generation\")\n    if (match_date - model.latest_training_result).days > 35 and not baseline.get(\"scheduled_break\"):\n        return {\"status\": \"unavailable\", \"reason\": \"Joint training state is stale (>35 days from scheduled refit)\"}\n    is_tff = league in (\"Süper Lig\", \"Türkiye 1. Lig\")\n\n    with source.open(encoding=\"utf-8\", newline=\"\") as file:\n        fixtures = [row for row in csv.DictReader(file) if row[\"competition\"] == league\n                    and row[\"season\"] == \"2026-27\" and row[\"date\"] == str(match_date)\n                    and row[\"home\"] == home and row[\"away\"] == away]\n    if len(fixtures) != 1:\n        return {\"status\": \"unavailable\", \"reason\": \"A unique joint fixture is required\"}\n    fixture = fixtures[0]\n\n    h_key = fixture.get(\"home_id\") if is_tff and fixture.get(\"home_id\") else home\n    a_key = fixture.get(\"away_id\") if is_tff and fixture.get(\"away_id\") else away\n    if h_key not in model.teams or a_key not in model.teams:\n        return {\"status\": \"unavailable\", \"reason\": \"Joint model lacks history for a team\"}\n\n    sel = artifact[\"selected\"]\n    fc = model.forecast(h_key, a_key, match_date, uncertainty=sel[\"uncertainty\"])\n    raw_matrix = fc[\"matrix\"]\n\n    limit = min(raw_matrix.shape[0] - 1, raw_matrix.shape[1] - 1, 12)\n    raw_scores_dict = {}\n    for r in range(limit + 1):\n        for c in range(limit + 1):\n            raw_scores_dict[(r, c)] = float(raw_matrix[r, c])\n    raw_total_mass = sum(raw_scores_dict.values())\n    raw_scores_dict = {k: v / raw_total_mass for k, v in raw_scores_dict.items()}\n\n    raw_hw = sum(p for (h, a), p in raw_scores_dict.items() if h > a)\n    raw_dr = sum(p for (h, a), p in raw_scores_dict.items() if h == a)\n    raw_aw = sum(p for (h, a), p in raw_scores_dict.items() if h < a)\n\n    if not apply_selection:\n        scores_list = [[h, a, p] for (h, a), p in sorted(raw_scores_dict.items())]\n        clean_hw, clean_dr, clean_aw = raw_hw, raw_dr, raw_aw\n        clean_over = sum(p for (h, a), p in raw_scores_dict.items() if h + a >= 3)\n        clean_btts = sum(p for (h, a), p in raw_scores_dict.items() if h > 0 and a > 0)\n        top_scores = [{\"home\": h, \"away\": a, \"probability\": round(p, 4)}\n                      for h, a, p in sorted(scores_list, key=lambda cell: cell[2], reverse=True)[:5]]\n        return {\n            \"status\": \"ready\",\n            \"model\": \"joint_regularized_poisson_laplace_v1\",\n            \"model_path\": f\"reports/joint_goal_model/{slug}_model.json\",\n            \"model_sha256\": hashlib.sha256(model_bytes).hexdigest(),\n            \"selection_applied\": False,\n            \"scope_note\": \"Ham ortak model araştırmasıdır; seçilmiş karışım/sıcaklık uygulanmaz ve aylık yeniden eğitim takvimiyle eşdeğer değildir.\",\n            \"latest_result\": str(model.latest_training_result or baseline.get(\"latest_result\")),\n            \"expected_goals\": {\"home\": round(float(fc[\"expected_goals\"][0]), 3),\n                               \"away\": round(float(fc[\"expected_goals\"][1]), 3)},\n            \"probabilities\": {\"home_win\": round(clean_hw, 4), \"draw\": round(clean_dr, 4), \"away_win\": round(clean_aw, 4)},\n            \"over_2_5\": round(clean_over, 4),\n            \"btts\": round(clean_btts, 4),\n            \"top_scores\": top_scores,\n            \"selected_hyperparameters\": sel,\n            \"raw_scores\": scores_list,\n            \"exact_probabilities\": {\"home_win\": clean_hw, \"draw\": clean_dr, \"away_win\": clean_aw},\n            \"exact_over_2_5\": clean_over,\n            \"exact_btts\": clean_btts,\n            \"artifact\": artifact,\n            \"fixture\": fixture,\n        }\n\n    # Selected mixture & temperature scaling\n    blend = float(sel.get(\"blend\", 0.0))\n    temperature = float(sel.get(\"temperature\", 1.0))\n\n    calibrated_outcomes = temperature_scale([raw_hw, raw_dr, raw_aw], temperature)\n    multipliers = [calibrated_outcomes[i] / max([raw_hw, raw_dr, raw_aw][i], 1e-12) for i in range(3)]\n\n    calibrated_joint_scores = {}\n    for (h, a), p in raw_scores_dict.items():\n        idx = 0 if h > a else (1 if h == a else 2)\n        calibrated_joint_scores[(h, a)] = p * multipliers[idx]\n\n    base_scores_list = baseline.get(\"score_distribution\") or baseline.get(\"raw_scores\") or baseline.get(\"scores\") or []\n    baseline_scores_dict = {(int(h), int(a)): float(p) for h, a, p in base_scores_list if h <= limit and a <= limit}\n    base_mass = sum(baseline_scores_dict.values())\n    if base_mass > 0:\n        baseline_scores_dict = {k: v / base_mass for k, v in baseline_scores_dict.items()}\n    else:\n        baseline_scores_dict = calibrated_joint_scores\n\n    blended_scores_dict = {}\n    for r in range(limit + 1):\n        for c in range(limit + 1):\n            p_base = baseline_scores_dict.get((r, c), 0.0)\n            p_joint = calibrated_joint_scores.get((r, c), 0.0)\n            blended_scores_dict[(r, c)] = (1.0 - blend) * p_base + blend * p_joint\n    total_blended_mass = sum(blended_scores_dict.values())\n    if total_blended_mass > 0:\n        blended_scores_dict = {k: v / total_blended_mass for k, v in blended_scores_dict.items()}\n\n    clean_hw = sum(p for (h, a), p in blended_scores_dict.items() if h > a)\n    clean_dr = sum(p for (h, a), p in blended_scores_dict.items() if h == a)\n    clean_aw = sum(p for (h, a), p in blended_scores_dict.items() if h < a)\n    clean_over = sum(p for (h, a), p in blended_scores_dict.items() if h + a >= 3)\n    clean_btts = sum(p for (h, a), p in blended_scores_dict.items() if h > 0 and a > 0)\n    eg_home = sum(h * p for (h, a), p in blended_scores_dict.items())\n    eg_away = sum(a * p for (h, a), p in blended_scores_dict.items())\n\n    scores_list = [[h, a, p] for (h, a), p in sorted(blended_scores_dict.items())]\n    top_scores = [{\"home\": h, \"away\": a, \"probability\": round(p, 4)}\n                  for h, a, p in sorted(scores_list, key=lambda cell: cell[2], reverse=True)[:5]]\n\n    model_name = \"joint_regularized_poisson_laplace_selected_v1\"\n    note = (f\"Doğrulama sezonunda seçilen karışım (ağırlık: {blend:.2f}), sıcaklık ({temperature:.2f}) \"\n            f\"ve aylık eğitim takvimi protokolü uygulanmıştır.\") if blend > 0 else (\n            f\"Doğrulama sezonunda seçilen karışım ağırlığı 0.0'dır; referans Poisson dağılımı korunmuştur.\")\n\n    return {\n        \"status\": \"ready\",\n        \"model\": model_name,\n        \"model_path\": f\"reports/joint_goal_model/{slug}_model.json\",\n        \"model_sha256\": hashlib.sha256(model_bytes).hexdigest(),\n        \"selection_applied\": True,\n        \"scope_note\": note,\n        \"latest_result\": str(model.latest_training_result or baseline.get(\"latest_result\")),\n        \"expected_goals\": {\"home\": round(eg_home, 3), \"away\": round(eg_away, 3)},\n        \"probabilities\": {\"home_win\": round(clean_hw, 4), \"draw\": round(clean_dr, 4), \"away_win\": round(clean_aw, 4)},\n        \"over_2_5\": round(clean_over, 4),\n        \"btts\": round(clean_btts, 4),\n        \"top_scores\": top_scores,\n        \"selected_hyperparameters\": sel,\n        \"raw_scores\": scores_list,\n        \"exact_probabilities\": {\"home_win\": clean_hw, \"draw\": clean_dr, \"away_win\": clean_aw},\n        \"exact_over_2_5\": clean_over,\n        \"exact_btts\": clean_btts,\n        \"raw_joint\": {\n            \"expected_goals\": {\"home\": round(float(fc[\"expected_goals\"][0]), 3),\n                               \"away\": round(float(fc[\"expected_goals\"][1]), 3)},\n            \"probabilities\": {\"home_win\": round(raw_hw, 4), \"draw\": round(raw_dr, 4), \"away_win\": round(raw_aw, 4)},\n        },\n        \"artifact\": artifact,\n        \"fixture\": fixture,\n    }\n\n\ndef run_ensemble(league: str, home: str, away: str, match_date: date, baseline: dict,\n                 adaptive: dict | None = None, joint: dict | None = None,\n                 weight_adaptive: float = 0.5) -> dict | None:\n    \"\"\"Compute blended ensemble forecast from adaptive mixture and regularized joint model.\"\"\"\n    if adaptive is None:\n        adaptive = run_adaptive(league, home, away, match_date, baseline)\n    if joint is None:\n        joint = run_joint(league, home, away, match_date, baseline, apply_selection=True)\n\n    if not adaptive or adaptive.get(\"status\") != \"ready\":\n        reason = (adaptive or {}).get(\"reason\", \"Uyarlamalı model kullanılamıyor\")\n        return {\"status\": \"unavailable\", \"reason\": f\"Topluluk oluşturulamadı: {reason}\"}\n    if not joint or joint.get(\"status\") != \"ready\":\n        reason = (joint or {}).get(\"reason\", \"Ortak model kullanılamıyor\")\n        return {\"status\": \"unavailable\", \"reason\": f\"Topluluk oluşturulamadı: {reason}\"}\n\n    ad_scores = {(int(h), int(a)): float(p) for h, a, p in adaptive[\"raw_scores\"]}\n    jt_scores = {(int(h), int(a)): float(p) for h, a, p in joint[\"raw_scores\"]}\n\n    limit = 12\n    w_ad = float(weight_adaptive)\n    w_jt = 1.0 - w_ad\n    blended = {}\n    for r in range(limit + 1):\n        for c in range(limit + 1):\n            blended[(r, c)] = w_ad * ad_scores.get((r, c), 0.0) + w_jt * jt_scores.get((r, c), 0.0)\n\n    total_mass = sum(blended.values())\n    if total_mass > 0:\n        blended = {k: v / total_mass for k, v in blended.items()}\n\n    clean_hw = sum(p for (h, a), p in blended.items() if h > a)\n    clean_dr = sum(p for (h, a), p in blended.items() if h == a)\n    clean_aw = sum(p for (h, a), p in blended.items() if h < a)\n    clean_over = sum(p for (h, a), p in blended.items() if h + a >= 3)\n    clean_btts = sum(p for (h, a), p in blended.items() if h > 0 and a > 0)\n    eg_home = sum(h * p for (h, a), p in blended.items())\n    eg_away = sum(a * p for (h, a), p in blended.items())\n\n    scores_list = [[h, a, p] for (h, a), p in sorted(blended.items())]\n    top_scores = [{\"home\": h, \"away\": a, \"probability\": round(p, 4)}\n                  for h, a, p in sorted(scores_list, key=lambda cell: cell[2], reverse=True)[:5]]\n\n    model_name = \"blended_ensemble_score_mixture_joint_v1\"\n    note = (f\"Doğrulanmış uyarlamalı skor karışımı (%{w_ad*100:.0f}) ve ortak Poisson-Laplace \"\n            f\"(%{w_jt*100:.0f}) modellerinin harmanlanmış topluluk tahminidir.\")\n\n    return {\n        \"status\": \"ready\",\n        \"model\": model_name,\n        \"model_path\": adaptive[\"model_path\"],\n        \"model_sha256\": adaptive[\"model_sha256\"],\n        \"selection_applied\": True,\n        \"scope_note\": note,\n        \"latest_result\": adaptive.get(\"latest_result\") or baseline.get(\"latest_result\"),\n        \"expected_goals\": {\"home\": round(eg_home, 3), \"away\": round(eg_away, 3)},\n        \"probabilities\": {\"home_win\": round(clean_hw, 4), \"draw\": round(clean_dr, 4), \"away_win\": round(clean_aw, 4)},\n        \"over_2_5\": round(clean_over, 4),\n        \"btts\": round(clean_btts, 4),\n        \"top_scores\": top_scores,\n        \"raw_scores\": scores_list,\n        \"exact_probabilities\": {\"home_win\": clean_hw, \"draw\": clean_dr, \"away_win\": clean_aw},\n        \"exact_over_2_5\": clean_over,\n        \"exact_btts\": clean_btts,\n        \"artifact\": adaptive[\"artifact\"],\n        \"joint_artifact\": joint[\"artifact\"],\n        \"fixture\": adaptive[\"fixture\"],\n        \"ensemble_weights\": {\"adaptive\": w_ad, \"joint\": w_jt},\n    }\n\n\ndef archive_forecast(baseline: dict, adaptive: dict | None, selected: str,\n                     corners: dict, generation: str, archive_directory: Path) -> Path:\n    \"\"\"Validate pinned inputs and the exact score distribution before saving.\"\"\"\n    if selected not in (\"baseline\", \"adaptive\", \"joint\", \"ensemble\"):\n        raise ValueError(f\"Unknown archive model {selected}\")\n    candidate = None if selected == \"baseline\" else adaptive\n    if selected != \"baseline\" and (not candidate or candidate.get(\"status\") != \"ready\"):\n        raise ValueError(f\"Requested {selected} archive model is unavailable\")\n    if candidate:\n        artifact = candidate[\"artifact\"]\n        provenance = {\n            \"model_sha256\": candidate[\"model_sha256\"], \"model_path\": candidate[\"model_path\"],\n            \"model_snapshot\": artifact, \"source\": artifact[\"source\"],\n            \"model_code_sha256\": artifact[\"code_sha256\"],\n            \"model_source_code\": {name: (ROOT / \"scripts\" / name).read_text(encoding=\"utf-8\")\n                                  for name in artifact[\"code_sha256\"]},\n        }\n        fixture = candidate[\"fixture\"]\n        scores = candidate[\"raw_scores\"]\n    else:\n        provenance = baseline[\"model_provenance\"]\n        artifact = provenance[\"model_snapshot\"]\n        fixture = baseline.get(\"fixture\")\n        scores = baseline[\"score_distribution\"]\n    if not fixture:\n        raise ValueError(\"A unique pinned fixture is required for archiving\")\n    for field, expected in ((\"competition\", baseline[\"league\"]), (\"date\", baseline[\"date\"]),\n                            (\"home\", baseline[\"home\"]), (\"away\", baseline[\"away\"])):\n        if fixture.get(field) != expected:\n            raise ValueError(\"Archive fixture contradicts baseline identity\")\n    source = ROOT / provenance[\"source\"][\"path\"]\n    if hashlib.sha256(source.read_bytes()).hexdigest() != provenance[\"source\"][\"sha256\"]:\n        raise ValueError(\"Source changed during forecast creation; retry\")\n    if hashlib.sha256((ROOT / provenance[\"model_path\"]).read_bytes()).hexdigest() != provenance[\"model_sha256\"]:\n        raise ValueError(\"Model changed during forecast creation; retry\")\n    for name, digest in provenance[\"model_code_sha256\"].items():\n        code = (ROOT / \"scripts\" / name).resolve()\n        if code.parent != (ROOT / \"scripts\").resolve() or hashlib.sha256(code.read_bytes()).hexdigest() != digest:\n            raise ValueError(\"Model code changed during forecast creation; retry\")\n    kickoff = datetime.fromisoformat(baseline[\"scheduled_kickoff\"]) if baseline.get(\"scheduled_kickoff\") else None\n    payload = {\n        \"kind\": \"prospective_research_forecast\", \"model\": (candidate or {}).get(\"model\", artifact[\"model\"]),\n        **{key: baseline[key] for key in (\"league\", \"home\", \"away\", \"date\")},\n        \"season\": fixture[\"season\"], \"fixture\": fixture_identity(fixture),\n        \"kickoff\": kickoff.isoformat() if kickoff else None,\n        \"kickoff_basis\": \"verified_timestamp\" if kickoff else \"future_fixture_date\",\n        **provenance, \"latest_result\": (candidate or baseline)[\"latest_result\"],\n        \"forecast_code_sha256\": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),\n        \"forecast_source_code\": Path(__file__).read_text(encoding=\"utf-8\"),\n        \"probabilities\": {name: sum(p for h, a, p in scores if predicate(h, a))\n                          for name, predicate in ((\"home_win\", lambda h, a: h > a),\n                                                  (\"draw\", lambda h, a: h == a),\n                                                  (\"away_win\", lambda h, a: h < a))},\n        \"over_2_5\": sum(p for h, a, p in scores if h + a >= 3),\n        \"btts\": sum(p for h, a, p in scores if h > 0 and a > 0), \"scores\": scores,\n        \"corners\": corners, \"pending_prior_fixtures\": baseline[\"pending_prior_fixtures\"],\n        \"research_only\": True, \"note\": \"Archived via unified forecast workflow before kickoff.\",\n    }\n    if selected == \"adaptive\":\n        payload.update({\"temperature\": artifact[\"temperature\"], \"rho_grid\": RHO_GRID,\n                        \"mixture_observed_through\": candidate[\"mixture_observed_through\"],\n                        \"expert_weights\": candidate[\"weights\"], \"effective_games\": candidate[\"effective_games\"],\n                        \"goal_rate_inputs\": candidate[\"goal_rate_inputs\"]})\n    elif selected == \"joint\":\n        payload.update({\"selection_applied\": candidate.get(\"selection_applied\", True),\n                        \"refit_policy\": \"monthly_refit_scheduled_protocol\",\n                        \"selected_hyperparameters\": candidate.get(\"selected_hyperparameters\"),\n                        \"scope_note\": candidate.get(\"scope_note\", \"\")})\n    elif selected == \"ensemble\":\n        payload.update({\"ensemble_weights\": candidate.get(\"ensemble_weights\"),\n                        \"scope_note\": candidate.get(\"scope_note\", \"\")})\n    verify_generation(ROOT, generation)\n    now = datetime.now(ISTANBUL)\n    validate_prematch_kickoff(fixture, now, kickoff)\n    payload[\"generated_at\"] = now.isoformat()\n    validate_forecast(payload, now)\n    archive_directory.mkdir(parents=True, exist_ok=True)\n    path = archive_directory / f\"{uuid.uuid4().hex}.json\"\n    with path.open(\"x\", encoding=\"utf-8\") as handle:\n        handle.write(json.dumps(payload, ensure_ascii=False, indent=2) + \"\\n\")\n    return path\n\n\ndef format_text_output(output: dict) -> str:\n    lines = []\n    lines.append(f\"{output['league']} | {output['date']} | {output['home']} - {output['away']}\")\n    lines.append(\"=\" * 65)\n\n    b = output[\"baseline\"]\n    lines.append(\"[1] SKOR VE MAÇ SONUCU TAHMİNLERİ\")\n    lines.append(f\"  Referans Model: {b['model']}\")\n    lines.append(f\"  Beklenen Gol : {output['home']} {b['expected_goals']['home']:.2f} - \"\n                 f\"{output['away']} {b['expected_goals']['away']:.2f} (Toplam {sum(b['expected_goals'].values()):.2f})\")\n    lines.append(f\"  1-X-2        : 1 %{b['probabilities']['home_win']*100:.1f} | \"\n                 f\"X %{b['probabilities']['draw']*100:.1f} | 2 %{b['probabilities']['away_win']*100:.1f}\")\n    lines.append(f\"  2,5 Üst / KG : 2,5 Üst %{b['total_goals']['over_2_5']*100:.1f} | \"\n                 f\"KG Var %{b['both_teams_score']*100:.1f}\")\n    top3 = \", \".join(f\"{s['home']}-{s['away']} (%{s['probability']*100:.1f})\" for s in b[\"top_scores\"][:3])\n    lines.append(f\"  Olası Skorlar: {top3}\")\n\n    jt = output.get(\"joint\")\n    if jt and jt.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        jt_title = \"Ortak Model (Seçilmiş Karışım)\" if jt.get(\"selection_applied\") else \"Ham Ortak Hücum/Savunma\"\n        lines.append(f\"  Araştırma Modeli 1 ({jt_title}):\")\n        lines.append(f\"  Beklenen Gol : {output['home']} {jt['expected_goals']['home']:.2f} - \"\n                     f\"{output['away']} {jt['expected_goals']['away']:.2f}\")\n        lines.append(f\"  1-X-2        : 1 %{jt['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{jt['probabilities']['draw']*100:.1f} | 2 %{jt['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"  2,5 Üst / KG : 2,5 Üst %{jt['over_2_5']*100:.1f} | KG Var %{jt['btts']*100:.1f}\")\n        lines.append(f\"  {jt['scope_note']}\")\n    elif jt:\n        lines.append(f\"  Ortak model kullanılamıyor: {jt.get('reason', 'Veri yok')}\")\n\n    ad = output.get(\"adaptive\")\n    if ad and ad.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"  Araştırma Modeli 2 (Uyarlamalı Skor Karışımı):\")\n        lines.append(f\"  1-X-2        : 1 %{ad['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{ad['probabilities']['draw']*100:.1f} | 2 %{ad['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"  2,5 Üst / KG : 2,5 Üst %{ad['over_2_5']*100:.1f} | KG Var %{ad['btts']*100:.1f}\")\n    elif ad:\n        lines.append(f\"  Uyarlamalı model kullanılamıyor: {ad.get('reason', 'Veri yok')}\")\n\n    ens = output.get(\"ensemble\")\n    if ens and ens.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"  Topluluk Modeli (Ensemble: %50 Uyarlamalı + %50 Ortak):\")\n        lines.append(f\"  Beklenen Gol : {output['home']} {ens['expected_goals']['home']:.2f} - \"\n                     f\"{output['away']} {ens['expected_goals']['away']:.2f}\")\n        lines.append(f\"  1-X-2        : 1 %{ens['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{ens['probabilities']['draw']*100:.1f} | 2 %{ens['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"  2,5 Üst / KG : 2,5 Üst %{ens['over_2_5']*100:.1f} | KG Var %{ens['btts']*100:.1f}\")\n        top3 = \", \".join(f\"{s['home']}-{s['away']} (%{s['probability']*100:.1f})\" for s in ens[\"top_scores\"][:3])\n        lines.append(f\"  Olası Skorlar: {top3}\")\n\n    corners = output.get(\"corners\", {})\n    if corners:\n        lines.append(\"\")\n        lines.append(\"[2] KORNER İSTATİSTİKİ BEKLENTİSİ\")\n        lines.append(f\"  {corners['summary_text']}\")\n        lines.append(f\"  Detay        : {output['home']} ~{corners['expected_corners']['home']:.1f} | \"\n                     f\"{output['away']} ~{corners['expected_corners']['away']:.1f}\")\n        lines.append(f\"  Barajlar     : 8,5 Üst %{corners['total_corners']['over_8_5']*100:.1f} | \"\n                     f\"9,5 Üst %{corners['total_corners']['over_9_5']*100:.1f} | \"\n                     f\"10,5 Üst %{corners['total_corners']['over_10_5']*100:.1f}\")\n        lines.append(f\"  Not          : {corners['scope_note']}\")\n\n    cards = b.get(\"yellow_cards\", {})\n    if cards.get(\"status\") == \"research_model\":\n        lines.append(\"\")\n        lines.append(\"[3] SARI KART ARAŞTIRMA MODELİ\")\n        ey = cards[\"expected_yellow\"]\n        lines.append(f\"  Beklenen Kart: {ey['home']:.2f} + {ey['away']:.2f} = {ey['total']:.2f}; \"\n                     f\"4,5 Üst %{cards['total_yellow']['over_4_5']*100:.1f}\")\n\n    news = b.get(\"team_news\")\n    if news and news.get(\"status\") == \"provided\":\n        lines.append(\"\")\n        lines.append(\"[4] KADRO VE EKSİK OYUNCU HABERLERİ\")\n        for entry in news.get(\"entries\", []):\n            lines.append(f\"  • {entry['team']} - {entry['player']}: {entry['status']} ({entry.get('source_url', '')})\")\n        scenario = news.get(\"scenario\")\n        if scenario:\n            lines.append(f\"  Senaryo Beklenen Gol: Ev {scenario['expected_goals']['home']:.2f} - Dep {scenario['expected_goals']['away']:.2f}\")\n\n    if output.get(\"archived_path\"):\n        lines.append(\"\")\n        lines.append(f\"[KAYIT] Maç öncesi tahmin arşive eklendi ({output.get('archived_model')}): {output['archived_path']}\")\n\n    return \"\\n\".join(lines)\n\n\ndef format_markdown_output(output: dict) -> str:\n    lines = []\n    lines.append(f\"# {output['league']} — {output['home']} vs {output['away']}\")\n    lines.append(f\"**Tarih:** {output['date']}\")\n    lines.append(\"\")\n    lines.append(\"## 1. Skor ve Maç Sonucu Dağılımı\")\n    b = output[\"baseline\"]\n    lines.append(f\"- **Beklenen Gol:** {output['home']} **{b['expected_goals']['home']:.2f}** — \"\n                 f\"{output['away']} **{b['expected_goals']['away']:.2f}**\")\n    lines.append(f\"- **1-X-2 Olasılıkları:** Ev: **%{b['probabilities']['home_win']*100:.1f}** | \"\n                 f\"Beraberlik: **%{b['probabilities']['draw']*100:.1f}** | \"\n                 f\"Dep: **%{b['probabilities']['away_win']*100:.1f}**\")\n    lines.append(f\"- **Toplam Gol & KG:** 2,5 Üst **%{b['total_goals']['over_2_5']*100:.1f}** | \"\n                 f\"KG Var **%{b['both_teams_score']*100:.1f}**\")\n    top_scores = \", \".join(f\"`{s['home']}-{s['away']}` (%{s['probability']*100:.1f})\" for s in b[\"top_scores\"][:5])\n    lines.append(f\"- **Öne Çıkan Skorlar:** {top_scores}\")\n\n    jt = output.get(\"joint\")\n    if jt and jt.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        jt_title = \"Ortak Hücum/Savunma Modeli (Seçilmiş Karışım)\" if jt.get(\"selection_applied\") else \"Ham Ortak Hücum/Savunma Araştırma Modeli\"\n        lines.append(f\"### {jt_title}\")\n        lines.append(f\"- Beklenen Gol: Ev {jt['expected_goals']['home']:.2f} — Dep {jt['expected_goals']['away']:.2f}\")\n        lines.append(f\"- 1-X-2: Ev %{jt['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{jt['probabilities']['draw']*100:.1f} | Dep %{jt['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"- 2,5 Üst: %{jt['over_2_5']*100:.1f} | KG Var: %{jt['btts']*100:.1f}\")\n        lines.append(jt[\"scope_note\"])\n    elif jt:\n        lines.append(f\"Ortak model kullanılamıyor: {jt.get('reason', 'Veri yok')}\")\n\n    ad = output.get(\"adaptive\")\n    if ad and ad.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"### Uyarlamalı Araştırma Modeli Karşılaştırması\")\n        lines.append(f\"- 1-X-2: Ev %{ad['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{ad['probabilities']['draw']*100:.1f} | Dep %{ad['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"- 2,5 Üst: %{ad['over_2_5']*100:.1f} | KG Var: %{ad['btts']*100:.1f}\")\n    elif ad:\n        lines.append(f\"Uyarlamalı model kullanılamıyor: {ad.get('reason', 'Veri yok')}\")\n\n    ens = output.get(\"ensemble\")\n    if ens and ens.get(\"status\") == \"ready\":\n        lines.append(\"\")\n        lines.append(\"### Harmanlanmış Topluluk Modeli (Ensemble: %50 Uyarlamalı + %50 Ortak)\")\n        lines.append(f\"- Beklenen Gol: Ev {ens['expected_goals']['home']:.2f} — Dep {ens['expected_goals']['away']:.2f}\")\n        lines.append(f\"- 1-X-2: Ev %{ens['probabilities']['home_win']*100:.1f} | \"\n                     f\"X %{ens['probabilities']['draw']*100:.1f} | Dep %{ens['probabilities']['away_win']*100:.1f}\")\n        lines.append(f\"- 2,5 Üst: %{ens['over_2_5']*100:.1f} | KG Var: %{ens['btts']*100:.1f}\")\n        top3 = \", \".join(f\"{s['home']}-{s['away']} (%{s['probability']*100:.1f})\" for s in ens[\"top_scores\"][:3])\n        lines.append(f\"- En olası skorlar: {top3}\")\n    elif ens:\n        lines.append(f\"Topluluk modeli kullanılamıyor: {ens.get('reason', 'Veri yok')}\")\n\n    corners = output.get(\"corners\", {})\n    if corners:\n        exp = corners[\"expected_corners\"]\n        lines.append(\"\")\n        lines.append(\"## 2. Korner İstatistiki Beklentisi\")\n        lines.append(f\"- **Beklenen Toplam Korner:** **~{exp['rounded_estimate']}** \"\n                     f\"({output['home']} ~{exp['home']:.1f} + {output['away']} ~{exp['away']:.1f} = {exp['total']:.1f})\")\n        lines.append(f\"- **Baraj Olasılıkları:** 8,5 Üst: **%{corners['total_corners']['over_8_5']*100:.1f}** | \"\n                     f\"9,5 Üst: **%{corners['total_corners']['over_9_5']*100:.1f}** | \"\n                     f\"10,5 Üst: **%{corners['total_corners']['over_10_5']*100:.1f}**\")\n        lines.append(f\"> [!NOTE]\\n> {corners['scope_note']}\")\n\n    cards = b.get(\"yellow_cards\", {})\n    if cards.get(\"status\") == \"research_model\":\n        lines.append(\"\")\n        lines.append(\"## 3. Sarı Kart Beklentisi\")\n        ey = cards[\"expected_yellow\"]\n        lines.append(f\"- Toplam beklenen sarı kart: **{ey['total']:.2f}** (4,5 Üst: %{cards['total_yellow']['over_4_5']*100:.1f})\")\n\n    news = b.get(\"team_news\")\n    if news and news.get(\"status\") == \"provided\":\n        lines.append(\"\")\n        lines.append(\"## 4. Kadro ve Eksik Oyuncu Haberleri\")\n        for entry in news.get(\"entries\", []):\n            lines.append(f\"- **{entry['team']}** — {entry['player']}: `{entry['status']}` ([Kaynak]({entry.get('source_url', '')}))\")\n        scenario = news.get(\"scenario\")\n        if scenario:\n            lines.append(f\"- **Senaryo Beklenen Gol:** Ev **{scenario['expected_goals']['home']:.2f}** — Dep **{scenario['expected_goals']['away']:.2f}**\")\n\n    if output.get(\"archived_path\"):\n        lines.append(\"\")\n        lines.append(f\"**Arşiv Kaydı ({output.get('archived_model')}):** `{output['archived_path']}`\")\n\n    return \"\\n\".join(lines)\n\n\ndef main() -> None:\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument(\"--league\", choices=tuple(SLUGS), required=True)\n    parser.add_argument(\"--home\", required=True)\n    parser.add_argument(\"--away\", required=True)\n    parser.add_argument(\"--date\", type=date.fromisoformat, required=True)\n    parser.add_argument(\"--model\", choices=(\"baseline\", \"adaptive\", \"joint\", \"ensemble\", \"all\"), default=\"all\")\n    parser.add_argument(\"--format\", choices=(\"text\", \"json\", \"markdown\"), default=\"text\")\n    parser.add_argument(\"--team-news\", type=Path, default=None, help=\"Verified pre-match HTTPS team news JSON file\")\n    parser.add_argument(\"--archive\", action=\"store_true\", help=\"Archive pre-match forecast\")\n    parser.add_argument(\"--archive-model\", choices=(\"baseline\", \"adaptive\", \"joint\", \"ensemble\"), default=None)\n    args = parser.parse_args()\n\n    if args.archive and args.archive_model and args.model != \"all\" and args.archive_model != args.model:\n        parser.error(\"--archive-model must be included in --model\")\n    try:\n        generation = generation_token(ROOT)\n        baseline = run_baseline(args.league, args.home, args.away, args.date, team_news=args.team_news)\n    except (ValueError, OSError) as error:\n        parser.error(str(error))\n    adaptive = None\n    joint = None\n    ensemble = None\n\n    candidates = {}\n    for selected, runner in ((\"adaptive\", run_adaptive), (\"joint\", run_joint)):\n        if args.model in (selected, \"ensemble\", \"all\"):\n            try:\n                candidates[selected] = runner(args.league, args.home, args.away, args.date, baseline)\n            except (ValueError, OSError, KeyError, TypeError) as error:\n                candidates[selected] = {\"status\": \"unavailable\", \"reason\": str(error)}\n            candidate = candidates[selected]\n            if args.model == selected and (not candidate or candidate.get(\"status\") != \"ready\"):\n                parser.error(f\"Requested {selected} model is unavailable: \" + (candidate or {}).get(\"reason\", \"No artifact\"))\n    adaptive, joint = candidates.get(\"adaptive\"), candidates.get(\"joint\")\n\n    if args.model in (\"ensemble\", \"all\"):\n        try:\n            ensemble = run_ensemble(args.league, args.home, args.away, args.date, baseline, adaptive=adaptive, joint=joint)\n        except (ValueError, OSError, KeyError, TypeError) as error:\n            ensemble = {\"status\": \"unavailable\", \"reason\": str(error)}\n        if args.model == \"ensemble\" and (not ensemble or ensemble.get(\"status\") != \"ready\"):\n            parser.error(\"Requested ensemble model is unavailable: \" + (ensemble or {}).get(\"reason\", \"No artifact\"))\n\n    if \"corners\" in baseline and baseline[\"corners\"]:\n        corners = baseline[\"corners\"]\n    elif \"expected_goals\" in baseline:\n        corners = calculate_corner_expectation(\n            args.league, args.home, args.away,\n            baseline[\"expected_goals\"][\"home\"], baseline[\"expected_goals\"][\"away\"]\n        )\n    else:\n        corners = calculate_corner_expectation(args.league, args.home, args.away, 1.35, 1.35)\n\n    output = {\n        \"league\": args.league,\n        \"home\": args.home,\n        \"away\": args.away,\n        \"date\": str(args.date),\n        \"baseline\": baseline,\n        \"adaptive\": adaptive,\n        \"joint\": joint,\n        \"ensemble\": ensemble,\n        \"corners\": corners,\n        \"archived_path\": None,\n        \"archived_model\": None,\n    }\n\n    if args.archive:\n        # Select archive model: if explicitly requested use it; else if model is baseline use baseline;\n        # otherwise prefer ensemble or adaptive if ready, fallback to baseline.\n        target_model = args.archive_model\n        if target_model is None:\n            if args.model == \"baseline\":\n                target_model = \"baseline\"\n            elif args.model == \"joint\":\n                target_model = \"joint\"\n            elif args.model == \"adaptive\":\n                target_model = \"adaptive\"\n            elif args.model == \"ensemble\":\n                target_model = \"ensemble\"\n            elif ensemble and ensemble.get(\"status\") == \"ready\":\n                target_model = \"ensemble\"\n            elif adaptive and adaptive.get(\"status\") == \"ready\":\n                target_model = \"adaptive\"\n            else:\n                target_model = \"baseline\"\n\n        target_candidate = {\"joint\": joint, \"adaptive\": adaptive, \"ensemble\": ensemble}.get(target_model)\n        try:\n            path = archive_forecast(baseline, target_candidate,\n                                    target_model, corners, generation, ROOT / \"data/prematch_forecasts\")\n        except (ValueError, KeyError, OSError, TypeError) as error:\n            parser.error(str(error))\n        output[\"archived_path\"] = str(path)\n        output[\"archived_model\"] = target_model\n\n    try:\n        verify_generation(ROOT, generation)\n    except ValueError as error:\n        parser.error(str(error))\n    sys.stdout.reconfigure(encoding=\"utf-8\")\n    if args.format == \"json\":\n        clean_out = {}\n        for k, v in output.items():\n            if k in (\"adaptive\", \"joint\", \"ensemble\") and v and isinstance(v, dict):\n                clean_out[k] = {vk: vv for vk, vv in v.items() if vk not in (\"raw_scores\", \"artifact\", \"joint_artifact\", \"fixture\", \"exact_probabilities\")}\n            elif k == \"baseline\" and v and isinstance(v, dict):\n                clean_out[k] = {vk: vv for vk, vv in v.items() if vk not in (\"score_distribution\", \"model_provenance\")}\n            else:\n                clean_out[k] = v\n        print(json.dumps(clean_out, ensure_ascii=False, indent=2))\n    elif args.format == \"markdown\":\n        print(format_markdown_output(output))\n    else:\n        print(format_text_output(output))\n\n\nif __name__ == \"__main__\":\n    main()\n",
+  "probabilities": {
+    "home_win": 0.30876931590990325,
+    "draw": 0.26805098732887145,
+    "away_win": 0.4231796967612253
+  },
+  "over_2_5": 0.47953787780370877,
+  "btts": 0.5264421429289858,
+  "scores": [
+    [
+      0,
+      0,
+      0.07688375322010597
+    ],
+    [
+      0,
+      1,
+      0.10368613292183901
+    ],
+    [
+      0,
+      2,
+      0.07501488414424695
+    ],
+    [
+      0,
+      3,
+      0.03576831652979579
+    ],
+    [
+      0,
+      4,
+      0.01279118619561765
+    ],
+    [
+      0,
+      5,
+      0.0036594273404992887
+    ],
+    [
+      0,
+      6,
+      0.0008724372297974534
+    ],
+    [
+      0,
+      7,
+      0.0001782823959943426
+    ],
+    [
+      0,
+      8,
+      3.1877979505476816e-05
+    ],
+    [
+      0,
+      9,
+      5.066646325324348e-06
+    ],
+    [
+      0,
+      10,
+      7.24757806038522e-07
+    ],
+    [
+      0,
+      11,
+      9.424808365901149e-08
+    ],
+    [
+      0,
+      12,
+      1.1234754699347047e-08
+    ],
+    [
+      1,
+      0,
+      0.08624588518258317
+    ],
+    [
+      1,
+      1,
+      0.12755685416591755
+    ],
+    [
+      1,
+      2,
+      0.08757420167895413
+    ],
+    [
+      1,
+      3,
+      0.041756803349502145
+    ],
+    [
+      1,
+      4,
+      0.01493274211360604
+    ],
+    [
+      1,
+      5,
+      0.004272104551013176
+    ],
+    [
+      1,
+      6,
+      0.0010185044579632233
+    ],
+    [
+      1,
+      7,
+      0.000208131208635788
+    ],
+    [
+      1,
+      8,
+      3.7215129213050905e-05
+    ],
+    [
+      1,
+      9,
+      5.914926246858907e-06
+    ],
+    [
+      1,
+      10,
+      8.460999040186014e-07
+    ],
+    [
+      1,
+      11,
+      1.100275069456627e-07
+    ],
+    [
+      1,
+      12,
+      1.3115726099933616e-08
+    ],
+    [
+      2,
+      0,
+      0.051074612561598606
+    ],
+    [
+      2,
+      1,
+      0.0730596172845006
+    ],
+    [
+      2,
+      2,
+      0.05273309037971957
+    ],
+    [
+      2,
+      3,
+      0.024373954313959834
+    ],
+    [
+      2,
+      4,
+      0.008716423309820174
+    ],
+    [
+      2,
+      5,
+      0.0024936794198374985
+    ],
+    [
+      2,
+      6,
+      0.0005945134477650576
+    ],
+    [
+      2,
+      7,
+      0.00012148871953002173
+    ],
+    [
+      2,
+      8,
+      2.172292384632047e-05
+    ],
+    [
+      2,
+      9,
+      3.452614437572836e-06
+    ],
+    [
+      2,
+      10,
+      4.938788113875357e-07
+    ],
+    [
+      2,
+      11,
+      6.422439488784419e-08
+    ],
+    [
+      2,
+      12,
+      7.655808948747126e-09
+    ],
+    [
+      3,
+      0,
+      0.019875248635293257
+    ],
+    [
+      3,
+      1,
+      0.02843052518465093
+    ],
+    [
+      3,
+      2,
+      0.020334205048377373
+    ],
+    [
+      3,
+      3,
+      0.009784570578301448
+    ],
+    [
+      3,
+      4,
+      0.003391921579125129
+    ],
+    [
+      3,
+      5,
+      0.0009703940176973285
+    ],
+    [
+      3,
+      6,
+      0.000231349823302235
+    ],
+    [
+      3,
+      7,
+      4.727629610759035e-05
+    ],
+    [
+      3,
+      8,
+      8.453290017823422e-06
+    ],
+    [
+      3,
+      9,
+      1.3435553780423134e-06
+    ],
+    [
+      3,
+      10,
+      1.921887152876944e-07
+    ],
+    [
+      3,
+      11,
+      2.4992373956976473e-08
+    ],
+    [
+      3,
+      12,
+      2.9791925719874644e-09
+    ],
+    [
+      4,
+      0,
+      0.0058007122595150305
+    ],
+    [
+      4,
+      1,
+      0.008297621781204054
+    ],
+    [
+      4,
+      2,
+      0.005934661481525393
+    ],
+    [
+      4,
+      3,
+      0.0028297430941865522
+    ],
+    [
+      4,
+      4,
+      0.0010212283056181826
+    ],
+    [
+      4,
+      5,
+      0.00028321539912820734
+    ],
+    [
+      4,
+      6,
+      6.752085374584345e-05
+    ],
+    [
+      4,
+      7,
+      1.3797874705767963e-05
+    ],
+    [
+      4,
+      8,
+      2.467144131850044e-06
+    ],
+    [
+      4,
+      9,
+      3.9212481291469413e-07
+    ],
+    [
+      4,
+      10,
+      5.6091446067754985e-08
+    ],
+    [
+      4,
+      11,
+      7.294176423493004e-09
+    ],
+    [
+      4,
+      12,
+      8.694954811833886e-10
+    ],
+    [
+      5,
+      0,
+      0.0013543785372500884
+    ],
+    [
+      5,
+      1,
+      0.001937369127773489
+    ],
+    [
+      5,
+      2,
+      0.001385653653693694
+    ],
+    [
+      5,
+      3,
+      0.0006607021933231253
+    ],
+    [
+      5,
+      4,
+      0.00023627516177925393
+    ],
+    [
+      5,
+      5,
+      6.821562950197111e-05
+    ],
+    [
+      5,
+      6,
+      1.5765097636099295e-05
+    ],
+    [
+      5,
+      7,
+      3.2215949568097323e-06
+    ],
+    [
+      5,
+      8,
+      5.760408224005865e-07
+    ],
+    [
+      5,
+      9,
+      9.155521025262328e-08
+    ],
+    [
+      5,
+      10,
+      1.3096503891030724e-08
+    ],
+    [
+      5,
+      11,
+      1.7030798207047214e-09
+    ],
+    [
+      5,
+      12,
+      2.030140378052773e-10
+    ],
+    [
+      6,
+      0,
+      0.00026352241186054114
+    ],
+    [
+      6,
+      1,
+      0.00037695531284157567
+    ],
+    [
+      6,
+      2,
+      0.000269607633893941
+    ],
+    [
+      6,
+      3,
+      0.00012855330376068252
+    ],
+    [
+      6,
+      4,
+      4.5972229168093654e-05
+    ],
+    [
+      6,
+      5,
+      1.315218383569917e-05
+    ],
+    [
+      6,
+      6,
+      3.1643349394045558e-06
+    ],
+    [
+      6,
+      7,
+      6.268280615107637e-07
+    ],
+    [
+      6,
+      8,
+      1.1208067956935003e-07
+    ],
+    [
+      6,
+      9,
+      1.781396349735212e-08
+    ],
+    [
+      6,
+      10,
+      2.548196237155893e-09
+    ],
+    [
+      6,
+      11,
+      3.3136947286123044e-10
+    ],
+    [
+      6,
+      12,
+      3.950058821266976e-11
+    ],
+    [
+      7,
+      0,
+      4.394892542510623e-05
+    ],
+    [
+      7,
+      1,
+      6.286668680552042e-05
+    ],
+    [
+      7,
+      2,
+      4.496378775674972e-05
+    ],
+    [
+      7,
+      3,
+      2.1439465130272063e-05
+    ],
+    [
+      7,
+      4,
+      7.667014190822125e-06
+    ],
+    [
+      7,
+      5,
+      2.1934542208058076e-06
+    ],
+    [
+      7,
+      6,
+      5.229373194293983e-07
+    ],
+    [
+      7,
+      7,
+      1.0784187314945026e-07
+    ],
+    [
+      7,
+      8,
+      1.8692244781803954e-08
+    ],
+    [
+      7,
+      9,
+      2.9709220849307278e-09
+    ],
+    [
+      7,
+      10,
+      4.2497518751675364e-10
+    ],
+    [
+      7,
+      11,
+      5.5264112635103116e-11
+    ],
+    [
+      7,
+      12,
+      6.5877068798427946e-12
+    ],
+    [
+      8,
+      0,
+      6.413380662147484e-06
+    ],
+    [
+      8,
+      1,
+      9.174012550975413e-06
+    ],
+    [
+      8,
+      2,
+      6.5614775357239685e-06
+    ],
+    [
+      8,
+      3,
+      3.1286191810897906e-06
+    ],
+    [
+      8,
+      4,
+      1.1188323735382913e-06
+    ],
+    [
+      8,
+      5,
+      3.2008648099927335e-07
+    ],
+    [
+      8,
+      6,
+      7.631121943263391e-08
+    ],
+    [
+      8,
+      7,
+      1.5594184403224704e-08
+    ],
+    [
+      8,
+      8,
+      2.813898998166932e-09
+    ],
+    [
+      8,
+      9,
+      4.3354084460406486e-10
+    ],
+    [
+      8,
+      10,
+      6.201579727261012e-11
+    ],
+    [
+      8,
+      11,
+      8.06458378348062e-12
+    ],
+    [
+      8,
+      12,
+      9.61331170271215e-13
+    ],
+    [
+      9,
+      0,
+      8.31904076930789e-07
+    ],
+    [
+      9,
+      1,
+      1.1899961728476565e-06
+    ],
+    [
+      9,
+      2,
+      8.511142874888705e-07
+    ],
+    [
+      9,
+      3,
+      4.0582513170845533e-07
+    ],
+    [
+      9,
+      4,
+      1.4512801624923286e-07
+    ],
+    [
+      9,
+      5,
+      4.151963878978022e-08
+    ],
+    [
+      9,
+      6,
+      9.898619449841152e-09
+    ],
+    [
+      9,
+      7,
+      2.022781160959385e-09
+    ],
+    [
+      9,
+      8,
+      3.6168560576880553e-10
+    ],
+    [
+      9,
+      9,
+      5.801289548621919e-11
+    ],
+    [
+      9,
+      10,
+      8.044305695075123e-12
+    ],
+    [
+      9,
+      11,
+      1.0460879342192353e-12
+    ],
+    [
+      9,
+      12,
+      1.246979342033135e-13
+    ],
+    [
+      10,
+      0,
+      9.711850686937076e-08
+    ],
+    [
+      10,
+      1,
+      1.389230497746978e-07
+    ],
+    [
+      10,
+      2,
+      9.936115360928125e-08
+    ],
+    [
+      10,
+      3,
+      4.7377013690089073e-08
+    ],
+    [
+      10,
+      4,
+      1.694259787142729e-08
+    ],
+    [
+      10,
+      5,
+      4.8471036948104e-09
+    ],
+    [
+      10,
+      6,
+      1.1555889286940761e-09
+    ],
+    [
+      10,
+      7,
+      2.3614439635954745e-10
+    ],
+    [
+      10,
+      8,
+      4.22240579923647e-11
+    ],
+    [
+      10,
+      9,
+      6.711039143197315e-12
+    ],
+    [
+      10,
+      10,
+      9.68780967745739e-13
+    ],
+    [
+      10,
+      11,
+      1.2212285171177123e-13
+    ],
+    [
+      10,
+      12,
+      1.4557540364750954e-14
+    ],
+    [
+      11,
+      0,
+      1.030713717000804e-08
+    ],
+    [
+      11,
+      1,
+      1.4743831801591026e-08
+    ],
+    [
+      11,
+      2,
+      1.0545148114752282e-08
+    ],
+    [
+      11,
+      3,
+      5.028098089130568e-09
+    ],
+    [
+      11,
+      4,
+      1.798109195726959e-09
+    ],
+    [
+      11,
+      5,
+      5.144206214667402e-10
+    ],
+    [
+      11,
+      6,
+      1.2264205849265294e-10
+    ],
+    [
+      11,
+      7,
+      2.5061883297695452e-11
+    ],
+    [
+      11,
+      8,
+      4.48121755194461e-12
+    ],
+    [
+      11,
+      9,
+      7.122391316751526e-13
+    ],
+    [
+      11,
+      10,
+      1.0188215977649088e-13
+    ],
+    [
+      11,
+      11,
+      1.3370304066891466e-14
+    ],
+    [
+      11,
+      12,
+      1.5449842695711655e-15
+    ],
+    [
+      12,
+      0,
+      1.0027335680956721e-09
+    ],
+    [
+      12,
+      1,
+      1.4343590102624271e-09
+    ],
+    [
+      12,
+      2,
+      1.025888548953371e-09
+    ],
+    [
+      12,
+      3,
+      4.891603414689969e-10
+    ],
+    [
+      12,
+      4,
+      1.7492970355565038e-10
+    ],
+    [
+      12,
+      5,
+      5.0045596246288725e-11
+    ],
+    [
+      12,
+      6,
+      1.1931277025086884e-11
+    ],
+    [
+      12,
+      7,
+      2.438154382520542e-12
+    ],
+    [
+      12,
+      8,
+      4.3595687057989e-13
+    ],
+    [
+      12,
+      9,
+      6.929044157092862e-14
+    ],
+    [
+      12,
+      10,
+      9.911642768783909e-15
+    ],
+    [
+      12,
+      11,
+      1.2889179379475776e-15
+    ],
+    [
+      12,
+      12,
+      1.550528838413241e-16
+    ]
+  ],
+  "corners": {
+    "status": "statistical_context",
+    "method": "calibrated_negative_binomial_goal_scaling_v1",
+    "validated": true,
+    "is_bet_eligible": true,
+    "veto_reason": "ELIGIBLE: Team-level corner event data verified.",
+    "team_capabilities": {
+      "home": {
+        "team": "Tottenham Hotspur",
+        "matches_analyzed": 38,
+        "avg_corners_for": 6.5,
+        "avg_corners_against": 4.24,
+        "avg_home_for": 7.58,
+        "avg_home_against": 3.74,
+        "avg_away_for": 5.42,
+        "avg_away_against": 4.74,
+        "attack_factor": 1.3,
+        "defense_vulnerability_factor": 0.847,
+        "is_statistically_sound": true
+      },
+      "away": {
+        "team": "Brighton & Hove Albion",
+        "matches_analyzed": 38,
+        "avg_corners_for": 4.29,
+        "avg_corners_against": 6.03,
+        "avg_home_for": 4.74,
+        "avg_home_against": 5.16,
+        "avg_away_for": 3.84,
+        "avg_away_against": 6.89,
+        "attack_factor": 0.858,
+        "defense_vulnerability_factor": 1.205,
+        "is_statistically_sound": true
+      }
+    },
+    "baseline_basis": "empirically_calibrated_wyscout",
+    "baseline_parameters": {
+      "home": 5.88,
+      "away": 4.59,
+      "avg_goals": 1.33,
+      "dispersion_r": 65.0,
+      "elasticity_alpha": 0.25
+    },
+    "observed_corner_matches": 208,
+    "league": "Premier League",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "expected_corners": {
+      "home": 8.91,
+      "away": 3.4,
+      "total": 12.31,
+      "rounded_estimate": 12
+    },
+    "total_corners": {
+      "over_7_5": 0.9044,
+      "over_8_5": 0.8416,
+      "over_9_5": 0.7604,
+      "over_10_5": 0.6648,
+      "over_11_5": 0.5609
+    },
+    "distribution": {
+      "family": "negative_binomial",
+      "dispersion_r": 65.0,
+      "elasticity_alpha": 0.25
+    },
+    "environmental_context": {
+      "weather": "normal",
+      "pitch_type": "natural_grass",
+      "weather_factor": 1.0,
+      "pitch_factor": 1.0,
+      "env_multiplier": 1.0,
+      "scandinavian_safety_brake": false
+    },
+    "summary_text": "Korner (kalibre bağlam): beklenen 8.9 + 3.4 = 12.3 (~12 korner); 9,5 üst %76.0.",
+    "scope_note": "Wyscout eğitim verisiyle (Premier League için test öncesi 208 gözlem) kalibre edilmiş betimleyici negatif binom modelidir. Bahis avantajı iddiası taşımaz; maç bağlamı ve istatistiki referans sunar."
+  },
+  "pending_prior_fixtures": 0,
+  "research_only": true,
+  "note": "Archived via unified forecast workflow before kickoff.",
+  "ensemble_weights": {
+    "adaptive": 0.5,
+    "joint": 0.5
+  },
+  "scope_note": "Doğrulanmış uyarlamalı skor karışımı (%50) ve ortak Poisson-Laplace (%50) modellerinin harmanlanmış topluluk tahminidir.",
+  "generated_at": "2026-12-29T14:47:38.292454+03:00"
+}

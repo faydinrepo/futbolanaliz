@@ -1,10 +1,10 @@
 {
   "model": "daily_shrunk_score_mixture_v1",
   "league": "Bundesliga",
-  "as_of": "2026-10-28",
+  "as_of": "2026-12-28",
   "source": {
     "path": "data/matches_curated.csv",
-    "sha256": "4be8ef163400eeb64c9a857129674525f8779098d734cb901d1395a06af461b9"
+    "sha256": "a3c97d53c39c842d89508f623ead64c34177646a265cf8d9d0690aec2def5442"
   },
   "code_sha256": {
     "adaptive_score_model.py": "d76b79a7e658653c25a6d0e9ac41bc9b87fb1133137e8f61808ae257c36e1778",
@@ -5822,143 +5822,143 @@
       },
       "development_through": "2026-05-16",
       "test_from": "2026-08-28",
-      "test_through": "2026-10-25",
+      "test_through": "2026-12-20",
       "baseline": {
-        "matches": 63,
-        "log_loss": 0.97989734205445,
-        "raw_log_loss": 0.9796130505295988,
-        "reference_log_loss": 1.041581265230369,
-        "brier": 0.5856529881738393,
-        "reference_brier": 0.6277548135336809,
-        "score_log_loss": 3.327965470752417,
-        "over_2_5_brier": 0.20343900012572896,
-        "btts_brier": 0.23683027345466587,
-        "favorite_correct": 0.5079365079365079,
-        "calibration_delta_log_loss": 0.00028429152485122817
+        "matches": 126,
+        "log_loss": 0.9866113015218835,
+        "raw_log_loss": 0.9857909760986392,
+        "reference_log_loss": 1.045149846242724,
+        "brier": 0.5884708206303096,
+        "reference_brier": 0.6300894194564632,
+        "score_log_loss": 3.331369050773842,
+        "over_2_5_brier": 0.21942997481477594,
+        "btts_brier": 0.2301136487260034,
+        "favorite_correct": 0.5317460317460317,
+        "calibration_delta_log_loss": 0.0008203254232443118
       },
       "fixed": {
-        "matches": 63,
-        "log_loss": 0.9800743178140071,
-        "raw_log_loss": 0.9796130505295988,
-        "reference_log_loss": 1.041581265230369,
-        "brier": 0.5859231026172452,
-        "reference_brier": 0.6277548135336809,
-        "score_log_loss": 3.326439040584678,
-        "over_2_5_brier": 0.20344097677424455,
-        "btts_brier": 0.23718567143675823,
-        "favorite_correct": 0.5079365079365079,
-        "calibration_delta_log_loss": 0.0004612672844083018
+        "matches": 126,
+        "log_loss": 0.9863430646161734,
+        "raw_log_loss": 0.9857909760986392,
+        "reference_log_loss": 1.045149846242724,
+        "brier": 0.5885821837255154,
+        "reference_brier": 0.6300894194564632,
+        "score_log_loss": 3.3296639000496993,
+        "over_2_5_brier": 0.21943980316914571,
+        "btts_brier": 0.22988529769963562,
+        "favorite_correct": 0.5317460317460317,
+        "calibration_delta_log_loss": 0.0005520885175342216
       },
       "adaptive": {
-        "matches": 63,
-        "log_loss": 0.979943335442121,
-        "raw_log_loss": 0.9796130505295988,
-        "reference_log_loss": 1.041581265230369,
-        "brier": 0.5857266811907842,
-        "reference_brier": 0.6277548135336809,
-        "score_log_loss": 3.3281201823172855,
-        "over_2_5_brier": 0.20344032294963227,
-        "btts_brier": 0.2368715748210754,
-        "favorite_correct": 0.5079365079365079,
-        "calibration_delta_log_loss": 0.00033028491252222084
+        "matches": 126,
+        "log_loss": 0.9865811196930385,
+        "raw_log_loss": 0.9857909760986392,
+        "reference_log_loss": 1.045149846242724,
+        "brier": 0.5885038600841116,
+        "reference_brier": 0.6300894194564632,
+        "score_log_loss": 3.3314078343840574,
+        "over_2_5_brier": 0.2194325059383447,
+        "btts_brier": 0.23006791835048904,
+        "favorite_correct": 0.5317460317460317,
+        "calibration_delta_log_loss": 0.0007901435943993756
       },
       "paired_intervals": {
         "baseline": {
           "log_loss": {
-            "mean_delta": 4.599338767099266e-05,
+            "mean_delta": -3.0181828844936184e-05,
             "ci_95": [
-              -0.00020237038857502264,
-              0.00028586395016824077
+              -0.00045888947870375115,
+              0.00012069269462627545
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           },
           "score_log_loss": {
-            "mean_delta": 0.00015471156486872547,
+            "mean_delta": 3.878361021491378e-05,
             "ci_95": [
-              -0.0009327051917501568,
-              0.0016541102422909602
+              -0.0004953926205373065,
+              0.0008879820792328129
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           },
           "over_2_5_brier": {
-            "mean_delta": 1.3228239032832047e-06,
+            "mean_delta": 2.531123568756892e-06,
             "ci_95": [
-              -2.5243845514024947e-06,
-              6.085765578137842e-06
+              -1.5001333604101612e-06,
+              5.1912049956096765e-06
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           },
           "btts_brier": {
-            "mean_delta": 4.130136640955215e-05,
+            "mean_delta": -4.573037551435627e-05,
             "ci_95": [
-              -6.351227767728223e-05,
-              0.00010213727479317956
+              -0.00011440912489852451,
+              7.389376698587008e-05
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           }
         },
         "fixed": {
           "log_loss": {
-            "mean_delta": -0.00013098237188608096,
+            "mean_delta": 0.00023805507686515404,
             "ci_95": [
-              -0.0020170662235011716,
-              0.0010896644069652078
+              -0.0005536731108445669,
+              0.0022018905165341472
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           },
           "score_log_loss": {
-            "mean_delta": 0.0016811417326076832,
+            "mean_delta": 0.0017439343343579822,
             "ci_95": [
-              -0.007180093922864827,
-              0.0072138446265014805
+              -0.003003060010058966,
+              0.004342485777543699
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           },
           "over_2_5_brier": {
-            "mean_delta": -6.538246123056175e-07,
+            "mean_delta": -7.297230801017762e-06,
             "ci_95": [
-              -1.7514550299204353e-05,
-              1.166641357182724e-05
+              -2.0005819355951054e-05,
+              9.172734684467198e-06
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           },
           "btts_brier": {
-            "mean_delta": -0.00031409661568280425,
+            "mean_delta": 0.0001826206508534145,
             "ci_95": [
-              -0.00048029785689483506,
-              0.00022656791218582094
+              -0.00035447337543728457,
+              0.0005684634196030906
             ],
             "method": "paired_moving_week_blocks",
             "block_weeks": 4,
-            "populated_weeks": 7,
+            "populated_weeks": 14,
             "repetitions": 1000,
             "seed": 20261028
           }
@@ -5970,82 +5970,82 @@
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 1,
-              "mean_probability": 0.06375386970280407,
+              "matches": 2,
+              "mean_probability": 0.0742024931820577,
               "observed_rate": 0.0,
-              "gap": -0.06375386970280407,
+              "gap": -0.0742024931820577,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 4,
-              "mean_probability": 0.1549215995045592,
-              "observed_rate": 0.0,
-              "gap": -0.1549215995045592,
+              "matches": 7,
+              "mean_probability": 0.14746086684254198,
+              "observed_rate": 0.14285714285714285,
+              "gap": -0.004603723985399127,
               "small_sample": true
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 7,
-              "mean_probability": 0.2624556467606345,
-              "observed_rate": 0.5714285714285714,
-              "gap": 0.3089729246679369,
+              "matches": 14,
+              "mean_probability": 0.24698682572511177,
+              "observed_rate": 0.35714285714285715,
+              "gap": 0.11015603141774538,
               "small_sample": true
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 13,
-              "mean_probability": 0.35926749170859185,
-              "observed_rate": 0.38461538461538464,
-              "gap": 0.02534789290679279,
+              "matches": 23,
+              "mean_probability": 0.363080884007501,
+              "observed_rate": 0.43478260869565216,
+              "gap": 0.07170172468815117,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 12,
-              "mean_probability": 0.46159711616318555,
-              "observed_rate": 0.3333333333333333,
-              "gap": -0.12826378282985224,
+              "matches": 26,
+              "mean_probability": 0.45659226865449287,
+              "observed_rate": 0.4230769230769231,
+              "gap": -0.0335153455775698,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 12,
-              "mean_probability": 0.5492376405116995,
-              "observed_rate": 0.5833333333333334,
-              "gap": 0.03409569282163383,
+              "matches": 25,
+              "mean_probability": 0.5461216822667267,
+              "observed_rate": 0.52,
+              "gap": -0.02612168226672673,
               "small_sample": true
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 8,
-              "mean_probability": 0.6495903381638392,
-              "observed_rate": 0.875,
-              "gap": 0.22540966183616085,
+              "matches": 18,
+              "mean_probability": 0.6517205034895953,
+              "observed_rate": 0.7777777777777778,
+              "gap": 0.12605727428818247,
               "small_sample": true
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 5,
-              "mean_probability": 0.7249959087201201,
-              "observed_rate": 0.8,
-              "gap": 0.07500409127987995,
+              "matches": 7,
+              "mean_probability": 0.7258743608364122,
+              "observed_rate": 0.8571428571428571,
+              "gap": 0.13126849630644488,
               "small_sample": true
             },
             {
               "lower": 0.8,
               "upper": 0.9,
-              "matches": 1,
-              "mean_probability": 0.8689355555492478,
-              "observed_rate": 1.0,
-              "gap": 0.13106444445075216,
+              "matches": 4,
+              "mean_probability": 0.8605904033414916,
+              "observed_rate": 0.75,
+              "gap": -0.11059040334149162,
               "small_sample": true
             },
             {
@@ -6058,37 +6058,37 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.46050415987010096,
-          "observed_rate": 0.5079365079365079,
-          "ece": 0.11799125796098693
+          "mean_probability": 0.4664142792881313,
+          "observed_rate": 0.5,
+          "ece": 0.06767197006604102
         },
         "draw": {
           "bins": [
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 2,
-              "mean_probability": 0.09215041000634933,
+              "matches": 4,
+              "mean_probability": 0.0857599473204418,
               "observed_rate": 0.5,
-              "gap": 0.4078495899936507,
+              "gap": 0.4142400526795582,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 18,
-              "mean_probability": 0.1701688616080481,
-              "observed_rate": 0.1111111111111111,
-              "gap": -0.059057750496936984,
-              "small_sample": true
+              "matches": 36,
+              "mean_probability": 0.16914780492578368,
+              "observed_rate": 0.16666666666666666,
+              "gap": -0.0024811382591170272,
+              "small_sample": false
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 43,
-              "mean_probability": 0.22798724559791012,
-              "observed_rate": 0.23255813953488372,
-              "gap": 0.004570893936973602,
+              "matches": 86,
+              "mean_probability": 0.2276763387178978,
+              "observed_rate": 0.22093023255813954,
+              "gap": -0.006746106159758264,
               "small_sample": false
             },
             {
@@ -6155,82 +6155,82 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.20715542682012222,
-          "observed_rate": 0.20634920634920634,
-          "ece": 0.03294106552733384
+          "mean_probability": 0.20644861822499358,
+          "observed_rate": 0.21428571428571427,
+          "ece": 0.01846385966496553
         },
         "away": {
           "bins": [
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 1,
-              "mean_probability": 0.04545325561334778,
+              "matches": 4,
+              "mean_probability": 0.0512387895507799,
               "observed_rate": 0.0,
-              "gap": -0.04545325561334778,
+              "gap": -0.0512387895507799,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 13,
-              "mean_probability": 0.14858560780622335,
+              "matches": 26,
+              "mean_probability": 0.15453786637013078,
               "observed_rate": 0.07692307692307693,
-              "gap": -0.07166253088314642,
+              "gap": -0.07761478944705386,
               "small_sample": true
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 18,
-              "mean_probability": 0.24937944640700366,
-              "observed_rate": 0.2777777777777778,
-              "gap": 0.028398331370774132,
-              "small_sample": true
+              "matches": 36,
+              "mean_probability": 0.2534363232891097,
+              "observed_rate": 0.3055555555555556,
+              "gap": 0.05211923226644588,
+              "small_sample": false
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 12,
-              "mean_probability": 0.3518718299317785,
-              "observed_rate": 0.4166666666666667,
-              "gap": 0.06479483673488817,
+              "matches": 27,
+              "mean_probability": 0.3534272642158755,
+              "observed_rate": 0.3333333333333333,
+              "gap": -0.020093930882542188,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 9,
-              "mean_probability": 0.4442650271182117,
-              "observed_rate": 0.4444444444444444,
-              "gap": 0.00017941732623272255,
+              "matches": 12,
+              "mean_probability": 0.4441019173921162,
+              "observed_rate": 0.3333333333333333,
+              "gap": -0.11076858405878287,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 6,
-              "mean_probability": 0.5468017118473193,
-              "observed_rate": 0.16666666666666666,
-              "gap": -0.38013504518065266,
+              "matches": 13,
+              "mean_probability": 0.5494916748546687,
+              "observed_rate": 0.46153846153846156,
+              "gap": -0.08795321331620709,
               "small_sample": true
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 2,
-              "mean_probability": 0.6843160039386291,
+              "matches": 4,
+              "mean_probability": 0.684892352875671,
               "observed_rate": 1.0,
-              "gap": 0.3156839960613709,
+              "gap": 0.31510764712432904,
               "small_sample": true
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 1,
-              "mean_probability": 0.7637038647673027,
+              "matches": 3,
+              "mean_probability": 0.7601169216141613,
               "observed_rate": 0.0,
-              "gap": -0.7637038647673027,
+              "gap": -0.7601169216141613,
               "small_sample": true
             },
             {
@@ -6252,9 +6252,9 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.33234041330977687,
+          "mean_probability": 0.3271371024868751,
           "observed_rate": 0.2857142857142857,
-          "ece": 0.10763218326379048
+          "ece": 0.0912120699486111
         },
         "over_2_5": {
           "bins": [
@@ -6288,55 +6288,55 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 0,
-              "mean_probability": null,
-              "observed_rate": null,
-              "gap": null,
+              "matches": 1,
+              "mean_probability": 0.348937452237854,
+              "observed_rate": 1.0,
+              "gap": 0.651062547762146,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 3,
-              "mean_probability": 0.48228964193208873,
-              "observed_rate": 0.6666666666666666,
-              "gap": 0.1843770247345779,
+              "matches": 6,
+              "mean_probability": 0.47793079764583074,
+              "observed_rate": 0.8333333333333334,
+              "gap": 0.35540253568750263,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 18,
-              "mean_probability": 0.5547291458292207,
-              "observed_rate": 0.6111111111111112,
-              "gap": 0.056381965281890434,
-              "small_sample": true
+              "matches": 37,
+              "mean_probability": 0.5601159484754044,
+              "observed_rate": 0.6216216216216216,
+              "gap": 0.06150567314621724,
+              "small_sample": false
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 27,
-              "mean_probability": 0.6473907128557128,
-              "observed_rate": 0.7037037037037037,
-              "gap": 0.05631299084799091,
-              "small_sample": true
+              "matches": 52,
+              "mean_probability": 0.6532897234799122,
+              "observed_rate": 0.7307692307692307,
+              "gap": 0.07747950728931852,
+              "small_sample": false
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 12,
-              "mean_probability": 0.7375979102299423,
-              "observed_rate": 0.9166666666666666,
-              "gap": 0.17906875643672437,
+              "matches": 24,
+              "mean_probability": 0.7377988268829099,
+              "observed_rate": 0.7916666666666666,
+              "gap": 0.053867839783756755,
               "small_sample": true
             },
             {
               "lower": 0.8,
               "upper": 0.9,
-              "matches": 3,
-              "mean_probability": 0.8247493012168842,
-              "observed_rate": 0.6666666666666666,
-              "gap": -0.15808263455021754,
+              "matches": 6,
+              "mean_probability": 0.8237453939458906,
+              "observed_rate": 0.5,
+              "gap": -0.32374539394589064,
               "small_sample": true
             },
             {
@@ -6349,9 +6349,9 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.6386819940354992,
-          "observed_rate": 0.7142857142857143,
-          "ece": 0.09065920925499779
+          "mean_probability": 0.6393771600120906,
+          "observed_rate": 0.7063492063492064,
+          "ece": 0.09780494099862912
         },
         "btts": {
           "bins": [
@@ -6394,37 +6394,37 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 0,
-              "mean_probability": null,
-              "observed_rate": null,
-              "gap": null,
+              "matches": 2,
+              "mean_probability": 0.4380229087157385,
+              "observed_rate": 1.0,
+              "gap": 0.5619770912842614,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 27,
-              "mean_probability": 0.5606978986140574,
-              "observed_rate": 0.4444444444444444,
-              "gap": -0.11625345416961297,
-              "small_sample": true
+              "matches": 50,
+              "mean_probability": 0.5603777331292219,
+              "observed_rate": 0.5,
+              "gap": -0.0603777331292219,
+              "small_sample": false
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 32,
-              "mean_probability": 0.6422229680229319,
-              "observed_rate": 0.65625,
-              "gap": 0.014027031977068116,
+              "matches": 68,
+              "mean_probability": 0.6444487516810492,
+              "observed_rate": 0.7058823529411765,
+              "gap": 0.06143360126012731,
               "small_sample": false
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 4,
-              "mean_probability": 0.7238011686881116,
-              "observed_rate": 0.75,
-              "gap": 0.026198831311888382,
+              "matches": 6,
+              "mean_probability": 0.7178538029957496,
+              "observed_rate": 0.6666666666666666,
+              "gap": -0.051187136329083005,
               "small_sample": true
             },
             {
@@ -6446,56 +6446,56 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.6124632208581876,
-          "observed_rate": 0.5714285714285714,
-          "ece": 0.05861116843005212
+          "mean_probability": 0.6113061143347494,
+          "observed_rate": 0.626984126984127,
+          "ece": 0.06847181383089503
         }
       },
       "slices": {
         "confidence_group": {
           "45_to_60": {
-            "matches": 28,
-            "log_loss": 1.0993412302857724,
-            "raw_log_loss": 1.0956636532365394,
-            "reference_log_loss": 1.054639869728,
-            "brier": 0.6688541917339957,
-            "reference_brier": 0.635508613692038,
-            "score_log_loss": 3.445422822215019,
-            "over_2_5_brier": 0.21741677876284646,
-            "btts_brier": 0.2557383613275898,
-            "favorite_correct": 0.42857142857142855,
-            "calibration_delta_log_loss": 0.0036775770492329185,
-            "small_sample": true,
+            "matches": 57,
+            "log_loss": 1.06913357194889,
+            "raw_log_loss": 1.0666694969347754,
+            "reference_log_loss": 1.0738212207016056,
+            "brier": 0.6474559859749526,
+            "reference_brier": 0.6507365150219829,
+            "score_log_loss": 3.5220139777982955,
+            "over_2_5_brier": 0.2236720888967085,
+            "btts_brier": 0.2494521913145909,
+            "favorite_correct": 0.43859649122807015,
+            "calibration_delta_log_loss": 0.00246407501411432,
+            "small_sample": false,
             "known_before_kickoff": true
           },
           "60_plus": {
-            "matches": 18,
-            "log_loss": 0.728703991126027,
-            "raw_log_loss": 0.733581890847784,
-            "reference_log_loss": 0.9839980743534805,
-            "brier": 0.4067042465646015,
-            "reference_brier": 0.5867809865785678,
-            "score_log_loss": 3.1813970298414933,
-            "over_2_5_brier": 0.16118970289803328,
-            "btts_brier": 0.22999090934474475,
-            "favorite_correct": 0.7777777777777778,
-            "calibration_delta_log_loss": -0.00487789972175704,
-            "small_sample": true,
+            "matches": 37,
+            "log_loss": 0.8046120044517215,
+            "raw_log_loss": 0.805148799505893,
+            "reference_log_loss": 0.9933538819889536,
+            "brier": 0.45697139569632167,
+            "reference_brier": 0.5926769383653792,
+            "score_log_loss": 3.11198789845156,
+            "over_2_5_brier": 0.21467642581179533,
+            "btts_brier": 0.2159591309940202,
+            "favorite_correct": 0.7297297297297297,
+            "calibration_delta_log_loss": -0.0005367950541713879,
+            "small_sample": false,
             "known_before_kickoff": true
           },
           "below_45": {
-            "matches": 17,
-            "log_loss": 1.0493061085049125,
-            "raw_log_loss": 1.0489744622047947,
-            "reference_log_loss": 1.0810434128686244,
-            "brier": 0.6383639475473347,
-            "reference_brier": 0.6583679006370945,
-            "score_log_loss": 3.2902697604012694,
-            "over_2_5_brier": 0.22515622872367838,
-            "btts_brier": 0.21308227813822536,
-            "favorite_correct": 0.35294117647058826,
-            "calibration_delta_log_loss": 0.0003316463001179362,
-            "small_sample": true,
+            "matches": 32,
+            "log_loss": 1.0499363536100763,
+            "raw_log_loss": 1.0505936275446341,
+            "reference_log_loss": 1.0539680441562638,
+            "brier": 0.6355797977894333,
+            "reference_brier": 0.6365699617419475,
+            "score_log_loss": 3.2455949423493955,
+            "over_2_5_brier": 0.2173799664400819,
+            "btts_brier": 0.21185296751409963,
+            "favorite_correct": 0.46875,
+            "calibration_delta_log_loss": -0.000657273934557924,
+            "small_sample": false,
             "known_before_kickoff": true
           }
         },
@@ -6516,32 +6516,32 @@
             "known_before_kickoff": true
           },
           "20+": {
-            "matches": 49,
-            "log_loss": 0.984529997693459,
-            "raw_log_loss": 0.9833143946855658,
-            "reference_log_loss": 1.0403394430459616,
-            "brier": 0.590188286099261,
-            "reference_brier": 0.6269509074272285,
-            "score_log_loss": 3.3662762475159633,
-            "over_2_5_brier": 0.19766390180936486,
-            "btts_brier": 0.22941175459813493,
-            "favorite_correct": 0.5306122448979592,
-            "calibration_delta_log_loss": 0.0012156030078931753,
+            "matches": 99,
+            "log_loss": 0.9950308138757998,
+            "raw_log_loss": 0.9933164462082388,
+            "reference_log_loss": 1.0494312050876784,
+            "brier": 0.5940480095604617,
+            "reference_brier": 0.6333803120936428,
+            "score_log_loss": 3.2493679092373973,
+            "over_2_5_brier": 0.2132491343745977,
+            "btts_brier": 0.22465483088324112,
+            "favorite_correct": 0.5454545454545454,
+            "calibration_delta_log_loss": 0.0017143676675611173,
             "small_sample": false,
             "known_before_kickoff": true
           },
           "5-19": {
-            "matches": 4,
-            "log_loss": 0.8044617525590356,
-            "raw_log_loss": 0.8160112064790849,
-            "reference_log_loss": 0.975563610979994,
-            "brier": 0.45180405867661394,
-            "reference_brier": 0.5769978581064388,
-            "score_log_loss": 3.3783035152225347,
-            "over_2_5_brier": 0.17909963593495853,
-            "btts_brier": 0.2774345438100026,
-            "favorite_correct": 0.75,
-            "calibration_delta_log_loss": -0.011549453920049246,
+            "matches": 17,
+            "log_loss": 0.9132092512929817,
+            "raw_log_loss": 0.9177742821151323,
+            "reference_log_loss": 1.003203456856583,
+            "brier": 0.5391996919213652,
+            "reference_brier": 0.5980381528224596,
+            "score_log_loss": 3.9328907541807174,
+            "over_2_5_brier": 0.24247181363047896,
+            "btts_brier": 0.2456314347965656,
+            "favorite_correct": 0.5882352941176471,
+            "calibration_delta_log_loss": -0.004565030822150623,
             "small_sample": true,
             "known_before_kickoff": true
           }
@@ -6563,175 +6563,175 @@
             "known_before_kickoff": true
           },
           "later": {
-            "matches": 18,
-            "log_loss": 0.964000817236311,
-            "raw_log_loss": 0.9650175908920038,
-            "reference_log_loss": 1.0466063973263118,
-            "brier": 0.5749519716623254,
-            "reference_brier": 0.6308586782764808,
-            "score_log_loss": 3.1003594269095585,
-            "over_2_5_brier": 0.21821714099109324,
-            "btts_brier": 0.26158946510410164,
-            "favorite_correct": 0.5,
-            "calibration_delta_log_loss": -0.0010167736556927764,
-            "small_sample": true,
+            "matches": 81,
+            "log_loss": 0.9867259957867016,
+            "raw_log_loss": 0.9859797214953073,
+            "reference_log_loss": 1.0482490872709085,
+            "brier": 0.5876523573518583,
+            "reference_brier": 0.6320761704675203,
+            "score_log_loss": 3.2826208065527687,
+            "over_2_5_brier": 0.2316007893857318,
+            "btts_brier": 0.23178097370750245,
+            "favorite_correct": 0.5432098765432098,
+            "calibration_delta_log_loss": 0.0007462742913944622,
+            "small_sample": false,
             "known_before_kickoff": true
           }
         },
         "no_previous_season_history": {
           "False": {
-            "matches": 43,
-            "log_loss": 0.9529916372753295,
-            "raw_log_loss": 0.9533676125211112,
-            "reference_log_loss": 1.0287835678529118,
-            "brier": 0.568881489827169,
-            "reference_brier": 0.619076794170341,
-            "score_log_loss": 3.3993520455361868,
-            "over_2_5_brier": 0.18322796506423195,
-            "btts_brier": 0.22134246894055126,
-            "favorite_correct": 0.5348837209302325,
-            "calibration_delta_log_loss": -0.0003759752457817334,
+            "matches": 87,
+            "log_loss": 0.9851659592435048,
+            "raw_log_loss": 0.9838963239538308,
+            "reference_log_loss": 1.0418986589420745,
+            "brier": 0.5875825560381724,
+            "reference_brier": 0.6279772598075676,
+            "score_log_loss": 3.29377560292118,
+            "over_2_5_brier": 0.2032772158477992,
+            "btts_brier": 0.2184196579539984,
+            "favorite_correct": 0.5517241379310345,
+            "calibration_delta_log_loss": 0.0012696352896740815,
             "small_sample": false,
             "known_before_kickoff": true
           },
           "True": {
-            "matches": 20,
-            "log_loss": 1.0378894865007227,
-            "raw_log_loss": 1.036040742247847,
-            "reference_log_loss": 1.0690963145919028,
-            "brier": 0.6219438426225566,
-            "reference_brier": 0.6464125551648612,
-            "score_log_loss": 3.1749716763966473,
-            "over_2_5_brier": 0.24689689240324292,
-            "btts_brier": 0.27025915246420235,
-            "favorite_correct": 0.45,
-            "calibration_delta_log_loss": 0.0018487442528757226,
-            "small_sample": true,
+            "matches": 39,
+            "log_loss": 0.98973801608046,
+            "raw_log_loss": 0.9900175078062887,
+            "reference_log_loss": 1.0524024948364807,
+            "brier": 0.590559076801976,
+            "reference_brier": 0.6348011602116924,
+            "score_log_loss": 3.415356658416628,
+            "over_2_5_brier": 0.2554712299864846,
+            "btts_brier": 0.2560524992349681,
+            "favorite_correct": 0.48717948717948717,
+            "calibration_delta_log_loss": -0.00027949172582881435,
+            "small_sample": false,
             "known_before_kickoff": true
           }
         },
         "actual_result": {
           "away": {
-            "matches": 18,
-            "log_loss": 1.0444662253595656,
-            "raw_log_loss": 1.0407076009497391,
-            "reference_log_loss": 1.148689250827643,
-            "brier": 0.6372080483237889,
-            "reference_brier": 0.7155065124768383,
-            "score_log_loss": 3.640372718755734,
-            "over_2_5_brier": 0.17712056022904452,
-            "btts_brier": 0.1899186356326817,
+            "matches": 36,
+            "log_loss": 1.0197683175895265,
+            "raw_log_loss": 1.0167753329043752,
+            "reference_log_loss": 1.151454375874732,
+            "brier": 0.6188386422716838,
+            "reference_brier": 0.7177276953004965,
+            "score_log_loss": 3.561167545447651,
+            "over_2_5_brier": 0.1886505069942179,
+            "btts_brier": 0.21089297123287173,
             "favorite_correct": 0.4444444444444444,
-            "calibration_delta_log_loss": 0.0037586244098263863,
-            "small_sample": true,
+            "calibration_delta_log_loss": 0.002992984685151387,
+            "small_sample": false,
             "known_before_kickoff": false
           },
           "draw": {
-            "matches": 13,
-            "log_loss": 1.6098917793095384,
-            "raw_log_loss": 1.5836290969035751,
-            "reference_log_loss": 1.377878546682419,
-            "brier": 1.0227016218617015,
-            "reference_brier": 0.8452637149660792,
-            "score_log_loss": 3.1012656792632662,
-            "over_2_5_brier": 0.2758084311758205,
-            "btts_brier": 0.2406337084450416,
+            "matches": 27,
+            "log_loss": 1.6238757105346098,
+            "raw_log_loss": 1.5972430654550134,
+            "reference_log_loss": 1.3811890173522867,
+            "brier": 1.0262947418022696,
+            "reference_brier": 0.8474719957573748,
+            "score_log_loss": 3.0132238211009543,
+            "over_2_5_brier": 0.2809729991571335,
+            "btts_brier": 0.21015099511548924,
             "favorite_correct": 0.0,
-            "calibration_delta_log_loss": 0.026262682405963387,
+            "calibration_delta_log_loss": 0.026632645079596624,
             "small_sample": true,
             "known_before_kickoff": false
           },
           "home": {
-            "matches": 32,
-            "log_loss": 0.68773265454242,
-            "raw_log_loss": 0.6998658470788419,
-            "reference_log_loss": 0.8447122527420075,
-            "brier": 0.37924734253090886,
-            "reference_brier": 0.4900314916712429,
-            "score_log_loss": 3.2446377724363535,
-            "over_2_5_brier": 0.1888456455130739,
-            "btts_brier": 0.26175423632981065,
-            "favorite_correct": 0.75,
-            "calibration_delta_log_loss": -0.012133192536421845,
+            "matches": 63,
+            "log_loss": 0.6944907533915149,
+            "raw_log_loss": 0.7060347339140584,
+            "reference_log_loss": 0.8403876131203356,
+            "brier": 0.383545035240574,
+            "reference_brier": 0.4868464434166252,
+            "score_log_loss": 3.3364811480404764,
+            "over_2_5_brier": 0.21064772252693625,
+            "btts_brier": 0.24956085523269883,
+            "favorite_correct": 0.8095238095238095,
+            "calibration_delta_log_loss": -0.011543980522543452,
             "small_sample": false,
             "known_before_kickoff": false
           }
         },
         "realized_total": {
           "0-1": {
-            "matches": 13,
-            "log_loss": 1.1817688317848027,
-            "raw_log_loss": 1.1728387781049143,
-            "reference_log_loss": 1.1185061430698586,
-            "brier": 0.7248510237990862,
-            "reference_brier": 0.677736411801418,
-            "score_log_loss": 2.9376772711710712,
-            "over_2_5_brier": 0.3926760404345054,
-            "btts_brier": 0.3669462999701947,
-            "favorite_correct": 0.38461538461538464,
-            "calibration_delta_log_loss": 0.008930053679888358,
+            "matches": 22,
+            "log_loss": 1.078220280256019,
+            "raw_log_loss": 1.073135025891862,
+            "reference_log_loss": 1.1211902935669928,
+            "brier": 0.6538587327502239,
+            "reference_brier": 0.6805197506929189,
+            "score_log_loss": 2.9313422652452132,
+            "over_2_5_brier": 0.4153740646130839,
+            "btts_brier": 0.3690491211540115,
+            "favorite_correct": 0.45454545454545453,
+            "calibration_delta_log_loss": 0.0050852543641569095,
             "small_sample": true,
             "known_before_kickoff": false
           },
           "2-3": {
-            "matches": 16,
-            "log_loss": 0.7970990475771151,
-            "raw_log_loss": 0.8064189120574534,
-            "reference_log_loss": 0.9693138802064957,
-            "brier": 0.4538660052200621,
-            "reference_brier": 0.5773677438255145,
-            "score_log_loss": 2.6263807743992205,
-            "over_2_5_brier": 0.1998967561891783,
-            "btts_brier": 0.23405605153706477,
-            "favorite_correct": 0.6875,
-            "calibration_delta_log_loss": -0.009319864480338239,
-            "small_sample": true,
+            "matches": 39,
+            "log_loss": 0.8521865304770981,
+            "raw_log_loss": 0.8579045487548277,
+            "reference_log_loss": 1.0035907593182476,
+            "brier": 0.49055473555715334,
+            "reference_brier": 0.6016760035649352,
+            "score_log_loss": 2.583566097412827,
+            "over_2_5_brier": 0.2440715407741913,
+            "btts_brier": 0.22831229260392696,
+            "favorite_correct": 0.6666666666666666,
+            "calibration_delta_log_loss": -0.00571801827772947,
+            "small_sample": false,
             "known_before_kickoff": false
           },
           "4+": {
-            "matches": 34,
-            "log_loss": 0.9888191340710984,
-            "raw_log_loss": 0.9872357492671052,
-            "reference_log_loss": 1.0461769931265048,
-            "brier": 0.5945841624150084,
-            "reference_brier": 0.6323557646469185,
-            "score_log_loss": 3.807637487364045,
-            "over_2_5_brier": 0.13275305062210027,
-            "btts_brier": 0.1884620732212407,
-            "favorite_correct": 0.47058823529411764,
-            "calibration_delta_log_loss": 0.001583384803993032,
+            "matches": 65,
+            "log_loss": 1.0362015419551325,
+            "raw_log_loss": 1.0329602310364507,
+            "reference_log_loss": 1.0443485316107346,
+            "brier": 0.6251532240517562,
+            "reference_brier": 0.6300687414959646,
+            "score_log_loss": 3.9155196845830194,
+            "over_2_5_brier": 0.13833040363923269,
+            "btts_brier": 0.18408150208031096,
+            "favorite_correct": 0.47692307692307695,
+            "calibration_delta_log_loss": 0.0032413109186818253,
             "small_sample": false,
             "known_before_kickoff": false
           }
         },
         "surprise": {
           "False": {
-            "matches": 59,
-            "log_loss": 0.9123412745348147,
-            "raw_log_loss": 0.9158032401941358,
-            "reference_log_loss": 1.0227758151899304,
-            "brier": 0.5366223897881122,
-            "reference_brier": 0.6152468773945983,
-            "score_log_loss": 3.3092854440395674,
-            "over_2_5_brier": 0.20221095878235437,
-            "btts_brier": 0.239399577445596,
-            "favorite_correct": 0.5423728813559322,
-            "calibration_delta_log_loss": -0.00346196565932108,
+            "matches": 115,
+            "log_loss": 0.8940203595184005,
+            "raw_log_loss": 0.8983820967622885,
+            "reference_log_loss": 1.0216982780289405,
+            "brier": 0.5231151359217954,
+            "reference_brier": 0.6146785274192191,
+            "score_log_loss": 3.3164013601696625,
+            "over_2_5_brier": 0.2148012860882142,
+            "btts_brier": 0.23537763481318424,
+            "favorite_correct": 0.5826086956521739,
+            "calibration_delta_log_loss": -0.004361737243888051,
             "small_sample": false,
             "known_before_kickoff": false
           },
           "True": {
-            "matches": 4,
-            "log_loss": 1.9770737338248874,
-            "raw_log_loss": 1.9208077529776766,
-            "reference_log_loss": 1.3189616533268407,
-            "brier": 1.3100149793801954,
-            "reference_brier": 0.8122468715851484,
-            "score_log_loss": 3.6059325719136277,
-            "over_2_5_brier": 0.2215734444169813,
-            "btts_brier": 0.19958353610939666,
+            "matches": 11,
+            "log_loss": 1.954261794246073,
+            "raw_log_loss": 1.899611078251396,
+            "reference_log_loss": 1.2903253321140982,
+            "brier": 1.2721132490537812,
+            "reference_brier": 0.791203290754925,
+            "score_log_loss": 3.488293701170913,
+            "over_2_5_brier": 0.26784980437152756,
+            "btts_brier": 0.1745572462404936,
             "favorite_correct": 0.0,
-            "calibration_delta_log_loss": 0.056265980847210906,
+            "calibration_delta_log_loss": 0.05465071599467703,
             "small_sample": true,
             "known_before_kickoff": false
           }
@@ -6752,17 +6752,17 @@
         "shrinkage_games": 30,
         "null_prior": 0.8,
         "evidence": [
-          -0.5173434329075038,
-          -0.23174197669428306,
-          -0.05219477188308552,
-          0.025626904216003218,
+          -0.332494890516477,
+          -0.05275736729562836,
+          0.09334946783389816,
+          0.11143005081027664,
           0.0,
-          -0.05396919722115726,
-          -0.13769257780997235
+          -0.10680834483211037,
+          -0.2501842661632551
         ],
-        "effective_games": 50.67012908580584,
-        "last_date": "2026-10-25",
-        "observed_through": "2026-10-25"
+        "effective_games": 85.78491386670342,
+        "last_date": "2026-12-20",
+        "observed_through": "2026-12-20"
       },
       "baseline_calibration": {
         "home": {
@@ -6770,82 +6770,82 @@
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 1,
-              "mean_probability": 0.06393797060013107,
+              "matches": 2,
+              "mean_probability": 0.07444963958953693,
               "observed_rate": 0.0,
-              "gap": -0.06393797060013107,
+              "gap": -0.07444963958953693,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 4,
-              "mean_probability": 0.1555064783729249,
-              "observed_rate": 0.0,
-              "gap": -0.1555064783729249,
+              "matches": 7,
+              "mean_probability": 0.1480798158975995,
+              "observed_rate": 0.14285714285714285,
+              "gap": -0.005222673040456649,
               "small_sample": true
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 7,
-              "mean_probability": 0.2630664897311868,
-              "observed_rate": 0.5714285714285714,
-              "gap": 0.3083620816973846,
+              "matches": 14,
+              "mean_probability": 0.247750020706023,
+              "observed_rate": 0.35714285714285715,
+              "gap": 0.10939283643683415,
               "small_sample": true
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 13,
-              "mean_probability": 0.36013701973974244,
-              "observed_rate": 0.38461538461538464,
-              "gap": 0.0244783648756422,
+              "matches": 23,
+              "mean_probability": 0.363987915649435,
+              "observed_rate": 0.43478260869565216,
+              "gap": 0.07079469304621716,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 12,
-              "mean_probability": 0.4623716855279585,
-              "observed_rate": 0.3333333333333333,
-              "gap": -0.12903835219462517,
+              "matches": 25,
+              "mean_probability": 0.45568187838785634,
+              "observed_rate": 0.44,
+              "gap": -0.01568187838785634,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 12,
-              "mean_probability": 0.5500799550365864,
-              "observed_rate": 0.5833333333333334,
-              "gap": 0.033253378296747016,
+              "matches": 26,
+              "mean_probability": 0.5451651371893791,
+              "observed_rate": 0.5,
+              "gap": -0.04516513718937909,
               "small_sample": true
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 8,
-              "mean_probability": 0.6501132540399668,
-              "observed_rate": 0.875,
-              "gap": 0.22488674596003322,
+              "matches": 18,
+              "mean_probability": 0.6523819639142969,
+              "observed_rate": 0.7777777777777778,
+              "gap": 0.12539581386348087,
               "small_sample": true
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 5,
-              "mean_probability": 0.725347218365628,
-              "observed_rate": 0.8,
-              "gap": 0.07465278163437206,
+              "matches": 7,
+              "mean_probability": 0.7262877114024049,
+              "observed_rate": 0.8571428571428571,
+              "gap": 0.1308551457404522,
               "small_sample": true
             },
             {
               "lower": 0.8,
               "upper": 0.9,
-              "matches": 1,
-              "mean_probability": 0.8693710871170028,
-              "observed_rate": 1.0,
-              "gap": 0.13062891288299716,
+              "matches": 4,
+              "mean_probability": 0.8609611059840764,
+              "observed_rate": 0.75,
+              "gap": -0.11096110598407638,
               "small_sample": true
             },
             {
@@ -6858,37 +6858,37 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.4612006899502572,
-          "observed_rate": 0.5079365079365079,
-          "ece": 0.11766991672997557
+          "mean_probability": 0.46716471921519326,
+          "observed_rate": 0.5,
+          "ece": 0.06768675603907408
         },
         "draw": {
           "bins": [
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 2,
-              "mean_probability": 0.09154232268935095,
+              "matches": 4,
+              "mean_probability": 0.08516884923949784,
               "observed_rate": 0.5,
-              "gap": 0.4084576773106491,
+              "gap": 0.41483115076050214,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 19,
-              "mean_probability": 0.17070199144494613,
-              "observed_rate": 0.10526315789473684,
-              "gap": -0.0654388335502093,
-              "small_sample": true
+              "matches": 38,
+              "mean_probability": 0.16962422717156986,
+              "observed_rate": 0.15789473684210525,
+              "gap": -0.011729490329464604,
+              "small_sample": false
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 42,
-              "mean_probability": 0.22707477062741152,
-              "observed_rate": 0.23809523809523808,
-              "gap": 0.011020467467826561,
+              "matches": 84,
+              "mean_probability": 0.2266448714863411,
+              "observed_rate": 0.2261904761904762,
+              "gap": -0.00045439529586491223,
               "small_sample": false
             },
             {
@@ -6955,82 +6955,82 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.20577083887593592,
-          "observed_rate": 0.20634920634920634,
-          "ece": 0.04004940993212683
+          "mean_probability": 0.20495686693912937,
+          "observed_rate": 0.21428571428571427,
+          "ece": 0.017009638415986635
         },
         "away": {
           "bins": [
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 1,
-              "mean_probability": 0.04585169521483641,
+              "matches": 4,
+              "mean_probability": 0.05158031717105034,
               "observed_rate": 0.0,
-              "gap": -0.04585169521483641,
+              "gap": -0.05158031717105034,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 13,
-              "mean_probability": 0.14905844288106132,
+              "matches": 26,
+              "mean_probability": 0.1551334385515151,
               "observed_rate": 0.07692307692307693,
-              "gap": -0.0721353659579844,
+              "gap": -0.07821036162843817,
               "small_sample": true
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 18,
-              "mean_probability": 0.25014743334042344,
-              "observed_rate": 0.2777777777777778,
-              "gap": 0.02763034443735435,
-              "small_sample": true
+              "matches": 35,
+              "mean_probability": 0.252881460450692,
+              "observed_rate": 0.3142857142857143,
+              "gap": 0.06140425383502229,
+              "small_sample": false
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 12,
-              "mean_probability": 0.3526825166176044,
-              "observed_rate": 0.4166666666666667,
-              "gap": 0.06398415004906227,
+              "matches": 27,
+              "mean_probability": 0.3505961319806663,
+              "observed_rate": 0.2962962962962963,
+              "gap": -0.054299835684370024,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 9,
-              "mean_probability": 0.44510652710823934,
-              "observed_rate": 0.4444444444444444,
-              "gap": -0.0006620826637949162,
+              "matches": 13,
+              "mean_probability": 0.4415648343878655,
+              "observed_rate": 0.38461538461538464,
+              "gap": -0.05694944977248084,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 6,
-              "mean_probability": 0.5474366372839518,
-              "observed_rate": 0.16666666666666666,
-              "gap": -0.3807699706172851,
+              "matches": 13,
+              "mean_probability": 0.5502938358878661,
+              "observed_rate": 0.46153846153846156,
+              "gap": -0.0887553743494045,
               "small_sample": true
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 2,
-              "mean_probability": 0.684796417175743,
+              "matches": 4,
+              "mean_probability": 0.6855460530958075,
               "observed_rate": 1.0,
-              "gap": 0.315203582824257,
+              "gap": 0.3144539469041925,
               "small_sample": true
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 1,
-              "mean_probability": 0.764412228023647,
+              "matches": 3,
+              "mean_probability": 0.7606137555408274,
               "observed_rate": 0.0,
-              "gap": -0.764412228023647,
+              "gap": -0.7606137555408274,
               "small_sample": true
             },
             {
@@ -7052,9 +7052,9 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.3330284711738069,
+          "mean_probability": 0.3278784138456774,
           "observed_rate": 0.2857142857142857,
-          "ece": 0.10749079390744623
+          "ece": 0.09624293244635282
         },
         "over_2_5": {
           "bins": [
@@ -7088,55 +7088,55 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 0,
-              "mean_probability": null,
-              "observed_rate": null,
-              "gap": null,
+              "matches": 1,
+              "mean_probability": 0.3489624402690615,
+              "observed_rate": 1.0,
+              "gap": 0.6510375597309386,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 3,
-              "mean_probability": 0.4823129439830232,
-              "observed_rate": 0.6666666666666666,
-              "gap": 0.18435372268364342,
+              "matches": 6,
+              "mean_probability": 0.4779570490026838,
+              "observed_rate": 0.8333333333333334,
+              "gap": 0.35537628433064955,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 18,
-              "mean_probability": 0.5547447860077419,
-              "observed_rate": 0.6111111111111112,
-              "gap": 0.05636632510336925,
-              "small_sample": true
+              "matches": 37,
+              "mean_probability": 0.5601323768711127,
+              "observed_rate": 0.6216216216216216,
+              "gap": 0.061489244750508876,
+              "small_sample": false
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 27,
-              "mean_probability": 0.6473963940103933,
-              "observed_rate": 0.7037037037037037,
-              "gap": 0.05630730969331044,
-              "small_sample": true
+              "matches": 52,
+              "mean_probability": 0.6532949682807386,
+              "observed_rate": 0.7307692307692307,
+              "gap": 0.0774742624884921,
+              "small_sample": false
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 12,
-              "mean_probability": 0.737593993825651,
-              "observed_rate": 0.9166666666666666,
-              "gap": 0.17907267284101558,
+              "matches": 24,
+              "mean_probability": 0.737794671391081,
+              "observed_rate": 0.7916666666666666,
+              "gap": 0.053871995275585616,
               "small_sample": true
             },
             {
               "lower": 0.8,
               "upper": 0.9,
-              "matches": 3,
-              "mean_probability": 0.8247415578773075,
-              "observed_rate": 0.6666666666666666,
-              "gap": -0.1580748912106409,
+              "matches": 6,
+              "mean_probability": 0.8237367386358277,
+              "observed_rate": 0.5,
+              "gap": -0.32373673863582775,
               "small_sample": true
             },
             {
@@ -7149,9 +7149,9 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.6386888923477584,
-          "observed_rate": 0.7142857142857143,
-          "ece": 0.09065157348182648
+          "mean_probability": 0.6393843934469496,
+          "observed_rate": 0.7063492063492064,
+          "ece": 0.09779688324852598
         },
         "btts": {
           "bins": [
@@ -7194,37 +7194,37 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 0,
-              "mean_probability": null,
-              "observed_rate": null,
-              "gap": null,
+              "matches": 2,
+              "mean_probability": 0.43714701217299323,
+              "observed_rate": 1.0,
+              "gap": 0.5628529878270068,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 27,
-              "mean_probability": 0.5599817097765336,
-              "observed_rate": 0.4444444444444444,
-              "gap": -0.11553726533208919,
-              "small_sample": true
+              "matches": 51,
+              "mean_probability": 0.5603977155836359,
+              "observed_rate": 0.5098039215686274,
+              "gap": -0.05059379401500852,
+              "small_sample": false
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 32,
-              "mean_probability": 0.6415455304263581,
-              "observed_rate": 0.65625,
-              "gap": 0.01470446957364191,
+              "matches": 67,
+              "mean_probability": 0.6443810246607926,
+              "observed_rate": 0.7014925373134329,
+              "gap": 0.05711151265264025,
               "small_sample": false
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 4,
-              "mean_probability": 0.7232374952683371,
-              "observed_rate": 0.75,
-              "gap": 0.02676250473166286,
+              "matches": 6,
+              "mean_probability": 0.717202394401014,
+              "observed_rate": 0.6666666666666666,
+              "gap": -0.050535727734347335,
               "small_sample": true
             },
             {
@@ -7246,9 +7246,9 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.6117763987092574,
-          "observed_rate": 0.5714285714285714,
-          "ece": 0.05868411443253334
+          "mean_probability": 0.6105660360142112,
+          "observed_rate": 0.626984126984127,
+          "ece": 0.06218789829009864
         }
       },
       "fixed_calibration": {
@@ -7257,82 +7257,82 @@
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 2,
-              "mean_probability": 0.08083415927467716,
+              "matches": 3,
+              "mean_probability": 0.08132416166445709,
               "observed_rate": 0.0,
-              "gap": -0.08083415927467716,
+              "gap": -0.08132416166445709,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 3,
-              "mean_probability": 0.16967783216307242,
-              "observed_rate": 0.0,
-              "gap": -0.16967783216307242,
+              "matches": 6,
+              "mean_probability": 0.15216931394140196,
+              "observed_rate": 0.16666666666666666,
+              "gap": 0.0144973527252647,
               "small_sample": true
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 7,
-              "mean_probability": 0.25822359534429123,
-              "observed_rate": 0.5714285714285714,
-              "gap": 0.31320497608428016,
+              "matches": 14,
+              "mean_probability": 0.24279184171487844,
+              "observed_rate": 0.35714285714285715,
+              "gap": 0.11435101542797871,
               "small_sample": true
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 13,
-              "mean_probability": 0.3546353044937848,
-              "observed_rate": 0.38461538461538464,
-              "gap": 0.02998008012159986,
+              "matches": 23,
+              "mean_probability": 0.35847101084881416,
+              "observed_rate": 0.43478260869565216,
+              "gap": 0.076311597846838,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 14,
-              "mean_probability": 0.46252570458296594,
-              "observed_rate": 0.35714285714285715,
-              "gap": -0.10538284744010878,
+              "matches": 28,
+              "mean_probability": 0.4550739984700559,
+              "observed_rate": 0.42857142857142855,
+              "gap": -0.02650256989862737,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 11,
-              "mean_probability": 0.5583162643192942,
-              "observed_rate": 0.6363636363636364,
-              "gap": 0.0780473720443422,
+              "matches": 24,
+              "mean_probability": 0.5478407265899549,
+              "observed_rate": 0.5416666666666666,
+              "gap": -0.006174059923288233,
               "small_sample": true
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 7,
-              "mean_probability": 0.6525298465604122,
-              "observed_rate": 0.8571428571428571,
-              "gap": 0.20461301058244485,
+              "matches": 17,
+              "mean_probability": 0.651027264001489,
+              "observed_rate": 0.7647058823529411,
+              "gap": 0.1136786183514521,
               "small_sample": true
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 5,
-              "mean_probability": 0.7218094527174064,
-              "observed_rate": 0.8,
-              "gap": 0.07819054728259367,
+              "matches": 7,
+              "mean_probability": 0.7227342891792903,
+              "observed_rate": 0.8571428571428571,
+              "gap": 0.13440856796356682,
               "small_sample": true
             },
             {
               "lower": 0.8,
               "upper": 0.9,
-              "matches": 1,
-              "mean_probability": 0.8673517441105001,
-              "observed_rate": 1.0,
-              "gap": 0.1326482558894999,
+              "matches": 4,
+              "mean_probability": 0.8589694251205027,
+              "observed_rate": 0.75,
+              "gap": -0.10896942512050267,
               "small_sample": true
             },
             {
@@ -7345,46 +7345,46 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.45634083565336486,
-          "observed_rate": 0.5079365079365079,
-          "ece": 0.11972461447997143
+          "mean_probability": 0.4623304603988543,
+          "observed_rate": 0.5,
+          "ece": 0.06259175516933399
         },
         "draw": {
           "bins": [
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 1,
-              "mean_probability": 0.08866012058873096,
-              "observed_rate": 0.0,
-              "gap": -0.08866012058873096,
+              "matches": 3,
+              "mean_probability": 0.08433051916949585,
+              "observed_rate": 0.3333333333333333,
+              "gap": 0.24900281416383746,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 16,
-              "mean_probability": 0.16676179876964464,
+              "matches": 32,
+              "mean_probability": 0.16862479969655042,
               "observed_rate": 0.1875,
-              "gap": 0.020738201230355358,
-              "small_sample": true
+              "gap": 0.01887520030344958,
+              "small_sample": false
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 46,
-              "mean_probability": 0.23511848617035683,
-              "observed_rate": 0.21739130434782608,
-              "gap": -0.017727181822530746,
+              "matches": 90,
+              "mean_probability": 0.23426231841901143,
+              "observed_rate": 0.2222222222222222,
+              "gap": -0.012040096196789224,
               "small_sample": false
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 0,
-              "mean_probability": null,
-              "observed_rate": null,
-              "gap": null,
+              "matches": 1,
+              "mean_probability": 0.30310858306954275,
+              "observed_rate": 0.0,
+              "gap": -0.30310858306954275,
               "small_sample": true
             },
             {
@@ -7442,82 +7442,82 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.2154333216625311,
-          "observed_rate": 0.20634920634920634,
-          "ece": 0.019617804827156048
+          "mean_probability": 0.21456906657602123,
+          "observed_rate": 0.21428571428571427,
+          "ece": 0.021728032483987872
         },
         "away": {
           "bins": [
             {
               "lower": 0.0,
               "upper": 0.1,
-              "matches": 1,
-              "mean_probability": 0.04398813530076895,
+              "matches": 4,
+              "mean_probability": 0.049730122610284214,
               "observed_rate": 0.0,
-              "gap": -0.04398813530076895,
+              "gap": -0.049730122610284214,
               "small_sample": true
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "matches": 13,
-              "mean_probability": 0.145135131215282,
+              "matches": 26,
+              "mean_probability": 0.15116865508757898,
               "observed_rate": 0.07692307692307693,
-              "gap": -0.06821205429220506,
+              "gap": -0.07424557816450206,
               "small_sample": true
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "matches": 19,
-              "mean_probability": 0.24769308021002578,
-              "observed_rate": 0.2631578947368421,
-              "gap": 0.015464814526816306,
-              "small_sample": true
+              "matches": 37,
+              "mean_probability": 0.2503014365844078,
+              "observed_rate": 0.2972972972972973,
+              "gap": 0.046995860712889526,
+              "small_sample": false
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 11,
-              "mean_probability": 0.3515180333170535,
-              "observed_rate": 0.45454545454545453,
-              "gap": 0.10302742122840103,
+              "matches": 26,
+              "mean_probability": 0.350725683912391,
+              "observed_rate": 0.34615384615384615,
+              "gap": -0.004571837758544861,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 9,
-              "mean_probability": 0.439800533581569,
-              "observed_rate": 0.4444444444444444,
-              "gap": 0.004643910862875411,
+              "matches": 12,
+              "mean_probability": 0.4396810743121177,
+              "observed_rate": 0.3333333333333333,
+              "gap": -0.10634774097878441,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 6,
-              "mean_probability": 0.5425853544268158,
-              "observed_rate": 0.16666666666666666,
-              "gap": -0.37591868776014914,
+              "matches": 13,
+              "mean_probability": 0.5452421143273396,
+              "observed_rate": 0.46153846153846156,
+              "gap": -0.08370365278887804,
               "small_sample": true
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 2,
-              "mean_probability": 0.6819274300370253,
+              "matches": 4,
+              "mean_probability": 0.6820308738126826,
               "observed_rate": 1.0,
-              "gap": 0.3180725699629747,
+              "gap": 0.31796912618731743,
               "small_sample": true
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 1,
-              "mean_probability": 0.7614413405393922,
+              "matches": 3,
+              "mean_probability": 0.7577620139126992,
               "observed_rate": 0.0,
-              "gap": -0.7614413405393922,
+              "gap": -0.7577620139126992,
               "small_sample": true
             },
             {
@@ -7539,9 +7539,9 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.32822584268410404,
+          "mean_probability": 0.32310047302512446,
           "observed_rate": 0.2857142857142857,
-          "ece": 0.10933928545279448
+          "ece": 0.08517544685252418
         },
         "over_2_5": {
           "bins": [
@@ -7575,55 +7575,55 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "matches": 0,
-              "mean_probability": null,
-              "observed_rate": null,
-              "gap": null,
+              "matches": 1,
+              "mean_probability": 0.34878194633077153,
+              "observed_rate": 1.0,
+              "gap": 0.6512180536692285,
               "small_sample": true
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 3,
-              "mean_probability": 0.4821902787965708,
-              "observed_rate": 0.6666666666666666,
-              "gap": 0.18447638787009585,
+              "matches": 6,
+              "mean_probability": 0.4778326473039373,
+              "observed_rate": 0.8333333333333334,
+              "gap": 0.35550068602939605,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 18,
-              "mean_probability": 0.5546739292127492,
-              "observed_rate": 0.6111111111111112,
-              "gap": 0.056437181898362,
-              "small_sample": true
+              "matches": 37,
+              "mean_probability": 0.5600657275073213,
+              "observed_rate": 0.6216216216216216,
+              "gap": 0.06155589411430029,
+              "small_sample": false
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 27,
-              "mean_probability": 0.6473948368115475,
-              "observed_rate": 0.7037037037037037,
-              "gap": 0.056308866892156195,
-              "small_sample": true
+              "matches": 52,
+              "mean_probability": 0.65329797112942,
+              "observed_rate": 0.7307692307692307,
+              "gap": 0.07747125963981072,
+              "small_sample": false
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 12,
-              "mean_probability": 0.7376483893553303,
-              "observed_rate": 0.9166666666666666,
-              "gap": 0.17901827731133635,
+              "matches": 24,
+              "mean_probability": 0.7378492316822931,
+              "observed_rate": 0.7916666666666666,
+              "gap": 0.053817434984373524,
               "small_sample": true
             },
             {
               "lower": 0.8,
               "upper": 0.9,
-              "matches": 3,
-              "mean_probability": 0.8248280496779955,
-              "observed_rate": 0.6666666666666666,
-              "gap": -0.15816138301132887,
+              "matches": 6,
+              "mean_probability": 0.8238177111202045,
+              "observed_rate": 0.5,
+              "gap": -0.3238177111202045,
               "small_sample": true
             },
             {
@@ -7636,9 +7636,9 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.6386766186893481,
-          "observed_rate": 0.7142857142857143,
-          "ece": 0.09067208445458799
+          "mean_probability": 0.6393729529662808,
+          "observed_rate": 0.7063492063492064,
+          "ece": 0.09781603539437353
         },
         "btts": {
           "bins": [
@@ -7681,37 +7681,37 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "matches": 0,
-              "mean_probability": null,
-              "observed_rate": null,
-              "gap": null,
+              "matches": 2,
+              "mean_probability": 0.4435429564117584,
+              "observed_rate": 1.0,
+              "gap": 0.5564570435882417,
               "small_sample": true
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "matches": 24,
-              "mean_probability": 0.5607222751894864,
-              "observed_rate": 0.4166666666666667,
-              "gap": -0.14405560852281968,
-              "small_sample": true
+              "matches": 47,
+              "mean_probability": 0.5623184760625497,
+              "observed_rate": 0.48936170212765956,
+              "gap": -0.07295677393489014,
+              "small_sample": false
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "matches": 35,
-              "mean_probability": 0.6422952937446659,
-              "observed_rate": 0.6571428571428571,
-              "gap": 0.014847563398191266,
+              "matches": 71,
+              "mean_probability": 0.646379633433725,
+              "observed_rate": 0.704225352112676,
+              "gap": 0.05784571867895105,
               "small_sample": false
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "matches": 4,
-              "mean_probability": 0.7270172711411595,
-              "observed_rate": 0.75,
-              "gap": 0.02298272885884045,
+              "matches": 6,
+              "mean_probability": 0.7211362048606541,
+              "observed_rate": 0.6666666666666666,
+              "gap": -0.05446953819398748,
               "small_sample": true
             },
             {
@@ -7733,25 +7733,25 @@
               "small_sample": true
             }
           ],
-          "mean_probability": 0.6165990312726288,
-          "observed_rate": 0.5714285714285714,
-          "ece": 0.06458619426856711
+          "mean_probability": 0.6153636943708075,
+          "observed_rate": 0.626984126984127,
+          "ece": 0.07123607712290292
         }
       }
     }
   ],
   "metrics": {
-    "matches": 981,
-    "log_loss": 0.998550640342505,
-    "raw_log_loss": 0.9971114110604593,
-    "reference_log_loss": 1.076507699011387,
-    "brier": 0.5953265450555056,
-    "reference_brier": 0.6517190216162186,
-    "score_log_loss": 3.1039523154664383,
-    "over_2_5_brier": 0.2293862203556144,
-    "btts_brier": 0.23855965000261867,
-    "favorite_correct": 0.5219164118246687,
-    "calibration_delta_log_loss": 0.001439229282045644
+    "matches": 1044,
+    "log_loss": 0.9982288976287995,
+    "raw_log_loss": 0.9968010872177916,
+    "reference_log_loss": 1.0748307601985065,
+    "brier": 0.5950824196887258,
+    "reference_brier": 0.650554668395022,
+    "score_log_loss": 3.117876472336186,
+    "over_2_5_brier": 0.22975061070044286,
+    "btts_brier": 0.23763665244348925,
+    "favorite_correct": 0.5239463601532567,
+    "calibration_delta_log_loss": 0.0014278104110078526
   },
   "active_in_score_forecast": false,
   "interpretation": "Retrospective prequential comparison; constants not tuned on test outcomes."

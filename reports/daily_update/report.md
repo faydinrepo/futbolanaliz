@@ -1,30 +1,28 @@
 # Sekiz lig günlük işletim raporu
 
-Çalışma: `035d731d61304f479f6e6204344fccdf`
-Zaman: 2026-12-25T11:04:45.937808+03:00
-Eksik sonuç kontrol tarihi: 2026-12-24
-Çevrimdışı: False
+Çalışma: `98e9d763b47f40b38769910976c829c2`
+Zaman: 2026-12-29T14:48:01.707224+03:00
+Eksik sonuç kontrol tarihi: 2026-12-28
+Çevrimdışı: True
 
 | Lig | Durum | Son skor | Eksik geçmiş sonuç | Erteleme |
 |---|---|---|---:|---:|
-| Premier League | unchanged | 2026-12-21 | 0 | 0 |
-| Championship | unchanged | 2026-12-19 | 0 | 0 |
+| Premier League | unchanged | 2026-12-27 | 0 | 0 |
+| Championship | unchanged | 2026-12-26 | 0 | 0 |
 | La Liga | unchanged | 2026-12-21 | 0 | 0 |
 | Bundesliga | unchanged | 2026-12-20 | 0 | 0 |
 | Serie A | unchanged | 2026-12-20 | 0 | 0 |
 | Ligue 1 | unchanged | 2026-12-13 | 0 | 0 |
-| Süper Lig | updated | 2026-12-21 | 0 | 0 |
-| Türkiye 1. Lig | updated | 2026-12-21 | 0 | 1 |
+| Süper Lig | unchanged | 2026-12-21 | 0 | 0 |
+| Türkiye 1. Lig | unchanged | 2026-12-21 | 0 | 0 |
 
 ## İşlem ayrıntıları
 
 - europe: unchanged; yeniden eğitilen: yok; yayımlanan dosya: 0
-- tff_superlig: updated; yeniden eğitilen: goals, schedule_tff_superlig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 13
-  Sıradaki hafta denetimi: 17; tarihi/saati değişen: 17; okunamayan: yok
-- tff_1lig: updated; yeniden eğitilen: goals, schedule_tff_1lig, context, multi_comp_schedule, lineup_impact, player_context, national_workload; yayımlanan dosya: 13
-  Sıradaki hafta denetimi: 20; tarihi/saati değişen: 20; okunamayan: yok
+- tff_superlig: unchanged; yeniden eğitilen: yok; yayımlanan dosya: 0
+- tff_1lig: unchanged; yeniden eğitilen: yok; yayımlanan dosya: 0
 
-Pazar raporu: updated
+Pazar raporu: unchanged
 Tahmin arşivi değerlendirmesi: completed
 
 Mevcut ana gol ve bağlam modelleri güncellenir. Olay/kadro verileri indirilmez; bunların kapsamı ayrıca sınırlıdır. Uyarlamalı ve ortak araştırma modelleri otomatik yeniden eğitilmez veya etkinleştirilmez; eski veri sürümünde kalanlar JSON raporunda listelenir.
