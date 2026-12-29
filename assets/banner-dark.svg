@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Futbol Analiz — Olasılık Modelleme, Maç Öncesi Arşiv ve Piyasa Doğrulama">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <radialGradient id="glow-emerald" cx="78%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#10B981" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="12%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="bar-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="bar-fill-dim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.40"/>
+    </linearGradient>
+    <clipPath id="canvas-clip">
+      <rect x="0" y="0" width="1200" height="320" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvas-clip)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg-dark)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-emerald)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-blue)"/>
+
+    <!-- Subtle Pitch Geometry -->
+    <g stroke="#10B981" stroke-opacity="0.12" stroke-width="1.5" fill="none">
+      <line x1="650" y1="0" x2="650" y2="320"/>
+      <circle cx="650" cy="160" r="88"/>
+      <circle cx="650" cy="160" r="4" fill="#10B981" fill-opacity="0.20"/>
+      <rect x="-12" y="64" width="118" height="192" rx="2"/>
+      <rect x="-12" y="108" width="46" height="104" rx="2"/>
+      <path d="M 106 118 A 56 56 0 0 1 106 202"/>
+      <rect x="1094" y="64" width="118" height="192" rx="2"/>
+      <rect x="1166" y="108" width="46" height="104" rx="2"/>
+      <path d="M 1094 118 A 56 56 0 0 0 1094 202"/>
+    </g>
+
+    <!-- Subtle Grid Dots -->
+    <g fill="#94A3B8" fill-opacity="0.10">
+      <circle cx="48" cy="28" r="1.2"/><circle cx="88" cy="28" r="1.2"/><circle cx="128" cy="28" r="1.2"/>
+      <circle cx="48" cy="292" r="1.2"/><circle cx="88" cy="292" r="1.2"/><circle cx="128" cy="292" r="1.2"/>
+      <circle cx="600" cy="28" r="1.2"/><circle cx="600" cy="292" r="1.2"/>
+    </g>
+
+    <!-- Left Content -->
+    <!-- Status Badge -->
+    <g transform="translate(64, 52)">
+      <rect x="0" y="0" width="356" height="30" rx="15" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.38" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#34D399"/>
+      <text x="32" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.9" fill="#6EE7B7">AÇIK ARAŞTIRMA DEPOSU • 8 KULÜP LİGİ</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="64" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">FUTBOL ANALİZ</text>
+
+    <!-- Accent Line -->
+    <rect x="64" y="174" width="84" height="4" rx="2" fill="url(#accent-bar)"/>
+
+    <!-- Subtitle -->
+    <text x="64" y="212" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#CBD5E1">Olasılık Modelleme  •  Maç Öncesi Arşiv  •  Piyasa Doğrulama</text>
+
+    <!-- Micro Tags -->
+    <g transform="translate(64, 240)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">
+      <rect x="0" y="0" width="166" height="30" rx="6" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <circle cx="15" cy="15" r="2.8" fill="#38BDF8"/>
+      <text x="27" y="19.5">SHA-256 Sabitleme</text>
+
+      <rect x="178" y="0" width="170" height="30" rx="6" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <circle cx="193" cy="15" r="2.8" fill="#34D399"/>
+      <text x="205" y="19.5">18.144 Skorlu Maç</text>
+
+      <rect x="360" y="0" width="174" height="30" rx="6" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <circle cx="375" cy="15" r="2.8" fill="#F59E0B"/>
+      <text x="387" y="19.5">Ön Kayıtlı Testler</text>
+    </g>
+
+    <!-- Right Analytics Card -->
+    <g transform="translate(764, 42)">
+      <rect x="0" y="0" width="372" height="236" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#334155" stroke-width="1.2"/>
+
+      <!-- Card Header -->
+      <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#94A3B8">POISSON &amp; KALİBRASYON</text>
+      <circle cx="294" cy="26" r="3.5" fill="#10B981"/>
+      <text x="350" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6EE7B7">29.12.26</text>
+      <line x1="22" y1="44" x2="350" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Left Mini Chart: Poisson Distribution Bars -->
+      <g transform="translate(22, 62)">
+        <!-- Gridlines -->
+        <line x1="0" y1="16" x2="150" y2="16" stroke="#1E293B" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="0" y1="48" x2="150" y2="48" stroke="#1E293B" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="0" y1="80" x2="150" y2="80" stroke="#1E293B" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="0" y1="104" x2="150" y2="104" stroke="#334155" stroke-width="1"/>
+        <!-- Bars -->
+        <rect x="6" y="70" width="22" height="34" rx="4" fill="url(#bar-fill-dim)"/>
+        <rect x="35" y="38" width="22" height="66" rx="4" fill="url(#bar-fill-dim)"/>
+        <rect x="64" y="14" width="22" height="90" rx="4" fill="url(#bar-fill)"/>
+        <rect x="93" y="34" width="22" height="70" rx="4" fill="url(#bar-fill-dim)"/>
+        <rect x="122" y="64" width="22" height="40" rx="4" fill="url(#bar-fill-dim)"/>
+        <!-- Labels -->
+        <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B" text-anchor="middle">
+          <text x="17" y="117">0</text>
+          <text x="46" y="117">1</text>
+          <text x="75" y="117">2</text>
+          <text x="104" y="117">3</text>
+          <text x="133" y="117">4+</text>
+        </g>
+        <text x="0" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">Skor Olasılık Dağılımı</text>
+      </g>
+
+      <!-- Vertical Divider -->
+      <line x1="190" y1="58" x2="190" y2="192" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Right Mini Chart: Calibration Curve -->
+      <g transform="translate(210, 62)">
+        <!-- Frame & Grid -->
+        <rect x="0" y="4" width="136" height="100" rx="4" fill="#0B1120" fill-opacity="0.6" stroke="#1E293B" stroke-width="1"/>
+        <line x1="0" y1="54" x2="136" y2="54" stroke="#1E293B" stroke-width="1" stroke-dasharray="2,3"/>
+        <line x1="68" y1="4" x2="68" y2="104" stroke="#1E293B" stroke-width="1" stroke-dasharray="2,3"/>
+        <!-- Ideal Diagonal -->
+        <line x1="6" y1="98" x2="130" y2="10" stroke="#64748B" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <!-- Model Calibration Line -->
+        <path d="M 10 94 L 34 75 L 58 61 L 82 43 L 106 27 L 126 14" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="10" cy="94" r="3" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+        <circle cx="34" cy="75" r="3" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+        <circle cx="58" cy="61" r="3" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+        <circle cx="82" cy="43" r="3" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+        <circle cx="106" cy="27" r="3" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+        <circle cx="126" cy="14" r="3" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+        <text x="0" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">Kalibrasyon Eğrisi (y = x)</text>
+      </g>
+
+      <!-- Card Footer -->
+      <line x1="22" y1="202" x2="350" y2="202" stroke="#1E293B" stroke-width="1"/>
+      <text x="22" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">ECE <tspan fill="#34D399" font-weight="700">0.026</tspan></text>
+      <text x="186" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">LL <tspan fill="#38BDF8" font-weight="700">0.9296</tspan></text>
+      <text x="350" y="223" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8"><tspan fill="#F8FAFC" font-weight="700">248</tspan> Ölçülen</text>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+</svg>
